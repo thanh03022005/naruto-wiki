@@ -1,0 +1,2372 @@
+(() => {
+  'use strict';
+
+  const LS_THEME_KEY = 'ninja_quest_theme_v1';
+  const LS_PARTNER_COSTS_KEY = 'ninja_quest_partner_costs_v1';
+  const CATS = window.WIKI_CATEGORIES || [];
+  const PAGES = window.WIKI_PAGES || [];
+  const Sync = window.GuideSync || null;
+
+  const SLUG_TO_TIER = {
+    'chiêu-mộ-đồng-hành/đồng-hành-a': 'A',
+    'chiêu-mộ-đồng-hành/đồng-hành-s': 'S',
+    'chiêu-mộ-đồng-hành/đồng-hành-ss': 'SS',
+    'chiêu-mộ-đồng-hành/đồng-hành-sss': 'SSS'
+  };
+  const ANALYSIS_CHAR_MAP = {
+    'phân-tích-đồng-hành/phân-tích-hanzo-s': { name: 'HANZO', tier: 'S' },
+    'phân-tích-đồng-hành/phân-tích-hebi-sasuke': { name: 'HEBI SASUKE', tier: 'SS' },
+    'phân-tích-đồng-hành/phân-tích-hidan': { name: 'HIDAN', tier: 'SS' },
+    'phân-tích-đồng-hành/phân-tích-jin1': { name: 'JINCHURIKY NHẤT VĨ', tier: 'SSS' },
+    'phân-tích-đồng-hành/phân-tích-jin6': { name: 'JINCHURIKY LỤC VĨ', tier: 'SSS' },
+    'phân-tích-đồng-hành/phân-tích-jin9': { name: 'JINCHURIKY CỬU VĨ', tier: 'SSS' },
+    'phân-tích-đồng-hành/phân-tích-d4': { name: 'D4', tier: 'SS' }
+  };
+  const NON_CHAR_HEADINGS = new Set([
+    'ĐỒNG HÀNH A', 'ĐỒNG HÀNH S', 'ĐỒNG HÀNH SS', 'ĐỒNG HÀNH SSS',
+    'QUAY LẠI', 'TRANG KẾ', 'TRANG ĐẦU', 'KỸ NĂNG', 'THIÊN PHÚ',
+    'CHIÊU MỘ ĐỒNG HÀNH', 'KAGE', 'AKATSUKI'
+  ]);
+  const AKATSUKI_SS = new Set([
+    'PAIN YAHIKO', 'KAKUZU', 'DEIDARA', 'TOBI', 'HIDAN',
+    'KONAN', 'KISAME', 'UCHIHA ITACHI', 'ZETSU', 'SASORI', 'PAIN LỤC ĐẠO'
+  ]);
+
+  function getPartnerRuleProfile(tier, charName) {
+    const t = String(tier || 'S').toUpperCase();
+    const up = String(charName || '').trim().toUpperCase();
+    const scrollName = `Cuộn (${t})`;
+    const base = ['Danh vọng', 'Điểm biến thân', scrollName];
+
+    if (t === 'A' || t === 'S') {
+      return {
+        profileKey: `tier:${t}`,
+        label: `Hạng ${t} (chung)`,
+        special: false,
+        materials: base,
+        note: `Đồng hành hạng ${t} dùng chung: Danh vọng, Điểm biến thân và ${scrollName}.`
+      };
+    }
+    if (t === 'SS') {
+      if (AKATSUKI_SS.has(up) || up === 'ITACHI' || up === 'PAIN') {
+        return {
+          profileKey: 'tier:SS-AKATSUKI',
+          label: 'Hạng SS · Akatsuki',
+          special: true,
+          materials: ['Danh vọng', 'Điểm chiêu mộ', 'Cuộn (SS)', 'Thẻ chiêu mộ đồng đội S ngẫu nhiên'],
+          note: 'Nhóm Akatsuki (SS): KHÔNG tốn Tinh túy lục đạo. Mỗi bậc cần thêm 1 bản sao + 2 Thẻ đồng đội S ngẫu nhiên.'
+        };
+      }
+      if (up === 'NARUTO CỬU VĨ' || up === 'NARUTO CHAKRA CỬU VĨ' || up === 'OBITO CUỒNG NỘ' || up === 'HEBI SASUKE' || up === 'SASUKE LƯU VONG') {
+        return {
+          profileKey: 'tier:SS-LUCDAO-50',
+          label: 'Hạng SS · Lục Đạo (50 TTLĐ)',
+          special: true,
+          materials: ['Danh vọng', 'Điểm chiêu mộ', 'Cuộn (SS)', 'Tinh túy lục đạo'],
+          note: 'Nhóm SS Lục Đạo 50 (Naruto Cửu Vĩ, Obito Cuồng Nộ, Sasuke Lưu Vong): dùng Tinh túy lục đạo (50/bậc).'
+        };
+      }
+      if (up === 'KINKAKU- GINKAKU' || up === 'KINKAKU VÀ GINKAKU') {
+        return {
+          profileKey: 'char:SS:KINKAKU- GINKAKU',
+          label: 'Hạng SS · Kinkaku & Ginkaku',
+          special: true,
+          materials: ['Danh vọng', 'Điểm chiêu mộ', 'Cuộn (SS)', 'Tinh túy lục đạo', 'Thẻ chiêu mộ đồng đội S ngẫu nhiên'],
+          note: 'Kinkaku & Ginkaku (SS): mỗi bậc cần thêm Naruto Chakra Cửu Vĩ (SS+5) + 2 Thẻ đồng đội S ngẫu nhiên.'
+        };
+      }
+      if (up === 'MINATO- HOKAGE' || up === 'MINATO NAMIKAZE' || up === 'HIRUZEN- HOKAGE' || up === 'SARUTOBI HIRUZEN' || up === 'TOBIRARA- HOKAGE' || up === 'TOBIRAMA SENJU' || up === 'HASHIRAMA- HOKAGE' || up === 'HASHIRAMA SENJU' || up === 'UCHIHA OBITO') {
+        const canonMap = {
+          'MINATO NAMIKAZE': 'MINATO- HOKAGE',
+          'SARUTOBI HIRUZEN': 'HIRUZEN- HOKAGE',
+          'TOBIRAMA SENJU': 'TOBIRARA- HOKAGE',
+          'HASHIRAMA SENJU': 'HASHIRAMA- HOKAGE'
+        };
+        const canon = canonMap[up] || up;
+        return {
+          profileKey: charCostKey('SS', canon),
+          label: 'Hạng SSP (SS+)',
+          special: true,
+          materials: ['Danh vọng', 'Điểm chiêu mộ', 'Cuộn (SS)', 'Tinh túy vĩ thú'],
+          note: 'Đồng hành SSP (SS+): dùng Cuộn (SS) + Tinh túy vĩ thú (mỗi nhân vật có bảng giá riêng).'
+        };
+      }
+      return {
+        profileKey: 'tier:SS',
+        label: 'Hạng SS · Kage / Thường',
+        special: false,
+        materials: ['Danh vọng', 'Điểm chiêu mộ', 'Cuộn (SS)', 'Tinh túy lục đạo'],
+        note: 'Nhóm Kage SS / SS thường: tốn Tinh túy lục đạo (100/bậc) + Điểm chiêu mộ + Danh vọng.'
+      };
+    }
+    if (t === 'SSS') {
+      if (up.includes('KABUTO')) {
+        return {
+          profileKey: charCostKey('SSS', up),
+          label: 'Hạng SSS · Kabuto Tiên Nhân',
+          special: true,
+          materials: [...base, 'Tinh túy lục đạo', 'Tinh túy vĩ thú'],
+          note: 'Kabuto Tiên Nhân (SSS đặc biệt) tốn CẢ Tinh túy lục đạo VÀ Tinh túy vĩ thú.'
+        };
+      }
+      return {
+        profileKey: 'tier:SSS',
+        label: 'Hạng SSS (thường)',
+        special: false,
+        materials: [...base, 'Tinh túy vĩ thú'],
+        note: 'Đồng hành SSS (trừ Kabuto Tiên Nhân) nâng bằng Tinh túy vĩ thú.'
+      };
+    }
+    return { profileKey: `tier:${t}`, label: `Hạng ${t}`, special: false, materials: base, note: '' };
+  }
+
+  const params = new URLSearchParams(window.location.search);
+  const isReadonly = params.get('readonly') === '1';
+  const qsSuffix = isReadonly ? '?readonly=1' : '';
+
+  // Backward compatibility: redirect old #quest-XXX links to quests.html#quest-XXX
+  const rawHash = decodeURIComponent(window.location.hash || '');
+  if (/^#quest-/.test(rawHash)) {
+    window.location.replace(`quests.html${qsSuffix}${rawHash}`);
+    return;
+  }
+
+  const HUB_SLUGS = new Set([
+    'thông-tin-cơ-bản',
+    'shop',
+    'chiêu-mộ-đồng-hành',
+    'phân-tích-đồng-hành'
+  ]);
+  const SUBGROUP_SLUGS = new Set([
+    'thông-tin-cơ-bản/hướng-dẫn-đăng-ký',
+    'shop/đấu-trường-đồ-lục-đạo'
+  ]);
+  const CAT_ICONS = {
+    home: '🏠',
+    info: '📘',
+    shop: '🛒',
+    recruit: '🎴',
+    analysis: '📊',
+    khac: '📄'
+  };
+
+  const state = {
+    activeId: PAGES[0]?.id || '',
+    search: '',
+    mediaTab: 'all', // 'all' | 'text' | 'imgs' | 'vids' | 'links'
+    showAllImgs: false,
+    openCats: new Set(['home']),
+    allCatsOpen: false,
+    lbImages: [],
+    lbIndex: 0,
+    partnerCosts: {}, // { 'tier:SS': {...}, 'char:SS:UCHIHA OBITO': {...} }
+    partnerRemoteReady: false,
+    partnerModal: { open: false, tier: 'SS', charName: '', tab: 'view', calcFrom: 0, calcTo: 0, editMode: 'tier' },
+    charFilter: { q: '', group: 'all', traits: new Set() },
+    duoBuilder: {
+      a: { tier: 'SS', name: 'OBITO CUỒNG NỘ', fromLv: 0, toLv: 25, tps: new Set([1, 2, 3, 4]) },
+      b: { tier: 'SS', name: 'TOBI', fromLv: 0, toLv: 20, tps: new Set([1, 2, 3, 4]) },
+      currentKk: 0
+    }
+  };
+
+  const pageHashMatch = rawHash.match(/^#page-(.+)$/);
+  if (pageHashMatch && PAGES.some(p => p.id === pageHashMatch[1])) {
+    state.activeId = pageHashMatch[1];
+  }
+  const initialPage = PAGES.find(p => p.id === state.activeId);
+  if (initialPage) state.openCats.add(initialPage.category);
+
+  // ==================== HELPERS ====================
+  const esc = s => String(s ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+
+  const norm = s => String(s || '')
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/đ/g, 'd');
+
+  const safeUrl = raw => {
+    const u = String(raw || '').trim();
+    if (!u) return '';
+    if (/^https?:\/\//i.test(u)) return u;
+    if (!/^[a-zA-Z][a-zA-Z0-9+.-]*:/.test(u)) return u;
+    return '';
+  };
+
+  function showToast(msg) {
+    const el = document.getElementById('wikiToast');
+    el.textContent = msg;
+    el.hidden = false;
+    clearTimeout(showToast._t);
+    showToast._t = setTimeout(() => { el.hidden = true; }, 2200);
+  }
+
+  const numFmt = new Intl.NumberFormat('vi-VN');
+  const fmtNum = n => numFmt.format(Number(n) || 0);
+
+  function tierCostKey(tier) {
+    return `tier:${String(tier || 'S').toUpperCase()}`;
+  }
+  function charCostKey(tier, name) {
+    return `char:${String(tier || 'S').toUpperCase()}:${String(name || '').trim().toUpperCase()}`;
+  }
+  function getEffectivePartnerCost(tier, charName) {
+    const cKey = charCostKey(tier, charName);
+    const custom = state.partnerCosts[cKey];
+    if (custom && Array.isArray(custom.tiers) && custom.tiers.length) {
+      return { source: 'special', costKey: cKey, data: custom };
+    }
+    const profile = getPartnerRuleProfile(tier, charName);
+    const remoteProf = state.partnerCosts[profile.profileKey];
+    const profData = (remoteProf && Array.isArray(remoteProf.tiers) && remoteProf.tiers.length)
+      ? remoteProf
+      : (window.DEFAULT_PARTNER_COSTS?.[profile.profileKey] || window.DEFAULT_PARTNER_COSTS?.[cKey]);
+    if (profData && Array.isArray(profData.tiers) && profData.tiers.length) {
+      return { source: profile.special ? 'group' : 'tier', costKey: profile.profileKey, data: profData, profile };
+    }
+    const tKey = tierCostKey(tier);
+    const shared = profile.special ? null : state.partnerCosts[tKey];
+    return { source: profile.special ? 'group' : 'tier', costKey: profile.profileKey, data: shared || { costKey: profile.profileKey, kind: 'tier', tier, tiers: [] }, profile };
+  }
+  function hasSpecialCost(tier, charName) {
+    const custom = state.partnerCosts[charCostKey(tier, charName)];
+    if (custom && Array.isArray(custom.tiers) && custom.tiers.length) return true;
+    return getPartnerRuleProfile(tier, charName).special;
+  }
+  function isCharacterSectionTitle(title, pageTier, hasNextImg) {
+    if (!title || !pageTier) return false;
+    const up = title.trim().toUpperCase();
+    if (NON_CHAR_HEADINGS.has(up)) return false;
+    if (pageTier === 'A' && up === 'TEMARI') return true;
+    const isUpper = title.length >= 2 && title.length <= 45 && /^[A-ZÀ-ỸŌ0-9\s\-+()./]+$/.test(title) && /[A-ZÀ-ỸŌ]/.test(title);
+    return isUpper && hasNextImg;
+  }
+
+  function loadLocalPartnerCosts() {
+    try {
+      const obj = JSON.parse(localStorage.getItem(LS_PARTNER_COSTS_KEY) || '{}');
+      state.partnerCosts = (obj && typeof obj === 'object') ? obj : {};
+    } catch {
+      state.partnerCosts = {};
+    }
+  }
+  function saveLocalPartnerCosts() {
+    localStorage.setItem(LS_PARTNER_COSTS_KEY, JSON.stringify(state.partnerCosts));
+  }
+  async function initPartnerCostsSync() {
+    if (!Sync || !Sync.isConfigured() || !Sync.hasSdk() || typeof Sync.fetchPartnerCosts !== 'function') {
+      return;
+    }
+    try {
+      const remote = await Sync.fetchPartnerCosts();
+      state.partnerCosts = remote || {};
+      state.partnerRemoteReady = true;
+      renderArticle();
+      if (state.partnerModal.open) renderPartnerModal();
+      Sync.subscribePartnerCostsRealtime(evt => {
+        if (!evt || !evt.costKey) return;
+        if (evt.type === 'DELETE') delete state.partnerCosts[evt.costKey];
+        else if (evt.entry) state.partnerCosts[evt.costKey] = evt.entry;
+        renderArticle();
+        if (state.partnerModal.open) renderPartnerModal();
+      });
+    } catch (err) {
+      console.warn('partner_upgrade_costs table not ready yet:', err?.message || err);
+      state.partnerRemoteReady = false;
+    }
+  }
+
+  const NAV_NOISE = new Set([
+    'naruto wiki', 'trang chủ', 'lộ trình chơi game - bản dễ hiểu',
+    'nạp xèng ( code )', 'thông tin cơ bản', 'shop', 'more', 'chiêu mộ đồng hành',
+    'phân tích đồng hành', 'bắt đầu tu luyện', 'đấu trường ( đồ lục đạo )'
+  ]);
+
+  function cleanBodyLines(page) {
+    const raw = String(page.bodyText || '').replace(/\r\n/g, '\n');
+    const lines = raw.split('\n');
+    let i = 0;
+    const titleLow = page.title.trim().toLowerCase();
+    while (i < Math.min(lines.length, 16)) {
+      const t = lines[i].trim().toLowerCase().replace(/\u00a0/g, ' ');
+      if (!t || NAV_NOISE.has(t) || (i > 0 && t === titleLow)) i++;
+      else break;
+    }
+    return lines.slice(i).map(l => l.replace(/\u00a0/g, ' ').trim()).filter(Boolean);
+  }
+
+  function isHeadingLine(line, headingSet) {
+    if (headingSet.has(line.toLowerCase())) return true;
+    if (line.length >= 4 && line.length <= 72 && /^[A-ZÀ-Ỹ0-9\s\-+()/:&?.,]+$/.test(line) && /[A-ZÀ-Ỹ]/.test(line)) {
+      return true;
+    }
+    if (/^\d+\s*\/\s*-?\s+/.test(line) && line.length <= 90) return true;
+    return false;
+  }
+
+  function normalizeEmbedSrc(iframe) {
+    const raw = String(iframe?.src || '').trim();
+    if (!raw) return '';
+    const yt = raw.match(/youtube\.com\/embed\/([A-Za-z0-9_-]{11})/);
+    if (yt) return `https://www.youtube.com/embed/${yt[1]}?rel=0`;
+    return /^https?:\/\//i.test(raw) ? raw : '';
+  }
+
+  /**
+   * Renders blocks in 100% exact top-to-bottom order, grouped into modern section cards!
+   * Works both for pages with `page.blocks` (text + inline imgs + inline videos)
+   * AND for text-only fallback mode.
+   */
+  function renderStructuredSections(page, blocksInput) {
+    const headingSet = new Set((page.headings || []).map(h => String(h || '').trim().toLowerCase()).filter(Boolean));
+    const titleLow = page.title.trim().toLowerCase();
+    const isDonatePage = page.slug === 'nạp-xèng-code';
+    const pageTier = SLUG_TO_TIER[page.slug] || '';
+
+    const srcToLbIdx = new Map();
+    state.lbImages.forEach((im, i) => srcToLbIdx.set(im.src, i));
+
+    // Group sequential blocks into sections (a new section begins at each heading)
+    const sections = [];
+    let current = { id: 'sec-0', title: null, items: [], isChar: false };
+    let started = false;
+
+    for (let bi = 0; bi < blocksInput.length; bi++) {
+      const b = blocksInput[bi];
+      if (!b || !b.type) continue;
+      if (b.type === 'img' || b.type === 'video') {
+        started = true;
+        current.items.push(b);
+        continue;
+      }
+      const line = String(b.text || '').replace(/\u00a0/g, ' ').trim();
+      if (!line) continue;
+      const low = line.toLowerCase();
+      if (!started && (NAV_NOISE.has(low) || low === titleLow)) continue;
+      started = true;
+
+      if (b.type === 'heading' || isHeadingLine(line, headingSet)) {
+        if (current.title !== null || current.items.length > 0) {
+          sections.push(current);
+        }
+        const nextIsImg = blocksInput[bi + 1]?.type === 'img' || (blocksInput[bi + 1]?.type === 'text' && blocksInput[bi + 2]?.type === 'img');
+        const isChar = isCharacterSectionTitle(line, pageTier, nextIsImg);
+        current = { id: `sec-${sections.length + 1}`, title: line, items: [], isChar };
+      } else {
+        current.items.push({ type: 'text', text: line });
+      }
+    }
+    if (current.title !== null || current.items.length > 0) {
+      sections.push(current);
+    }
+
+    const toc = [];
+    const cardsHtml = sections.map((sec, sIdx) => {
+      const bodyParts = [];
+      let bulletBuf = [];
+      let codeBuf = [];
+      let imgBuf = [];
+      let vidBuf = [];
+      const inCodeSec = isDonatePage && sec.title && /NHẬP CODE/i.test(sec.title);
+
+      const flushBullets = () => {
+        if (bulletBuf.length) {
+          bodyParts.push(`<ul class="w-list">${bulletBuf.map(x => `<li>${esc(x)}</li>`).join('')}</ul>`);
+          bulletBuf = [];
+        }
+      };
+      const flushCodes = () => {
+        if (codeBuf.length) {
+          bodyParts.push(`<div class="wiki-codes-grid">${codeBuf.map(c => `
+            <div class="wiki-code-card">
+              <code>${esc(c)}</code>
+              <button type="button" class="btn btn-sm btn-ghost" data-copycode="${esc(c)}">Copy</button>
+            </div>`).join('')}</div>`);
+          codeBuf = [];
+        }
+      };
+      const flushImgs = () => {
+        if (!imgBuf.length) return;
+        const renderImg = im => {
+          const lbIdx = srcToLbIdx.has(im.src) ? srcToLbIdx.get(im.src) : 0;
+          return `
+            <figure class="wiki-inline-img">
+              <img src="${esc(im.src)}" alt="${esc(im.alt || sec.title || page.title)}" loading="lazy" data-lbidx="${lbIdx}" title="Bấm để phóng to" />
+              <span class="wiki-inline-img-cap">Ảnh #${lbIdx + 1} · Bấm để phóng to</span>
+            </figure>`;
+        };
+        if (imgBuf.length === 1) {
+          bodyParts.push(renderImg(imgBuf[0]));
+        } else {
+          bodyParts.push(`<div class="wiki-inline-img-row">${imgBuf.map(renderImg).join('')}</div>`);
+        }
+        imgBuf = [];
+      };
+      const flushVids = () => {
+        if (!vidBuf.length) return;
+        const renderVid = v => `
+          <div class="wiki-inline-video">
+            <div class="wiki-vid-head">
+              <span>🎬 ${esc(v.title || 'Video hướng dẫn')}</span>
+              <a href="${esc(v.embSrc.replace('/embed/', '/watch?v='))}" target="_blank" rel="noopener noreferrer">Mở ↗</a>
+            </div>
+            <div class="video-frame"><iframe src="${esc(v.embSrc)}" title="${esc(v.title || 'Video')}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+          </div>`;
+        if (vidBuf.length === 1) {
+          bodyParts.push(renderVid(vidBuf[0]));
+        } else {
+          bodyParts.push(`<div class="wiki-inline-video-row">${vidBuf.map(renderVid).join('')}</div>`);
+        }
+        vidBuf = [];
+      };
+
+      for (const item of sec.items) {
+        if (item.type === 'img') {
+          const src = safeUrl(item.src);
+          if (!src) continue;
+          flushBullets(); flushCodes(); flushVids();
+          imgBuf.push({ src, alt: item.alt || null });
+          continue;
+        }
+        flushImgs();
+
+        if (item.type === 'video') {
+          const embSrc = normalizeEmbedSrc(item);
+          if (!embSrc) continue;
+          flushBullets(); flushCodes();
+          vidBuf.push({ embSrc, title: item.title || '' });
+          continue;
+        }
+        flushVids();
+
+        const line = item.text;
+        if (inCodeSec) {
+          const cm = line.match(/^\d+\.\s*([A-Za-z0-9\-_]+)$/);
+          if (cm) { codeBuf.push(cm[1]); continue; }
+          flushCodes();
+        }
+        const bm = line.match(/^[-*•]\s+(.+)$/);
+        if (bm) { bulletBuf.push(bm[1]); continue; }
+        flushBullets();
+
+        const sm = line.match(/^(Bước\s+\d+)\s*:\s*(.+)$/i);
+        if (sm) {
+          bodyParts.push(`<div class="w-step"><strong>${esc(sm[1])}:</strong> ${esc(sm[2])}</div>`);
+          continue;
+        }
+        if (/^(Lưu ý|Mẹo|Chú ý|Quan trọng)\s*[:\-]/i.test(line)) {
+          bodyParts.push(`<div class="w-callout">${esc(line)}</div>`);
+          continue;
+        }
+        bodyParts.push(`<p>${esc(line)}</p>`);
+      }
+      flushImgs();
+      flushVids();
+      flushBullets();
+      flushCodes();
+
+      if (sec.title) {
+        toc.push({
+          id: sec.id,
+          label: sec.title.length > 48 ? `${sec.title.slice(0, 46)}…` : sec.title
+        });
+      }
+
+      const special = sec.isChar && hasSpecialCost(pageTier, sec.title);
+      let charAttrs = '';
+      if (sec.isChar) {
+        const upName = sec.title.trim().toUpperCase();
+        const groupKind = pageTier === 'SS'
+          ? (AKATSUKI_SS.has(upName) ? 'akatsuki' : ((upName.includes('CỬU VĨ') || upName.includes('VĨ')) ? 'special' : 'normal'))
+          : (pageTier === 'SSS' && upName.includes('KABUTO') ? 'special' : 'normal');
+        const fullSecText = [sec.title, ...sec.items.filter(x => x.type === 'text').map(x => x.text)].join(' ');
+        const matchedFactions = FACTION_RULES.filter(r => r.re.test(fullSecText)).map(r => r.id).join(',');
+        charAttrs = `data-charcard="1" data-charname="${esc(norm(sec.title))}" data-chargroup="${groupKind}" data-chartraits="${esc(matchedFactions)}" data-chartext="${esc(norm(fullSecText))}"`;
+      }
+      const headHtml = sec.title ? `
+        <div class="wiki-sec-card-head">
+          <h3>
+            <span class="wiki-sec-num">#${sIdx + 1}</span>
+            ${sec.isChar
+              ? `<button type="button" class="wiki-char-trigger" data-charcost="${esc(sec.title)}" data-chartier="${esc(pageTier)}" title="Bấm để xem giá nâng cấp các bậc">${esc(sec.title)}</button>`
+              : `<span>${esc(sec.title)}</span>`}
+          </h3>
+          ${sec.isChar ? `<button type="button" class="wiki-char-cost-btn ${special ? 'is-special' : ''}" data-charcost="${esc(sec.title)}" data-chartier="${esc(pageTier)}">${special ? '⭐ Giá riêng' : '💰 Giá nâng bậc'}</button>` : ''}
+        </div>` : '';
+
+      return `
+        <section class="wiki-sec-card ${sec.isChar ? 'is-character' : ''}" id="${esc(sec.id)}" ${charAttrs}>
+          ${headHtml}
+          <div class="wiki-sec-body">${bodyParts.join('') || '<p style="color:var(--text-3);font-style:italic">(Xem tiếp mục bên dưới)</p>'}</div>
+        </section>`;
+    });
+
+    return { html: cardsHtml.join(''), toc };
+  }
+
+  function findPageIdBySlug(end) {
+    return PAGES.find(p => p.slug.endsWith(end))?.id || '';
+  }
+  function getCategoryPages(catId) {
+    return PAGES.filter(p => p.category === catId);
+  }
+  function visiblePages() {
+    const q = norm(state.search.trim());
+    if (!q) return PAGES;
+    return PAGES.filter(p => {
+      const hay = norm([
+        p.title, p.slug, p.bodyText,
+        (p.contentLinks || []).map(l => `${l.text} ${l.href}`).join(' '),
+        (p.iframes || []).map(f => f.title || '').join(' ')
+      ].join(' '));
+      return q.split(/\s+/).every(tok => hay.includes(tok));
+    });
+  }
+
+  // ==================== SIDEBAR ====================
+  function renderSidebar() {
+    const searching = !!state.search.trim();
+    const list = visiblePages();
+    const nav = document.getElementById('wikiNavTree');
+
+    const html = CATS.map(cat => {
+      const items = list.filter(p => p.category === cat.id);
+      if (!items.length) return '';
+      const isOpen = searching || state.openCats.has(cat.id);
+      return `
+        <div class="wiki-cat-group ${isOpen ? 'open' : ''}" data-catgroup="${esc(cat.id)}">
+          <button type="button" class="wiki-cat-btn" data-cattoggle="${esc(cat.id)}">
+            <span class="wiki-cat-btn-left">
+              <span class="wiki-chev">▸</span>
+              <span>${CAT_ICONS[cat.id] || '📄'} ${esc(cat.title)}</span>
+            </span>
+            <span class="wiki-cat-count">${items.length}</span>
+          </button>
+          <div class="wiki-cat-items">
+            ${items.map(p => {
+              const isHub = HUB_SLUGS.has(p.slug) || SUBGROUP_SLUGS.has(p.slug);
+              const dClass = p.depth >= 3 ? 'depth-3' : '';
+              const meta = [];
+              if (p.iframes?.length) meta.push(`🎬${p.iframes.length}`);
+              if (p.imgs?.length) meta.push(`🖼${p.imgs.length}`);
+              return `
+                <button type="button" class="wiki-nav-item ${dClass} ${isHub ? 'is-hub' : ''} ${p.id === state.activeId ? 'active' : ''}" data-pid="${esc(p.id)}">
+                  <span class="wiki-nav-label">${esc(p.title)}</span>
+                  ${meta.length ? `<span class="wiki-nav-meta">${meta.join(' ')}</span>` : ''}
+                </button>`;
+            }).join('')}
+          </div>
+        </div>`;
+    }).join('');
+
+    nav.innerHTML = html || `<p style="padding:12px;color:var(--text-3);font-size:12.5px">Không tìm thấy trang phù hợp.</p>`;
+    document.getElementById('wikiToggleAllCatsBtn').textContent = state.allCatsOpen ? 'Thu gọn' : 'Mở hết';
+  }
+
+  // ==================== DIRECTORY & HOMEPAGE ====================
+  function renderDirectoryCards(pagesList, titleLabel) {
+    if (!pagesList.length) return '';
+    return `
+      <section class="wiki-dir-section">
+        <h3 class="wiki-dir-title">${titleLabel}</h3>
+        <div class="wiki-dir-grid">
+          ${pagesList.map(p => {
+            const parts = [];
+            if (p.imgs?.length) parts.push(`${p.imgs.length} ảnh`);
+            if (p.iframes?.length) parts.push(`${p.iframes.length} video`);
+            return `
+              <button type="button" class="wiki-dir-card" data-jump="${esc(p.id)}">
+                <strong>${esc(p.title)}</strong>
+                <span class="wiki-dir-card-meta">${parts.length ? parts.join(' · ') : 'Trang hướng dẫn'}</span>
+              </button>`;
+          }).join('')}
+        </div>
+      </section>`;
+  }
+
+  function renderHomePortal() {
+    const donateId = findPageIdBySlug('nạp-xèng-code');
+    const regId = findPageIdBySlug('hướng-dẫn-đăng-ký/đăng-ký');
+    const mainCats = CATS.filter(c => c.id !== 'home' && getCategoryPages(c.id).length > 0);
+    return `
+      <div class="wiki-welcome-banner">
+        <h3>Chào mừng đến với Naruto Wiki</h3>
+        <p>Tổng hợp đầy đủ <b>44 trang hướng dẫn</b>, <b>Cẩm nang 103 Nhiệm vụ</b> (sửa trực tiếp &amp; upload MP4) và <b>Thư viện Video</b> trong cùng một chỗ.</p>
+      </div>
+      <div class="wiki-hero-grid">
+        <a class="wiki-hero-card primary" href="quests.html${qsSuffix}">
+          <strong>📜 Cẩm nang Nhiệm vụ</strong>
+          <span>103 mốc GĐ 1 &amp; 2 · Phần thưởng, viết cách làm trực tiếp &amp; upload MP4</span>
+        </a>
+        <a class="wiki-hero-card" href="videos.html${qsSuffix}">
+          <strong>🎬 Thư viện Video</strong>
+          <span>Tổng hợp toàn bộ video hướng dẫn &amp; link thẳng tới từng nhiệm vụ</span>
+        </a>
+        ${regId ? `<button type="button" class="wiki-hero-card" data-jump="${esc(regId)}">
+          <strong>👤 Đăng ký &amp; Tài khoản</strong>
+          <span>Tạo tài khoản &amp; quên/đổi mật khẩu theo beta.naruto-konoha.online</span>
+        </button>` : ''}
+        ${donateId ? `<button type="button" class="wiki-hero-card" data-jump="${esc(donateId)}">
+          <strong>🎁 Donate &amp; Giftcode</strong>
+          <span>Thông tin vũ khí VIP và 8 mã code mới nhất (bấm Copy nhanh)</span>
+        </button>` : ''}
+      </div>
+      ${mainCats.map(cat => {
+        const sub = getCategoryPages(cat.id).filter(p => !HUB_SLUGS.has(p.slug));
+        return renderDirectoryCards(sub.slice(0, 6), `${CAT_ICONS[cat.id] || '📄'} ${esc(cat.title)} (${sub.length})`);
+      }).join('')}
+    `;
+  }
+
+  // ==================== DUO PARTNER BUILDER ====================
+  function computeKekkeiCost(targetLv, fromLv = 0) {
+    const list = window.KEKKEI_LEVELS || [];
+    const to = Math.min(Math.max(0, Number(targetLv) || 0), list.length);
+    const from = Math.min(Math.max(0, Number(fromLv) || 0), to);
+    let exp = 0, biThuat = 0, reqCharLv = 0;
+    for (let i = from; i < to; i++) {
+      exp += Number(list[i]?.exp) || 0;
+      biThuat += Number(list[i]?.biThuat) || 0;
+      const lv = Number(list[i]?.reqCharLv) || 0;
+      if (lv > reqCharLv) reqCharLv = lv;
+    }
+    return { exp, biThuat, reqCharLv, targetLv: to, fromLv: from };
+  }
+
+  function parseReqStep(reqStr) {
+    const m = String(reqStr || '').match(/\+(\d+)/);
+    return m ? Number(m[1]) : 0;
+  }
+
+  function computeDuoSlotSummary(slot, allChars) {
+    let char = allChars.find(c => c.tier === slot.tier && c.name.toUpperCase() === String(slot.name || '').toUpperCase());
+    if (!char) char = allChars.find(c => c.tier === slot.tier) || allChars[0];
+    if (!char) return null;
+
+    slot.tier = char.tier;
+    slot.name = char.name;
+
+    const eff = getEffectivePartnerCost(char.tier, char.name);
+    const tiers = eff.data?.tiers || [];
+    const rule = getPartnerRuleProfile(char.tier, char.name);
+    const bonds = getCharTalentBonds(char.tier, char.name);
+    const wikiTalents = getCharTalentsFromWiki(char.tier, char.name);
+    const selfNorm = normalizePartnerName(char.name);
+
+    const maxStep = Math.max(30, tiers.length);
+    const fromLv = Math.min(Math.max(0, Number(slot.fromLv) || 0), maxStep - 1);
+    const toLv = Math.min(Math.max(fromLv + 1, Number(slot.toLv) || 1), maxStep);
+    slot.fromLv = fromLv;
+    slot.toLv = toLv;
+
+    const hasPriceData = tiers.length > 0;
+    const upgradeTotals = hasPriceData ? computeRangeTotals(tiers, fromLv, Math.min(toLv, tiers.length)) : [];
+    let upgradeReqLv = 0;
+    if (hasPriceData) {
+      for (let i = fromLv; i < Math.min(toLv, tiers.length); i++) {
+        const lv = Number(tiers[i]?.reqLevel) || 0;
+        if (lv > upgradeReqLv) upgradeReqLv = lv;
+      }
+    }
+
+    const selectedTPs = [...(slot.tps || new Set([1, 2, 3, 4]))].sort((a, b) => a - b);
+    let minTpStep = 0;
+    let maxHuyetKe = 0;
+    const activators = new Map();
+
+    for (const tpNum of selectedTPs) {
+      // Check unlockTalent in price table
+      if (hasPriceData) {
+        const idx = tiers.findIndex(t => Number(t.unlockTalent) === tpNum);
+        if (idx >= 0 && idx + 1 > minTpStep) minTpStep = idx + 1;
+      }
+      const b = bonds.find(x => Number(x.num) === tpNum);
+      if (!b) continue;
+      if (Number(b.huyetKe) > maxHuyetKe) maxHuyetKe = Number(b.huyetKe);
+      const reqs = Array.isArray(b.partnerReqs) && b.partnerReqs.length
+        ? b.partnerReqs
+        : (b.partners || []).map(p => ({ name: p, req: '' }));
+      for (const r of reqs) {
+        const nKey = normalizePartnerName(r.name);
+        if (!nKey) continue;
+        const step = parseReqStep(r.req);
+        if (nKey === selfNorm) {
+          if (step > minTpStep) minTpStep = step;
+          continue;
+        }
+        const cur = activators.get(nKey) || { normName: nKey, displayName: r.name, maxStep: -1, maxReq: '', tpNums: new Set() };
+        cur.tpNums.add(tpNum);
+        if (step > cur.maxStep) {
+          cur.maxStep = step;
+          cur.maxReq = r.req || '';
+        }
+        activators.set(nKey, cur);
+      }
+    }
+
+    const tpTotals = (hasPriceData && minTpStep > fromLv)
+      ? computeRangeTotals(tiers, fromLv, Math.min(minTpStep, tiers.length))
+      : [];
+    let tpReqLv = 0;
+    if (hasPriceData && minTpStep > 0) {
+      for (let i = fromLv; i < Math.min(minTpStep, tiers.length); i++) {
+        const lv = Number(tiers[i]?.reqLevel) || 0;
+        if (lv > tpReqLv) tpReqLv = lv;
+      }
+    }
+
+    return {
+      char, eff, tiers, hasPriceData, rule, bonds, wikiTalents, selfNorm,
+      fromLv, toLv, maxStep, upgradeTotals, upgradeReqLv,
+      selectedTPs, minTpStep, tpTotals, tpReqLv, maxHuyetKe,
+      activators
+    };
+  }
+
+  function computeDuoCompatibility(sumA, sumB, allChars) {
+    const aNorm = sumA.selfNorm;
+    const bNorm = sumB.selfNorm;
+    const aRaw = sumA.char.name.toUpperCase();
+    const bRaw = sumB.char.name.toUpperCase();
+
+    const findDirect = (targetSum, helperNorm, helperRaw) => {
+      const hits = [];
+      for (const b of targetSum.bonds) {
+        const reqs = Array.isArray(b.partnerReqs) && b.partnerReqs.length
+          ? b.partnerReqs
+          : (b.partners || []).map(p => ({ name: p, req: '' }));
+        for (const r of reqs) {
+          const rn = normalizePartnerName(r.name);
+          if (rn === helperNorm || rn === helperRaw) {
+            hits.push({ tp: b.num, tpName: b.name || `TP ${b.num}`, req: r.req || '', selected: targetSum.selectedTPs.includes(Number(b.num)) });
+          }
+        }
+      }
+      return hits;
+    };
+
+    const aActivatesB = findDirect(sumB, aNorm, aRaw);
+    const bActivatesA = findDirect(sumA, bNorm, bRaw);
+
+    const sharedActivators = [];
+    for (const [k, actA] of sumA.activators.entries()) {
+      if (sumB.activators.has(k)) {
+        const actB = sumB.activators.get(k);
+        const needStep = Math.max(actA.maxStep, actB.maxStep);
+        const needReq = actA.maxStep >= actB.maxStep ? actA.maxReq : actB.maxReq;
+        sharedActivators.push({
+          normName: k,
+          displayName: actA.displayName,
+          reqA: actA.maxReq || 'Có mặt',
+          reqB: actB.maxReq || 'Có mặt',
+          needReq: needReq || 'Có mặt',
+          needStep
+        });
+      }
+    }
+
+    const facA = new Set((sumA.char.factions || []).map(f => f.id));
+    const sharedFactions = (sumB.char.factions || []).filter(f => facA.has(f.id));
+
+    let score = 0;
+    if (aActivatesB.length) score += 30;
+    if (bActivatesA.length) score += 30;
+    score += Math.min(30, sharedActivators.length * 10);
+    score += Math.min(10, sharedFactions.length * 5);
+    score = Math.min(100, score);
+
+    let verdict = { label: 'Ít liên kết trực tiếp', cls: 'badge-video' };
+    if (score >= 75) verdict = { label: 'Cực kỳ tương thích', cls: 'badge-guided' };
+    else if (score >= 50) verdict = { label: 'Tương thích cao', cls: 'badge-edited' };
+    else if (score >= 25) verdict = { label: 'Tương thích trung bình', cls: 'badge-note' };
+
+    const allNeededNorms = new Set([...sumA.activators.keys(), ...sumB.activators.keys()]);
+    return { score, verdict, aActivatesB, bActivatesA, sharedActivators, sharedFactions, allNeededCount: allNeededNorms.size };
+  }
+
+  function mergeResourceTotals(listA, listB) {
+    const map = new Map();
+    for (const item of [...listA, ...listB]) {
+      map.set(item.name, (map.get(item.name) || 0) + item.qty);
+    }
+    return [...map.entries()].map(([name, qty]) => ({ name, qty }));
+  }
+
+  function renderDuoBuilderPage(art, page, prev, next, cat, catHubPage) {
+    const allChars = getAllPartnerTalentsIndex();
+    const db = state.duoBuilder;
+    const sumA = computeDuoSlotSummary(db.a, allChars);
+    const sumB = computeDuoSlotSummary(db.b, allChars);
+
+    if (!sumA || !sumB) {
+      art.innerHTML = `<div class="fb-empty">Chưa nạp được danh sách đồng hành.</div>`;
+      return;
+    }
+
+    const compat = computeDuoCompatibility(sumA, sumB, allChars);
+    const totalUpgrade = mergeResourceTotals(sumA.upgradeTotals, sumB.upgradeTotals);
+    const maxNeedHk = Math.max(sumA.maxHuyetKe, sumB.maxHuyetKe);
+    const curKk = Math.min(Math.max(0, Number(db.currentKk) || 0), 179);
+    const hkCost = maxNeedHk > 0 ? computeKekkeiCost(maxNeedHk, curKk) : null;
+    const maxNeedLv = Math.max(sumA.upgradeReqLv, sumB.upgradeReqLv, sumA.tpReqLv, sumB.tpReqLv, hkCost?.reqCharLv || 0);
+
+    // Merge activators across both slots
+    const combinedActivators = new Map();
+    for (const [k, v] of sumA.activators.entries()) {
+      combinedActivators.set(k, { ...v, forA: v.maxReq || 'Có mặt', forB: null, maxStep: v.maxStep, maxReq: v.maxReq });
+    }
+    for (const [k, v] of sumB.activators.entries()) {
+      const cur = combinedActivators.get(k);
+      if (cur) {
+        cur.forB = v.maxReq || 'Có mặt';
+        if (v.maxStep > cur.maxStep) {
+          cur.maxStep = v.maxStep;
+          cur.maxReq = v.maxReq;
+        }
+      } else {
+        combinedActivators.set(k, { ...v, forA: null, forB: v.maxReq || 'Có mặt', maxStep: v.maxStep, maxReq: v.maxReq });
+      }
+    }
+
+    const renderSlotCard = (slotKey, label, sum) => {
+      const tiersFilter = ['A', 'S', 'SS', 'SSS'];
+      const charsInTier = allChars.filter(c => c.tier === sum.char.tier);
+      const fromOpts = Array.from({ length: sum.maxStep }, (_, i) =>
+        `<option value="${i}" ${i === sum.fromLv ? 'selected' : ''}>${i === 0 ? 'Bậc 0' : esc(sum.tiers[i - 1]?.label || `${sum.char.tier}+${i}`)}</option>`
+      ).join('');
+      const toOpts = Array.from({ length: sum.maxStep }, (_, i) => {
+        const step = i + 1;
+        if (step <= sum.fromLv) return '';
+        return `<option value="${step}" ${step === sum.toLv ? 'selected' : ''}>${esc(sum.tiers[step - 1]?.label || `${sum.char.tier}+${step}`)}</option>`;
+      }).join('');
+
+      const tpRows = [1, 2, 3, 4].map(n => {
+        const checked = sum.selectedTPs.includes(n);
+        const b = sum.bonds.find(x => Number(x.num) === n);
+        const w = sum.wikiTalents.find(x => x.num === n);
+        const title = b?.name ? `TP ${n}: ${b.name}` : `Thiên phú ${n}`;
+        const desc = (b?.effects && b.effects.length) ? b.effects.join(' · ') : (w?.text || '');
+        const hkBadge = b?.huyetKe ? `<span class="badge badge-milestone">HK ≥ ${b.huyetKe}</span>` : '';
+        return `
+          <label class="duo-tp-item ${checked ? 'is-checked' : ''}">
+            <input type="checkbox" class="duo-tp-cb" data-slot="${slotKey}" data-tp="${n}" ${checked ? 'checked' : ''} />
+            <div class="duo-tp-meta">
+              <div class="duo-tp-title"><strong>${esc(title)}</strong>${hkBadge}</div>
+              ${desc ? `<div class="duo-tp-desc">${esc(desc)}</div>` : ''}
+            </div>
+          </label>`;
+      }).join('');
+
+      const stepWarn = (sum.minTpStep > 0 && sum.toLv < sum.minTpStep)
+        ? `<div class="duo-warn">⚠️ Các Thiên phú đã chọn yêu cầu ít nhất <strong>${esc(sum.char.tier)}+${sum.minTpStep}</strong> (bạn đang chọn tới +${sum.toLv}).</div>`
+        : '';
+
+      return `
+        <div class="duo-card">
+          <div class="duo-card-head">
+            <h3>${esc(label)}: ${esc(sum.char.name)}</h3>
+            <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap">
+              <span class="badge ${sum.char.ease.cls}">${esc(sum.char.ease.label)}</span>
+              <button type="button" class="btn btn-sm btn-ghost duo-open-modal" data-mtier="${esc(sum.char.tier)}" data-mname="${esc(sum.char.name)}">Bảng giá &amp; TP →</button>
+            </div>
+          </div>
+
+          <div class="duo-controls">
+            <div class="duo-row-2">
+              <label class="duo-field">Hạng
+                <select class="duo-tier-sel" data-slot="${slotKey}">
+                  ${tiersFilter.map(t => `<option value="${t}" ${t === sum.char.tier ? 'selected' : ''}>Hạng ${t}</option>`).join('')}
+                </select>
+              </label>
+              <label class="duo-field">Chọn đồng hành
+                <select class="duo-char-sel" data-slot="${slotKey}">
+                  ${charsInTier.map(c => `<option value="${esc(c.name)}" ${c.name === sum.char.name ? 'selected' : ''}>${esc(c.name)}</option>`).join('')}
+                </select>
+              </label>
+            </div>
+            <div class="duo-row-lv">
+              <label class="duo-field">Từ bậc hiện tại
+                <select class="duo-from-sel" data-slot="${slotKey}">${fromOpts}</select>
+              </label>
+              <label class="duo-field">Đến bậc muốn có
+                <select class="duo-to-sel" data-slot="${slotKey}">${toOpts}</select>
+              </label>
+            </div>
+          </div>
+
+          <div class="duo-subbox">
+            <div class="duo-subbox-title">
+              <span>💰 Tài nguyên nâng lên ${esc(sum.char.tier)}+${sum.toLv}</span>
+              ${sum.upgradeReqLv > 0 ? `<span class="badge badge-milestone">Cần cấp ≥ ${sum.upgradeReqLv}</span>` : ''}
+            </div>
+            ${sum.hasPriceData
+              ? `<div class="pc-totals-grid">${sum.upgradeTotals.length ? sum.upgradeTotals.map(t => `<span class="reward-chip cat-currency"><span class="reward-name">${esc(t.name)}</span><span class="reward-qty">× ${fmtNum(t.qty)}</span></span>`).join('') : '<span class="field-hint">Chưa có số lượng trong khoảng bậc này.</span>'}</div>`
+              : `<div class="field-hint">Chưa nhập bảng giá số lượng cho <b>${esc(sum.rule.label)}</b>. Nguyên liệu bắt buộc: ${sum.rule.materials.map(m => `<b>${esc(m)}</b>`).join(', ')}.</div>`}
+          </div>
+
+          <div class="duo-subbox">
+            <div class="duo-subbox-title">
+              <span>✨ Chọn Thiên phú muốn kích hoạt</span>
+              ${sum.minTpStep > 0 ? `<span class="badge badge-edited">Bản thân cần ≥ ${esc(sum.char.tier)}+${sum.minTpStep}</span>` : ''}
+            </div>
+            <div class="duo-tp-list">${tpRows}</div>
+            ${stepWarn}
+            <div class="duo-subbox-title" style="margin-top:4px">
+              <span>📦 Cần để mở các Thiên phú đã chọn:</span>
+              ${sum.maxHuyetKe > 0 ? `<span class="badge badge-milestone">Huyết kế ≥ ${sum.maxHuyetKe}</span>` : ''}
+            </div>
+            ${sum.hasPriceData && sum.minTpStep > 0
+              ? `<div class="pc-totals-grid">${sum.tpTotals.length ? sum.tpTotals.map(t => `<span class="reward-chip cat-currency"><span class="reward-name">${esc(t.name)}</span><span class="reward-qty">× ${fmtNum(t.qty)}</span></span>`).join('') : `<span class="badge badge-guided">Đã đủ bậc từ +${sum.fromLv}</span>`}</div>`
+              : ''}
+            <div class="pc-totals-grid">
+              ${sum.activators.size
+                ? [...sum.activators.values()].map(a => `<span class="reward-chip cat-material"><span class="reward-name">${esc(a.displayName)}</span>${a.maxReq ? `<span class="reward-qty">${esc(a.maxReq)}</span>` : ''}</span>`).join('')
+                : '<span class="field-hint">Chưa có dữ liệu đồng hành kích TP (hoặc TP đã chọn không cần đồng hành ngoài).</span>'}
+            </div>
+          </div>
+        </div>`;
+    };
+
+    art.innerHTML = `
+      <div class="wiki-doc-layout no-rail">
+        <div class="wiki-doc-body">
+          <header class="wiki-art-head">
+            <div class="wiki-breadcrumb">
+              <button type="button" class="wiki-bc-btn" data-jump="${esc(PAGES[0].id)}">Trang chủ</button>
+              ${cat ? `<span>›</span>${catHubPage && catHubPage.id !== page.id ? `<button type="button" class="wiki-bc-btn" data-jump="${esc(catHubPage.id)}">${esc(cat.title)}</button>` : `<span>${esc(cat.title)}</span>`}` : ''}
+              <span>›</span><span>${esc(page.title)}</span>
+            </div>
+            <h2>🛠️ ${esc(page.title)}</h2>
+            <p style="margin:6px 0 0;color:var(--text-2);font-size:13.5px">Chọn 2 đồng hành, bậc mục tiêu và các Thiên phú muốn mở để tính tổng tài nguyên nâng cấp, điều kiện kích Thiên phú và độ tương thích đội hình.</p>
+          </header>
+
+          <div class="duo-grid">
+            ${renderSlotCard('a', 'Đồng hành 1', sumA)}
+            ${renderSlotCard('b', 'Đồng hành 2', sumB)}
+          </div>
+
+          <div class="duo-compat-card">
+            <div class="duo-card-head">
+              <h3>🤝 Độ tương thích Thiên phú: ${esc(sumA.char.name)} + ${esc(sumB.char.name)}</h3>
+              <div style="display:flex;align-items:center;gap:8px">
+                <strong style="font-size:18px;font-family:var(--font-mono)">${compat.score}%</strong>
+                <span class="badge ${compat.verdict.cls}">${esc(compat.verdict.label)}</span>
+              </div>
+            </div>
+            <div class="duo-compat-meter"><div class="duo-compat-fill" style="width:${compat.score}%"></div></div>
+            <div class="pc-totals-grid">
+              ${compat.aActivatesB.length
+                ? `<span class="badge badge-guided">✅ ${esc(sumA.char.name)} kích TP ${compat.aActivatesB.map(h => `${h.tp} (${h.req || 'có mặt'})`).join(', ')} cho ${esc(sumB.char.name)}</span>`
+                : `<span class="badge badge-note">${esc(sumA.char.name)} không kích trực tiếp cho ${esc(sumB.char.name)}</span>`}
+              ${compat.bActivatesA.length
+                ? `<span class="badge badge-guided">✅ ${esc(sumB.char.name)} kích TP ${compat.bActivatesA.map(h => `${h.tp} (${h.req || 'có mặt'})`).join(', ')} cho ${esc(sumA.char.name)}</span>`
+                : `<span class="badge badge-note">${esc(sumB.char.name)} không kích trực tiếp cho ${esc(sumA.char.name)}</span>`}
+              ${compat.sharedFactions.map(f => `<span class="badge badge-edited">Cùng nhóm ${esc(f.label)}</span>`).join('')}
+            </div>
+
+            ${compat.sharedActivators.length ? `
+              <div class="duo-subbox">
+                <div class="duo-subbox-title"><span>🎯 Đồng hành kích Thiên phú dùng chung (${compat.sharedActivators.length} trùng lặp — tiết kiệm nâng bậc!)</span></div>
+                <div class="pc-totals-grid">
+                  ${compat.sharedActivators.map(s => `<span class="reward-chip cat-material"><span class="reward-name">${esc(s.displayName)}</span><span class="reward-qty">A: ${esc(s.reqA)} · B: ${esc(s.reqB)} → Cần ${esc(s.needReq)}</span></span>`).join('')}
+                </div>
+              </div>` : ''}
+          </div>
+
+          <div class="duo-compat-card">
+            <div class="duo-card-head">
+              <h3>📊 Tổng hợp tài nguyên &amp; điều kiện cho cả 2 đồng hành</h3>
+              <div style="display:flex;gap:6px;flex-wrap:wrap">
+                ${maxNeedLv > 0 ? `<span class="badge badge-milestone">Cấp nhân vật ≥ ${maxNeedLv}</span>` : ''}
+                ${maxNeedHk > 0 ? `<span class="badge badge-milestone">Huyết kế ≥ ${maxNeedHk}</span>` : ''}
+              </div>
+            </div>
+            <div class="duo-subbox">
+              <div class="duo-subbox-title"><span>💰 Tổng tài nguyên nâng bậc (ĐH 1 + ĐH 2)</span></div>
+              ${totalUpgrade.length
+                ? `<div class="pc-totals-grid">${totalUpgrade.map(t => `<span class="reward-chip cat-currency"><span class="reward-name">${esc(t.name)}</span><span class="reward-qty">× ${fmtNum(t.qty)}</span></span>`).join('')}</div>`
+                : `<div class="field-hint">Chưa có bảng giá số lượng cho 2 đồng hành này. Bấm <b>Bảng giá &amp; TP →</b> ở từng thẻ để nhập bảng giá dùng chung hoặc riêng.</div>`}
+            </div>
+            <div class="duo-subbox">
+              <div class="duo-subbox-title">
+                <span>🧬 Tài nguyên Huyết kế (Kekkei Genkai)</span>
+                <label style="display:inline-flex;align-items:center;gap:6px;font-weight:500;font-size:12px;color:var(--text-2)">
+                  KK hiện tại:
+                  <input type="number" id="duoCurKkInp" min="0" max="179" value="${curKk}" style="width:68px;background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:6px;padding:3px 7px;font-size:12.5px" />
+                </label>
+              </div>
+              ${maxNeedHk > 0 && hkCost
+                ? (curKk >= maxNeedHk
+                    ? `<span class="badge badge-guided">✅ KK hiện tại (${curKk}) đã đạt mốc yêu cầu (≥ ${maxNeedHk})</span>`
+                    : `<div class="pc-totals-grid">
+                        <span class="reward-chip cat-currency"><span class="reward-name">Bí thuật (KK ${curKk} → ${maxNeedHk})</span><span class="reward-qty">× ${fmtNum(hkCost.biThuat)}</span></span>
+                        <span class="reward-chip cat-currency"><span class="reward-name">EXP (KK ${curKk} → ${maxNeedHk})</span><span class="reward-qty">× ${fmtNum(hkCost.exp)}</span></span>
+                        ${hkCost.reqCharLv ? `<span class="badge badge-milestone">Nhân vật cần Lv ≥ ${hkCost.reqCharLv}</span>` : ''}
+                      </div>`)
+                : '<span class="field-hint">Các Thiên phú đã chọn không yêu cầu cấp Huyết kế.</span>'}
+            </div>
+            <div class="duo-subbox">
+              <div class="duo-subbox-title"><span>👥 Toàn bộ đồng hành cần có để kích hết các Thiên phú đã chọn (${combinedActivators.size} người)</span></div>
+              <div class="pc-totals-grid">
+                ${combinedActivators.size
+                  ? [...combinedActivators.values()].map(a => {
+                      const inPair = a.normName === sumA.selfNorm || a.normName === sumB.selfNorm;
+                      return `<span class="reward-chip ${inPair ? 'cat-currency' : 'cat-material'}"><span class="reward-name">${esc(a.displayName)}${inPair ? ' (Có sẵn trong cặp!)' : ''}</span><span class="reward-qty">${esc(a.maxReq || 'Có mặt')}</span></span>`;
+                    }).join('')
+                  : '<span class="field-hint">Chưa có điều kiện đồng hành cho lựa chọn hiện tại.</span>'}
+              </div>
+            </div>
+          </div>
+
+          <details class="duo-compat-card">
+            <summary style="cursor:pointer;font-weight:700;font-size:14px">📜 Bảng tra cứu Huyết kế chuẩn (KK 1 → 179 · Đã test thực tế tới Max Lv.119)</summary>
+            <div class="summary-table-wrap" style="max-height:380px;overflow:auto;margin-top:10px">
+              <table class="summary-table">
+                <thead>
+                  <tr><th>KK</th><th>Lv NV</th><th>EXP cần</th><th>Tổng EXP</th><th>Bí thuật</th><th>Tổng Bí thuật</th></tr>
+                </thead>
+                <tbody>
+                  ${(() => {
+                    let sExp = 0, sBt = 0;
+                    return (window.KEKKEI_LEVELS || []).map(r => {
+                      sExp += r.exp; sBt += r.biThuat;
+                      const isBreak = [17, 35, 53, 71, 89, 107, 125, 143, 161, 179].includes(r.lv);
+                      return `<tr${isBreak ? ' style="background:rgba(245,158,11,0.08);font-weight:600"' : ''}>
+                        <td>KK ${r.lv}</td>
+                        <td>${r.reqCharLv ? `Lv.${r.reqCharLv}` : '—'}</td>
+                        <td>${fmtNum(r.exp)}</td>
+                        <td>${fmtNum(sExp)}</td>
+                        <td>${fmtNum(r.biThuat)}</td>
+                        <td>${fmtNum(sBt)}</td>
+                      </tr>`;
+                    }).join('');
+                  })()}
+                </tbody>
+              </table>
+            </div>
+          </details>
+
+          <div class="wiki-pager">
+            ${prev ? `<button type="button" class="btn btn-ghost" data-jump="${esc(prev.id)}">← ${esc(prev.title)}</button>` : '<span></span>'}
+            ${next ? `<button type="button" class="btn btn-primary" data-jump="${esc(next.id)}">${esc(next.title)} →</button>` : '<span></span>'}
+          </div>
+        </div>
+      </div>`;
+
+    art.querySelector('#duoCurKkInp')?.addEventListener('change', e => {
+      state.duoBuilder.currentKk = Math.min(Math.max(0, Number(e.target.value) || 0), 179);
+      renderArticle();
+    });
+    art.querySelectorAll('[data-jump]').forEach(btn => btn.addEventListener('click', () => selectPage(btn.dataset.jump)));
+    art.querySelectorAll('.duo-open-modal').forEach(btn => {
+      btn.addEventListener('click', () => openPartnerModal(btn.dataset.mtier, btn.dataset.mname, 'view'));
+    });
+    art.querySelectorAll('.duo-tier-sel').forEach(sel => {
+      sel.addEventListener('change', () => {
+        const s = state.duoBuilder[sel.dataset.slot];
+        s.tier = sel.value;
+        const first = allChars.find(c => c.tier === s.tier);
+        if (first) s.name = first.name;
+        renderArticle();
+      });
+    });
+    art.querySelectorAll('.duo-char-sel').forEach(sel => {
+      sel.addEventListener('change', () => {
+        state.duoBuilder[sel.dataset.slot].name = sel.value;
+        renderArticle();
+      });
+    });
+    art.querySelectorAll('.duo-from-sel').forEach(sel => {
+      sel.addEventListener('change', () => {
+        const s = state.duoBuilder[sel.dataset.slot];
+        s.fromLv = Number(sel.value) || 0;
+        if (s.toLv <= s.fromLv) s.toLv = s.fromLv + 1;
+        renderArticle();
+      });
+    });
+    art.querySelectorAll('.duo-to-sel').forEach(sel => {
+      sel.addEventListener('change', () => {
+        state.duoBuilder[sel.dataset.slot].toLv = Number(sel.value) || 1;
+        renderArticle();
+      });
+    });
+    art.querySelectorAll('.duo-tp-cb').forEach(cb => {
+      cb.addEventListener('change', () => {
+        const s = state.duoBuilder[cb.dataset.slot];
+        const tp = Number(cb.dataset.tp);
+        if (cb.checked) s.tps.add(tp);
+        else s.tps.delete(tp);
+        renderArticle();
+      });
+    });
+  }
+
+  // ==================== ARTICLE ====================
+  let tocObserver = null;
+
+  function renderArticle() {
+    const art = document.getElementById('wikiArticle');
+    const idx = PAGES.findIndex(p => p.id === state.activeId);
+    const page = idx >= 0 ? PAGES[idx] : PAGES[0];
+    if (!page) return;
+    state.activeId = page.id;
+
+    const cat = CATS.find(c => c.id === page.category);
+    const prev = idx > 0 ? PAGES[idx - 1] : null;
+    const next = idx < PAGES.length - 1 ? PAGES[idx + 1] : null;
+    const catHubPage = cat ? getCategoryPages(cat.id).find(p => HUB_SLUGS.has(p.slug)) : null;
+
+    if (page.slug === 'phân-tích-đồng-hành/tính-build-cặp-đồng-hành') {
+      if (tocObserver) tocObserver.disconnect();
+      renderDuoBuilderPage(art, page, prev, next, cat, catHubPage);
+      return;
+    }
+
+    const isHome = page.slug === 'trang-chủ';
+    const isHub = HUB_SLUGS.has(page.slug);
+    const isSubHub = SUBGROUP_SLUGS.has(page.slug);
+
+    const imgCount = page.imgs?.length || 0;
+    const vidCount = page.iframes?.length || 0;
+    const links = (page.contentLinks || []).filter(l => l && safeUrl(l.href));
+    const hasMediaTabs = !isHome && (imgCount > 0 || vidCount > 0 || links.length > 0);
+
+    state.lbImages = (page.imgs || []).map((im, i) => ({
+      src: safeUrl(typeof im === 'string' ? im : im.src),
+      alt: (typeof im === 'object' && im.alt) ? im.alt : `${page.title} — ảnh ${i + 1} / ${imgCount}`
+    })).filter(x => x.src);
+
+    const hasInlineBlocks = !isHome && Array.isArray(page.blocks) && page.blocks.length > 0;
+    const textOnlyBlocks = cleanBodyLines(page).map(t => ({ type: 'text', text: t }));
+    const useInlineFlow = hasInlineBlocks && state.mediaTab === 'all';
+    const showTextMode = !isHome && (useInlineFlow || state.mediaTab === 'text' || (!hasInlineBlocks && state.mediaTab === 'all'));
+
+    const parsed = showTextMode
+      ? renderStructuredSections(page, useInlineFlow ? page.blocks : textOnlyBlocks)
+      : { html: '', toc: [] };
+
+    const analysisChar = ANALYSIS_CHAR_MAP[page.slug] || null;
+    const metaBadges = [];
+    if (vidCount) metaBadges.push(`<span class="badge badge-video">🎬 ${vidCount} video</span>`);
+    if (imgCount) metaBadges.push(`<span class="badge badge-edited">🖼 ${imgCount} ảnh</span>`);
+    if (links.length) metaBadges.push(`<span class="badge badge-note">🔗 ${links.length} liên kết</span>`);
+    if (analysisChar) {
+      const sp = hasSpecialCost(analysisChar.tier, analysisChar.name);
+      metaBadges.push(`<button type="button" class="wiki-char-cost-btn ${sp ? 'is-special' : ''}" data-charcost="${esc(analysisChar.name)}" data-chartier="${esc(analysisChar.tier)}">${sp ? '⭐ Giá nâng bậc riêng' : `💰 Xem giá nâng bậc (${analysisChar.tier})`}</button>`);
+    }
+
+    const tabsHtml = hasMediaTabs ? `
+      <div class="wiki-media-tabs" id="wikiMediaTabs">
+        <button type="button" class="tab ${state.mediaTab === 'all' ? 'active' : ''}" data-mtab="all">Bài viết đầy đủ</button>
+        ${textOnlyBlocks.length ? `<button type="button" class="tab ${state.mediaTab === 'text' ? 'active' : ''}" data-mtab="text">Chỉ chữ</button>` : ''}
+        ${vidCount ? `<button type="button" class="tab ${state.mediaTab === 'vids' ? 'active' : ''}" data-mtab="vids">Video <span class="tab-count">${vidCount}</span></button>` : ''}
+        ${imgCount ? `<button type="button" class="tab ${state.mediaTab === 'imgs' ? 'active' : ''}" data-mtab="imgs">Thư viện ảnh <span class="tab-count">${imgCount}</span></button>` : ''}
+        ${links.length ? `<button type="button" class="tab ${state.mediaTab === 'links' ? 'active' : ''}" data-mtab="links">Liên kết <span class="tab-count">${links.length}</span></button>` : ''}
+      </div>` : '';
+
+    let childrenHtml = '';
+    if (isHub) {
+      const children = getCategoryPages(page.category).filter(p => p.id !== page.id);
+      childrenHtml = renderDirectoryCards(children, `📚 Các trang trong mục ${esc(page.title)}`);
+    } else if (isSubHub) {
+      const prefix = `${page.slug}/`;
+      const children = PAGES.filter(p => p.slug.startsWith(prefix));
+      childrenHtml = renderDirectoryCards(children, `📂 Các trang con trong ${esc(page.title)}`);
+    }
+
+    const showRail = parsed.toc.length >= 3 && showTextMode;
+    const mobileTocHtml = showRail ? `
+      <details class="wiki-toc-mobile">
+        <summary>Mục lục nhanh (${parsed.toc.length} phần)</summary>
+        <div class="wiki-toc-list">
+          ${parsed.toc.map(t => `<button type="button" class="wiki-toc-chip" data-toc="${esc(t.id)}">${esc(t.label)}</button>`).join('')}
+        </div>
+      </details>` : '';
+
+    const rightRailHtml = showRail ? `
+      <aside class="wiki-toc-rail" aria-label="Mục lục trang">
+        <div class="wiki-toc-rail-title">Trong trang này (${parsed.toc.length})</div>
+        <div class="wiki-toc-rail-list">
+          ${parsed.toc.map((t, i) => `<button type="button" class="wiki-toc-link ${i === 0 ? 'active' : ''}" data-toc="${esc(t.id)}">${esc(t.label)}</button>`).join('')}
+        </div>
+      </aside>` : '';
+
+    const showVids = vidCount > 0 && (state.mediaTab === 'vids' || (!useInlineFlow && state.mediaTab === 'all'));
+    const vidsHtml = showVids ? `
+      <section class="wiki-section">
+        <h3><span>🎬 Video hướng dẫn (${vidCount})</span></h3>
+        <div class="wiki-video-grid">
+          ${page.iframes.map((f, i) => {
+            const src = normalizeEmbedSrc(f);
+            if (!src) return '';
+            const title = f.title || f.ariaLabel || `Video #${i + 1}`;
+            return `
+              <div class="wiki-vid-card">
+                <div class="wiki-vid-head">
+                  <span>${esc(title)}</span>
+                  <a href="${esc(src.replace('/embed/', '/watch?v='))}" target="_blank" rel="noopener noreferrer">Mở ↗</a>
+                </div>
+                <div class="video-frame"><iframe src="${esc(src)}" title="${esc(title)}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+              </div>`;
+          }).join('')}
+        </div>
+      </section>` : '';
+
+    const showImgs = imgCount > 0 && (state.mediaTab === 'imgs' || (!useInlineFlow && state.mediaTab === 'all'));
+    const limitImgs = (state.mediaTab === 'all' && !state.showAllImgs && imgCount > 12) ? 12 : imgCount;
+    const shownImgs = state.lbImages.slice(0, limitImgs);
+    const hiddenImgCount = imgCount - shownImgs.length;
+    const imgsHtml = showImgs ? `
+      <section class="wiki-section">
+        <h3>
+          <span>🖼 Hình ảnh minh họa (${imgCount})</span>
+          <small style="color:var(--text-3);font-weight:500;text-transform:none">Bấm ảnh để phóng to · Dùng ← → chuyển ảnh</small>
+        </h3>
+        <div class="wiki-img-grid">
+          ${shownImgs.map((im, i) => `
+            <div class="wiki-img-tile" data-lbidx="${i}" title="${esc(im.alt)}">
+              <img src="${esc(im.src)}" alt="${esc(im.alt)}" loading="lazy" />
+              <span class="wiki-img-idx">${i + 1}</span>
+            </div>`).join('')}
+        </div>
+        ${hiddenImgCount > 0 ? `
+          <div class="wiki-show-more">
+            <button type="button" class="btn btn-ghost" id="showAllImgsBtn">Xem thêm ${hiddenImgCount} ảnh còn lại</button>
+          </div>` : (state.mediaTab === 'all' && state.showAllImgs && imgCount > 12 ? `
+          <div class="wiki-show-more">
+            <button type="button" class="btn btn-ghost" id="collapseImgsBtn">Thu gọn bớt ảnh</button>
+          </div>` : '')}
+      </section>` : '';
+
+    const showLinks = links.length > 0 && (state.mediaTab === 'links' || (!isHome && state.mediaTab === 'all'));
+    const linksHtml = showLinks ? `
+      <section class="wiki-section">
+        <h3><span>🔗 Liên kết tham khảo (${links.length})</span></h3>
+        <ul class="wiki-link-list">
+          ${links.map(l => `
+            <li>
+              <a href="${esc(safeUrl(l.href))}" target="_blank" rel="noopener noreferrer">${esc(l.text || l.href)} ↗</a>
+              <span class="wiki-link-url">${esc(l.href)}</span>
+            </li>`).join('')}
+        </ul>
+      </section>` : '';
+
+    const pageTier = SLUG_TO_TIER[page.slug] || '';
+    const showCharFilter = !!pageTier && showTextMode;
+    const charFilterHtml = showCharFilter ? `
+      <div class="char-filter-bar" id="charFilterBar">
+        <div class="char-filter-top">
+          <input type="search" class="char-filter-input" id="cfSearchInput" placeholder="Lọc nhanh tên đồng hành, kỹ năng, hiệu ứng (VD: Obito, choáng, chakra, boss)..." value="${esc(state.charFilter.q)}" autocomplete="off" />
+          <span class="char-filter-count" id="cfCountLabel"></span>
+          <button type="button" class="btn btn-sm btn-ghost" id="cfResetBtn">Đặt lại</button>
+        </div>
+        ${pageTier === 'SS' || pageTier === 'SSS' ? `
+          <div class="char-filter-chips" id="cfGroupChips">
+            <span class="char-filter-label">Nhóm:</span>
+            <button type="button" class="chip ${state.charFilter.group === 'all' ? 'active' : ''}" data-cfgroup="all">Tất cả</button>
+            <button type="button" class="chip ${state.charFilter.group === 'normal' ? 'active' : ''}" data-cfgroup="normal">${pageTier === 'SS' ? 'Thường (Lục đạo)' : 'Thường (Vĩ thú)'}</button>
+            ${pageTier === 'SS' ? `<button type="button" class="chip ${state.charFilter.group === 'akatsuki' ? 'active' : ''}" data-cfgroup="akatsuki">Akatsuki (Dễ kích)</button>` : ''}
+            <button type="button" class="chip ${state.charFilter.group === 'special' ? 'active' : ''}" data-cfgroup="special">${pageTier === 'SS' ? 'Vĩ thú (Đặc biệt)' : 'Kabuto (Lục đạo + Vĩ thú)'}</button>
+          </div>` : ''}
+        ${pageTier !== 'A' ? `
+          <div class="char-filter-chips" id="cfTraitChips">
+            <span class="char-filter-label">Phe / Dòng:</span>
+            ${FACTION_RULES.map(tr => `<button type="button" class="chip ${state.charFilter.traits.has(tr.id) ? 'active' : ''}" data-cftrait="${esc(tr.id)}">${esc(tr.label)}</button>`).join('')}
+          </div>` : ''}
+      </div>
+      <div class="fb-empty" id="cfEmptyState" hidden>Không tìm thấy đồng hành nào khớp bộ lọc — bấm <b>Đặt lại</b> để xem lại tất cả.</div>` : '';
+
+    art.innerHTML = `
+      <div class="wiki-doc-layout ${showRail ? '' : 'no-rail'}">
+        <div class="wiki-doc-body">
+          <header class="wiki-art-head">
+            <div class="wiki-breadcrumb">
+              <button type="button" class="wiki-bc-btn" data-jump="${esc(PAGES[0].id)}">Trang chủ</button>
+              ${!isHome && cat ? `<span>›</span>${catHubPage && catHubPage.id !== page.id ? `<button type="button" class="wiki-bc-btn" data-jump="${esc(catHubPage.id)}">${esc(cat.title)}</button>` : `<span>${esc(cat.title)}</span>`}` : ''}
+              ${!isHome ? `<span>›</span><span>${esc(page.title)}</span>` : ''}
+            </div>
+            <h2>${esc(page.title)}</h2>
+            ${!isHome && metaBadges.length ? `<div class="wiki-art-meta">${metaBadges.join('')}</div>` : ''}
+          </header>
+
+          ${isHome ? renderHomePortal() : ''}
+          ${tabsHtml}
+          ${childrenHtml}
+          ${mobileTocHtml}
+          ${charFilterHtml}
+          ${showTextMode && parsed.html ? `<div class="wiki-prose">${parsed.html}</div>` : ''}
+          ${vidsHtml}
+          ${imgsHtml}
+          ${linksHtml}
+
+          <div class="wiki-pager">
+            ${prev ? `<button type="button" class="btn btn-ghost" data-jump="${esc(prev.id)}">← ${esc(prev.title)}</button>` : '<span></span>'}
+            ${next ? `<button type="button" class="btn btn-primary" data-jump="${esc(next.id)}">${esc(next.title)} →</button>` : '<span></span>'}
+          </div>
+        </div>
+        ${rightRailHtml}
+      </div>
+    `;
+
+    // Wire interactions
+    art.querySelectorAll('[data-jump]').forEach(btn => {
+      btn.addEventListener('click', () => selectPage(btn.dataset.jump));
+    });
+    art.querySelector('#wikiMediaTabs')?.addEventListener('click', e => {
+      const btn = e.target.closest('[data-mtab]');
+      if (!btn) return;
+      state.mediaTab = btn.dataset.mtab;
+      renderArticle();
+    });
+    art.querySelectorAll('[data-toc]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.getElementById(btn.dataset.toc)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    });
+    art.querySelectorAll('[data-copycode]').forEach(btn => {
+      btn.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(btn.dataset.copycode);
+          showToast(`Đã copy code: ${btn.dataset.copycode}`);
+        } catch {
+          showToast(btn.dataset.copycode);
+        }
+      });
+    });
+    art.querySelector('#showAllImgsBtn')?.addEventListener('click', () => {
+      state.showAllImgs = true;
+      renderArticle();
+    });
+    art.querySelector('#collapseImgsBtn')?.addEventListener('click', () => {
+      state.showAllImgs = false;
+      renderArticle();
+    });
+    art.querySelectorAll('[data-lbidx]').forEach(tile => {
+      tile.addEventListener('click', () => openLightbox(Number(tile.dataset.lbidx)));
+    });
+    art.querySelectorAll('[data-charcost]').forEach(btn => {
+      btn.addEventListener('click', () => openPartnerModal(btn.dataset.chartier, btn.dataset.charcost, 'view'));
+    });
+
+    if (showCharFilter) {
+      const applyCharFilters = () => {
+        const cards = [...art.querySelectorAll('[data-charcard="1"]')];
+        const qNorm = norm(state.charFilter.q.trim());
+        const toks = qNorm ? qNorm.split(/\s+/) : [];
+        let visible = 0;
+        for (const c of cards) {
+          const okGroup = state.charFilter.group === 'all' || c.dataset.chargroup === state.charFilter.group;
+          const cardTraits = new Set((c.dataset.chartraits || '').split(',').filter(Boolean));
+          let okTraits = true;
+          for (const reqT of state.charFilter.traits) {
+            if (!cardTraits.has(reqT)) { okTraits = false; break; }
+          }
+          const okText = !toks.length || toks.every(tok => (c.dataset.chartext || '').includes(tok));
+          const show = okGroup && okTraits && okText;
+          c.classList.toggle('cf-hidden', !show);
+          if (show) visible++;
+        }
+        const lbl = art.querySelector('#cfCountLabel');
+        if (lbl) lbl.textContent = `${visible}/${cards.length} đồng hành`;
+        const emp = art.querySelector('#cfEmptyState');
+        if (emp) emp.hidden = visible > 0;
+      };
+
+      art.querySelector('#cfSearchInput')?.addEventListener('input', e => {
+        state.charFilter.q = e.target.value;
+        applyCharFilters();
+      });
+      art.querySelector('#cfGroupChips')?.addEventListener('click', e => {
+        const chip = e.target.closest('[data-cfgroup]');
+        if (!chip) return;
+        state.charFilter.group = chip.dataset.cfgroup;
+        art.querySelectorAll('#cfGroupChips .chip').forEach(c => c.classList.toggle('active', c === chip));
+        applyCharFilters();
+      });
+      art.querySelector('#cfTraitChips')?.addEventListener('click', e => {
+        const chip = e.target.closest('[data-cftrait]');
+        if (!chip) return;
+        const tid = chip.dataset.cftrait;
+        if (state.charFilter.traits.has(tid)) state.charFilter.traits.delete(tid);
+        else state.charFilter.traits.add(tid);
+        chip.classList.toggle('active', state.charFilter.traits.has(tid));
+        applyCharFilters();
+      });
+      art.querySelector('#cfResetBtn')?.addEventListener('click', () => {
+        state.charFilter = { q: '', group: 'all', traits: new Set() };
+        const inp = art.querySelector('#cfSearchInput');
+        if (inp) inp.value = '';
+        art.querySelectorAll('#cfGroupChips .chip').forEach(c => c.classList.toggle('active', c.dataset.cfgroup === 'all'));
+        art.querySelectorAll('#cfTraitChips .chip').forEach(c => c.classList.remove('active'));
+        applyCharFilters();
+      });
+      applyCharFilters();
+    }
+
+    // Scroll-spy for right sticky TOC
+    if (tocObserver) tocObserver.disconnect();
+    if (showRail) {
+      tocObserver = new IntersectionObserver(entries => {
+        for (const entry of entries) {
+          if (entry.isIntersecting) {
+            const id = entry.target.id;
+            art.querySelectorAll('.wiki-toc-link').forEach(l => l.classList.toggle('active', l.dataset.toc === id));
+          }
+        }
+      }, { rootMargin: '-95px 0px -70% 0px' });
+      art.querySelectorAll('.wiki-sec-card[id]').forEach(sec => tocObserver.observe(sec));
+    }
+  }
+
+  // ==================== PARTNER UPGRADE COST MODAL ====================
+  function openPartnerModal(tier, charName, tab = 'view') {
+    const t = String(tier || 'S').toUpperCase();
+    const eff = getEffectivePartnerCost(t, charName);
+    const len = eff.data?.tiers?.length || 0;
+    state.partnerModal = {
+      open: true,
+      tier: t,
+      charName: charName || '',
+      tab,
+      calcFrom: 0,
+      calcTo: len,
+      editMode: eff.source === 'special' ? 'char' : 'tier'
+    };
+    renderPartnerModal();
+    document.getElementById('partnerModal').hidden = false;
+  }
+
+  function closePartnerModal() {
+    state.partnerModal.open = false;
+    document.getElementById('partnerModal').hidden = true;
+  }
+
+  function computeRangeTotals(tiers, fromLv, toLv) {
+    const totals = new Map();
+    for (let i = Math.max(0, fromLv); i < Math.min(tiers.length, toLv); i++) {
+      for (const it of (tiers[i]?.items || [])) {
+        const name = String(it?.name || '').trim();
+        const qty = Number(it?.qty) || 0;
+        if (!name || qty <= 0) continue;
+        totals.set(name, (totals.get(name) || 0) + qty);
+      }
+    }
+    return [...totals.entries()].map(([name, qty]) => ({ name, qty }));
+  }
+
+  const FACTION_RULES = [
+    { id: 'akatsuki', label: 'Akatsuki', re: /akatsuki|pain|kakuzu|deidara|tobi|hidan|konan|kisame|itachi|zetsu|sasori/i },
+    { id: 'kage', label: 'Kage / Hokage', re: /hokage|tsuchikage|raikage|raikace|mizukage|mizukace|kazekage|hashirama|tobirama|tobirara|hiruzen|minato|tsunade|onoki|gaara|garra/i },
+    { id: 'jinchuriki', label: 'Vĩ thú / Jinchuriki', re: /jinchuriky|vĩ|cửu vĩ|nhất vĩ|thập vĩ/i },
+    { id: 'uchiha', label: 'Uchiha', re: /uchiha|obito|sasuke|itachi|madara/i },
+    { id: 'sannin', label: 'Sannin / Tiên nhân', re: /tiên nhân|jiraiya|jiraija|tsunade|kabuto|orochimaru/i }
+  ];
+
+  function getPartnerFactions(name, talents) {
+    const txt = `${name || ''} ${(talents || []).map(t => t.text).join(' ')}`;
+    return FACTION_RULES.filter(r => r.re.test(txt));
+  }
+
+  function getEaseInfo(tier, charName) {
+    const t = String(tier || 'S').toUpperCase();
+    const up = String(charName || '').trim().toUpperCase();
+    if (t === 'A') return { score: 5, label: 'Rất dễ kích', cls: 'badge-guided' };
+    if (t === 'S') return { score: 4, label: 'Dễ kích (Cuộn S)', cls: 'badge-guided' };
+    if (t === 'SS' && AKATSUKI_SS.has(up)) return { score: 4, label: 'Dễ kích (không tốn Tinh túy)', cls: 'badge-guided' };
+    if (t === 'SS' && (up.includes('CỬU VĨ') || up.includes('VĨ'))) return { score: 2, label: 'Khó (Tinh túy vĩ thú)', cls: 'badge-note' };
+    if (t === 'SS') return { score: 3, label: 'Trung bình (Tinh túy Lục đạo)', cls: 'badge-edited' };
+    if (t === 'SSS' && up.includes('KABUTO')) return { score: 1, label: 'Rất khó (Lục đạo + Vĩ thú)', cls: 'badge-video' };
+    return { score: 2, label: 'Khó (Tinh túy vĩ thú)', cls: 'badge-note' };
+  }
+
+  let _partnerIndexCache = null;
+  function getAllPartnerTalentsIndex() {
+    if (_partnerIndexCache) return _partnerIndexCache;
+    const out = [];
+    for (const [slug, tier] of Object.entries(SLUG_TO_TIER)) {
+      const page = PAGES.find(p => p.slug === slug);
+      if (!page || !Array.isArray(page.blocks)) continue;
+      const blocks = page.blocks;
+      let cur = null;
+      let inTalents = false;
+      const rawLines = [];
+      const flushChar = () => {
+        if (!cur) return;
+        const map = new Map();
+        let num = null;
+        for (const l of rawLines) {
+          const m = l.match(/^([1-4])\s*\.\s*(.+)$/);
+          if (m) { num = Number(m[1]); map.set(num, [m[2].trim()]); }
+          else if (num != null) map.get(num).push(l);
+        }
+        const talents = [...map.entries()].sort((a, b) => a[0] - b[0]).map(([n, arr]) => ({ num: n, text: arr.join(' · ') }));
+        out.push({ name: cur, tier, talents, factions: getPartnerFactions(cur, talents), ease: getEaseInfo(tier, cur) });
+      };
+      for (let i = 0; i < blocks.length; i++) {
+        const b = blocks[i];
+        if (b.type !== 'text' && b.type !== 'heading') continue;
+        const txt = String(b.text || '').trim();
+        const up = txt.toUpperCase();
+        const nextIsImg = blocks[i + 1]?.type === 'img' || (blocks[i + 1]?.type === 'text' && blocks[i + 2]?.type === 'img');
+        if (isCharacterSectionTitle(txt, tier, nextIsImg)) {
+          flushChar();
+          cur = txt;
+          inTalents = false;
+          rawLines.length = 0;
+          continue;
+        }
+        if (cur) {
+          if (up === 'THIÊN PHÚ') { inTalents = true; continue; }
+          if (inTalents) rawLines.push(txt);
+        }
+      }
+      flushChar();
+    }
+    _partnerIndexCache = out;
+    populatePartnerNameSuggestions(out);
+    return out;
+  }
+
+  function populatePartnerNameSuggestions(list) {
+    const dl = document.getElementById('partnerNameSuggestions');
+    if (!dl) return;
+    dl.innerHTML = list.map(c => `<option value="${esc(c.name)}"></option>`).join('');
+  }
+
+  function normalizePartnerName(name) {
+    const up = String(name || '').trim().toUpperCase();
+    if (!up) return '';
+    const map = window.PARTNER_GAME_TO_WIKI || {};
+    return map[up] || up;
+  }
+
+  /**
+   * Lấy danh sách đồng hành kích hoạt Thiên phú 1..4 đã lưu cho nhân vật.
+   * Ưu tiên dữ liệu đã sửa trên Supabase/localStorage, fallback về `window.DEFAULT_PARTNER_BONDS`.
+   */
+  function getCharTalentBonds(tier, charName) {
+    const t = String(tier || 'S').toUpperCase();
+    const rawUp = String(charName || '').trim().toUpperCase();
+    const normUp = normalizePartnerName(rawUp);
+    const keys = [`bonds:${t}:${rawUp}`];
+    if (normUp && normUp !== rawUp) keys.push(`bonds:${t}:${normUp}`);
+    for (const k of keys) {
+      const entry = state.partnerCosts[k];
+      if (Array.isArray(entry?.tiers) && entry.tiers.length) return entry.tiers;
+    }
+    const defs = window.DEFAULT_PARTNER_BONDS || {};
+    for (const k of keys) {
+      const entry = defs[k];
+      if (Array.isArray(entry?.tiers) && entry.tiers.length) return entry.tiers;
+    }
+    return [];
+  }
+
+  /**
+   * Gợi ý đồng hành đi kèm dựa trên ĐỘ TRÙNG đồng hành kích hoạt Thiên phú + độ dễ kích hoạt:
+   * 1. Nếu đã gắn danh sách đồng hành kích Thiên phú:
+   *    - Ưu tiên người trực tiếp kích Thiên phú cho nhân vật đang xem,
+   *    - Kích 2 chiều (nhân vật đang xem cũng kích cho người kia),
+   *    - Hoặc dùng chung nhiều đồng hành kích hoạt nhất (trùng lặp cao -> tiết kiệm slot đội hình!).
+   * 2. Nếu chưa nhập dữ liệu kích Thiên phú: gợi ý theo cùng phe/dòng + dễ kích hoạt nhất.
+   */
+  function getSynergySuggestions(tier, charName, limit = 5) {
+    const all = getAllPartnerTalentsIndex();
+    const selfRawUp = String(charName || '').trim().toUpperCase();
+    const selfUp = normalizePartnerName(selfRawUp);
+    const self = all.find(c => c.tier === tier && c.name.toUpperCase() === selfRawUp);
+
+    // Build set of normalized partner names that activate self's talents
+    const selfBonds = getCharTalentBonds(tier, charName);
+    const selfNeeded = new Set();
+    for (const b of selfBonds) {
+      for (const req of (b.partners || [])) {
+        const n = normalizePartnerName(req);
+        if (n) selfNeeded.add(n);
+      }
+    }
+
+    const candidates = all.filter(c => !(c.tier === tier && c.name.toUpperCase() === selfRawUp));
+    if (selfNeeded.size > 0) {
+      // Score by real bond overlap across all configured companions!
+      const scored = candidates.map(c => {
+        const cRawUp = c.name.toUpperCase();
+        const cUp = normalizePartnerName(cRawUp);
+        const reasons = [];
+        let score = 0;
+
+        // 1. Direct activator for self
+        if (selfNeeded.has(cUp) || selfNeeded.has(cRawUp)) {
+          score += 10;
+          reasons.push(`Kích Thiên phú cho ${charName}`);
+        }
+        // 2. Mutual activation (self activates c's talent)
+        const cBonds = getCharTalentBonds(c.tier, c.name);
+        const cNeeded = new Set();
+        for (const b of cBonds) {
+          for (const req of (b.partners || [])) {
+            const n = normalizePartnerName(req);
+            if (n) cNeeded.add(n);
+          }
+        }
+        if (cNeeded.has(selfUp) || cNeeded.has(selfRawUp)) {
+          score += 8;
+          reasons.push(`${charName} kích lại Thiên phú`);
+        }
+        // 3. Shared required companions overlap
+        const sharedReqs = [...selfNeeded].filter(x => cNeeded.has(x));
+        if (sharedReqs.length > 0) {
+          score += sharedReqs.length * 4;
+          reasons.push(`Trùng ${sharedReqs.length} đồng hành kích (${sharedReqs.slice(0, 2).join(', ')})`);
+        }
+        // 4. Ease of activation bonus
+        score += c.ease.score * 0.8;
+        return { ...c, reasons, score, fromBonds: true };
+      }).filter(c => c.reasons.length > 0);
+
+      if (scored.length > 0) {
+        return scored.sort((a, b) => b.score - a.score || b.ease.score - a.ease.score).slice(0, limit);
+      }
+    }
+
+    // Fallback when bond data hasn't been entered yet: match by same faction/lineage + ease of activation
+    const selfFactions = new Set((self?.factions || []).map(f => f.id));
+    return candidates
+      .map(c => {
+        const sharedF = c.factions.filter(f => selfFactions.has(f.id));
+        const score = sharedF.length * 3 + c.ease.score * 1.3;
+        return {
+          ...c,
+          fromBonds: false,
+          reasons: sharedF.map(f => `Cùng nhóm ${f.label}`),
+          score
+        };
+      })
+      .filter(c => c.reasons.length > 0)
+      .sort((a, b) => b.score - a.score || b.ease.score - a.ease.score)
+      .slice(0, limit);
+  }
+
+  function getCharTalentsFromWiki(tier, charName) {
+    const slug = Object.entries(SLUG_TO_TIER).find(([, t]) => t === tier)?.[0];
+    const page = slug ? PAGES.find(p => p.slug === slug) : null;
+    if (!page || !Array.isArray(page.blocks)) return [];
+    const upTarget = String(charName || '').trim().toUpperCase();
+    const blocks = page.blocks;
+    let inChar = false;
+    let inTalents = false;
+    const rawLines = [];
+    for (let i = 0; i < blocks.length; i++) {
+      const b = blocks[i];
+      if (b.type !== 'text' && b.type !== 'heading') continue;
+      const t = String(b.text || '').trim();
+      const up = t.toUpperCase();
+      if (!inChar) {
+        if (up === upTarget) inChar = true;
+        continue;
+      }
+      const nextIsImg = blocks[i + 1]?.type === 'img' || (blocks[i + 1]?.type === 'text' && blocks[i + 2]?.type === 'img');
+      if (isCharacterSectionTitle(t, tier, nextIsImg) && up !== upTarget) break;
+      if (up === 'THIÊN PHÚ') { inTalents = true; continue; }
+      if (inTalents) rawLines.push(t);
+    }
+    // Group numbered entries (1., 2., 3., 4.)
+    const map = new Map();
+    let curNum = null;
+    for (const line of rawLines) {
+      const m = line.match(/^([1-4])\s*\.\s*(.+)$/);
+      if (m) {
+        curNum = Number(m[1]);
+        map.set(curNum, [m[2].trim()]);
+      } else if (curNum != null) {
+        map.get(curNum).push(line);
+      }
+    }
+    return [...map.entries()]
+      .sort((a, b) => a[0] - b[0])
+      .map(([num, arr]) => ({ num, text: arr.join(' · ') }));
+  }
+
+  function renderPartnerModal() {
+    const pm = state.partnerModal;
+    document.getElementById('partnerTierBadge').textContent = `Hạng ${pm.tier}`;
+    document.getElementById('partnerModalTitle').textContent = pm.charName
+      ? `${pm.charName} · Giá nâng cấp`
+      : `Bảng giá chung Hạng ${pm.tier}`;
+
+    const body = document.getElementById('partnerModalBody');
+    const eff = getEffectivePartnerCost(pm.tier, pm.charName);
+    const tiers = eff.data?.tiers || [];
+    const isSpecial = eff.source === 'special';
+
+    const tabsHtml = `
+      <div class="summary-tabs" id="pmTabs">
+        <button type="button" class="tab ${pm.tab === 'view' ? 'active' : ''}" data-pmtab="view">Xem &amp; Tính tài nguyên</button>
+        ${!isReadonly && pm.charName ? `<button type="button" class="tab ${pm.tab === 'bonds' ? 'active' : ''}" data-pmtab="bonds">Đồng hành kích TP</button>` : ''}
+        ${!isReadonly ? `<button type="button" class="tab ${pm.tab === 'edit' ? 'active' : ''}" data-pmtab="edit">Sửa bảng giá</button>` : ''}
+      </div>`;
+
+    if (pm.tab === 'view') {
+      const rule = getPartnerRuleProfile(pm.tier, pm.charName);
+      const sourceBadge = isSpecial
+        ? `<span class="badge badge-video">⭐ Đồng hành đặc biệt — dùng bảng giá riêng</span>`
+        : eff.source === 'group'
+          ? `<span class="badge badge-video">${esc(rule.label)}</span>`
+          : `<span class="badge badge-note">Dùng chung ${esc(rule.label)}</span>`;
+
+      const reqHtml = `
+        <div class="pc-calc-box">
+          <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px">
+            <strong>Nguyên liệu bắt buộc để nâng cấp:</strong>
+            <span class="badge badge-edited">${esc(rule.label)}</span>
+          </div>
+          <div class="pc-totals-grid">
+            ${rule.materials.map(m => `<span class="reward-chip cat-material"><span class="reward-dot"></span><span class="reward-name">${esc(m)}</span></span>`).join('')}
+          </div>
+          ${rule.note ? `<span class="field-hint">${esc(rule.note)}</span>` : ''}
+        </div>`;
+
+      const renderTalentBondsSection = () => {
+        if (!pm.charName) return '';
+        const bonds = getCharTalentBonds(pm.tier, pm.charName);
+        if (!bonds.length) return '';
+        return `
+          <div class="pc-calc-box">
+            <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px">
+              <strong>📜 Điều kiện kích hoạt Thiên phú 1–4 (Sách nhẫn giả)</strong>
+              ${!isReadonly ? `<button type="button" class="link-btn pm-edit-bonds-btn">Sửa điều kiện TP</button>` : ''}
+            </div>
+            <div class="pc-tier-editor">
+              ${bonds.map(b => {
+                const reqs = Array.isArray(b.partnerReqs) && b.partnerReqs.length
+                  ? b.partnerReqs
+                  : (b.partners || []).map(p => ({ name: p, req: '' }));
+                const hk = b.huyetKe ? computeKekkeiCost(b.huyetKe, 0) : null;
+                return `
+                  <div class="pc-tier-card">
+                    <div class="pc-tier-head">
+                      <div style="display:flex;align-items:center;flex-wrap:wrap;gap:6px">
+                        <strong>✨ TP ${esc(b.num)}${b.name ? `: ${esc(b.name)}` : ''}</strong>
+                        ${b.huyetKe ? `<span class="badge badge-milestone">Huyết kế ≥ ${esc(b.huyetKe)}</span>` : ''}
+                        ${hk && hk.reqCharLv ? `<span class="badge badge-edited">Cần Lv ≥ ${hk.reqCharLv}</span>` : ''}
+                        ${b.active && !reqs.length && !b.huyetKe ? `<span class="badge badge-guided">Đang kích hoạt (game ẩn điều kiện)</span>` : ''}
+                      </div>
+                    </div>
+                    ${hk ? `<div class="field-hint">Huyết kế 0 → ${esc(b.huyetKe)}: cần <b>${fmtNum(hk.biThuat)}</b> Bí thuật · <b>${fmtNum(hk.exp)}</b> EXP</div>` : ''}
+                    ${Array.isArray(b.effects) && b.effects.length ? `<div class="field-hint">${esc(b.effects.join(' · '))}</div>` : ''}
+                    ${reqs.length ? `
+                      <div class="pc-totals-grid">
+                        ${reqs.map(r => `<span class="reward-chip cat-material"><span class="reward-name">${esc(r.name)}</span>${r.req ? `<span class="reward-qty">${esc(r.req)}</span>` : ''}</span>`).join('')}
+                      </div>` : ''}
+                  </div>`;
+              }).join('')}
+            </div>
+          </div>`;
+      };
+
+      const renderSynergySection = () => {
+        if (!pm.charName) return '';
+        getAllPartnerTalentsIndex();
+        const sugg = getSynergySuggestions(pm.tier, pm.charName, 5);
+        const selfBonds = getCharTalentBonds(pm.tier, pm.charName);
+        return `
+          <div class="pc-calc-box">
+            <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px">
+              <strong>🤝 Gợi ý đồng hành đi kèm (Độ trùng kích Thiên phú &amp; Dễ kích)</strong>
+              ${!isReadonly ? `<button type="button" class="link-btn" id="pmEditBondsBtn">+ Gắn đồng hành kích TP</button>` : ''}
+            </div>
+            ${!selfBonds.length ? `<span class="field-hint">Chưa gắn danh sách đồng hành kích Thiên phú cho ${esc(pm.charName)} — đang gợi ý tạm theo cùng phe/dòng &amp; độ dễ kích. Bấm <b>+ Gắn đồng hành kích TP</b> để nhập chuẩn xác!</span>` : ''}
+            ${sugg.length ? `
+              <div class="pc-tier-editor">
+                ${sugg.map(s => `
+                  <div class="pc-tier-card">
+                    <div class="pc-tier-head">
+                      <div style="display:flex;align-items:center;flex-wrap:wrap;gap:6px">
+                        <strong>${esc(s.name)}</strong>
+                        <span class="badge badge-edited">Hạng ${esc(s.tier)}</span>
+                        <span class="badge ${s.ease.cls}">${esc(s.ease.label)}</span>
+                      </div>
+                      <button type="button" class="btn btn-sm btn-ghost pm-open-other" data-otier="${esc(s.tier)}" data-oname="${esc(s.name)}">Xem giá &amp; TP →</button>
+                    </div>
+                    <div class="pc-totals-grid">
+                      ${s.reasons.map(r => `<span class="reward-chip cat-material"><span class="reward-name">${esc(r)}</span></span>`).join('')}
+                    </div>
+                  </div>`).join('')}
+              </div>` : '<span class="field-hint">Chưa có gợi ý trùng khớp — hãy gắn đồng hành kích Thiên phú để hệ thống tính độ trùng.</span>'}
+          </div>`;
+      };
+
+      if (!tiers.length) {
+        body.innerHTML = `
+          ${tabsHtml}
+          <div>${sourceBadge}</div>
+          ${reqHtml}
+          ${renderTalentBondsSection()}
+          <div class="fb-empty">
+            <p style="margin:0 0 10px">Chưa nhập bảng giá số lượng từng bậc cho <strong>${esc(isSpecial ? pm.charName : rule.label)}</strong>.</p>
+            ${!isReadonly ? `<button type="button" class="btn btn-primary" id="pmGoEditBtn">+ Nhập bảng giá ngay</button>` : ''}
+          </div>
+          ${renderSynergySection()}`;
+        body.querySelector('#pmGoEditBtn')?.addEventListener('click', () => {
+          state.partnerModal.tab = 'edit';
+          renderPartnerModal();
+        });
+        body.querySelectorAll('.pm-open-other').forEach(btn => {
+          btn.addEventListener('click', () => openPartnerModal(btn.dataset.otier, btn.dataset.oname, 'view'));
+        });
+        body.querySelectorAll('#pmEditBondsBtn, .pm-edit-bonds-btn').forEach(btn => {
+          btn.addEventListener('click', () => {
+            state.partnerModal.tab = 'bonds';
+            renderPartnerModal();
+          });
+        });
+      } else {
+        const fromLv = Math.min(Math.max(0, pm.calcFrom), tiers.length - 1);
+        const toLv = Math.min(Math.max(fromLv + 1, pm.calcTo), tiers.length);
+        const totals = computeRangeTotals(tiers, fromLv, toLv);
+        let maxReqLevel = 0;
+        for (let i = fromLv; i < toLv; i++) {
+          const lv = Number(tiers[i]?.reqLevel) || 0;
+          if (lv > maxReqLevel) maxReqLevel = lv;
+        }
+        const fromOpts = Array.from({ length: tiers.length }, (_, i) =>
+          `<option value="${i}" ${i === fromLv ? 'selected' : ''}>${i === 0 ? 'Bậc 0 (Chưa nâng)' : esc(tiers[i - 1]?.label || `Bậc ${i}`)}</option>`
+        ).join('');
+        const toOpts = tiers.map((t, i) =>
+          i + 1 > fromLv ? `<option value="${i + 1}" ${i + 1 === toLv ? 'selected' : ''}>${esc(t.label || `Bậc ${i + 1}`)}</option>` : ''
+        ).join('');
+
+        body.innerHTML = `
+          ${tabsHtml}
+          <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px">
+            ${sourceBadge}
+            ${eff.data?.updatedBy ? `<span class="field-hint">Cập nhật: <b>${esc(eff.data.updatedBy)}</b></span>` : ''}
+          </div>
+          ${reqHtml}
+          <div class="pc-calc-box">
+            <div class="pc-calc-controls">
+              <strong>Tính tổng cần:</strong>
+              <label>Từ <select id="pmFromSel">${fromOpts}</select></label>
+              <label>Đến <select id="pmToSel">${toOpts}</select></label>
+              ${maxReqLevel > 0 ? `<span class="badge badge-milestone">Yêu cầu cấp: ≥ ${maxReqLevel}</span>` : ''}
+            </div>
+            <div class="pc-totals-grid">
+              ${totals.length
+                ? totals.map(t => `<span class="reward-chip cat-currency"><span class="reward-dot"></span><span class="reward-name">${esc(t.name)}</span><span class="reward-qty">× ${fmtNum(t.qty)}</span></span>`).join('')
+                : '<span class="field-hint">Không có nguyên liệu trong khoảng bậc này.</span>'}
+            </div>
+          </div>
+          <div class="summary-table-wrap">
+            <table class="summary-table">
+              <thead>
+                <tr>
+                  <th>Bậc</th>
+                  <th>Cấp độ</th>
+                  <th>Thiên phú</th>
+                  <th>Nguyên liệu cần</th>
+                  <th>Ghi chú</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${tiers.map((t, idx) => `
+                  <tr>
+                    <td><strong>${esc(t.label || `Bậc ${idx + 1}`)}</strong></td>
+                    <td style="font-family:var(--font-mono);white-space:nowrap">${t.reqLevel ? `Lv.${esc(t.reqLevel)}` : '—'}</td>
+                    <td style="white-space:nowrap">${t.unlockTalent ? `<span class="badge badge-guided">TP ${esc(t.unlockTalent)}</span>` : '—'}</td>
+                    <td>
+                      <div class="rewards-grid">
+                        ${(t.items || []).map(it => `<span class="reward-chip cat-material"><span class="reward-name">${esc(it.name)}</span><span class="reward-qty">× ${fmtNum(it.qty)}</span></span>`).join('') || '<span class="field-hint">—</span>'}
+                      </div>
+                    </td>
+                    <td style="color:var(--text-3)">${esc(t.note || '')}</td>
+                  </tr>`).join('')}
+              </tbody>
+            </table>
+          </div>
+          ${(() => {
+            const wikiTalents = pm.charName ? getCharTalentsFromWiki(pm.tier, pm.charName) : [];
+            const talentUnlocks = tiers
+              .map((t, idx) => ({ num: Number(t.unlockTalent) || 0, tierIdx: idx + 1, label: t.label || `Bậc ${idx + 1}`, reqLevel: Number(t.reqLevel) || 0 }))
+              .filter(x => x.num > 0);
+            if (!talentUnlocks.length && !wikiTalents.length) return '';
+
+            const allNums = new Set([...wikiTalents.map(w => w.num), ...talentUnlocks.map(u => u.num)]);
+            const rows = [...allNums].sort((a, b) => a - b).map(num => {
+              const desc = wikiTalents.find(w => w.num === num)?.text || '';
+              const unlock = talentUnlocks.find(u => u.num === num);
+              if (!unlock) {
+                return `
+                  <div class="pc-tier-card">
+                    <div class="pc-tier-head">
+                      <strong>✨ Thiên phú ${num}</strong>
+                      <span class="field-hint">Chưa gắn bậc kích hoạt trong bảng giá</span>
+                    </div>
+                    ${desc ? `<div class="field-hint">${esc(desc)}</div>` : ''}
+                  </div>`;
+              }
+              let maxLv = unlock.reqLevel;
+              for (let i = fromLv; i < unlock.tierIdx; i++) {
+                const lv = Number(tiers[i]?.reqLevel) || 0;
+                if (lv > maxLv) maxLv = lv;
+              }
+              const needTotals = unlock.tierIdx > fromLv ? computeRangeTotals(tiers, fromLv, unlock.tierIdx) : [];
+              return `
+                <div class="pc-tier-card">
+                  <div class="pc-tier-head">
+                    <div style="display:flex;align-items:center;flex-wrap:wrap;gap:6px">
+                      <strong>✨ Thiên phú ${num}</strong>
+                      <span class="badge badge-edited">Mở ở ${esc(unlock.label)}</span>
+                      ${maxLv > 0 ? `<span class="badge badge-milestone">Cần cấp ≥ ${maxLv}</span>` : ''}
+                    </div>
+                    <button type="button" class="btn btn-sm btn-ghost pm-jump-tier" data-jumptier="${unlock.tierIdx}">Tính lên mốc này</button>
+                  </div>
+                  ${desc ? `<div style="font-size:12.5px;color:var(--text-2)">${esc(desc)}</div>` : ''}
+                  <div class="pc-totals-grid">
+                    ${unlock.tierIdx <= fromLv
+                      ? `<span class="badge badge-guided">Đã đủ bậc từ ${esc(fromLv === 0 ? 'Bậc 0' : tiers[fromLv - 1]?.label || `Bậc ${fromLv}`)}</span>`
+                      : (needTotals.length
+                          ? needTotals.map(nt => `<span class="reward-chip cat-currency"><span class="reward-name">${esc(nt.name)}</span><span class="reward-qty">× ${fmtNum(nt.qty)}</span></span>`).join('')
+                          : '<span class="field-hint">Chưa điền số lượng nguyên liệu cho các bậc trước đó.</span>')}
+                  </div>
+                </div>`;
+            }).join('');
+
+            return `
+              <div class="pc-calc-box">
+                <strong>✨ Chi phí &amp; Cấp độ kích hoạt Thiên phú (tính từ ${esc(fromLv === 0 ? 'Bậc 0' : tiers[fromLv - 1]?.label || `Bậc ${fromLv}`)})</strong>
+                <div class="pc-tier-editor">${rows}</div>
+              </div>`;
+          })()}
+          ${renderTalentBondsSection()}
+          ${renderSynergySection()}`;
+
+        body.querySelectorAll('.pm-jump-tier').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const target = Number(btn.dataset.jumptier) || 1;
+            if (state.partnerModal.calcFrom >= target) state.partnerModal.calcFrom = 0;
+            state.partnerModal.calcTo = target;
+            renderPartnerModal();
+          });
+        });
+        body.querySelectorAll('.pm-open-other').forEach(btn => {
+          btn.addEventListener('click', () => openPartnerModal(btn.dataset.otier, btn.dataset.oname, 'view'));
+        });
+        body.querySelectorAll('#pmEditBondsBtn, .pm-edit-bonds-btn').forEach(btn => {
+          btn.addEventListener('click', () => {
+            state.partnerModal.tab = 'bonds';
+            renderPartnerModal();
+          });
+        });
+
+        body.querySelector('#pmFromSel')?.addEventListener('change', e => {
+          state.partnerModal.calcFrom = Number(e.target.value) || 0;
+          if (state.partnerModal.calcTo <= state.partnerModal.calcFrom) state.partnerModal.calcTo = state.partnerModal.calcFrom + 1;
+          renderPartnerModal();
+        });
+        body.querySelector('#pmToSel')?.addEventListener('change', e => {
+          state.partnerModal.calcTo = Number(e.target.value) || 1;
+          renderPartnerModal();
+        });
+      }
+    } else if (pm.tab === 'bonds' && pm.charName) {
+      getAllPartnerTalentsIndex();
+      const wikiTalents = getCharTalentsFromWiki(pm.tier, pm.charName);
+      const existingBonds = getCharTalentBonds(pm.tier, pm.charName);
+      const nums = wikiTalents.length ? wikiTalents.map(w => w.num) : [1, 2, 3, 4];
+
+      body.innerHTML = `
+        ${tabsHtml}
+        <div class="pc-calc-box">
+          <strong>Gắn đồng hành kích hoạt Thiên phú cho ${esc(pm.charName)}</strong>
+          <span class="field-hint">Nhập tên các đồng hành cần có để kích hoạt từng Thiên phú (cách nhau bằng dấu phẩy, có gợi ý tên). Hệ thống sẽ tự động tính độ trùng khi gợi ý đồng hành đi kèm!</span>
+        </div>
+        <div class="pc-tier-editor" id="pmBondEditor">
+          ${nums.map(n => {
+            const desc = wikiTalents.find(w => w.num === n)?.text || '';
+            const cur = existingBonds.find(b => Number(b.num) === n)?.partners || [];
+            return `
+              <div class="pc-tier-card">
+                <strong>✨ Thiên phú ${n}</strong>
+                ${desc ? `<div class="field-hint">${esc(desc)}</div>` : ''}
+                <input type="text" class="pc-bond-inp" data-bnum="${n}" list="partnerNameSuggestions" value="${esc(cur.join(', '))}" placeholder="VD: KAKASHI, SASUKE ẤN CHÚ, NARUTO TIÊN NHÂN" style="width:100%;background:var(--bg);border:1px solid var(--border);border-radius:6px;padding:7px 9px;font-size:13px" />
+              </div>`;
+          }).join('')}
+        </div>
+        <div style="display:flex;justify-content:flex-end;gap:8px;padding-top:6px">
+          <button type="button" class="btn btn-primary" id="pmSaveBondsBtn">Lưu đồng hành kích Thiên phú</button>
+        </div>`;
+
+      body.querySelector('#pmSaveBondsBtn').addEventListener('click', async () => {
+        const collected = [];
+        body.querySelectorAll('.pc-bond-inp').forEach(inp => {
+          const num = Number(inp.dataset.bnum);
+          const partners = inp.value.split(',').map(s => s.trim()).filter(Boolean);
+          if (partners.length) collected.push({ num, partners });
+        });
+        const bKey = `bonds:${pm.tier}:${pm.charName.trim().toUpperCase()}`;
+        const author = (localStorage.getItem('ninja_quest_author_v1') || '').trim() || 'Ẩn danh';
+        const payload = {
+          costKey: bKey,
+          kind: 'bonds',
+          tier: pm.tier,
+          characterName: pm.charName,
+          tiers: collected,
+          updatedBy: author
+        };
+        const btn = body.querySelector('#pmSaveBondsBtn');
+        btn.disabled = true;
+        btn.textContent = 'Đang lưu...';
+        try {
+          if (state.partnerRemoteReady && Sync) {
+            state.partnerCosts[bKey] = await Sync.savePartnerCost(bKey, payload);
+            showToast('Đã lưu & đồng bộ đồng hành kích Thiên phú!');
+          } else {
+            state.partnerCosts[bKey] = { ...payload, updatedAt: new Date().toISOString() };
+            saveLocalPartnerCosts();
+            showToast('Đã lưu đồng hành kích Thiên phú (cục bộ)!');
+          }
+          state.partnerModal.tab = 'view';
+          renderPartnerModal();
+        } catch (err) {
+          showToast(`Lỗi lưu: ${err?.message || ''}`);
+          btn.disabled = false;
+          btn.textContent = 'Lưu đồng hành kích Thiên phú';
+        }
+      });
+    } else {
+      // Edit tab
+      const setupWarn = (Sync && Sync.isConfigured() && !state.partnerRemoteReady)
+        ? `<div class="sync-info-card local"><h3>Chưa tạo bảng <code>partner_upgrade_costs</code> trên Supabase</h3><p>Tạm lưu trên trình duyệt này. Để đồng bộ cho cả team, chạy file <code>supabase-partners.sql</code> trong Supabase SQL Editor rồi tải lại trang.</p></div>`
+        : '';
+
+      const rule = getPartnerRuleProfile(pm.tier, pm.charName);
+      const editMode = pm.charName ? pm.editMode : 'tier';
+      const defaultTierKey = (rule.profileKey && rule.profileKey.startsWith('tier:')) ? rule.profileKey : tierCostKey(pm.tier);
+      const targetKey = editMode === 'char' ? charCostKey(pm.tier, pm.charName) : defaultTierKey;
+      const existing = state.partnerCosts[targetKey];
+      const defaultItems = rule.materials.map(m => ({ name: m, qty: '' }));
+      const editTiers = existing?.tiers?.length
+        ? JSON.parse(JSON.stringify(existing.tiers))
+        : [{ label: 'Bậc 1', note: '', items: defaultItems }];
+
+      body.innerHTML = `
+        ${tabsHtml}
+        ${setupWarn}
+        ${pm.charName ? `
+          <div class="pc-calc-box">
+            <div class="pc-calc-controls">
+              <label style="display:flex;align-items:center;gap:6px;cursor:pointer">
+                <input type="radio" name="pmScope" value="tier" ${editMode === 'tier' ? 'checked' : ''} />
+                <span>Sửa <strong>Bảng giá chung Hạng ${esc(pm.tier)}</strong> (áp dụng mọi đồng hành thường)</span>
+              </label>
+              <label style="display:flex;align-items:center;gap:6px;cursor:pointer">
+                <input type="radio" name="pmScope" value="char" ${editMode === 'char' ? 'checked' : ''} />
+                <span>Sửa <strong>Giá riêng cho ${esc(pm.charName)}</strong> (đồng hành đặc biệt)</span>
+              </label>
+            </div>
+            ${editMode === 'char' ? `
+              <div class="btn-row">
+                <button type="button" class="btn btn-sm btn-ghost" id="pmCopyFromTierBtn">Sao chép từ giá chung Hạng ${esc(pm.tier)}</button>
+                ${hasSpecialCost(pm.tier, pm.charName) ? `<button type="button" class="btn btn-sm btn-danger-ghost" id="pmDeleteSpecialBtn">Xóa giá riêng (dùng giá chung)</button>` : ''}
+              </div>` : ''}
+          </div>` : ''}
+
+        <div class="pc-tier-editor" id="pmTierEditor"></div>
+
+        <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;padding-top:6px">
+          <div class="btn-row">
+            <button type="button" class="btn btn-ghost" id="pmAddTierBtn">+ Thêm bậc</button>
+            <button type="button" class="btn btn-ghost" id="pmQuickGenBtn" title="Tạo nhanh Bậc 1–10 điền sẵn đúng nguyên liệu bắt buộc">+ Mẫu 10 bậc</button>
+          </div>
+          <button type="button" class="btn btn-primary" id="pmSaveBtn">Lưu bảng giá</button>
+        </div>`;
+
+      const editorEl = body.querySelector('#pmTierEditor');
+      const renderTierCard = (tData, idx) => {
+        const card = document.createElement('div');
+        card.className = 'pc-tier-card';
+        card.innerHTML = `
+          <div class="pc-tier-head">
+            <div style="display:flex;gap:7px;flex:1;min-width:220px;flex-wrap:wrap">
+              <input type="text" class="pc-t-label" value="${esc(tData.label || `Bậc ${idx + 1}`)}" placeholder="Tên bậc" style="width:95px;font-weight:700" />
+              <input type="number" class="pc-t-level" value="${tData.reqLevel ? esc(tData.reqLevel) : ''}" placeholder="Cấp (VD: 30)" min="1" step="1" style="width:115px;font-family:var(--font-mono)" />
+              <select class="pc-t-talent" title="Mở khóa Thiên phú ở bậc này" style="height:32px;background:var(--bg);border:1px solid var(--border);border-radius:6px;padding:0 7px;font-size:12.5px">
+                <option value="">Không mở TP</option>
+                ${[1, 2, 3, 4].map(n => `<option value="${n}" ${Number(tData.unlockTalent) === n ? 'selected' : ''}>Mở Thiên phú ${n}</option>`).join('')}
+              </select>
+              <input type="text" class="pc-t-note" value="${esc(tData.note || '')}" placeholder="Ghi chú (tùy chọn)" style="flex:1;min-width:110px" />
+            </div>
+            <div class="btn-row">
+              <button type="button" class="btn btn-sm btn-ghost pc-add-mat">+ Nguyên liệu</button>
+              <button type="button" class="btn btn-sm btn-danger-ghost pc-del-tier">Xóa bậc</button>
+            </div>
+          </div>
+          <div class="pc-mat-list" style="display:flex;flex-direction:column;gap:6px"></div>`;
+
+        const matList = card.querySelector('.pc-mat-list');
+        const addMatRow = (name = '', qty = '') => {
+          const r = document.createElement('div');
+          r.className = 'pc-mat-row';
+          r.innerHTML = `
+            <input type="text" class="pc-m-name" list="partnerMatSuggestions" placeholder="Tên nguyên liệu (Bạc, Cuộn SS...)" value="${esc(name)}" />
+            <input type="number" class="pc-m-qty" placeholder="Số lượng" value="${qty !== '' ? esc(qty) : ''}" min="0" step="1" />
+            <button type="button" class="btn btn-sm btn-danger-ghost pc-del-mat">×</button>`;
+          r.querySelector('.pc-del-mat').addEventListener('click', () => r.remove());
+          matList.appendChild(r);
+        };
+        (tData.items || []).forEach(it => addMatRow(it.name, it.qty));
+        if (!(tData.items || []).length) addMatRow('Bạc', '');
+        card.querySelector('.pc-add-mat').addEventListener('click', () => addMatRow('', ''));
+        card.querySelector('.pc-del-tier').addEventListener('click', () => card.remove());
+        editorEl.appendChild(card);
+      };
+      editTiers.forEach((t, i) => renderTierCard(t, i));
+
+      body.querySelectorAll('input[name="pmScope"]').forEach(radio => {
+        radio.addEventListener('change', e => {
+          state.partnerModal.editMode = e.target.value;
+          renderPartnerModal();
+        });
+      });
+
+      body.querySelector('#pmAddTierBtn').addEventListener('click', () => {
+        const nextNum = editorEl.querySelectorAll('.pc-tier-card').length + 1;
+        renderTierCard({ label: `Bậc ${nextNum}`, note: '', items: rule.materials.map(m => ({ name: m, qty: '' })) }, nextNum - 1);
+      });
+
+      body.querySelector('#pmQuickGenBtn')?.addEventListener('click', () => {
+        editorEl.innerHTML = '';
+        for (let lv = 1; lv <= 10; lv++) {
+          renderTierCard({ label: `Bậc ${lv}`, note: '', items: rule.materials.map(m => ({ name: m, qty: '' })) }, lv - 1);
+        }
+        showToast('Đã tạo mẫu 10 bậc với đúng nguyên liệu bắt buộc — bạn chỉ cần điền số lượng!');
+      });
+
+      body.querySelector('#pmCopyFromTierBtn')?.addEventListener('click', () => {
+        const shared = state.partnerCosts[tierCostKey(pm.tier)];
+        if (!shared || !shared.tiers?.length) {
+          showToast(`Hạng ${pm.tier} chưa có bảng giá chung để sao chép.`);
+          return;
+        }
+        editorEl.innerHTML = '';
+        shared.tiers.forEach((t, i) => renderTierCard(t, i));
+        showToast(`Đã sao chép từ giá chung Hạng ${pm.tier}!`);
+      });
+
+      body.querySelector('#pmDeleteSpecialBtn')?.addEventListener('click', async () => {
+        if (!confirm(`Xóa giá riêng của ${pm.charName} để quay về dùng giá chung Hạng ${pm.tier}?`)) return;
+        const cKey = charCostKey(pm.tier, pm.charName);
+        try {
+          if (state.partnerRemoteReady && Sync) await Sync.deletePartnerCost(cKey);
+          delete state.partnerCosts[cKey];
+          if (!state.partnerRemoteReady) saveLocalPartnerCosts();
+          state.partnerModal.tab = 'view';
+          renderArticle();
+          renderPartnerModal();
+          showToast(`Đã xóa giá riêng của ${pm.charName}`);
+        } catch (err) {
+          showToast(`Lỗi xóa: ${err?.message || ''}`);
+        }
+      });
+
+      body.querySelector('#pmSaveBtn').addEventListener('click', async () => {
+        const collected = [];
+        editorEl.querySelectorAll('.pc-tier-card').forEach((card, idx) => {
+          const label = card.querySelector('.pc-t-label').value.trim() || `Bậc ${idx + 1}`;
+          const reqLevel = Number(card.querySelector('.pc-t-level').value) || 0;
+          const unlockTalent = Number(card.querySelector('.pc-t-talent').value) || 0;
+          const note = card.querySelector('.pc-t-note').value.trim();
+          const items = [];
+          card.querySelectorAll('.pc-mat-row').forEach(r => {
+            const name = r.querySelector('.pc-m-name').value.trim();
+            const qty = Number(r.querySelector('.pc-m-qty').value) || 0;
+            if (name && qty > 0) items.push({ name, qty });
+          });
+          collected.push({ label, reqLevel, unlockTalent, note, items });
+        });
+        const author = (localStorage.getItem('ninja_quest_author_v1') || '').trim() || 'Ẩn danh';
+        const payload = {
+          costKey: targetKey,
+          kind: editMode,
+          tier: pm.tier,
+          characterName: editMode === 'char' ? pm.charName : '',
+          tiers: collected,
+          updatedBy: author
+        };
+        const btn = body.querySelector('#pmSaveBtn');
+        btn.disabled = true;
+        btn.textContent = 'Đang lưu...';
+        try {
+          if (state.partnerRemoteReady && Sync) {
+            state.partnerCosts[targetKey] = await Sync.savePartnerCost(targetKey, payload);
+            showToast('Đã lưu & đồng bộ bảng giá cho cả team!');
+          } else {
+            state.partnerCosts[targetKey] = { ...payload, updatedAt: new Date().toISOString() };
+            saveLocalPartnerCosts();
+            showToast('Đã lưu bảng giá cục bộ!');
+          }
+          state.partnerModal.tab = 'view';
+          state.partnerModal.calcTo = collected.length;
+          renderArticle();
+          renderPartnerModal();
+        } catch (err) {
+          showToast(`Lỗi lưu bảng giá: ${err?.message || ''}`);
+          btn.disabled = false;
+          btn.textContent = 'Lưu bảng giá';
+        }
+      });
+    }
+
+    body.querySelector('#pmTabs')?.addEventListener('click', e => {
+      const btn = e.target.closest('[data-pmtab]');
+      if (!btn) return;
+      state.partnerModal.tab = btn.dataset.pmtab;
+      renderPartnerModal();
+    });
+  }
+
+  // ==================== LIGHTBOX ====================
+  function openLightbox(index) {
+    if (!state.lbImages.length) return;
+    state.lbIndex = (index + state.lbImages.length) % state.lbImages.length;
+    const item = state.lbImages[state.lbIndex];
+    document.getElementById('lbImg').src = item.src;
+    document.getElementById('lbCap').textContent = `${item.alt} (${state.lbIndex + 1}/${state.lbImages.length})`;
+    document.getElementById('lightbox').hidden = false;
+  }
+
+  function stepLightbox(delta) {
+    if (document.getElementById('lightbox').hidden) return;
+    openLightbox(state.lbIndex + delta);
+  }
+
+  function selectPage(id) {
+    state.activeId = id;
+    state.mediaTab = 'all';
+    state.showAllImgs = false;
+    state.charFilter = { q: '', group: 'all', traits: new Set() };
+    const p = PAGES.find(x => x.id === id);
+    if (p) state.openCats.add(p.category);
+    history.replaceState(null, '', `${window.location.pathname}${window.location.search}#page-${encodeURIComponent(id)}`);
+    renderSidebar();
+    renderArticle();
+    document.getElementById('sidebar').classList.remove('open');
+    document.getElementById('sidebarBackdrop').classList.remove('show');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  function setTheme(theme) {
+    document.documentElement.setAttribute('data-theme', theme);
+    localStorage.setItem(LS_THEME_KEY, theme);
+    document.getElementById('themeIconSun').hidden = theme === 'light';
+    document.getElementById('themeIconMoon').hidden = theme === 'dark';
+  }
+
+  // ==================== INIT ====================
+  const savedTheme = localStorage.getItem(LS_THEME_KEY);
+  setTheme(savedTheme === 'light' || savedTheme === 'dark' ? savedTheme : 'dark');
+
+  if (isReadonly) {
+    ['navWiki', 'navQuests', 'navVideos', 'sideQuestsLink', 'sideVideosLink'].forEach(id => {
+      const el = document.getElementById(id);
+      if (el) el.href = `${el.getAttribute('href')}?readonly=1`;
+    });
+  }
+
+  document.getElementById('themeToggleBtn').addEventListener('click', () => {
+    setTheme((document.documentElement.getAttribute('data-theme') || 'dark') === 'dark' ? 'light' : 'dark');
+  });
+
+  const searchInput = document.getElementById('wikiSearchInput');
+  const searchClear = document.getElementById('wikiSearchClear');
+  searchInput.addEventListener('input', () => {
+    state.search = searchInput.value;
+    searchClear.hidden = !state.search.trim();
+    renderSidebar();
+  });
+  searchClear.addEventListener('click', () => {
+    searchInput.value = '';
+    state.search = '';
+    searchClear.hidden = true;
+    renderSidebar();
+  });
+
+  document.getElementById('wikiToggleAllCatsBtn').addEventListener('click', () => {
+    state.allCatsOpen = !state.allCatsOpen;
+    if (state.allCatsOpen) CATS.forEach(c => state.openCats.add(c.id));
+    else {
+      state.openCats.clear();
+      const cur = PAGES.find(p => p.id === state.activeId);
+      if (cur) state.openCats.add(cur.category);
+    }
+    renderSidebar();
+  });
+
+  document.getElementById('wikiNavTree').addEventListener('click', e => {
+    const catBtn = e.target.closest('[data-cattoggle]');
+    if (catBtn) {
+      const cid = catBtn.dataset.cattoggle;
+      if (state.openCats.has(cid)) state.openCats.delete(cid);
+      else state.openCats.add(cid);
+      renderSidebar();
+      return;
+    }
+    const pageBtn = e.target.closest('[data-pid]');
+    if (pageBtn) selectPage(pageBtn.dataset.pid);
+  });
+
+  document.getElementById('mobileMenuBtn').addEventListener('click', () => {
+    document.getElementById('sidebar').classList.add('open');
+    document.getElementById('sidebarBackdrop').classList.add('show');
+  });
+  document.getElementById('sidebarBackdrop').addEventListener('click', () => {
+    document.getElementById('sidebar').classList.remove('open');
+    document.getElementById('sidebarBackdrop').classList.remove('show');
+  });
+
+  document.getElementById('lbClose').addEventListener('click', () => { document.getElementById('lightbox').hidden = true; });
+  document.getElementById('lbPrev').addEventListener('click', () => stepLightbox(-1));
+  document.getElementById('lbNext').addEventListener('click', () => stepLightbox(1));
+  const lbEl = document.getElementById('lightbox');
+  let touchStartX = 0;
+  lbEl.addEventListener('touchstart', e => {
+    touchStartX = e.changedTouches?.[0]?.clientX || 0;
+  }, { passive: true });
+  lbEl.addEventListener('touchend', e => {
+    const dx = (e.changedTouches?.[0]?.clientX || 0) - touchStartX;
+    if (Math.abs(dx) > 45) stepLightbox(dx < 0 ? 1 : -1);
+  }, { passive: true });
+  lbEl.addEventListener('click', e => {
+    if (e.target.id === 'lightbox') document.getElementById('lightbox').hidden = true;
+  });
+  document.querySelectorAll('[data-close-partner]').forEach(btn => {
+    btn.addEventListener('click', closePartnerModal);
+  });
+  document.getElementById('partnerModal').addEventListener('click', e => {
+    if (e.target.id === 'partnerModal') closePartnerModal();
+  });
+
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') {
+      document.getElementById('lightbox').hidden = true;
+      closePartnerModal();
+    }
+    else if (e.key === 'ArrowLeft') stepLightbox(-1);
+    else if (e.key === 'ArrowRight') stepLightbox(1);
+  });
+
+  const fab = document.getElementById('wikiScrollTopBtn');
+  window.addEventListener('scroll', () => { fab.hidden = window.scrollY < 450; }, { passive: true });
+  fab.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+  loadLocalPartnerCosts();
+  renderSidebar();
+  renderArticle();
+  initPartnerCostsSync();
+})();

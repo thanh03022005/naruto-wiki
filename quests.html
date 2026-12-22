@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nhiệm Vụ &amp; Phần Thưởng · Naruto Wiki</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="wiki.css" />
+</head>
+<body>
+  <!-- TOP HEADER -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="Mở danh mục nhóm" title="Danh mục nhóm">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+        <div class="brand-emblem" aria-hidden="true">忍</div>
+        <div class="brand-text">
+          <h1>Naruto Wiki</h1>
+          <p class="brand-sub">Cẩm nang Nhiệm vụ · Giai đoạn 1 &amp; 2</p>
+        </div>
+      </div>
+
+      <nav class="site-nav" aria-label="Điều hướng chính">
+        <a class="site-nav-link" id="wikiNavLink" href="index.html">Wiki</a>
+        <a class="site-nav-link active" href="quests.html">Nhiệm vụ</a>
+        <a class="site-nav-link" id="videosNavLink" href="videos.html">Video</a>
+      </nav>
+
+      <div class="search-wrap">
+        <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="search" id="searchInput" placeholder="Tìm mã (A1, B6, P1.M), tên, phần thưởng, key..." autocomplete="off" />
+        <button class="search-clear" id="searchClear" aria-label="Xóa tìm kiếm" hidden>&times;</button>
+      </div>
+
+      <div class="topbar-actions">
+        <button class="sync-pill local" id="syncStatusBtn" title="Trạng thái đồng bộ nhiều người &amp; cài đặt">
+          <span class="sync-dot" aria-hidden="true"></span>
+          <span id="syncStatusLabel">Cục bộ</span>
+        </button>
+        <button class="btn btn-ghost edit-only" id="editorNameBtn" title="Đặt tên hiển thị của bạn khi sửa hướng dẫn">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          <span class="btn-label" id="editorNameLabel">Đặt tên</span>
+        </button>
+        <button class="btn btn-ghost" id="feedbackBtn" title="Gửi hoặc xem góp ý">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          <span class="btn-label">Góp ý</span>
+          <span class="count-badge" id="feedbackOpenBadge" hidden>0</span>
+        </button>
+        <button class="btn btn-ghost" id="summaryBtn" title="Xem tổng hợp toàn bộ phần thưởng">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12v10H4V12"/><path d="M2 7h20v5H2z"/><path d="M12 22V7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg>
+          <span class="btn-label">Tổng thưởng</span>
+        </button>
+        <button class="btn btn-ghost" id="modeToggleBtn" title="Chuyển giữa chế độ Sửa và Xem">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+          <span class="btn-label" id="modeToggleLabel">Chế độ xem</span>
+        </button>
+        <button class="btn btn-primary edit-only" id="exportBtn" title="Lưu & xuất file guides.js">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          <span class="btn-label">Lưu &amp; Xuất</span>
+          <span class="unsaved-dot" id="unsavedDot" hidden title="Có thay đổi chưa xuất file guides.js"></span>
+        </button>
+        <button class="icon-btn" id="themeToggleBtn" aria-label="Đổi giao diện sáng/tối" title="Đổi giao diện sáng/tối">
+          <svg id="themeIconSun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg id="themeIconMoon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" hidden><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE SIDEBAR BACKDROP -->
+  <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+  <!-- MAIN SHELL -->
+  <div class="app-shell">
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar" aria-label="Danh mục giai đoạn và nhóm nhiệm vụ">
+      <div class="sidebar-stats" id="sidebarStats">
+        <div class="stat-box">
+          <div class="stat-val" id="statTotal">0</div>
+          <div class="stat-lbl">Nhiệm vụ</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val accent" id="statGuided">0</div>
+          <div class="stat-lbl">Có HD</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val gold" id="statVideos">0</div>
+          <div class="stat-lbl">Có Video</div>
+        </div>
+      </div>
+
+      <div class="progress-wrap">
+        <div class="progress-head">
+          <span>Tiến độ viết hướng dẫn</span>
+          <strong id="guidePercent">0%</strong>
+        </div>
+        <div class="progress-bar"><div class="progress-fill" id="guideProgressFill"></div></div>
+      </div>
+
+      <div class="progress-wrap compact">
+        <div class="progress-head">
+          <span>Đánh dấu đã làm (cá nhân)</span>
+          <strong id="doneCount">0/0</strong>
+        </div>
+        <div class="progress-bar"><div class="progress-fill green" id="doneProgressFill"></div></div>
+      </div>
+
+      <nav class="group-nav" id="groupNav"></nav>
+    </aside>
+
+    <!-- CONTENT -->
+    <main class="content" id="content">
+      <!-- PHASE / FILTER BAR -->
+      <section class="toolbar" aria-label="Bộ lọc nhiệm vụ">
+        <div class="phase-tabs" id="phaseTabs">
+          <button class="tab active" data-phase="all">Tất cả <span class="tab-count" id="countAll">0</span></button>
+          <button class="tab" data-phase="p1">GĐ 1 · Khởi động <span class="tab-count" id="countP1">0</span></button>
+          <button class="tab" data-phase="p2">GĐ 2 · Thăng tiến <span class="tab-count" id="countP2">0</span></button>
+        </div>
+
+        <div class="filter-row">
+          <div class="filter-chips" id="statusFilters">
+            <button class="chip active" data-filter="all">Mọi trạng thái</button>
+            <button class="chip" data-filter="guided">Đã có hướng dẫn</button>
+            <button class="chip" data-filter="empty">Chưa viết cách làm</button>
+            <button class="chip" data-filter="video">Có video</button>
+            <button class="chip" data-filter="done">Đã đánh dấu xong</button>
+            <button class="chip" data-filter="undone">Chưa xong</button>
+          </div>
+
+          <div class="view-controls">
+            <button class="btn btn-sm btn-ghost" id="toggleExpandBtn" title="Mở rộng hoặc thu gọn tất cả">Thu gọn</button>
+            <div class="segmented" role="group" aria-label="Kiểu hiển thị">
+              <button class="seg-btn active" data-view="cards" title="Hiển thị thẻ đầy đủ">Thẻ</button>
+              <button class="seg-btn" data-view="compact" title="Hiển thị gọn dạng bảng">Gọn</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CALLOUT HINT (only in edit mode when no guides written yet) -->
+      <div class="intro-banner edit-only" id="introBanner" hidden>
+        <div class="intro-icon">📜</div>
+        <div class="intro-text">
+          <strong>Trang đã sẵn sàng để bạn ghi cách làm &amp; gắn video!</strong>
+          <span>Bấm <b>Sửa hướng dẫn</b> trên từng nhiệm vụ để viết các bước và đính kèm link YouTube, Google Drive hoặc file video nội bộ (<code>videos/*.mp4</code>). Mọi thay đổi tự động lưu trên trình duyệt; khi xong bấm <b>Lưu &amp; Xuất → Tải guides.js</b> để ghi cố định vào thư mục web.</span>
+        </div>
+        <button class="icon-btn" id="dismissBannerBtn" aria-label="Ẩn thông báo">&times;</button>
+      </div>
+
+      <!-- QUEST LIST -->
+      <div id="questContainer"></div>
+
+      <!-- EMPTY SEARCH STATE -->
+      <div class="empty-state" id="emptyState" hidden>
+        <div class="empty-icon">🔍</div>
+        <h3>Không tìm thấy nhiệm vụ phù hợp</h3>
+        <p>Thử đổi từ khóa tìm kiếm hoặc bấm đặt lại bộ lọc.</p>
+        <button class="btn btn-primary" id="resetFiltersBtn">Đặt lại bộ lọc</button>
+      </div>
+
+      <footer class="page-footer">
+        <p>Cẩm nang Nhiệm vụ · Toàn bộ 103 mốc (Giai đoạn 1 &amp; Giai đoạn 2). Dữ liệu đánh dấu hoàn thành lưu cục bộ trên trình duyệt của bạn.</p>
+      </footer>
+    </main>
+  </div>
+
+  <!-- SCROLL TO TOP -->
+  <button class="fab-top" id="scrollTopBtn" aria-label="Lên đầu trang" hidden>
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></svg>
+  </button>
+
+  <!-- ==================== MODAL: SỬA HƯỚNG DẪN ==================== -->
+  <div class="modal-overlay" id="editModal" hidden>
+    <div class="modal modal-lg" role="dialog" aria-modal="true" aria-labelledby="editModalTitle">
+      <div class="modal-header">
+        <div>
+          <span class="quest-code-pill" id="editModalCode">A1</span>
+          <h2 id="editModalTitle">Sửa hướng dẫn</h2>
+        </div>
+        <button class="icon-btn" data-close="editModal" aria-label="Đóng">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="summary-tabs" id="editModalTabs">
+          <button type="button" class="tab active" data-edittab="guide">Cách làm &amp; Video</button>
+          <button type="button" class="tab" data-edittab="meta">Tên &amp; Phần thưởng</button>
+        </div>
+
+        <!-- TAB 1: CÁCH LÀM & VIDEO -->
+        <div id="editGuidePane" class="edit-tab-pane">
+          <div class="edit-quest-ref" id="editQuestRef"></div>
+
+          <div class="conflict-banner" id="editConflictBanner" hidden>
+            <div>
+              <strong>Có người vừa cập nhật nhiệm vụ này trước bạn!</strong>
+              <span id="editConflictDetail"></span>
+            </div>
+            <div class="btn-row">
+              <button type="button" class="btn btn-sm btn-ghost" id="conflictReloadBtn">Tải bản mới nhất</button>
+              <button type="button" class="btn btn-sm btn-primary" id="conflictOverwriteBtn">Vẫn ghi đè bản của tôi</button>
+            </div>
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-field">
+              <label for="editNote">Nhãn / lưu ý ngắn <span class="opt">(tùy chọn)</span></label>
+              <input type="text" id="editNote" placeholder="VD: Cần VIP5 để làm mới ải" maxlength="100" />
+            </div>
+            <div class="form-field">
+              <label for="editAuthor">Tên người sửa <span class="opt">(hiển thị cho cả team)</span></label>
+              <input type="text" id="editAuthor" placeholder="VD: Đức, Minh, Hùng..." maxlength="40" />
+            </div>
+          </div>
+
+          <div class="form-field">
+            <div class="label-row">
+              <label for="editSteps">Cách làm chi tiết</label>
+              <div class="md-toolbar">
+                <button type="button" data-md="bold" title="In đậm"><b>B</b></button>
+                <button type="button" data-md="italic" title="In nghiêng"><i>I</i></button>
+                <button type="button" data-md="code" title="Mã / tên nút"><code>&lt;&gt;</code></button>
+                <button type="button" data-md="ol" title="Bước đánh số">1. Bước</button>
+                <button type="button" data-md="ul" title="Gạch đầu dòng">• Ý</button>
+                <button type="button" data-md="quote" title="Mẹo / lưu ý">&gt; Mẹo</button>
+                <button type="button" data-md="link" title="Chèn link">Link</button>
+              </div>
+            </div>
+            <div class="edit-split">
+              <textarea id="editSteps" rows="8" placeholder="Ví dụ:&#10;1. Vào **Bản đồ thế giới** ở thanh menu dưới.&#10;2. Chọn ải bất kỳ và bấm `Chiến đấu`.&#10;> Mẹo: Có thể dùng **Quét nhanh** để tiết kiệm thời gian."></textarea>
+              <div class="edit-preview-pane">
+                <div class="preview-label">Xem trước</div>
+                <div class="guide-prose" id="editStepsPreview"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <div class="label-row">
+              <label>Video hướng dẫn <span class="opt">(Dán link YouTube/Drive/Vimeo hoặc upload trực tiếp .mp4)</span></label>
+              <div class="btn-row">
+                <label class="btn btn-sm btn-primary file-btn" id="uploadVideoLabel" title="Chọn file video .mp4 / .webm / .ogg / .mov">
+                  ⬆ Upload MP4
+                  <input type="file" id="uploadVideoInput" accept="video/mp4,video/webm,video/ogg,video/quicktime,.mp4,.webm,.ogg,.mov" hidden />
+                </label>
+                <button type="button" class="btn btn-sm btn-ghost" id="addVideoBtn">+ Dán link</button>
+              </div>
+            </div>
+
+            <div class="upload-dropzone" id="videoDropzone">
+              <span>Kéo thả file <code>.mp4</code> / <code>.webm</code> vào đây hoặc bấm <b>Upload MP4</b> (tối đa <span id="maxVideoMbLabel">50</span> MB/file khi kết nối Supabase)</span>
+              <div class="upload-progress-wrap" id="uploadProgressWrap" hidden>
+                <div class="upload-progress-bar"><div class="upload-progress-fill" id="uploadProgressFill"></div></div>
+                <span id="uploadProgressText">0%</span>
+              </div>
+              <div class="upload-error" id="uploadErrorMsg" hidden></div>
+            </div>
+
+            <div id="videoEditorList" class="video-editor-list"></div>
+            <p class="field-hint">Hỗ trợ tự nhúng phát trực tiếp với YouTube / Shorts, Google Drive (<code>/file/d/.../view</code>), Vimeo và file video trực tiếp (<code>.mp4</code>, <code>.webm</code>, <code>.ogg</code>). Link khác (TikTok, Facebook...) sẽ hiện nút mở video.</p>
+          </div>
+        </div>
+
+        <!-- TAB 2: TÊN NHIỆM VỤ & PHẦN THƯỞNG -->
+        <div id="editMetaPane" class="edit-tab-pane" hidden>
+          <div class="sync-info-card local" id="overrideSetupNotice" hidden>
+            <h3>Chưa tạo bảng <code>quest_overrides</code> trên Supabase</h3>
+            <p>Thay đổi tên &amp; phần thưởng tạm lưu trên trình duyệt này. Để đồng bộ cho cả team, mở <b>Supabase → SQL Editor</b>, chạy file <code>supabase-overrides.sql</code> rồi tải lại trang.</p>
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-field">
+              <label for="metaTitle">Tên nhiệm vụ</label>
+              <input type="text" id="metaTitle" placeholder="VD: Chào làng" maxlength="120" />
+            </div>
+            <div class="form-field">
+              <label for="metaCounter">Điều kiện đếm <span class="opt">(Counter / key)</span></label>
+              <input type="text" id="metaCounter" placeholder="VD: quests.claim ×20" maxlength="200" />
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="metaDesc">Mô tả yêu cầu</label>
+            <textarea id="metaDesc" rows="2" style="min-height:68px" placeholder="Mô tả ngắn cách tính nhiệm vụ..."></textarea>
+          </div>
+
+          <label class="checkbox-row">
+            <input type="checkbox" id="metaEditedFlag" />
+            <span>Hiện nhãn <strong>đã sửa</strong> cạnh tên nhiệm vụ</span>
+          </label>
+
+          <div class="form-field">
+            <div class="label-row">
+              <label>Danh sách phần thưởng <span class="opt">(Gõ tên vật phẩm có gợi ý tự điền mã #ID)</span></label>
+              <button type="button" class="btn btn-sm btn-primary" id="addRewardBtn">+ Thêm vật phẩm</button>
+            </div>
+            <div id="rewardEditorList" class="reward-editor-list"></div>
+            <datalist id="rewardNameSuggestions"></datalist>
+          </div>
+
+          <div class="form-field">
+            <label for="metaRewardsNote">Ghi chú thưởng khi danh sách trống <span class="opt">(tùy chọn, VD: tính theo công thức)</span></label>
+            <input type="text" id="metaRewardsNote" placeholder="VD: tính theo công thức" maxlength="120" />
+          </div>
+
+          <div class="meta-reset-row">
+            <span class="field-hint">Tự động cập nhật sang bảng <b>Tổng thưởng</b>, <b>Tìm kiếm</b> và <b>Góp ý</b>.</span>
+            <button type="button" class="btn btn-sm btn-danger-ghost" id="resetMetaBtn">Khôi phục tên &amp; quà gốc</button>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-danger-ghost" id="clearGuideBtn">Xóa hướng dẫn mục này</button>
+        <div class="footer-right">
+          <button type="button" class="btn btn-ghost" data-close="editModal">Hủy</button>
+          <button type="button" class="btn btn-primary" id="saveGuideBtn">Lưu hướng dẫn</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: LƯU & XUẤT ==================== -->
+  <div class="modal-overlay" id="exportModal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="exportModalTitle">
+      <div class="modal-header">
+        <h2 id="exportModalTitle">Lưu cố định &amp; Sao lưu hướng dẫn</h2>
+        <button class="icon-btn" data-close="exportModal" aria-label="Đóng">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="export-status" id="exportStatus"></div>
+
+        <div class="export-card">
+          <h3>1. Lưu cố định vào mã nguồn web (Khuyên dùng)</h3>
+          <p>Tải file <code>guides.js</code> rồi <b>chép đè</b> vào file <code>guides.js</code> cùng thư mục với <code>index.html</code>. Sau đó ai mở trang cũng thấy đầy đủ hướng dẫn và video của bạn.</p>
+          <div class="btn-row">
+            <button class="btn btn-primary" id="downloadGuidesJsBtn">Tải file guides.js</button>
+            <button class="btn btn-ghost" id="copyGuidesJsBtn">Sao chép nội dung</button>
+          </div>
+        </div>
+
+        <div class="export-card">
+          <h3>2. Sao lưu / Chuyển dữ liệu (JSON)</h3>
+          <p>Xuất hoặc nhập lại toàn bộ phần hướng dẫn đã viết sang máy khác.</p>
+          <div class="btn-row">
+            <button class="btn btn-ghost" id="downloadJsonBtn">Xuất JSON</button>
+            <label class="btn btn-ghost file-btn">
+              Nhập JSON
+              <input type="file" id="importJsonInput" accept=".json,application/json" hidden />
+            </label>
+          </div>
+        </div>
+
+        <div class="export-card danger-zone">
+          <h3>3. Khôi phục dữ liệu file gốc</h3>
+          <p>Xóa các bản nháp tạm trong trình duyệt (<code>localStorage</code>) và đọc lại từ file <code>guides.js</code> hiện có trên đĩa.</p>
+          <div class="btn-row">
+            <button class="btn btn-danger-ghost" id="resetLocalGuidesBtn">Xóa bản nháp trình duyệt</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: TỔNG HỢP PHẦN THƯỞNG ==================== -->
+  <div class="modal-overlay" id="summaryModal" hidden>
+    <div class="modal modal-lg" role="dialog" aria-modal="true" aria-labelledby="summaryModalTitle">
+      <div class="modal-header">
+        <h2 id="summaryModalTitle">Tổng hợp phần thưởng</h2>
+        <button class="icon-btn" data-close="summaryModal" aria-label="Đóng">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="summary-tabs" id="summaryTabs">
+          <button class="tab active" data-sum="all">Toàn bộ (103 nhiệm vụ)</button>
+          <button class="tab" data-sum="p1">Giai đoạn 1 · Khởi động</button>
+          <button class="tab" data-sum="p2">Giai đoạn 2 · Thăng tiến</button>
+        </div>
+        <p class="field-hint summary-note">
+          Lưu ý: Không tính BL110 &amp; BL120 vì phần thưởng ghi <em>(tính theo công thức)</em>. Các vật phẩm trùng mã <code>#5</code> (<strong>Lễ Kim</strong> và <strong>Kiếm Kusanagi</strong>) được tách riêng để không cộng sai.
+        </p>
+        <div class="summary-table-wrap">
+          <table class="summary-table">
+            <thead>
+              <tr>
+                <th>Vật phẩm</th>
+                <th>Mã</th>
+                <th class="num">Số lần xuất hiện</th>
+                <th class="num">Tổng số lượng</th>
+              </tr>
+            </thead>
+            <tbody id="summaryTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: LỊCH SỬ PHIÊN BẢN ==================== -->
+  <div class="modal-overlay" id="historyModal" hidden>
+    <div class="modal modal-lg" role="dialog" aria-modal="true" aria-labelledby="historyModalTitle">
+      <div class="modal-header">
+        <div>
+          <span class="quest-code-pill" id="historyModalCode">A1</span>
+          <h2 id="historyModalTitle">Lịch sử chỉnh sửa</h2>
+        </div>
+        <button class="icon-btn" data-close="historyModal" aria-label="Đóng">&times;</button>
+      </div>
+      <div class="modal-body" id="historyModalBody"></div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: ĐỒNG BỘ & KẾT NỐI ==================== -->
+  <div class="modal-overlay" id="syncModal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="syncModalTitle">
+      <div class="modal-header">
+        <h2 id="syncModalTitle">Đồng bộ nhiều người &amp; Upload MP4</h2>
+        <button class="icon-btn" data-close="syncModal" aria-label="Đóng">&times;</button>
+      </div>
+      <div class="modal-body" id="syncModalBody"></div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: GÓP Ý ==================== -->
+  <div class="modal-overlay" id="feedbackModal" hidden>
+    <div class="modal modal-lg" role="dialog" aria-modal="true" aria-labelledby="feedbackModalTitle">
+      <div class="modal-header">
+        <h2 id="feedbackModalTitle">Góp ý &amp; Báo lỗi</h2>
+        <button class="icon-btn" data-close="feedbackModal" aria-label="Đóng">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="summary-tabs" id="feedbackTabs">
+          <button type="button" class="tab active" data-fbtab="send">Gửi góp ý</button>
+          <button type="button" class="tab" data-fbtab="list">Danh sách góp ý <span class="tab-count" id="feedbackTotalCount">0</span></button>
+        </div>
+
+        <div class="sync-info-card local" id="feedbackSetupNotice" hidden>
+          <h3>Chưa tạo bảng góp ý trên Supabase</h3>
+          <p>Góp ý tạm lưu cục bộ trên trình duyệt này. Để mọi người cùng gửi &amp; xem góp ý chung, mở <b>Supabase → SQL Editor</b>, chạy nội dung file <code>supabase-feedback.sql</code> rồi tải lại trang.</p>
+        </div>
+
+        <!-- Tab 1: Form gửi -->
+        <form id="feedbackForm" class="feedback-form">
+          <div class="form-row-2">
+            <div class="form-field">
+              <label for="fbCategory">Loại góp ý</label>
+              <select id="fbCategory" class="form-select">
+                <option value="tip">💡 Đề xuất cách làm hay hơn</option>
+                <option value="reward_bug">🐛 Sai phần thưởng / mô tả</option>
+                <option value="video_bug">🎬 Video lỗi / không xem được</option>
+                <option value="feature">✨ Đề xuất tính năng web</option>
+                <option value="other">📝 Góp ý khác</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="fbQuest">Nhiệm vụ liên quan <span class="opt">(tùy chọn)</span></label>
+              <select id="fbQuest" class="form-select"></select>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="fbSender">Tên của bạn <span class="opt">(tùy chọn)</span></label>
+            <input type="text" id="fbSender" placeholder="VD: Minh, Hùng... (để trống sẽ hiện Ẩn danh)" maxlength="40" />
+          </div>
+
+          <div class="form-field">
+            <label for="fbMessage">Nội dung góp ý</label>
+            <textarea id="fbMessage" rows="5" placeholder="Mô tả chi tiết lỗi, phần thưởng chưa đúng, mẹo làm nhanh hơn hoặc ý tưởng cải tiến..." required maxlength="2000"></textarea>
+          </div>
+
+          <div class="footer-right" style="justify-content:flex-end">
+            <button type="submit" class="btn btn-primary" id="fbSubmitBtn">Gửi góp ý</button>
+          </div>
+        </form>
+
+        <!-- Tab 2: Danh sách -->
+        <div id="feedbackListPane" hidden>
+          <div class="filter-chips" id="feedbackStatusFilters" style="margin-bottom:10px">
+            <button type="button" class="chip active" data-fbfilter="all">Tất cả</button>
+            <button type="button" class="chip" data-fbfilter="open">Chờ xem</button>
+            <button type="button" class="chip" data-fbfilter="in_progress">Đang xử lý</button>
+            <button type="button" class="chip" data-fbfilter="done">Đã xong</button>
+          </div>
+          <div id="feedbackList" class="feedback-list"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script src="quests-data.js"></script>
+  <script src="guides.js"></script>
+  <script src="sync.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
