@@ -867,6 +867,9 @@
         ? `<div class="duo-warn">⚠️ Các Thiên phú đã chọn yêu cầu ít nhất <strong>${esc(sum.char.tier)}+${sum.minTpStep}</strong> (bạn đang chọn tới +${sum.toLv}).</div>`
         : '';
 
+      const slotHk = sum.maxHuyetKe > 0 ? computeKekkeiCost(sum.maxHuyetKe, curKk) : null;
+      const slotNeedCharLv = Math.max(sum.upgradeReqLv, sum.tpReqLv, slotHk?.reqCharLv || 0);
+
       return `
         <div class="duo-card">
           <div class="duo-card-head">
@@ -903,7 +906,7 @@
           <div class="duo-subbox">
             <div class="duo-subbox-title">
               <span>💰 Tài nguyên nâng lên ${esc(sum.char.tier)}+${sum.toLv}</span>
-              ${sum.upgradeReqLv > 0 ? `<span class="badge badge-milestone">Cần cấp ≥ ${sum.upgradeReqLv}</span>` : ''}
+              ${slotNeedCharLv > 0 ? `<span class="badge badge-milestone">Cần cấp ≥ ${slotNeedCharLv}</span>` : ''}
             </div>
             ${sum.hasPriceData
               ? `<div class="pc-totals-grid">${sum.upgradeTotals.length ? sum.upgradeTotals.map(t => `<span class="reward-chip cat-currency"><span class="reward-name">${esc(t.name)}</span><span class="reward-qty">× ${fmtNum(t.qty)}</span></span>`).join('') : '<span class="field-hint">Chưa có số lượng trong khoảng bậc này.</span>'}</div>`
@@ -924,6 +927,19 @@
             ${sum.hasPriceData && sum.minTpStep > 0
               ? `<div class="pc-totals-grid">${sum.tpTotals.length ? sum.tpTotals.map(t => `<span class="reward-chip cat-currency"><span class="reward-name">${esc(t.name)}</span><span class="reward-qty">× ${fmtNum(t.qty)}</span></span>`).join('') : `<span class="badge badge-guided">Đã đủ bậc từ +${sum.fromLv}</span>`}</div>`
               : ''}
+            ${slotHk ? `
+              <div style="margin-top:4px;padding-top:6px;border-top:1px dashed var(--border)">
+                <div class="duo-subbox-title" style="margin-bottom:4px">
+                  <span>🧬 Huyết kế riêng (${curKk} → ${sum.maxHuyetKe})</span>
+                  ${slotHk.reqCharLv ? `<span class="badge badge-milestone">Cần Lv ≥ ${slotHk.reqCharLv}</span>` : ''}
+                </div>
+                ${curKk >= sum.maxHuyetKe
+                  ? `<span class="badge badge-guided">✅ KK hiện tại (${curKk}) đã đủ mở TP này</span>`
+                  : `<div class="pc-totals-grid">
+                      <span class="reward-chip cat-currency"><span class="reward-name">Bí thuật</span><span class="reward-qty">× ${fmtNum(slotHk.biThuat)}</span></span>
+                      <span class="reward-chip cat-currency"><span class="reward-name">EXP</span><span class="reward-qty">× ${fmtNum(slotHk.exp)}</span></span>
+                    </div>`}
+              </div>` : ''}
             <div class="pc-totals-grid">
               ${sum.activators.size
                 ? [...sum.activators.values()].map(a => `<span class="reward-chip cat-material"><span class="reward-name">${esc(a.displayName)}</span>${a.maxReq ? `<span class="reward-qty">${esc(a.maxReq)}</span>` : ''}</span>`).join('')
@@ -945,6 +961,19 @@
             <h2>🛠️ ${esc(page.title)}</h2>
             <p style="margin:6px 0 0;color:var(--text-2);font-size:13.5px">Chọn 2 đồng hành, bậc mục tiêu và các Thiên phú muốn mở để tính tổng tài nguyên nâng cấp, điều kiện kích Thiên phú và độ tương thích đội hình.</p>
           </header>
+
+          <div class="duo-compat-card" style="padding:12px 16px">
+            <div class="duo-card-head">
+              <div style="display:flex;flex-direction:column;gap:2px">
+                <strong>🧬 Huyết kế (Kekkei Genkai) hiện tại của nhân vật chính</strong>
+                <span class="field-hint">Nhập trước mức KK hiện tại (0–179) để tính riêng Bí thuật, EXP &amp; Lv nhân vật cho từng đồng hành bên dưới.</span>
+              </div>
+              <label style="display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:13px;color:var(--text)">
+                KK hiện tại:
+                <input type="number" id="duoCurKkInp" min="0" max="179" value="${curKk}" style="width:82px;background:var(--bg);color:var(--text);border:1px solid var(--border);border-radius:7px;padding:6px 10px;font-size:14px;font-weight:700" />
+              </label>
+            </div>
+          </div>
 
           <div class="duo-grid">
             ${renderSlotCard('a', 'Đồng hành 1', sumA)}
@@ -995,11 +1024,8 @@
             </div>
             <div class="duo-subbox">
               <div class="duo-subbox-title">
-                <span>🧬 Tài nguyên Huyết kế (Kekkei Genkai)</span>
-                <label style="display:inline-flex;align-items:center;gap:6px;font-weight:500;font-size:12px;color:var(--text-2)">
-                  KK hiện tại:
-                  <input type="number" id="duoCurKkInp" min="0" max="179" value="${curKk}" style="width:68px;background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:6px;padding:3px 7px;font-size:12.5px" />
-                </label>
+                <span>🧬 Tổng Huyết kế tối đa cần cho cặp (từ KK ${curKk} → ${maxNeedHk || 0})</span>
+                ${hkCost?.reqCharLv ? `<span class="badge badge-milestone">Nhân vật cần Lv ≥ ${hkCost.reqCharLv}</span>` : ''}
               </div>
               ${maxNeedHk > 0 && hkCost
                 ? (curKk >= maxNeedHk
@@ -1007,7 +1033,6 @@
                     : `<div class="pc-totals-grid">
                         <span class="reward-chip cat-currency"><span class="reward-name">Bí thuật (KK ${curKk} → ${maxNeedHk})</span><span class="reward-qty">× ${fmtNum(hkCost.biThuat)}</span></span>
                         <span class="reward-chip cat-currency"><span class="reward-name">EXP (KK ${curKk} → ${maxNeedHk})</span><span class="reward-qty">× ${fmtNum(hkCost.exp)}</span></span>
-                        ${hkCost.reqCharLv ? `<span class="badge badge-milestone">Nhân vật cần Lv ≥ ${hkCost.reqCharLv}</span>` : ''}
                       </div>`)
                 : '<span class="field-hint">Các Thiên phú đã chọn không yêu cầu cấp Huyết kế.</span>'}
             </div>
