@@ -797,6 +797,64 @@
     return [...map.entries()].map(([name, qty]) => ({ name, qty }));
   }
 
+  function getDuoSlot2Recommendations(sumA, allChars, limit = 6) {
+    const aNorm = sumA.selfNorm;
+    const aRaw = sumA.char.name.toUpperCase();
+    const facA = new Set((sumA.char.factions || []).map(f => f.id));
+    const scored = [];
+    for (const c of allChars) {
+      const cNorm = normalizePartnerName(c.name);
+      const cRaw = c.name.toUpperCase();
+      if (cNorm === aNorm && cRaw === aRaw) continue;
+      const cBonds = getCharTalentBonds(c.tier, c.name);
+      const cActs = new Set();
+      let aActivatesC = false;
+      for (const b of cBonds) {
+        const reqs = Array.isArray(b.partnerReqs) && b.partnerReqs.length
+          ? b.partnerReqs
+          : (b.partners || []).map(p => ({ name: p, req: '' }));
+        for (const r of reqs) {
+          const rn = normalizePartnerName(r.name);
+          if (!rn) continue;
+          if (rn === aNorm || rn === aRaw) aActivatesC = true;
+          if (rn !== cNorm) cActs.add(rn);
+        }
+      }
+      let cActivatesA = false;
+      for (const b of sumA.bonds) {
+        const reqs = Array.isArray(b.partnerReqs) && b.partnerReqs.length
+          ? b.partnerReqs
+          : (b.partners || []).map(p => ({ name: p, req: '' }));
+        for (const r of reqs) {
+          const rn = normalizePartnerName(r.name);
+          if (rn === cNorm || rn === cRaw) { cActivatesA = true; break; }
+        }
+        if (cActivatesA) break;
+      }
+      let sharedCount = 0;
+      for (const k of sumA.activators.keys()) {
+        if (cActs.has(k)) sharedCount++;
+      }
+      const sharedFac = (c.factions || []).filter(f => facA.has(f.id)).length;
+      let score = 0;
+      if (aActivatesC) score += 30;
+      if (cActivatesA) score += 30;
+      score += Math.min(30, sharedCount * 10);
+      score += Math.min(10, sharedFac * 5);
+      score = Math.min(100, score);
+      if (score <= 0) continue;
+      const tags = [];
+      if (aActivatesC && cActivatesA) tags.push('Kích 2 chiều');
+      else if (aActivatesC) tags.push('ĐH1 kích ĐH2');
+      else if (cActivatesA) tags.push('ĐH2 kích ĐH1');
+      if (sharedCount > 0) tags.push(`Trùng ${sharedCount} kích TP`);
+      scored.push({ char: c, score, tags });
+    }
+    return scored
+      .sort((x, y) => y.score - x.score || y.char.ease.score - x.char.ease.score)
+      .slice(0, limit);
+  }
+
   function renderDuoBuilderPage(art, page, prev, next, cat, catHubPage) {
     const allChars = getAllPartnerTalentsIndex();
     const db = state.duoBuilder;
@@ -809,6 +867,7 @@
     }
 
     const compat = computeDuoCompatibility(sumA, sumB, allChars);
+    const slot2Recs = getDuoSlot2Recommendations(sumA, allChars, 6);
     const totalUpgrade = mergeResourceTotals(sumA.upgradeTotals, sumB.upgradeTotals);
     const curKkA = Math.min(Math.max(0, Number(db.a.curKk) || 0), 179);
     const curKkB = Math.min(Math.max(0, Number(db.b.curKk) || 0), 179);
@@ -909,6 +968,17 @@
               </label>
             </div>
           </div>
+
+          ${slotKey === 'b' && slot2Recs.length ? `
+            <div class="duo-subbox">
+              <div class="duo-subbox-title"><span>💡 Gợi ý Đồng hành 2 hợp TP với ${esc(sumA.char.name)}</span></div>
+              <div class="pc-totals-grid">
+                ${slot2Recs.map(r => {
+                  const isSel = r.char.tier === sumB.char.tier && r.char.name === sumB.char.name;
+                  return `<button type="button" class="chip ${isSel ? 'active' : ''} duo-pick-b" data-btier="${esc(r.char.tier)}" data-bname="${esc(r.char.name)}" title="${esc(r.tags.join(' · '))}">${esc(r.char.name)} (${esc(r.char.tier)}) · <b>${r.score}%</b></button>`;
+                }).join('')}
+              </div>
+            </div>` : ''}
 
           <div class="duo-subbox">
             <div class="duo-subbox-title">
@@ -1089,6 +1159,13 @@
         </div>
       </div>`;
 
+    art.querySelectorAll('.duo-pick-b').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.duoBuilder.b.tier = btn.dataset.btier;
+        state.duoBuilder.b.name = btn.dataset.bname;
+        renderArticle();
+      });
+    });
     art.querySelectorAll('.duo-kk-inp').forEach(inp => {
       inp.addEventListener('change', () => {
         state.duoBuilder[inp.dataset.slot].curKk = Math.min(Math.max(0, Number(inp.value) || 0), 179);
