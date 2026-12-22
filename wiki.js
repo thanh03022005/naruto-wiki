@@ -1021,12 +1021,24 @@
                 <span>🧬 Tổng tài nguyên Huyết kế cần cho cả 2 đồng hành (nâng riêng từng con)</span>
               </div>
               ${(sumA.maxHuyetKe > 0 || sumB.maxHuyetKe > 0)
-                ? (totalKkBiThuat === 0 && totalKkExp === 0
-                    ? `<span class="badge badge-guided">✅ Cả 2 đồng hành đều đã đủ cấp KK yêu cầu!</span>`
-                    : `<div class="pc-totals-grid">
+                ? (() => {
+                    const btA = (hkA && curKkA < sumA.maxHuyetKe) ? hkA.biThuat : 0;
+                    const btB = (hkB && curKkB < sumB.maxHuyetKe) ? hkB.biThuat : 0;
+                    const expA = (hkA && curKkA < sumA.maxHuyetKe) ? hkA.exp : 0;
+                    const expB = (hkB && curKkB < sumB.maxHuyetKe) ? hkB.exp : 0;
+                    if (totalKkBiThuat === 0 && totalKkExp === 0) {
+                      return `<span class="badge badge-guided">✅ Cả 2 đồng hành đều đã đủ cấp KK yêu cầu!</span>`;
+                    }
+                    return `
+                      <div class="pc-totals-grid">
                         <span class="reward-chip cat-currency"><span class="reward-name">Tổng Bí thuật (ĐH 1 + ĐH 2)</span><span class="reward-qty">× ${fmtNum(totalKkBiThuat)}</span></span>
                         <span class="reward-chip cat-currency"><span class="reward-name">Tổng EXP (ĐH 1 + ĐH 2)</span><span class="reward-qty">× ${fmtNum(totalKkExp)}</span></span>
-                      </div>`)
+                      </div>
+                      <div class="field-hint" style="line-height:1.6">
+                        • <strong>Bí thuật:</strong> ĐH 1 (${esc(sumA.char.name)}: <b>${fmtNum(btA)}</b>) + ĐH 2 (${esc(sumB.char.name)}: <b>${fmtNum(btB)}</b>) = <b>${fmtNum(totalKkBiThuat)}</b><br/>
+                        • <strong>EXP:</strong> ĐH 1 (${esc(sumA.char.name)}: <b>${fmtNum(expA)}</b>) + ĐH 2 (${esc(sumB.char.name)}: <b>${fmtNum(expB)}</b>) = <b>${fmtNum(totalKkExp)}</b>
+                      </div>`;
+                  })()
                 : '<span class="field-hint">Các Thiên phú đã chọn không yêu cầu cấp Huyết kế.</span>'}
             </div>
             <div class="duo-subbox">
