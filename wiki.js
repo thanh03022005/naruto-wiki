@@ -164,9 +164,8 @@
     partnerModal: { open: false, tier: 'SS', charName: '', tab: 'view', calcFrom: 0, calcTo: 0, editMode: 'tier' },
     charFilter: { q: '', group: 'all', traits: new Set() },
     duoBuilder: {
-      a: { tier: 'SS', name: 'OBITO CUỒNG NỘ', fromLv: 0, toLv: 25, tps: new Set([1, 2, 3, 4]) },
-      b: { tier: 'SS', name: 'TOBI', fromLv: 0, toLv: 20, tps: new Set([1, 2, 3, 4]) },
-      currentKk: 0
+      a: { tier: 'SS', name: 'OBITO CUỒNG NỘ', fromLv: 0, toLv: 25, curKk: 0, tps: new Set([1, 2, 3, 4]) },
+      b: { tier: 'SS', name: 'TOBI', fromLv: 0, toLv: 20, curKk: 0, tps: new Set([1, 2, 3, 4]) }
     }
   };
 
@@ -811,10 +810,14 @@
 
     const compat = computeDuoCompatibility(sumA, sumB, allChars);
     const totalUpgrade = mergeResourceTotals(sumA.upgradeTotals, sumB.upgradeTotals);
+    const curKkA = Math.min(Math.max(0, Number(db.a.curKk) || 0), 179);
+    const curKkB = Math.min(Math.max(0, Number(db.b.curKk) || 0), 179);
+    const hkA = sumA.maxHuyetKe > 0 ? computeKekkeiCost(sumA.maxHuyetKe, curKkA) : null;
+    const hkB = sumB.maxHuyetKe > 0 ? computeKekkeiCost(sumB.maxHuyetKe, curKkB) : null;
+    const totalKkBiThuat = (hkA && curKkA < sumA.maxHuyetKe ? hkA.biThuat : 0) + (hkB && curKkB < sumB.maxHuyetKe ? hkB.biThuat : 0);
+    const totalKkExp = (hkA && curKkA < sumA.maxHuyetKe ? hkA.exp : 0) + (hkB && curKkB < sumB.maxHuyetKe ? hkB.exp : 0);
     const maxNeedHk = Math.max(sumA.maxHuyetKe, sumB.maxHuyetKe);
-    const curKk = Math.min(Math.max(0, Number(db.currentKk) || 0), 179);
-    const hkCost = maxNeedHk > 0 ? computeKekkeiCost(maxNeedHk, curKk) : null;
-    const maxNeedLv = Math.max(sumA.upgradeReqLv, sumB.upgradeReqLv, sumA.tpReqLv, sumB.tpReqLv, hkCost?.reqCharLv || 0);
+    const maxNeedLv = Math.max(sumA.upgradeReqLv, sumB.upgradeReqLv, sumA.tpReqLv, sumB.tpReqLv, hkA?.reqCharLv || 0, hkB?.reqCharLv || 0);
 
     // Merge activators across both slots
     const combinedActivators = new Map();
@@ -867,7 +870,8 @@
         ? `<div class="duo-warn">⚠️ Các Thiên phú đã chọn yêu cầu ít nhất <strong>${esc(sum.char.tier)}+${sum.minTpStep}</strong> (bạn đang chọn tới +${sum.toLv}).</div>`
         : '';
 
-      const slotHk = sum.maxHuyetKe > 0 ? computeKekkeiCost(sum.maxHuyetKe, curKk) : null;
+      const slotCurKk = slotKey === 'a' ? curKkA : curKkB;
+      const slotHk = slotKey === 'a' ? hkA : hkB;
       const slotNeedCharLv = Math.max(sum.upgradeReqLv, sum.tpReqLv, slotHk?.reqCharLv || 0);
 
       return `
@@ -893,12 +897,15 @@
                 </select>
               </label>
             </div>
-            <div class="duo-row-lv">
+            <div class="duo-row-lv" style="grid-template-columns:repeat(3,minmax(0,1fr))">
               <label class="duo-field">Từ bậc hiện tại
                 <select class="duo-from-sel" data-slot="${slotKey}">${fromOpts}</select>
               </label>
               <label class="duo-field">Đến bậc muốn có
                 <select class="duo-to-sel" data-slot="${slotKey}">${toOpts}</select>
+              </label>
+              <label class="duo-field">KK hiện tại (0–179)
+                <input type="number" class="duo-kk-inp" data-slot="${slotKey}" min="0" max="179" value="${slotCurKk}" />
               </label>
             </div>
           </div>
@@ -930,11 +937,11 @@
             ${slotHk ? `
               <div style="margin-top:4px;padding-top:6px;border-top:1px dashed var(--border)">
                 <div class="duo-subbox-title" style="margin-bottom:4px">
-                  <span>🧬 Huyết kế riêng (${curKk} → ${sum.maxHuyetKe})</span>
+                  <span>🧬 Huyết kế riêng (${slotCurKk} → ${sum.maxHuyetKe})</span>
                   ${slotHk.reqCharLv ? `<span class="badge badge-milestone">Cần Lv ≥ ${slotHk.reqCharLv}</span>` : ''}
                 </div>
-                ${curKk >= sum.maxHuyetKe
-                  ? `<span class="badge badge-guided">✅ KK hiện tại (${curKk}) đã đủ mở TP này</span>`
+                ${slotCurKk >= sum.maxHuyetKe
+                  ? `<span class="badge badge-guided">✅ KK hiện tại (${slotCurKk}) đã đủ mở TP này</span>`
                   : `<div class="pc-totals-grid">
                       <span class="reward-chip cat-currency"><span class="reward-name">Bí thuật</span><span class="reward-qty">× ${fmtNum(slotHk.biThuat)}</span></span>
                       <span class="reward-chip cat-currency"><span class="reward-name">EXP</span><span class="reward-qty">× ${fmtNum(slotHk.exp)}</span></span>
@@ -961,19 +968,6 @@
             <h2>🛠️ ${esc(page.title)}</h2>
             <p style="margin:6px 0 0;color:var(--text-2);font-size:13.5px">Chọn 2 đồng hành, bậc mục tiêu và các Thiên phú muốn mở để tính tổng tài nguyên nâng cấp, điều kiện kích Thiên phú và độ tương thích đội hình.</p>
           </header>
-
-          <div class="duo-compat-card" style="padding:12px 16px">
-            <div class="duo-card-head">
-              <div style="display:flex;flex-direction:column;gap:2px">
-                <strong>🧬 Huyết kế (Kekkei Genkai) hiện tại của nhân vật chính</strong>
-                <span class="field-hint">Nhập trước mức KK hiện tại (0–179) để tính riêng Bí thuật, EXP &amp; Lv nhân vật cho từng đồng hành bên dưới.</span>
-              </div>
-              <label style="display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:13px;color:var(--text)">
-                KK hiện tại:
-                <input type="number" id="duoCurKkInp" min="0" max="179" value="${curKk}" style="width:82px;background:var(--bg);color:var(--text);border:1px solid var(--border);border-radius:7px;padding:6px 10px;font-size:14px;font-weight:700" />
-              </label>
-            </div>
-          </div>
 
           <div class="duo-grid">
             ${renderSlotCard('a', 'Đồng hành 1', sumA)}
@@ -1024,15 +1018,14 @@
             </div>
             <div class="duo-subbox">
               <div class="duo-subbox-title">
-                <span>🧬 Tổng Huyết kế tối đa cần cho cặp (từ KK ${curKk} → ${maxNeedHk || 0})</span>
-                ${hkCost?.reqCharLv ? `<span class="badge badge-milestone">Nhân vật cần Lv ≥ ${hkCost.reqCharLv}</span>` : ''}
+                <span>🧬 Tổng tài nguyên Huyết kế cần cho cả 2 đồng hành (nâng riêng từng con)</span>
               </div>
-              ${maxNeedHk > 0 && hkCost
-                ? (curKk >= maxNeedHk
-                    ? `<span class="badge badge-guided">✅ KK hiện tại (${curKk}) đã đạt mốc yêu cầu (≥ ${maxNeedHk})</span>`
+              ${(sumA.maxHuyetKe > 0 || sumB.maxHuyetKe > 0)
+                ? (totalKkBiThuat === 0 && totalKkExp === 0
+                    ? `<span class="badge badge-guided">✅ Cả 2 đồng hành đều đã đủ cấp KK yêu cầu!</span>`
                     : `<div class="pc-totals-grid">
-                        <span class="reward-chip cat-currency"><span class="reward-name">Bí thuật (KK ${curKk} → ${maxNeedHk})</span><span class="reward-qty">× ${fmtNum(hkCost.biThuat)}</span></span>
-                        <span class="reward-chip cat-currency"><span class="reward-name">EXP (KK ${curKk} → ${maxNeedHk})</span><span class="reward-qty">× ${fmtNum(hkCost.exp)}</span></span>
+                        <span class="reward-chip cat-currency"><span class="reward-name">Tổng Bí thuật (ĐH 1 + ĐH 2)</span><span class="reward-qty">× ${fmtNum(totalKkBiThuat)}</span></span>
+                        <span class="reward-chip cat-currency"><span class="reward-name">Tổng EXP (ĐH 1 + ĐH 2)</span><span class="reward-qty">× ${fmtNum(totalKkExp)}</span></span>
                       </div>`)
                 : '<span class="field-hint">Các Thiên phú đã chọn không yêu cầu cấp Huyết kế.</span>'}
             </div>
@@ -1084,9 +1077,11 @@
         </div>
       </div>`;
 
-    art.querySelector('#duoCurKkInp')?.addEventListener('change', e => {
-      state.duoBuilder.currentKk = Math.min(Math.max(0, Number(e.target.value) || 0), 179);
-      renderArticle();
+    art.querySelectorAll('.duo-kk-inp').forEach(inp => {
+      inp.addEventListener('change', () => {
+        state.duoBuilder[inp.dataset.slot].curKk = Math.min(Math.max(0, Number(inp.value) || 0), 179);
+        renderArticle();
+      });
     });
     art.querySelectorAll('[data-jump]').forEach(btn => btn.addEventListener('click', () => selectPage(btn.dataset.jump)));
     art.querySelectorAll('.duo-open-modal').forEach(btn => {
