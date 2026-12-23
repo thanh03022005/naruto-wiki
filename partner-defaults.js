@@ -3424,34 +3424,46 @@ window.DEFAULT_PARTNER_BONDS = {
         "active": false,
         "effects": [
           "Phong ấn Thần Chết: Hiệu quả hồi máu của đối thủ -50%",
-          "Giảm tấn công của đối thủ 5% mỗi lượt, hiệu ứng cộng dồn tối đa 3 lần",
+          "Đánh cắp 5% tấn công của đối thủ mỗi lượt, cộng dồn tối đa 4 lần",
           "chỉ trong PvP."
         ],
-        "partners": [],
-        "partnerReqs": [],
-        "huyetKe": 1
+        "partners": [
+          "Naruto Chakra Cửu Vĩ",
+          "Naruto Tiên Nhân"
+        ],
+        "partnerReqs": [
+          {
+            "name": "Naruto Chakra Cửu Vĩ",
+            "req": "SS+10"
+          },
+          {
+            "name": "Naruto Tiên Nhân",
+            "req": "S+10"
+          }
+        ],
+        "huyetKe": 55
       },
       {
         "num": 4,
         "name": "Tia chớp Vàng",
         "active": false,
         "effects": [
-          "Nếu Kháng > Tấn công của đối thủ, mỗi 2 lượt sẽ chắc chắn chặn 1 đòn tấn công.",
+          "Nếu Chống đỡ > Phá kích của đối thủ, mỗi 2 lượt sẽ chắc chắn chặn 1 đòn tấn công.",
           "chỉ trong PVP"
         ],
         "partners": [
-          "Minato Namikaze",
+          "Naruto Chakra Cửu Vĩ",
           "Naruto Tiên Nhân",
           "Sarutobi Hiruzen"
         ],
         "partnerReqs": [
           {
-            "name": "Minato Namikaze",
-            "req": "SSP+15"
+            "name": "Naruto Chakra Cửu Vĩ",
+            "req": "SS+15"
           },
           {
             "name": "Naruto Tiên Nhân",
-            "req": "S+10"
+            "req": "S+20"
           },
           {
             "name": "Sarutobi Hiruzen",
@@ -3473,12 +3485,12 @@ window.DEFAULT_PARTNER_BONDS = {
     "tiers": [
       {
         "num": 1,
-        "name": "Cường hóa (SS)",
+        "name": "Cường Hóa (SS+)",
         "active": false,
         "effects": [
-          "Thể Thuật +30%",
-          "Nhẫn Thuật +30%",
-          "Ảo Thuật +30%"
+          "Thể Thuật +40%",
+          "Nhẫn Thuật +40%",
+          "Ảo Thuật +40%"
         ],
         "partners": [
           "Tsunade",
@@ -3497,23 +3509,23 @@ window.DEFAULT_PARTNER_BONDS = {
           },
           {
             "name": "Konan",
-            "req": "SS+10"
+            "req": "SS+15"
           },
           {
             "name": "Hidan",
-            "req": "SS+10"
+            "req": "SS+15"
           }
         ],
         "huyetKe": null
       },
       {
         "num": 2,
-        "name": "Cuồng Nộ (SS)",
+        "name": "Cuồng Nộ (SS+)",
         "active": false,
         "effects": [
-          "Thiên phú +35%",
-          "Sinh lực +15%",
-          "Chakra +85"
+          "Thiên phú +45%",
+          "Sinh lực +20%",
+          "Chakra +100"
         ],
         "partners": [
           "Konan",
@@ -3524,11 +3536,11 @@ window.DEFAULT_PARTNER_BONDS = {
         "partnerReqs": [
           {
             "name": "Konan",
-            "req": "SS+15"
+            "req": "SS+20"
           },
           {
             "name": "Hidan",
-            "req": "SS+15"
+            "req": "SS+20"
           },
           {
             "name": "Sarutobi Hiruzen",
@@ -3536,7 +3548,7 @@ window.DEFAULT_PARTNER_BONDS = {
           },
           {
             "name": "Pain",
-            "req": "SS+10"
+            "req": "SS+15"
           }
         ],
         "huyetKe": null
@@ -3618,7 +3630,7 @@ window.DEFAULT_PARTNER_BONDS = {
           },
           {
             "name": "Bà Chiyo",
-            "req": "S+15"
+            "req": "S+20"
           },
           {
             "name": "Kisame",
@@ -3694,7 +3706,7 @@ window.DEFAULT_PARTNER_BONDS = {
         "name": "Liên Bạo Vô Hạn",
         "active": false,
         "effects": [
-          "Mỗi khi Bất Tử kích hoạt: hồi lại 70% HP tối đa (đã tính thiên phú và huyết kế) và cộng thêm 70% Chakra."
+          "Mỗi lần hồi sinh (dù bằng chiêu 4 hay cấm thuật Hồi sinh): hồi 80% Sinh lực và 80% Chakra, kèm Bạo kích +8.000, Tất sát +4.000 trong 2 lượt."
         ],
         "partners": [
           "Sarutobi Hiruzen",
@@ -3751,7 +3763,7 @@ window.DEFAULT_PARTNER_BONDS = {
           },
           {
             "name": "Naruto Tiên Nhân",
-            "req": "S+19"
+            "req": "S+20"
           },
           {
             "name": "Konan",
@@ -3818,18 +3830,24 @@ window.DEFAULT_PARTNER_BONDS = {
         "name": "Chế Độ Hiền Nhân",
         "active": false,
         "effects": [
-          "Tăng Tấn công cơ bản, Phòng thủ cơ bản và chakra lên 15%"
+          "Tăng Tấn công cơ bản, Phòng thủ cơ bản và chakra lên 15%",
+          "Phản 15% sát thương nhận vào lên đối thủ."
         ],
         "partners": [
-          "Hokage Tsunade"
+          "Hokage Tsunade",
+          "Sarutobi Hiruzen"
         ],
         "partnerReqs": [
           {
             "name": "Hokage Tsunade",
-            "req": "SS+11"
+            "req": "SS+15"
+          },
+          {
+            "name": "Sarutobi Hiruzen",
+            "req": "SSP+5"
           }
         ],
-        "huyetKe": 55
+        "huyetKe": 70
       },
       {
         "num": 4,
@@ -3846,18 +3864,18 @@ window.DEFAULT_PARTNER_BONDS = {
         "partnerReqs": [
           {
             "name": "Hokage Tsunade",
-            "req": "SS+10"
+            "req": "SS+15"
           },
           {
             "name": "Hashirama Senju",
-            "req": "SSP+5"
+            "req": "SSP+10"
           },
           {
             "name": "Tobirama Senju",
-            "req": "SSP+5"
+            "req": "SSP+10"
           }
         ],
-        "huyetKe": 90
+        "huyetKe": 100
       }
     ],
     "updatedBy": "Sách nhẫn giả (beta.naruto-konoha.online)"
@@ -3963,7 +3981,8 @@ window.DEFAULT_PARTNER_BONDS = {
           "Hồi phục 8% HP mỗi lượt (Tối đa 30,000)",
           "Tất cả thành viên nhóm:",
           "[Izanagi] tỷ lệ +10%",
-          "[Hồi sinh] tỷ lệ +10%"
+          "[Hồi sinh] tỷ lệ +10%",
+          "Công kỹ năng tăng thêm đúng bằng chỉ số Né đòn (10.000 Né → +10.000 Công kỹ năng)."
         ],
         "partners": [
           "Uchiha Obito",
