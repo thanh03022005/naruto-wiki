@@ -114,19 +114,67 @@
     if (t === 'SSS') {
       if (up.includes('KABUTO')) {
         return {
-          profileKey: charCostKey('SSS', up),
+          profileKey: 'char:SSS:KABUTO TIÊN NHÂN HOÀN CHỈNH',
           label: 'Hạng SSS · Kabuto Tiên Nhân',
           special: true,
-          materials: [...base, 'Tinh túy lục đạo', 'Tinh túy vĩ thú'],
-          note: 'Kabuto Tiên Nhân (SSS đặc biệt) tốn CẢ Tinh túy lục đạo VÀ Tinh túy vĩ thú.'
+          materials: ['Danh vọng', 'Điểm chiêu mộ', 'Cuộn (SSS)', 'Tinh túy lục đạo', 'Tinh túy vĩ thú', 'Thẻ chiêu mộ đồng đội S ngẫu nhiên'],
+          note: 'Kabuto Tiên Nhân (Lv 108→115): tốn cả Tinh túy lục đạo (50/bậc) + Tinh túy vĩ thú (50/bậc) + 6 Thẻ S + Tobirama Senju (SSP+10) cố định mỗi bậc.'
         };
       }
+      if (up.includes('ŌTSUTSUKI') || up.includes('LỤC ĐẠO')) {
+        return {
+          profileKey: 'char:SSS:ŌTSUTSUKI MADARA',
+          label: 'Hạng SSS · Madara Lục Đạo',
+          special: true,
+          materials: ['Danh vọng', 'Điểm chiêu mộ', 'Cuộn (SSS)', 'Tinh túy vĩ thú', 'Thẻ chiêu mộ đồng đội S ngẫu nhiên'],
+          note: 'Madara Lục Đạo (Lv 113→120): mỗi bậc cần 8 Thẻ đồng đội S + Uchiha Obito (SSP+25) cố định.'
+        };
+      }
+      if (up.includes('MADARA')) {
+        return {
+          profileKey: 'char:SSS:UCHIHA MADARA',
+          label: 'Hạng SSS · Uchiha Madara',
+          special: true,
+          materials: ['Danh vọng', 'Điểm chiêu mộ', 'Cuộn (SSS)', 'Tinh túy vĩ thú', 'Thẻ chiêu mộ đồng đội S ngẫu nhiên'],
+          note: 'Uchiha Madara (Lv 110→118): mỗi bậc cần 7 Thẻ đồng đội S + Hashirama Senju (SSP+20) cố định.'
+        };
+      }
+      if (up.includes('THẬP VĨ')) {
+        return {
+          profileKey: 'char:SSS:JINCHURIKY THẬP VĨ',
+          label: 'Hạng SSS · Obito Thập Vĩ',
+          special: true,
+          materials: ['Danh vọng', 'Điểm chiêu mộ', 'Cuộn (SSS)', 'Tinh túy vĩ thú'],
+          note: 'Obito Thập Vĩ (Lv 95→110): KHÔNG tốn Thẻ S, Cuộn (SSS) từ 2→31 + Pain (SS+25) cố định mỗi bậc.'
+        };
+      }
+      if (up.includes('CỬU VĨ')) {
+        return {
+          profileKey: 'char:SSS:JINCHURIKY CỬU VĨ',
+          label: 'Hạng SSS · Naruto Cửu Vĩ',
+          special: true,
+          materials: ['Danh vọng', 'Điểm chiêu mộ', 'Cuộn (SSS)', 'Tinh túy vĩ thú', 'Thẻ chiêu mộ đồng đội S ngẫu nhiên'],
+          note: 'Naruto Cửu Vĩ (Lv 95→110): mỗi bậc cần 5 Thẻ đồng đội S + Hashirama Senju (SSP+10) cố định.'
+        };
+      }
+      const jinReqMap = {
+        'NHẤT VĨ': 'Minato Namikaze (SSP+10)',
+        'NHỊ VĨ': 'Hidan (SS+10)',
+        'TAM VĨ': 'Deidara (SS+10)',
+        'TỨ VĨ': 'Kisame (SS+10)',
+        'NGŨ VĨ': 'Konan (SS+10)',
+        'LỤC VĨ': 'Súc Sinh Đạo (S+10)',
+        'THẤT VĨ': 'Nhân Gian Đạo (S+10)',
+        'BÁT VĨ': 'Tu La Đạo (S+10)'
+      };
+      const jinKey = Object.keys(jinReqMap).find(k => up.includes(k));
+      const jinReq = jinKey ? ` · Đồng hành phụ cố định mỗi bậc: ${jinReqMap[jinKey]}.` : '';
       return {
         profileKey: 'tier:SSS',
-        label: 'Hạng SSS (thường)',
+        label: 'Hạng SSS · 8 Jinchuriki thường',
         special: false,
-        materials: [...base, 'Tinh túy vĩ thú'],
-        note: 'Đồng hành SSS (trừ Kabuto Tiên Nhân) nâng bằng Tinh túy vĩ thú.'
+        materials: ['Danh vọng', 'Điểm chiêu mộ', 'Cuộn (SSS)', 'Tinh túy vĩ thú', 'Thẻ chiêu mộ đồng đội S ngẫu nhiên'],
+        note: `Nhóm 8 Jinchuriki thường (Lv 95→110): 4 Thẻ S/bậc, Cuộn SSS (1→30), TTVT (100→3.000)${jinReq}`
       };
     }
     return { profileKey: `tier:${t}`, label: `Hạng ${t}`, special: false, materials: base, note: '' };

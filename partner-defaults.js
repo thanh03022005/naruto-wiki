@@ -5851,7 +5851,7 @@ window.DEFAULT_PARTNER_COSTS = {
     "tiers": [
       {
         "label": "SSS+1",
-        "reqLevel": 0,
+        "reqLevel": 95,
         "unlockTalent": 0,
         "items": [
           {
@@ -5859,19 +5859,27 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 1
           },
           {
+            "name": "Điểm chiêu mộ",
+            "qty": 1120
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 1620000
+          },
+          {
             "name": "Tinh túy vĩ thú",
             "qty": 100
           },
           {
-            "name": "Danh vọng",
-            "qty": 1080000
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 4
           }
         ],
-        "note": ""
+        "note": "Cần thêm 1 bản sao + đồng hành phụ cố định theo từng Jinchuriki"
       },
       {
         "label": "SSS+2",
-        "reqLevel": 0,
+        "reqLevel": 95,
         "unlockTalent": 0,
         "items": [
           {
@@ -5879,19 +5887,27 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 2
           },
           {
+            "name": "Điểm chiêu mộ",
+            "qty": 1260
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 1800000
+          },
+          {
             "name": "Tinh túy vĩ thú",
             "qty": 200
           },
           {
-            "name": "Danh vọng",
-            "qty": 1200000
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 4
           }
         ],
-        "note": ""
+        "note": "Cần thêm 1 bản sao + đồng hành phụ cố định theo từng Jinchuriki"
       },
       {
         "label": "SSS+3",
-        "reqLevel": 0,
+        "reqLevel": 95,
         "unlockTalent": 0,
         "items": [
           {
@@ -5899,19 +5915,27 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 3
           },
           {
+            "name": "Điểm chiêu mộ",
+            "qty": 1400
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 1980000
+          },
+          {
             "name": "Tinh túy vĩ thú",
             "qty": 300
           },
           {
-            "name": "Danh vọng",
-            "qty": 1320000
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 4
           }
         ],
-        "note": ""
+        "note": "Cần thêm 1 bản sao + đồng hành phụ cố định theo từng Jinchuriki"
       },
       {
         "label": "SSS+4",
-        "reqLevel": 0,
+        "reqLevel": 96,
         "unlockTalent": 0,
         "items": [
           {
@@ -5919,19 +5943,27 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 4
           },
           {
+            "name": "Điểm chiêu mộ",
+            "qty": 1540
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 2160000
+          },
+          {
             "name": "Tinh túy vĩ thú",
             "qty": 400
           },
           {
-            "name": "Danh vọng",
-            "qty": 1440000
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 4
           }
         ],
-        "note": ""
+        "note": "Cần thêm 1 bản sao + đồng hành phụ cố định theo từng Jinchuriki"
       },
       {
         "label": "SSS+5",
-        "reqLevel": 0,
+        "reqLevel": 96,
         "unlockTalent": 0,
         "items": [
           {
@@ -5939,19 +5971,27 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 5
           },
           {
+            "name": "Điểm chiêu mộ",
+            "qty": 1680
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 2340000
+          },
+          {
             "name": "Tinh túy vĩ thú",
             "qty": 500
           },
           {
-            "name": "Danh vọng",
-            "qty": 1560000
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 4
           }
         ],
-        "note": ""
+        "note": "Cần thêm 1 bản sao + đồng hành phụ cố định theo từng Jinchuriki"
       },
       {
         "label": "SSS+6",
-        "reqLevel": 0,
+        "reqLevel": 96,
         "unlockTalent": 0,
         "items": [
           {
@@ -5959,19 +5999,27 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 6
           },
           {
+            "name": "Điểm chiêu mộ",
+            "qty": 1820
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 2520000
+          },
+          {
             "name": "Tinh túy vĩ thú",
             "qty": 600
           },
           {
-            "name": "Danh vọng",
-            "qty": 1680000
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 4
           }
         ],
-        "note": ""
+        "note": "Cần thêm 1 bản sao + đồng hành phụ cố định theo từng Jinchuriki"
       },
       {
         "label": "SSS+7",
-        "reqLevel": 0,
+        "reqLevel": 97,
         "unlockTalent": 0,
         "items": [
           {
@@ -5979,19 +6027,27 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 7
           },
           {
+            "name": "Điểm chiêu mộ",
+            "qty": 1960
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 2700000
+          },
+          {
             "name": "Tinh túy vĩ thú",
             "qty": 700
           },
           {
-            "name": "Danh vọng",
-            "qty": 1800000
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 4
           }
         ],
-        "note": ""
+        "note": "Cần thêm 1 bản sao + đồng hành phụ cố định theo từng Jinchuriki"
       },
       {
         "label": "SSS+8",
-        "reqLevel": 0,
+        "reqLevel": 97,
         "unlockTalent": 0,
         "items": [
           {
@@ -5999,19 +6055,27 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 8
           },
           {
+            "name": "Điểm chiêu mộ",
+            "qty": 2100
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 2880000
+          },
+          {
             "name": "Tinh túy vĩ thú",
             "qty": 800
           },
           {
-            "name": "Danh vọng",
-            "qty": 1920000
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 4
           }
         ],
-        "note": ""
+        "note": "Cần thêm 1 bản sao + đồng hành phụ cố định theo từng Jinchuriki"
       },
       {
         "label": "SSS+9",
-        "reqLevel": 0,
+        "reqLevel": 97,
         "unlockTalent": 0,
         "items": [
           {
@@ -6019,19 +6083,27 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 9
           },
           {
+            "name": "Điểm chiêu mộ",
+            "qty": 2240
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 3060000
+          },
+          {
             "name": "Tinh túy vĩ thú",
             "qty": 900
           },
           {
-            "name": "Danh vọng",
-            "qty": 2040000
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 4
           }
         ],
-        "note": ""
+        "note": "Cần thêm 1 bản sao + đồng hành phụ cố định theo từng Jinchuriki"
       },
       {
         "label": "SSS+10",
-        "reqLevel": 0,
+        "reqLevel": 98,
         "unlockTalent": 0,
         "items": [
           {
@@ -6039,19 +6111,27 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 10
           },
           {
+            "name": "Điểm chiêu mộ",
+            "qty": 2380
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 3240000
+          },
+          {
             "name": "Tinh túy vĩ thú",
             "qty": 1000
           },
           {
-            "name": "Danh vọng",
-            "qty": 2160000
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 4
           }
         ],
-        "note": ""
+        "note": "Cần thêm 1 bản sao + đồng hành phụ cố định theo từng Jinchuriki"
       },
       {
         "label": "SSS+11",
-        "reqLevel": 0,
+        "reqLevel": 98,
         "unlockTalent": 0,
         "items": [
           {
@@ -6059,19 +6139,27 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 11
           },
           {
+            "name": "Điểm chiêu mộ",
+            "qty": 2520
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 3420000
+          },
+          {
             "name": "Tinh túy vĩ thú",
             "qty": 1100
           },
           {
-            "name": "Danh vọng",
-            "qty": 2280000
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 4
           }
         ],
-        "note": ""
+        "note": "Cần thêm 1 bản sao + đồng hành phụ cố định theo từng Jinchuriki"
       },
       {
         "label": "SSS+12",
-        "reqLevel": 0,
+        "reqLevel": 98,
         "unlockTalent": 0,
         "items": [
           {
@@ -6079,19 +6167,27 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 12
           },
           {
+            "name": "Điểm chiêu mộ",
+            "qty": 2660
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 3600000
+          },
+          {
             "name": "Tinh túy vĩ thú",
             "qty": 1200
           },
           {
-            "name": "Danh vọng",
-            "qty": 2400000
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 4
           }
         ],
-        "note": ""
+        "note": "Cần thêm 1 bản sao + đồng hành phụ cố định theo từng Jinchuriki"
       },
       {
         "label": "SSS+13",
-        "reqLevel": 0,
+        "reqLevel": 99,
         "unlockTalent": 0,
         "items": [
           {
@@ -6099,19 +6195,27 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 13
           },
           {
+            "name": "Điểm chiêu mộ",
+            "qty": 2800
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 3780000
+          },
+          {
             "name": "Tinh túy vĩ thú",
             "qty": 1300
           },
           {
-            "name": "Danh vọng",
-            "qty": 2520000
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 4
           }
         ],
-        "note": ""
+        "note": "Cần thêm 1 bản sao + đồng hành phụ cố định theo từng Jinchuriki"
       },
       {
         "label": "SSS+14",
-        "reqLevel": 0,
+        "reqLevel": 99,
         "unlockTalent": 0,
         "items": [
           {
@@ -6119,19 +6223,27 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 14
           },
           {
+            "name": "Điểm chiêu mộ",
+            "qty": 2940
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 3960000
+          },
+          {
             "name": "Tinh túy vĩ thú",
             "qty": 1400
           },
           {
-            "name": "Danh vọng",
-            "qty": 2640000
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 4
           }
         ],
-        "note": ""
+        "note": "Cần thêm 1 bản sao + đồng hành phụ cố định theo từng Jinchuriki"
       },
       {
         "label": "SSS+15",
-        "reqLevel": 0,
+        "reqLevel": 99,
         "unlockTalent": 0,
         "items": [
           {
@@ -6139,19 +6251,27 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 15
           },
           {
+            "name": "Điểm chiêu mộ",
+            "qty": 3080
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 4140000
+          },
+          {
             "name": "Tinh túy vĩ thú",
             "qty": 1500
           },
           {
-            "name": "Danh vọng",
-            "qty": 2760000
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 4
           }
         ],
-        "note": ""
+        "note": "Cần thêm 1 bản sao + đồng hành phụ cố định theo từng Jinchuriki"
       },
       {
         "label": "SSS+16",
-        "reqLevel": 0,
+        "reqLevel": 100,
         "unlockTalent": 0,
         "items": [
           {
@@ -6159,19 +6279,27 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 16
           },
           {
+            "name": "Điểm chiêu mộ",
+            "qty": 3220
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 4320000
+          },
+          {
             "name": "Tinh túy vĩ thú",
             "qty": 1600
           },
           {
-            "name": "Danh vọng",
-            "qty": 2880000
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 4
           }
         ],
-        "note": ""
+        "note": "Cần thêm 1 bản sao + đồng hành phụ cố định theo từng Jinchuriki"
       },
       {
         "label": "SSS+17",
-        "reqLevel": 0,
+        "reqLevel": 100,
         "unlockTalent": 0,
         "items": [
           {
@@ -6179,19 +6307,27 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 17
           },
           {
+            "name": "Điểm chiêu mộ",
+            "qty": 3360
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 4500000
+          },
+          {
             "name": "Tinh túy vĩ thú",
             "qty": 1700
           },
           {
-            "name": "Danh vọng",
-            "qty": 3000000
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 4
           }
         ],
-        "note": ""
+        "note": "Cần thêm 1 bản sao + đồng hành phụ cố định theo từng Jinchuriki"
       },
       {
         "label": "SSS+18",
-        "reqLevel": 0,
+        "reqLevel": 100,
         "unlockTalent": 0,
         "items": [
           {
@@ -6199,19 +6335,27 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 18
           },
           {
+            "name": "Điểm chiêu mộ",
+            "qty": 3500
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 4680000
+          },
+          {
             "name": "Tinh túy vĩ thú",
             "qty": 1800
           },
           {
-            "name": "Danh vọng",
-            "qty": 3120000
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 4
           }
         ],
-        "note": ""
+        "note": "Cần thêm 1 bản sao + đồng hành phụ cố định theo từng Jinchuriki"
       },
       {
         "label": "SSS+19",
-        "reqLevel": 0,
+        "reqLevel": 101,
         "unlockTalent": 0,
         "items": [
           {
@@ -6219,19 +6363,27 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 19
           },
           {
+            "name": "Điểm chiêu mộ",
+            "qty": 3640
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 4860000
+          },
+          {
             "name": "Tinh túy vĩ thú",
             "qty": 1900
           },
           {
-            "name": "Danh vọng",
-            "qty": 3240000
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 4
           }
         ],
-        "note": ""
+        "note": "Cần thêm 1 bản sao + đồng hành phụ cố định theo từng Jinchuriki"
       },
       {
         "label": "SSS+20",
-        "reqLevel": 0,
+        "reqLevel": 101,
         "unlockTalent": 0,
         "items": [
           {
@@ -6239,19 +6391,27 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 20
           },
           {
+            "name": "Điểm chiêu mộ",
+            "qty": 3780
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 5040000
+          },
+          {
             "name": "Tinh túy vĩ thú",
             "qty": 2000
           },
           {
-            "name": "Danh vọng",
-            "qty": 3360000
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 4
           }
         ],
-        "note": ""
+        "note": "Cần thêm 1 bản sao + đồng hành phụ cố định theo từng Jinchuriki"
       },
       {
         "label": "SSS+21",
-        "reqLevel": 0,
+        "reqLevel": 102,
         "unlockTalent": 0,
         "items": [
           {
@@ -6259,19 +6419,27 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 21
           },
           {
+            "name": "Điểm chiêu mộ",
+            "qty": 3920
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 5220000
+          },
+          {
             "name": "Tinh túy vĩ thú",
             "qty": 2100
           },
           {
-            "name": "Danh vọng",
-            "qty": 3480000
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 4
           }
         ],
-        "note": ""
+        "note": "Cần thêm 1 bản sao + đồng hành phụ cố định theo từng Jinchuriki"
       },
       {
         "label": "SSS+22",
-        "reqLevel": 0,
+        "reqLevel": 102,
         "unlockTalent": 0,
         "items": [
           {
@@ -6279,19 +6447,27 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 22
           },
           {
+            "name": "Điểm chiêu mộ",
+            "qty": 4060
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 5400000
+          },
+          {
             "name": "Tinh túy vĩ thú",
             "qty": 2200
           },
           {
-            "name": "Danh vọng",
-            "qty": 3600000
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 4
           }
         ],
-        "note": ""
+        "note": "Cần thêm 1 bản sao + đồng hành phụ cố định theo từng Jinchuriki"
       },
       {
         "label": "SSS+23",
-        "reqLevel": 0,
+        "reqLevel": 103,
         "unlockTalent": 0,
         "items": [
           {
@@ -6299,19 +6475,27 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 23
           },
           {
+            "name": "Điểm chiêu mộ",
+            "qty": 4200
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 5580000
+          },
+          {
             "name": "Tinh túy vĩ thú",
             "qty": 2300
           },
           {
-            "name": "Danh vọng",
-            "qty": 3720000
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 4
           }
         ],
-        "note": ""
+        "note": "Cần thêm 1 bản sao + đồng hành phụ cố định theo từng Jinchuriki"
       },
       {
         "label": "SSS+24",
-        "reqLevel": 0,
+        "reqLevel": 104,
         "unlockTalent": 0,
         "items": [
           {
@@ -6319,19 +6503,27 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 24
           },
           {
+            "name": "Điểm chiêu mộ",
+            "qty": 4340
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 5760000
+          },
+          {
             "name": "Tinh túy vĩ thú",
             "qty": 2400
           },
           {
-            "name": "Danh vọng",
-            "qty": 3840000
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 4
           }
         ],
-        "note": ""
+        "note": "Cần thêm 1 bản sao + đồng hành phụ cố định theo từng Jinchuriki"
       },
       {
         "label": "SSS+25",
-        "reqLevel": 0,
+        "reqLevel": 105,
         "unlockTalent": 0,
         "items": [
           {
@@ -6339,19 +6531,27 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 25
           },
           {
+            "name": "Điểm chiêu mộ",
+            "qty": 4480
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 5940000
+          },
+          {
             "name": "Tinh túy vĩ thú",
             "qty": 2500
           },
           {
-            "name": "Danh vọng",
-            "qty": 3960000
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 4
           }
         ],
-        "note": ""
+        "note": "Cần thêm 1 bản sao + đồng hành phụ cố định theo từng Jinchuriki"
       },
       {
         "label": "SSS+26",
-        "reqLevel": 0,
+        "reqLevel": 106,
         "unlockTalent": 0,
         "items": [
           {
@@ -6359,19 +6559,27 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 26
           },
           {
+            "name": "Điểm chiêu mộ",
+            "qty": 4620
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 6120000
+          },
+          {
             "name": "Tinh túy vĩ thú",
             "qty": 2600
           },
           {
-            "name": "Danh vọng",
-            "qty": 4080000
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 4
           }
         ],
-        "note": ""
+        "note": "Cần thêm 1 bản sao + đồng hành phụ cố định theo từng Jinchuriki"
       },
       {
         "label": "SSS+27",
-        "reqLevel": 0,
+        "reqLevel": 107,
         "unlockTalent": 0,
         "items": [
           {
@@ -6379,19 +6587,27 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 27
           },
           {
+            "name": "Điểm chiêu mộ",
+            "qty": 4760
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 6300000
+          },
+          {
             "name": "Tinh túy vĩ thú",
             "qty": 2700
           },
           {
-            "name": "Danh vọng",
-            "qty": 4200000
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 4
           }
         ],
-        "note": ""
+        "note": "Cần thêm 1 bản sao + đồng hành phụ cố định theo từng Jinchuriki"
       },
       {
         "label": "SSS+28",
-        "reqLevel": 0,
+        "reqLevel": 108,
         "unlockTalent": 0,
         "items": [
           {
@@ -6399,19 +6615,27 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 28
           },
           {
+            "name": "Điểm chiêu mộ",
+            "qty": 4900
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 6480000
+          },
+          {
             "name": "Tinh túy vĩ thú",
             "qty": 2800
           },
           {
-            "name": "Danh vọng",
-            "qty": 4320000
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 4
           }
         ],
-        "note": ""
+        "note": "Cần thêm 1 bản sao + đồng hành phụ cố định theo từng Jinchuriki"
       },
       {
         "label": "SSS+29",
-        "reqLevel": 0,
+        "reqLevel": 109,
         "unlockTalent": 0,
         "items": [
           {
@@ -6419,19 +6643,27 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 29
           },
           {
+            "name": "Điểm chiêu mộ",
+            "qty": 5040
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 6660000
+          },
+          {
             "name": "Tinh túy vĩ thú",
             "qty": 2900
           },
           {
-            "name": "Danh vọng",
-            "qty": 4440000
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 4
           }
         ],
-        "note": ""
+        "note": "Cần thêm 1 bản sao + đồng hành phụ cố định theo từng Jinchuriki"
       },
       {
         "label": "SSS+30",
-        "reqLevel": 0,
+        "reqLevel": 110,
         "unlockTalent": 0,
         "items": [
           {
@@ -6439,18 +6671,26 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 30
           },
           {
+            "name": "Điểm chiêu mộ",
+            "qty": 5180
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 6840000
+          },
+          {
             "name": "Tinh túy vĩ thú",
             "qty": 3000
           },
           {
-            "name": "Danh vọng",
-            "qty": 3960000
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 4
           }
         ],
-        "note": ""
+        "note": "Cần thêm 1 bản sao + đồng hành phụ cố định theo từng Jinchuriki"
       }
     ],
-    "updatedBy": "Bảng tài nguyên Up SSS (thường)"
+    "updatedBy": "Test thực tế in-game (8 Jinchuriki thường SSS)"
   },
   "tier:S": {
     "costKey": "tier:S",
@@ -12400,6 +12640,4980 @@ window.DEFAULT_PARTNER_COSTS = {
       }
     ],
     "updatedBy": "Test thực tế in-game (Hashirama Senju SSP)"
+  },
+  "char:SS:UCHIHA OBITO": {
+    "costKey": "char:SS:UCHIHA OBITO",
+    "kind": "char",
+    "tier": "SS",
+    "characterName": "UCHIHA OBITO",
+    "tiers": [
+      {
+        "label": "SSP+1",
+        "reqLevel": 85,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SS)",
+            "qty": 2
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 100
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 510
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 576000
+          }
+        ],
+        "note": "Cần thêm Uchiha Obito (bậc trước) + Tobi (SS+10)"
+      },
+      {
+        "label": "SSP+2",
+        "reqLevel": 85,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SS)",
+            "qty": 5
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 200
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 580
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 720000
+          }
+        ],
+        "note": "Cần thêm Uchiha Obito (bậc trước) + Tobi (SS+10)"
+      },
+      {
+        "label": "SSP+3",
+        "reqLevel": 86,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SS)",
+            "qty": 8
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 300
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 640
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 864000
+          }
+        ],
+        "note": "Cần thêm Uchiha Obito (bậc trước) + Tobi (SS+10)"
+      },
+      {
+        "label": "SSP+4",
+        "reqLevel": 86,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SS)",
+            "qty": 11
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 400
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 700
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 1008000
+          }
+        ],
+        "note": "Cần thêm Uchiha Obito (bậc trước) + Tobi (SS+10)"
+      },
+      {
+        "label": "SSP+5",
+        "reqLevel": 87,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SS)",
+            "qty": 14
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 500
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 770
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 1152000
+          }
+        ],
+        "note": "Cần thêm Uchiha Obito (bậc trước) + Tobi (SS+10)"
+      },
+      {
+        "label": "SSP+6",
+        "reqLevel": 87,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SS)",
+            "qty": 18
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 600
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 830
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 1296000
+          }
+        ],
+        "note": "Cần thêm Uchiha Obito (bậc trước) + Tobi (SS+10)"
+      },
+      {
+        "label": "SSP+7",
+        "reqLevel": 88,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SS)",
+            "qty": 21
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 700
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 900
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 1440000
+          }
+        ],
+        "note": "Cần thêm Uchiha Obito (bậc trước) + Tobi (SS+10)"
+      },
+      {
+        "label": "SSP+8",
+        "reqLevel": 88,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SS)",
+            "qty": 24
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 800
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 960
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 1584000
+          }
+        ],
+        "note": "Cần thêm Uchiha Obito (bậc trước) + Tobi (SS+10)"
+      },
+      {
+        "label": "SSP+9",
+        "reqLevel": 89,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SS)",
+            "qty": 27
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 900
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 1020
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 1728000
+          }
+        ],
+        "note": "Cần thêm Uchiha Obito (bậc trước) + Tobi (SS+10)"
+      },
+      {
+        "label": "SSP+10",
+        "reqLevel": 89,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SS)",
+            "qty": 30
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1000
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 1090
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 1872000
+          }
+        ],
+        "note": "Cần thêm Uchiha Obito (bậc trước) + Tobi (SS+10)"
+      },
+      {
+        "label": "SSP+11",
+        "reqLevel": 90,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SS)",
+            "qty": 34
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1100
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 1150
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 2016000
+          }
+        ],
+        "note": "Cần thêm Uchiha Obito (bậc trước) + Tobi (SS+10)"
+      },
+      {
+        "label": "SSP+12",
+        "reqLevel": 90,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SS)",
+            "qty": 37
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1200
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 1220
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 2160000
+          }
+        ],
+        "note": "Cần thêm Uchiha Obito (bậc trước) + Tobi (SS+10)"
+      },
+      {
+        "label": "SSP+13",
+        "reqLevel": 91,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SS)",
+            "qty": 40
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1300
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 1280
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 2304000
+          }
+        ],
+        "note": "Cần thêm Uchiha Obito (bậc trước) + Tobi (SS+10)"
+      },
+      {
+        "label": "SSP+14",
+        "reqLevel": 91,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SS)",
+            "qty": 43
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1400
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 1340
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 2448000
+          }
+        ],
+        "note": "Cần thêm Uchiha Obito (bậc trước) + Tobi (SS+10)"
+      },
+      {
+        "label": "SSP+15",
+        "reqLevel": 92,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SS)",
+            "qty": 46
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1500
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 1410
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 2592000
+          }
+        ],
+        "note": "Cần thêm Uchiha Obito (bậc trước) + Tobi (SS+10)"
+      },
+      {
+        "label": "SSP+16",
+        "reqLevel": 93,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SS)",
+            "qty": 50
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1600
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 1470
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 2736000
+          }
+        ],
+        "note": "Cần thêm Uchiha Obito (bậc trước) + Tobi (SS+10)"
+      },
+      {
+        "label": "SSP+17",
+        "reqLevel": 94,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SS)",
+            "qty": 53
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1700
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 1540
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 2880000
+          }
+        ],
+        "note": "Cần thêm Uchiha Obito (bậc trước) + Tobi (SS+10)"
+      },
+      {
+        "label": "SSP+18",
+        "reqLevel": 95,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SS)",
+            "qty": 56
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1800
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 1600
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 3024000
+          }
+        ],
+        "note": "Cần thêm Uchiha Obito (bậc trước) + Tobi (SS+10)"
+      },
+      {
+        "label": "SSP+19",
+        "reqLevel": 96,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SS)",
+            "qty": 59
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1900
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 1660
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 3168000
+          }
+        ],
+        "note": "Cần thêm Uchiha Obito (bậc trước) + Tobi (SS+10)"
+      },
+      {
+        "label": "SSP+20",
+        "reqLevel": 97,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SS)",
+            "qty": 62
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 2000
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 1730
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 3312000
+          }
+        ],
+        "note": "Cần thêm Uchiha Obito (bậc trước) + Tobi (SS+10)"
+      },
+      {
+        "label": "SSP+21",
+        "reqLevel": 98,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SS)",
+            "qty": 66
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 2100
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 1790
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 3456000
+          }
+        ],
+        "note": "Cần thêm Uchiha Obito (bậc trước) + Tobi (SS+10)"
+      },
+      {
+        "label": "SSP+22",
+        "reqLevel": 99,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SS)",
+            "qty": 69
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 2200
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 1860
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 3600000
+          }
+        ],
+        "note": "Cần thêm Uchiha Obito (bậc trước) + Tobi (SS+10)"
+      },
+      {
+        "label": "SSP+23",
+        "reqLevel": 100,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SS)",
+            "qty": 72
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 2300
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 1920
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 3744000
+          }
+        ],
+        "note": "Cần thêm Uchiha Obito (bậc trước) + Tobi (SS+10)"
+      },
+      {
+        "label": "SSP+24",
+        "reqLevel": 101,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SS)",
+            "qty": 75
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 2400
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 1980
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 3888000
+          }
+        ],
+        "note": "Cần thêm Uchiha Obito (bậc trước) + Tobi (SS+10)"
+      },
+      {
+        "label": "SSP+25",
+        "reqLevel": 102,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SS)",
+            "qty": 78
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 2500
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 2050
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 4032000
+          }
+        ],
+        "note": "Cần thêm Uchiha Obito (bậc trước) + Tobi (SS+10)"
+      },
+      {
+        "label": "SSP+26",
+        "reqLevel": 103,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SS)",
+            "qty": 82
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 2600
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 2110
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 4176000
+          }
+        ],
+        "note": "Cần thêm Uchiha Obito (bậc trước) + Tobi (SS+10)"
+      },
+      {
+        "label": "SSP+27",
+        "reqLevel": 104,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SS)",
+            "qty": 85
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 2700
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 2180
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 4320000
+          }
+        ],
+        "note": "Cần thêm Uchiha Obito (bậc trước) + Tobi (SS+10)"
+      },
+      {
+        "label": "SSP+28",
+        "reqLevel": 105,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SS)",
+            "qty": 88
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 2800
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 2240
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 4464000
+          }
+        ],
+        "note": "Cần thêm Uchiha Obito (bậc trước) + Tobi (SS+10)"
+      },
+      {
+        "label": "SSP+29",
+        "reqLevel": 106,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SS)",
+            "qty": 91
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 2900
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 2300
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 4608000
+          }
+        ],
+        "note": "Cần thêm Uchiha Obito (bậc trước) + Tobi (SS+10)"
+      },
+      {
+        "label": "SSP+30",
+        "reqLevel": 107,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SS)",
+            "qty": 94
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 3000
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 2370
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 4752000
+          }
+        ],
+        "note": "Cần thêm Uchiha Obito (bậc trước) + Tobi (SS+10)"
+      }
+    ],
+    "updatedBy": "Test thực tế in-game (Uchiha Obito SSP)"
+  },
+  "char:SSS:JINCHURIKY CỬU VĨ": {
+    "costKey": "char:SSS:JINCHURIKY CỬU VĨ",
+    "kind": "char",
+    "tier": "SSS",
+    "characterName": "JINCHURIKY CỬU VĨ",
+    "tiers": [
+      {
+        "label": "SSS+1",
+        "reqLevel": 95,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 1
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 1120
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 1620000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 100
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 5
+          }
+        ],
+        "note": "Cần thêm Naruto Cửu Vĩ (bậc trước) + Hashirama Senju (SSP+10)"
+      },
+      {
+        "label": "SSS+2",
+        "reqLevel": 95,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 2
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 1260
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 1800000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 200
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 5
+          }
+        ],
+        "note": "Cần thêm Naruto Cửu Vĩ (bậc trước) + Hashirama Senju (SSP+10)"
+      },
+      {
+        "label": "SSS+3",
+        "reqLevel": 95,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 3
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 1400
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 1980000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 300
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 5
+          }
+        ],
+        "note": "Cần thêm Naruto Cửu Vĩ (bậc trước) + Hashirama Senju (SSP+10)"
+      },
+      {
+        "label": "SSS+4",
+        "reqLevel": 96,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 4
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 1540
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 2160000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 400
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 5
+          }
+        ],
+        "note": "Cần thêm Naruto Cửu Vĩ (bậc trước) + Hashirama Senju (SSP+10)"
+      },
+      {
+        "label": "SSS+5",
+        "reqLevel": 96,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 5
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 1680
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 2340000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 500
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 5
+          }
+        ],
+        "note": "Cần thêm Naruto Cửu Vĩ (bậc trước) + Hashirama Senju (SSP+10)"
+      },
+      {
+        "label": "SSS+6",
+        "reqLevel": 96,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 6
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 1820
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 2520000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 600
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 5
+          }
+        ],
+        "note": "Cần thêm Naruto Cửu Vĩ (bậc trước) + Hashirama Senju (SSP+10)"
+      },
+      {
+        "label": "SSS+7",
+        "reqLevel": 97,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 7
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 1960
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 2700000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 700
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 5
+          }
+        ],
+        "note": "Cần thêm Naruto Cửu Vĩ (bậc trước) + Hashirama Senju (SSP+10)"
+      },
+      {
+        "label": "SSS+8",
+        "reqLevel": 97,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 8
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 2100
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 2880000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 800
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 5
+          }
+        ],
+        "note": "Cần thêm Naruto Cửu Vĩ (bậc trước) + Hashirama Senju (SSP+10)"
+      },
+      {
+        "label": "SSS+9",
+        "reqLevel": 97,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 9
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 2240
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 3060000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 900
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 5
+          }
+        ],
+        "note": "Cần thêm Naruto Cửu Vĩ (bậc trước) + Hashirama Senju (SSP+10)"
+      },
+      {
+        "label": "SSS+10",
+        "reqLevel": 98,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 10
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 2380
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 3240000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1000
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 5
+          }
+        ],
+        "note": "Cần thêm Naruto Cửu Vĩ (bậc trước) + Hashirama Senju (SSP+10)"
+      },
+      {
+        "label": "SSS+11",
+        "reqLevel": 98,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 11
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 2520
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 3420000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1100
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 5
+          }
+        ],
+        "note": "Cần thêm Naruto Cửu Vĩ (bậc trước) + Hashirama Senju (SSP+10)"
+      },
+      {
+        "label": "SSS+12",
+        "reqLevel": 98,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 12
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 2660
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 3600000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1200
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 5
+          }
+        ],
+        "note": "Cần thêm Naruto Cửu Vĩ (bậc trước) + Hashirama Senju (SSP+10)"
+      },
+      {
+        "label": "SSS+13",
+        "reqLevel": 99,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 13
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 2800
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 3780000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1300
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 5
+          }
+        ],
+        "note": "Cần thêm Naruto Cửu Vĩ (bậc trước) + Hashirama Senju (SSP+10)"
+      },
+      {
+        "label": "SSS+14",
+        "reqLevel": 99,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 14
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 2940
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 3960000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1400
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 5
+          }
+        ],
+        "note": "Cần thêm Naruto Cửu Vĩ (bậc trước) + Hashirama Senju (SSP+10)"
+      },
+      {
+        "label": "SSS+15",
+        "reqLevel": 99,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 15
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 3080
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 4140000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1500
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 5
+          }
+        ],
+        "note": "Cần thêm Naruto Cửu Vĩ (bậc trước) + Hashirama Senju (SSP+10)"
+      },
+      {
+        "label": "SSS+16",
+        "reqLevel": 100,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 16
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 3220
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 4320000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1600
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 5
+          }
+        ],
+        "note": "Cần thêm Naruto Cửu Vĩ (bậc trước) + Hashirama Senju (SSP+10)"
+      },
+      {
+        "label": "SSS+17",
+        "reqLevel": 100,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 17
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 3360
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 4500000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1700
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 5
+          }
+        ],
+        "note": "Cần thêm Naruto Cửu Vĩ (bậc trước) + Hashirama Senju (SSP+10)"
+      },
+      {
+        "label": "SSS+18",
+        "reqLevel": 100,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 18
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 3500
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 4680000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1800
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 5
+          }
+        ],
+        "note": "Cần thêm Naruto Cửu Vĩ (bậc trước) + Hashirama Senju (SSP+10)"
+      },
+      {
+        "label": "SSS+19",
+        "reqLevel": 101,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 19
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 3640
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 4860000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1900
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 5
+          }
+        ],
+        "note": "Cần thêm Naruto Cửu Vĩ (bậc trước) + Hashirama Senju (SSP+10)"
+      },
+      {
+        "label": "SSS+20",
+        "reqLevel": 101,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 20
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 3780
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 5040000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 2000
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 5
+          }
+        ],
+        "note": "Cần thêm Naruto Cửu Vĩ (bậc trước) + Hashirama Senju (SSP+10)"
+      },
+      {
+        "label": "SSS+21",
+        "reqLevel": 102,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 21
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 3920
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 5220000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 2100
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 5
+          }
+        ],
+        "note": "Cần thêm Naruto Cửu Vĩ (bậc trước) + Hashirama Senju (SSP+10)"
+      },
+      {
+        "label": "SSS+22",
+        "reqLevel": 102,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 22
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 4060
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 5400000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 2200
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 5
+          }
+        ],
+        "note": "Cần thêm Naruto Cửu Vĩ (bậc trước) + Hashirama Senju (SSP+10)"
+      },
+      {
+        "label": "SSS+23",
+        "reqLevel": 103,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 23
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 4200
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 5580000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 2300
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 5
+          }
+        ],
+        "note": "Cần thêm Naruto Cửu Vĩ (bậc trước) + Hashirama Senju (SSP+10)"
+      },
+      {
+        "label": "SSS+24",
+        "reqLevel": 104,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 24
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 4340
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 5760000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 2400
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 5
+          }
+        ],
+        "note": "Cần thêm Naruto Cửu Vĩ (bậc trước) + Hashirama Senju (SSP+10)"
+      },
+      {
+        "label": "SSS+25",
+        "reqLevel": 105,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 25
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 4480
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 5940000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 2500
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 5
+          }
+        ],
+        "note": "Cần thêm Naruto Cửu Vĩ (bậc trước) + Hashirama Senju (SSP+10)"
+      },
+      {
+        "label": "SSS+26",
+        "reqLevel": 106,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 26
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 4620
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 6120000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 2600
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 5
+          }
+        ],
+        "note": "Cần thêm Naruto Cửu Vĩ (bậc trước) + Hashirama Senju (SSP+10)"
+      },
+      {
+        "label": "SSS+27",
+        "reqLevel": 107,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 27
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 4760
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 6300000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 2700
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 5
+          }
+        ],
+        "note": "Cần thêm Naruto Cửu Vĩ (bậc trước) + Hashirama Senju (SSP+10)"
+      },
+      {
+        "label": "SSS+28",
+        "reqLevel": 108,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 28
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 4900
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 6480000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 2800
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 5
+          }
+        ],
+        "note": "Cần thêm Naruto Cửu Vĩ (bậc trước) + Hashirama Senju (SSP+10)"
+      },
+      {
+        "label": "SSS+29",
+        "reqLevel": 109,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 29
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 5040
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 6660000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 2900
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 5
+          }
+        ],
+        "note": "Cần thêm Naruto Cửu Vĩ (bậc trước) + Hashirama Senju (SSP+10)"
+      },
+      {
+        "label": "SSS+30",
+        "reqLevel": 110,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 30
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 5180
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 6840000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 3000
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 5
+          }
+        ],
+        "note": "Cần thêm Naruto Cửu Vĩ (bậc trước) + Hashirama Senju (SSP+10)"
+      }
+    ],
+    "updatedBy": "Test thực tế in-game (Naruto Jinchuriki Cửu Vĩ SSS)"
+  },
+  "char:SSS:JINCHURIKY THẬP VĨ": {
+    "costKey": "char:SSS:JINCHURIKY THẬP VĨ",
+    "kind": "char",
+    "tier": "SSS",
+    "characterName": "JINCHURIKY THẬP VĨ",
+    "tiers": [
+      {
+        "label": "SSS+1",
+        "reqLevel": 95,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 2
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 1120
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 1620000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 100
+          }
+        ],
+        "note": "Cần thêm Obito Thập Vĩ (bậc trước) + Pain (SS+25)"
+      },
+      {
+        "label": "SSS+2",
+        "reqLevel": 95,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 3
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 1260
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 1800000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 200
+          }
+        ],
+        "note": "Cần thêm Obito Thập Vĩ (bậc trước) + Pain (SS+25)"
+      },
+      {
+        "label": "SSS+3",
+        "reqLevel": 95,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 4
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 1400
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 1980000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 300
+          }
+        ],
+        "note": "Cần thêm Obito Thập Vĩ (bậc trước) + Pain (SS+25)"
+      },
+      {
+        "label": "SSS+4",
+        "reqLevel": 96,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 5
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 1540
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 2160000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 400
+          }
+        ],
+        "note": "Cần thêm Obito Thập Vĩ (bậc trước) + Pain (SS+25)"
+      },
+      {
+        "label": "SSS+5",
+        "reqLevel": 96,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 6
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 1680
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 2340000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 500
+          }
+        ],
+        "note": "Cần thêm Obito Thập Vĩ (bậc trước) + Pain (SS+25)"
+      },
+      {
+        "label": "SSS+6",
+        "reqLevel": 96,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 7
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 1820
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 2520000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 600
+          }
+        ],
+        "note": "Cần thêm Obito Thập Vĩ (bậc trước) + Pain (SS+25)"
+      },
+      {
+        "label": "SSS+7",
+        "reqLevel": 97,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 8
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 1960
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 2700000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 700
+          }
+        ],
+        "note": "Cần thêm Obito Thập Vĩ (bậc trước) + Pain (SS+25)"
+      },
+      {
+        "label": "SSS+8",
+        "reqLevel": 97,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 9
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 2100
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 2880000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 800
+          }
+        ],
+        "note": "Cần thêm Obito Thập Vĩ (bậc trước) + Pain (SS+25)"
+      },
+      {
+        "label": "SSS+9",
+        "reqLevel": 97,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 10
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 2240
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 3060000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 900
+          }
+        ],
+        "note": "Cần thêm Obito Thập Vĩ (bậc trước) + Pain (SS+25)"
+      },
+      {
+        "label": "SSS+10",
+        "reqLevel": 98,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 11
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 2380
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 3240000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1000
+          }
+        ],
+        "note": "Cần thêm Obito Thập Vĩ (bậc trước) + Pain (SS+25)"
+      },
+      {
+        "label": "SSS+11",
+        "reqLevel": 98,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 12
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 2520
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 3420000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1100
+          }
+        ],
+        "note": "Cần thêm Obito Thập Vĩ (bậc trước) + Pain (SS+25)"
+      },
+      {
+        "label": "SSS+12",
+        "reqLevel": 98,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 13
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 2660
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 3600000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1200
+          }
+        ],
+        "note": "Cần thêm Obito Thập Vĩ (bậc trước) + Pain (SS+25)"
+      },
+      {
+        "label": "SSS+13",
+        "reqLevel": 99,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 14
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 2800
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 3780000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1300
+          }
+        ],
+        "note": "Cần thêm Obito Thập Vĩ (bậc trước) + Pain (SS+25)"
+      },
+      {
+        "label": "SSS+14",
+        "reqLevel": 99,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 15
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 2940
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 3960000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1400
+          }
+        ],
+        "note": "Cần thêm Obito Thập Vĩ (bậc trước) + Pain (SS+25)"
+      },
+      {
+        "label": "SSS+15",
+        "reqLevel": 99,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 16
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 3080
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 4140000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1500
+          }
+        ],
+        "note": "Cần thêm Obito Thập Vĩ (bậc trước) + Pain (SS+25)"
+      },
+      {
+        "label": "SSS+16",
+        "reqLevel": 100,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 17
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 3220
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 4320000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1600
+          }
+        ],
+        "note": "Cần thêm Obito Thập Vĩ (bậc trước) + Pain (SS+25)"
+      },
+      {
+        "label": "SSS+17",
+        "reqLevel": 100,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 18
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 3360
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 4500000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1700
+          }
+        ],
+        "note": "Cần thêm Obito Thập Vĩ (bậc trước) + Pain (SS+25)"
+      },
+      {
+        "label": "SSS+18",
+        "reqLevel": 100,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 19
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 3500
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 4680000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1800
+          }
+        ],
+        "note": "Cần thêm Obito Thập Vĩ (bậc trước) + Pain (SS+25)"
+      },
+      {
+        "label": "SSS+19",
+        "reqLevel": 101,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 20
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 3640
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 4860000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1900
+          }
+        ],
+        "note": "Cần thêm Obito Thập Vĩ (bậc trước) + Pain (SS+25)"
+      },
+      {
+        "label": "SSS+20",
+        "reqLevel": 101,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 21
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 3780
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 5040000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 2000
+          }
+        ],
+        "note": "Cần thêm Obito Thập Vĩ (bậc trước) + Pain (SS+25)"
+      },
+      {
+        "label": "SSS+21",
+        "reqLevel": 102,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 22
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 3920
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 5220000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 2100
+          }
+        ],
+        "note": "Cần thêm Obito Thập Vĩ (bậc trước) + Pain (SS+25)"
+      },
+      {
+        "label": "SSS+22",
+        "reqLevel": 102,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 23
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 4060
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 5400000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 2200
+          }
+        ],
+        "note": "Cần thêm Obito Thập Vĩ (bậc trước) + Pain (SS+25)"
+      },
+      {
+        "label": "SSS+23",
+        "reqLevel": 103,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 24
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 4200
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 5580000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 2300
+          }
+        ],
+        "note": "Cần thêm Obito Thập Vĩ (bậc trước) + Pain (SS+25)"
+      },
+      {
+        "label": "SSS+24",
+        "reqLevel": 104,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 25
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 4340
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 5760000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 2400
+          }
+        ],
+        "note": "Cần thêm Obito Thập Vĩ (bậc trước) + Pain (SS+25)"
+      },
+      {
+        "label": "SSS+25",
+        "reqLevel": 105,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 26
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 4480
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 5940000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 2500
+          }
+        ],
+        "note": "Cần thêm Obito Thập Vĩ (bậc trước) + Pain (SS+25)"
+      },
+      {
+        "label": "SSS+26",
+        "reqLevel": 106,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 27
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 4620
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 6120000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 2600
+          }
+        ],
+        "note": "Cần thêm Obito Thập Vĩ (bậc trước) + Pain (SS+25)"
+      },
+      {
+        "label": "SSS+27",
+        "reqLevel": 107,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 28
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 4760
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 6300000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 2700
+          }
+        ],
+        "note": "Cần thêm Obito Thập Vĩ (bậc trước) + Pain (SS+25)"
+      },
+      {
+        "label": "SSS+28",
+        "reqLevel": 108,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 29
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 4900
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 6480000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 2800
+          }
+        ],
+        "note": "Cần thêm Obito Thập Vĩ (bậc trước) + Pain (SS+25)"
+      },
+      {
+        "label": "SSS+29",
+        "reqLevel": 109,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 30
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 5040
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 6660000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 2900
+          }
+        ],
+        "note": "Cần thêm Obito Thập Vĩ (bậc trước) + Pain (SS+25)"
+      },
+      {
+        "label": "SSS+30",
+        "reqLevel": 110,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 31
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 5180
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 6840000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 3000
+          }
+        ],
+        "note": "Cần thêm Obito Thập Vĩ (bậc trước) + Pain (SS+25)"
+      }
+    ],
+    "updatedBy": "Test thực tế in-game (Obito Thập Vĩ SSS)"
+  },
+  "char:SSS:UCHIHA MADARA": {
+    "costKey": "char:SSS:UCHIHA MADARA",
+    "kind": "char",
+    "tier": "SSS",
+    "characterName": "UCHIHA MADARA",
+    "tiers": [
+      {
+        "label": "SSS+1",
+        "reqLevel": 110,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 1
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 1120
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 1620000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 100
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 7
+          }
+        ],
+        "note": "Cần thêm Madara (bậc trước) + Hashirama Senju (SSP+20)"
+      },
+      {
+        "label": "SSS+2",
+        "reqLevel": 110,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 2
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 1260
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 1800000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 200
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 7
+          }
+        ],
+        "note": "Cần thêm Madara (bậc trước) + Hashirama Senju (SSP+20)"
+      },
+      {
+        "label": "SSS+3",
+        "reqLevel": 110,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 3
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 1400
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 1980000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 300
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 7
+          }
+        ],
+        "note": "Cần thêm Madara (bậc trước) + Hashirama Senju (SSP+20)"
+      },
+      {
+        "label": "SSS+4",
+        "reqLevel": 110,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 4
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 1540
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 2160000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 400
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 7
+          }
+        ],
+        "note": "Cần thêm Madara (bậc trước) + Hashirama Senju (SSP+20)"
+      },
+      {
+        "label": "SSS+5",
+        "reqLevel": 111,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 5
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 1680
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 2340000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 500
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 7
+          }
+        ],
+        "note": "Cần thêm Madara (bậc trước) + Hashirama Senju (SSP+20)"
+      },
+      {
+        "label": "SSS+6",
+        "reqLevel": 111,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 6
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 1820
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 2520000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 600
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 7
+          }
+        ],
+        "note": "Cần thêm Madara (bậc trước) + Hashirama Senju (SSP+20)"
+      },
+      {
+        "label": "SSS+7",
+        "reqLevel": 111,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 7
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 1960
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 2700000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 700
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 7
+          }
+        ],
+        "note": "Cần thêm Madara (bậc trước) + Hashirama Senju (SSP+20)"
+      },
+      {
+        "label": "SSS+8",
+        "reqLevel": 112,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 8
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 2100
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 2880000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 800
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 7
+          }
+        ],
+        "note": "Cần thêm Madara (bậc trước) + Hashirama Senju (SSP+20)"
+      },
+      {
+        "label": "SSS+9",
+        "reqLevel": 112,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 9
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 2240
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 3060000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 900
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 7
+          }
+        ],
+        "note": "Cần thêm Madara (bậc trước) + Hashirama Senju (SSP+20)"
+      },
+      {
+        "label": "SSS+10",
+        "reqLevel": 112,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 10
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 2380
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 3240000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1000
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 7
+          }
+        ],
+        "note": "Cần thêm Madara (bậc trước) + Hashirama Senju (SSP+20)"
+      },
+      {
+        "label": "SSS+11",
+        "reqLevel": 113,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 11
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 2520
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 3420000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1100
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 7
+          }
+        ],
+        "note": "Cần thêm Madara (bậc trước) + Hashirama Senju (SSP+20)"
+      },
+      {
+        "label": "SSS+12",
+        "reqLevel": 113,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 12
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 2660
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 3600000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1200
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 7
+          }
+        ],
+        "note": "Cần thêm Madara (bậc trước) + Hashirama Senju (SSP+20)"
+      },
+      {
+        "label": "SSS+13",
+        "reqLevel": 113,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 13
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 2800
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 3780000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1300
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 7
+          }
+        ],
+        "note": "Cần thêm Madara (bậc trước) + Hashirama Senju (SSP+20)"
+      },
+      {
+        "label": "SSS+14",
+        "reqLevel": 114,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 14
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 2940
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 3960000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1400
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 7
+          }
+        ],
+        "note": "Cần thêm Madara (bậc trước) + Hashirama Senju (SSP+20)"
+      },
+      {
+        "label": "SSS+15",
+        "reqLevel": 114,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 15
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 3080
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 4140000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1500
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 7
+          }
+        ],
+        "note": "Cần thêm Madara (bậc trước) + Hashirama Senju (SSP+20)"
+      },
+      {
+        "label": "SSS+16",
+        "reqLevel": 114,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 16
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 3220
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 4320000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1600
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 7
+          }
+        ],
+        "note": "Cần thêm Madara (bậc trước) + Hashirama Senju (SSP+20)"
+      },
+      {
+        "label": "SSS+17",
+        "reqLevel": 114,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 17
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 3360
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 4500000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1700
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 7
+          }
+        ],
+        "note": "Cần thêm Madara (bậc trước) + Hashirama Senju (SSP+20)"
+      },
+      {
+        "label": "SSS+18",
+        "reqLevel": 114,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 18
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 3500
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 4680000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1800
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 7
+          }
+        ],
+        "note": "Cần thêm Madara (bậc trước) + Hashirama Senju (SSP+20)"
+      },
+      {
+        "label": "SSS+19",
+        "reqLevel": 114,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 19
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 3640
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 4860000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1900
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 7
+          }
+        ],
+        "note": "Cần thêm Madara (bậc trước) + Hashirama Senju (SSP+20)"
+      },
+      {
+        "label": "SSS+20",
+        "reqLevel": 115,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 20
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 3780
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 5040000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 2000
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 7
+          }
+        ],
+        "note": "Cần thêm Madara (bậc trước) + Hashirama Senju (SSP+20)"
+      },
+      {
+        "label": "SSS+21",
+        "reqLevel": 115,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 21
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 3920
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 5220000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 2100
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 7
+          }
+        ],
+        "note": "Cần thêm Madara (bậc trước) + Hashirama Senju (SSP+20)"
+      },
+      {
+        "label": "SSS+22",
+        "reqLevel": 115,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 22
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 4060
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 5400000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 2200
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 7
+          }
+        ],
+        "note": "Cần thêm Madara (bậc trước) + Hashirama Senju (SSP+20)"
+      },
+      {
+        "label": "SSS+23",
+        "reqLevel": 115,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 23
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 4200
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 5580000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 2300
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 7
+          }
+        ],
+        "note": "Cần thêm Madara (bậc trước) + Hashirama Senju (SSP+20)"
+      },
+      {
+        "label": "SSS+24",
+        "reqLevel": 116,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 24
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 4340
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 5760000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 2400
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 7
+          }
+        ],
+        "note": "Cần thêm Madara (bậc trước) + Hashirama Senju (SSP+20)"
+      },
+      {
+        "label": "SSS+25",
+        "reqLevel": 116,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 25
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 4480
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 5940000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 2500
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 7
+          }
+        ],
+        "note": "Cần thêm Madara (bậc trước) + Hashirama Senju (SSP+20)"
+      },
+      {
+        "label": "SSS+26",
+        "reqLevel": 117,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 26
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 4620
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 6120000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 2600
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 7
+          }
+        ],
+        "note": "Cần thêm Madara (bậc trước) + Hashirama Senju (SSP+20)"
+      },
+      {
+        "label": "SSS+27",
+        "reqLevel": 117,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 27
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 4760
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 6300000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 2700
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 7
+          }
+        ],
+        "note": "Cần thêm Madara (bậc trước) + Hashirama Senju (SSP+20)"
+      },
+      {
+        "label": "SSS+28",
+        "reqLevel": 118,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 28
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 4900
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 6480000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 2800
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 7
+          }
+        ],
+        "note": "Cần thêm Madara (bậc trước) + Hashirama Senju (SSP+20)"
+      },
+      {
+        "label": "SSS+29",
+        "reqLevel": 118,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 29
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 5040
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 6660000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 2900
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 7
+          }
+        ],
+        "note": "Cần thêm Madara (bậc trước) + Hashirama Senju (SSP+20)"
+      },
+      {
+        "label": "SSS+30",
+        "reqLevel": 118,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 30
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 5180
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 6840000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 3000
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 7
+          }
+        ],
+        "note": "Cần thêm Madara (bậc trước) + Hashirama Senju (SSP+20)"
+      }
+    ],
+    "updatedBy": "Test thực tế in-game (Madara SSS)"
+  },
+  "char:SSS:ŌTSUTSUKI MADARA": {
+    "costKey": "char:SSS:ŌTSUTSUKI MADARA",
+    "kind": "char",
+    "tier": "SSS",
+    "characterName": "ŌTSUTSUKI MADARA",
+    "tiers": [
+      {
+        "label": "SSS+1",
+        "reqLevel": 113,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 1
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 1120
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 1620000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 100
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 8
+          }
+        ],
+        "note": "Cần thêm Madara Lục Đạo (bậc trước) + Uchiha Obito (SSP+25)"
+      },
+      {
+        "label": "SSS+2",
+        "reqLevel": 113,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 2
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 1260
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 1800000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 200
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 8
+          }
+        ],
+        "note": "Cần thêm Madara Lục Đạo (bậc trước) + Uchiha Obito (SSP+25)"
+      },
+      {
+        "label": "SSS+3",
+        "reqLevel": 113,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 3
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 1400
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 1980000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 300
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 8
+          }
+        ],
+        "note": "Cần thêm Madara Lục Đạo (bậc trước) + Uchiha Obito (SSP+25)"
+      },
+      {
+        "label": "SSS+4",
+        "reqLevel": 113,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 4
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 1540
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 2160000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 400
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 8
+          }
+        ],
+        "note": "Cần thêm Madara Lục Đạo (bậc trước) + Uchiha Obito (SSP+25)"
+      },
+      {
+        "label": "SSS+5",
+        "reqLevel": 113,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 5
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 1680
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 2340000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 500
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 8
+          }
+        ],
+        "note": "Cần thêm Madara Lục Đạo (bậc trước) + Uchiha Obito (SSP+25)"
+      },
+      {
+        "label": "SSS+6",
+        "reqLevel": 114,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 6
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 1820
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 2520000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 600
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 8
+          }
+        ],
+        "note": "Cần thêm Madara Lục Đạo (bậc trước) + Uchiha Obito (SSP+25)"
+      },
+      {
+        "label": "SSS+7",
+        "reqLevel": 114,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 7
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 1960
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 2700000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 700
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 8
+          }
+        ],
+        "note": "Cần thêm Madara Lục Đạo (bậc trước) + Uchiha Obito (SSP+25)"
+      },
+      {
+        "label": "SSS+8",
+        "reqLevel": 114,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 8
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 2100
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 2880000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 800
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 8
+          }
+        ],
+        "note": "Cần thêm Madara Lục Đạo (bậc trước) + Uchiha Obito (SSP+25)"
+      },
+      {
+        "label": "SSS+9",
+        "reqLevel": 114,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 9
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 2240
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 3060000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 900
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 8
+          }
+        ],
+        "note": "Cần thêm Madara Lục Đạo (bậc trước) + Uchiha Obito (SSP+25)"
+      },
+      {
+        "label": "SSS+10",
+        "reqLevel": 115,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 10
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 2380
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 3240000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1000
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 8
+          }
+        ],
+        "note": "Cần thêm Madara Lục Đạo (bậc trước) + Uchiha Obito (SSP+25)"
+      },
+      {
+        "label": "SSS+11",
+        "reqLevel": 115,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 11
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 2520
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 3420000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1100
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 8
+          }
+        ],
+        "note": "Cần thêm Madara Lục Đạo (bậc trước) + Uchiha Obito (SSP+25)"
+      },
+      {
+        "label": "SSS+12",
+        "reqLevel": 115,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 12
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 2660
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 3600000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1200
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 8
+          }
+        ],
+        "note": "Cần thêm Madara Lục Đạo (bậc trước) + Uchiha Obito (SSP+25)"
+      },
+      {
+        "label": "SSS+13",
+        "reqLevel": 116,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 13
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 2800
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 3780000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1300
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 8
+          }
+        ],
+        "note": "Cần thêm Madara Lục Đạo (bậc trước) + Uchiha Obito (SSP+25)"
+      },
+      {
+        "label": "SSS+14",
+        "reqLevel": 116,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 14
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 2940
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 3960000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1400
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 8
+          }
+        ],
+        "note": "Cần thêm Madara Lục Đạo (bậc trước) + Uchiha Obito (SSP+25)"
+      },
+      {
+        "label": "SSS+15",
+        "reqLevel": 116,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 15
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 3080
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 4140000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1500
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 8
+          }
+        ],
+        "note": "Cần thêm Madara Lục Đạo (bậc trước) + Uchiha Obito (SSP+25)"
+      },
+      {
+        "label": "SSS+16",
+        "reqLevel": 117,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 16
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 3220
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 4320000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1600
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 8
+          }
+        ],
+        "note": "Cần thêm Madara Lục Đạo (bậc trước) + Uchiha Obito (SSP+25)"
+      },
+      {
+        "label": "SSS+17",
+        "reqLevel": 117,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 17
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 3360
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 4500000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1700
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 8
+          }
+        ],
+        "note": "Cần thêm Madara Lục Đạo (bậc trước) + Uchiha Obito (SSP+25)"
+      },
+      {
+        "label": "SSS+18",
+        "reqLevel": 117,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 18
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 3500
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 4680000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1800
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 8
+          }
+        ],
+        "note": "Cần thêm Madara Lục Đạo (bậc trước) + Uchiha Obito (SSP+25)"
+      },
+      {
+        "label": "SSS+19",
+        "reqLevel": 117,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 19
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 3640
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 4860000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1900
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 8
+          }
+        ],
+        "note": "Cần thêm Madara Lục Đạo (bậc trước) + Uchiha Obito (SSP+25)"
+      },
+      {
+        "label": "SSS+20",
+        "reqLevel": 118,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 20
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 3780
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 5040000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 2000
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 8
+          }
+        ],
+        "note": "Cần thêm Madara Lục Đạo (bậc trước) + Uchiha Obito (SSP+25)"
+      },
+      {
+        "label": "SSS+21",
+        "reqLevel": 118,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 21
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 3920
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 5220000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 2100
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 8
+          }
+        ],
+        "note": "Cần thêm Madara Lục Đạo (bậc trước) + Uchiha Obito (SSP+25)"
+      },
+      {
+        "label": "SSS+22",
+        "reqLevel": 118,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 22
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 4060
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 5400000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 2200
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 8
+          }
+        ],
+        "note": "Cần thêm Madara Lục Đạo (bậc trước) + Uchiha Obito (SSP+25)"
+      },
+      {
+        "label": "SSS+23",
+        "reqLevel": 118,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 23
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 4200
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 5580000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 2300
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 8
+          }
+        ],
+        "note": "Cần thêm Madara Lục Đạo (bậc trước) + Uchiha Obito (SSP+25)"
+      },
+      {
+        "label": "SSS+24",
+        "reqLevel": 118,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 24
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 4340
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 5760000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 2400
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 8
+          }
+        ],
+        "note": "Cần thêm Madara Lục Đạo (bậc trước) + Uchiha Obito (SSP+25)"
+      },
+      {
+        "label": "SSS+25",
+        "reqLevel": 119,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 25
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 4480
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 5940000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 2500
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 8
+          }
+        ],
+        "note": "Cần thêm Madara Lục Đạo (bậc trước) + Uchiha Obito (SSP+25)"
+      },
+      {
+        "label": "SSS+26",
+        "reqLevel": 119,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 26
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 4620
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 6120000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 2600
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 8
+          }
+        ],
+        "note": "Cần thêm Madara Lục Đạo (bậc trước) + Uchiha Obito (SSP+25)"
+      },
+      {
+        "label": "SSS+27",
+        "reqLevel": 119,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 27
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 4760
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 6300000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 2700
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 8
+          }
+        ],
+        "note": "Cần thêm Madara Lục Đạo (bậc trước) + Uchiha Obito (SSP+25)"
+      },
+      {
+        "label": "SSS+28",
+        "reqLevel": 120,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 28
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 4900
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 6480000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 2800
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 8
+          }
+        ],
+        "note": "Cần thêm Madara Lục Đạo (bậc trước) + Uchiha Obito (SSP+25)"
+      },
+      {
+        "label": "SSS+29",
+        "reqLevel": 120,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 29
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 5040
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 6660000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 2900
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 8
+          }
+        ],
+        "note": "Cần thêm Madara Lục Đạo (bậc trước) + Uchiha Obito (SSP+25)"
+      },
+      {
+        "label": "SSS+30",
+        "reqLevel": 120,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 30
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 5180
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 6840000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 3000
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 8
+          }
+        ],
+        "note": "Cần thêm Madara Lục Đạo (bậc trước) + Uchiha Obito (SSP+25)"
+      }
+    ],
+    "updatedBy": "Test thực tế in-game (Madara Lục Đạo SSS)"
+  },
+  "char:SSS:KABUTO TIÊN NHÂN HOÀN CHỈNH": {
+    "costKey": "char:SSS:KABUTO TIÊN NHÂN HOÀN CHỈNH",
+    "kind": "char",
+    "tier": "SSS",
+    "characterName": "KABUTO TIÊN NHÂN HOÀN CHỈNH",
+    "tiers": [
+      {
+        "label": "SSS+1",
+        "reqLevel": 108,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 1
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 1120
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 1620000
+          },
+          {
+            "name": "Tinh túy lục đạo",
+            "qty": 50
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 50
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 6
+          }
+        ],
+        "note": "Cần thêm Kabuto Tiên Nhân (bậc trước) + Tobirama Senju (SSP+10)"
+      },
+      {
+        "label": "SSS+2",
+        "reqLevel": 108,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 2
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 1260
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 1800000
+          },
+          {
+            "name": "Tinh túy lục đạo",
+            "qty": 100
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 100
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 6
+          }
+        ],
+        "note": "Cần thêm Kabuto Tiên Nhân (bậc trước) + Tobirama Senju (SSP+10)"
+      },
+      {
+        "label": "SSS+3",
+        "reqLevel": 108,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 3
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 1400
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 1980000
+          },
+          {
+            "name": "Tinh túy lục đạo",
+            "qty": 150
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 150
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 6
+          }
+        ],
+        "note": "Cần thêm Kabuto Tiên Nhân (bậc trước) + Tobirama Senju (SSP+10)"
+      },
+      {
+        "label": "SSS+4",
+        "reqLevel": 108,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 4
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 1540
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 2160000
+          },
+          {
+            "name": "Tinh túy lục đạo",
+            "qty": 200
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 200
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 6
+          }
+        ],
+        "note": "Cần thêm Kabuto Tiên Nhân (bậc trước) + Tobirama Senju (SSP+10)"
+      },
+      {
+        "label": "SSS+5",
+        "reqLevel": 108,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 5
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 1680
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 2340000
+          },
+          {
+            "name": "Tinh túy lục đạo",
+            "qty": 250
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 250
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 6
+          }
+        ],
+        "note": "Cần thêm Kabuto Tiên Nhân (bậc trước) + Tobirama Senju (SSP+10)"
+      },
+      {
+        "label": "SSS+6",
+        "reqLevel": 109,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 6
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 1820
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 2520000
+          },
+          {
+            "name": "Tinh túy lục đạo",
+            "qty": 300
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 300
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 6
+          }
+        ],
+        "note": "Cần thêm Kabuto Tiên Nhân (bậc trước) + Tobirama Senju (SSP+10)"
+      },
+      {
+        "label": "SSS+7",
+        "reqLevel": 109,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 7
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 1960
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 2700000
+          },
+          {
+            "name": "Tinh túy lục đạo",
+            "qty": 350
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 350
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 6
+          }
+        ],
+        "note": "Cần thêm Kabuto Tiên Nhân (bậc trước) + Tobirama Senju (SSP+10)"
+      },
+      {
+        "label": "SSS+8",
+        "reqLevel": 109,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 8
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 2100
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 2880000
+          },
+          {
+            "name": "Tinh túy lục đạo",
+            "qty": 400
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 400
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 6
+          }
+        ],
+        "note": "Cần thêm Kabuto Tiên Nhân (bậc trước) + Tobirama Senju (SSP+10)"
+      },
+      {
+        "label": "SSS+9",
+        "reqLevel": 109,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 9
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 2240
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 3060000
+          },
+          {
+            "name": "Tinh túy lục đạo",
+            "qty": 450
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 450
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 6
+          }
+        ],
+        "note": "Cần thêm Kabuto Tiên Nhân (bậc trước) + Tobirama Senju (SSP+10)"
+      },
+      {
+        "label": "SSS+10",
+        "reqLevel": 109,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 10
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 2380
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 3240000
+          },
+          {
+            "name": "Tinh túy lục đạo",
+            "qty": 500
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 500
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 6
+          }
+        ],
+        "note": "Cần thêm Kabuto Tiên Nhân (bậc trước) + Tobirama Senju (SSP+10)"
+      },
+      {
+        "label": "SSS+11",
+        "reqLevel": 110,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 11
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 2520
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 3420000
+          },
+          {
+            "name": "Tinh túy lục đạo",
+            "qty": 550
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 550
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 6
+          }
+        ],
+        "note": "Cần thêm Kabuto Tiên Nhân (bậc trước) + Tobirama Senju (SSP+10)"
+      },
+      {
+        "label": "SSS+12",
+        "reqLevel": 110,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 12
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 2660
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 3600000
+          },
+          {
+            "name": "Tinh túy lục đạo",
+            "qty": 600
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 600
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 6
+          }
+        ],
+        "note": "Cần thêm Kabuto Tiên Nhân (bậc trước) + Tobirama Senju (SSP+10)"
+      },
+      {
+        "label": "SSS+13",
+        "reqLevel": 111,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 13
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 2800
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 3780000
+          },
+          {
+            "name": "Tinh túy lục đạo",
+            "qty": 650
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 650
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 6
+          }
+        ],
+        "note": "Cần thêm Kabuto Tiên Nhân (bậc trước) + Tobirama Senju (SSP+10)"
+      },
+      {
+        "label": "SSS+14",
+        "reqLevel": 111,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 14
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 2940
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 3960000
+          },
+          {
+            "name": "Tinh túy lục đạo",
+            "qty": 700
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 700
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 6
+          }
+        ],
+        "note": "Cần thêm Kabuto Tiên Nhân (bậc trước) + Tobirama Senju (SSP+10)"
+      },
+      {
+        "label": "SSS+15",
+        "reqLevel": 111,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 15
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 3080
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 4140000
+          },
+          {
+            "name": "Tinh túy lục đạo",
+            "qty": 750
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 750
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 6
+          }
+        ],
+        "note": "Cần thêm Kabuto Tiên Nhân (bậc trước) + Tobirama Senju (SSP+10)"
+      },
+      {
+        "label": "SSS+16",
+        "reqLevel": 112,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 16
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 3220
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 4320000
+          },
+          {
+            "name": "Tinh túy lục đạo",
+            "qty": 800
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 800
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 6
+          }
+        ],
+        "note": "Cần thêm Kabuto Tiên Nhân (bậc trước) + Tobirama Senju (SSP+10)"
+      },
+      {
+        "label": "SSS+17",
+        "reqLevel": 112,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 17
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 3360
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 4500000
+          },
+          {
+            "name": "Tinh túy lục đạo",
+            "qty": 850
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 850
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 6
+          }
+        ],
+        "note": "Cần thêm Kabuto Tiên Nhân (bậc trước) + Tobirama Senju (SSP+10)"
+      },
+      {
+        "label": "SSS+18",
+        "reqLevel": 112,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 18
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 3500
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 4680000
+          },
+          {
+            "name": "Tinh túy lục đạo",
+            "qty": 900
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 900
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 6
+          }
+        ],
+        "note": "Cần thêm Kabuto Tiên Nhân (bậc trước) + Tobirama Senju (SSP+10)"
+      },
+      {
+        "label": "SSS+19",
+        "reqLevel": 113,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 19
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 3640
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 4860000
+          },
+          {
+            "name": "Tinh túy lục đạo",
+            "qty": 950
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 950
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 6
+          }
+        ],
+        "note": "Cần thêm Kabuto Tiên Nhân (bậc trước) + Tobirama Senju (SSP+10)"
+      },
+      {
+        "label": "SSS+20",
+        "reqLevel": 113,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 20
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 3780
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 5040000
+          },
+          {
+            "name": "Tinh túy lục đạo",
+            "qty": 1000
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1000
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 6
+          }
+        ],
+        "note": "Cần thêm Kabuto Tiên Nhân (bậc trước) + Tobirama Senju (SSP+10)"
+      },
+      {
+        "label": "SSS+21",
+        "reqLevel": 113,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 21
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 3920
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 5220000
+          },
+          {
+            "name": "Tinh túy lục đạo",
+            "qty": 1050
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1050
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 6
+          }
+        ],
+        "note": "Cần thêm Kabuto Tiên Nhân (bậc trước) + Tobirama Senju (SSP+10)"
+      },
+      {
+        "label": "SSS+22",
+        "reqLevel": 113,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 22
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 4060
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 5400000
+          },
+          {
+            "name": "Tinh túy lục đạo",
+            "qty": 1100
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1100
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 6
+          }
+        ],
+        "note": "Cần thêm Kabuto Tiên Nhân (bậc trước) + Tobirama Senju (SSP+10)"
+      },
+      {
+        "label": "SSS+23",
+        "reqLevel": 114,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 23
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 4200
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 5580000
+          },
+          {
+            "name": "Tinh túy lục đạo",
+            "qty": 1150
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1150
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 6
+          }
+        ],
+        "note": "Cần thêm Kabuto Tiên Nhân (bậc trước) + Tobirama Senju (SSP+10)"
+      },
+      {
+        "label": "SSS+24",
+        "reqLevel": 114,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 24
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 4340
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 5760000
+          },
+          {
+            "name": "Tinh túy lục đạo",
+            "qty": 1200
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1200
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 6
+          }
+        ],
+        "note": "Cần thêm Kabuto Tiên Nhân (bậc trước) + Tobirama Senju (SSP+10)"
+      },
+      {
+        "label": "SSS+25",
+        "reqLevel": 114,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 25
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 4480
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 5940000
+          },
+          {
+            "name": "Tinh túy lục đạo",
+            "qty": 1250
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1250
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 6
+          }
+        ],
+        "note": "Cần thêm Kabuto Tiên Nhân (bậc trước) + Tobirama Senju (SSP+10)"
+      },
+      {
+        "label": "SSS+26",
+        "reqLevel": 115,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 26
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 4620
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 6120000
+          },
+          {
+            "name": "Tinh túy lục đạo",
+            "qty": 1300
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1300
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 6
+          }
+        ],
+        "note": "Cần thêm Kabuto Tiên Nhân (bậc trước) + Tobirama Senju (SSP+10)"
+      },
+      {
+        "label": "SSS+27",
+        "reqLevel": 115,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 27
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 4760
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 6300000
+          },
+          {
+            "name": "Tinh túy lục đạo",
+            "qty": 1350
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1350
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 6
+          }
+        ],
+        "note": "Cần thêm Kabuto Tiên Nhân (bậc trước) + Tobirama Senju (SSP+10)"
+      },
+      {
+        "label": "SSS+28",
+        "reqLevel": 115,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 28
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 4900
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 6480000
+          },
+          {
+            "name": "Tinh túy lục đạo",
+            "qty": 1400
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1400
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 6
+          }
+        ],
+        "note": "Cần thêm Kabuto Tiên Nhân (bậc trước) + Tobirama Senju (SSP+10)"
+      },
+      {
+        "label": "SSS+29",
+        "reqLevel": 115,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 29
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 5040
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 6660000
+          },
+          {
+            "name": "Tinh túy lục đạo",
+            "qty": 1450
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1450
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 6
+          }
+        ],
+        "note": "Cần thêm Kabuto Tiên Nhân (bậc trước) + Tobirama Senju (SSP+10)"
+      },
+      {
+        "label": "SSS+30",
+        "reqLevel": 115,
+        "unlockTalent": 0,
+        "items": [
+          {
+            "name": "Cuộn (SSS)",
+            "qty": 30
+          },
+          {
+            "name": "Điểm chiêu mộ",
+            "qty": 5180
+          },
+          {
+            "name": "Danh vọng",
+            "qty": 6840000
+          },
+          {
+            "name": "Tinh túy lục đạo",
+            "qty": 1500
+          },
+          {
+            "name": "Tinh túy vĩ thú",
+            "qty": 1500
+          },
+          {
+            "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
+            "qty": 6
+          }
+        ],
+        "note": "Cần thêm Kabuto Tiên Nhân (bậc trước) + Tobirama Senju (SSP+10)"
+      }
+    ],
+    "updatedBy": "Test thực tế in-game (Kabuto Tiên Nhân SSS)"
   }
 };
 
