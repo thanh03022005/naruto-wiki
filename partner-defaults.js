@@ -7307,7 +7307,7 @@ window.DEFAULT_PARTNER_COSTS = {
     "tiers": [
       {
         "label": "SS+1",
-        "reqLevel": 66,
+        "reqLevel": 71,
         "unlockTalent": 0,
         "items": [
           {
@@ -7315,23 +7315,27 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 1
           },
           {
+            "name": "Tinh túy lục đạo",
+            "qty": 50
+          },
+          {
             "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
             "qty": 2
           },
           {
             "name": "Điểm chiêu mộ",
-            "qty": 80
+            "qty": 160
           },
           {
             "name": "Danh vọng",
-            "qty": 12000
+            "qty": 180000
           }
         ],
         "note": "Cần thêm 1 bản sao đồng hành (bậc trước)"
       },
       {
         "label": "SS+2",
-        "reqLevel": 67,
+        "reqLevel": 71,
         "unlockTalent": 0,
         "items": [
           {
@@ -7339,23 +7343,27 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 3
           },
           {
+            "name": "Tinh túy lục đạo",
+            "qty": 100
+          },
+          {
             "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
             "qty": 2
           },
           {
             "name": "Điểm chiêu mộ",
-            "qty": 90
+            "qty": 180
           },
           {
             "name": "Danh vọng",
-            "qty": 19500
+            "qty": 225000
           }
         ],
         "note": "Cần thêm 1 bản sao đồng hành (bậc trước)"
       },
       {
         "label": "SS+3",
-        "reqLevel": 68,
+        "reqLevel": 71,
         "unlockTalent": 0,
         "items": [
           {
@@ -7363,23 +7371,27 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 5
           },
           {
+            "name": "Tinh túy lục đạo",
+            "qty": 150
+          },
+          {
             "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
             "qty": 2
           },
           {
             "name": "Điểm chiêu mộ",
-            "qty": 100
+            "qty": 200
           },
           {
             "name": "Danh vọng",
-            "qty": 27000
+            "qty": 270000
           }
         ],
         "note": "Cần thêm 1 bản sao đồng hành (bậc trước)"
       },
       {
         "label": "SS+4",
-        "reqLevel": 69,
+        "reqLevel": 71,
         "unlockTalent": 0,
         "items": [
           {
@@ -7387,23 +7399,27 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 7
           },
           {
+            "name": "Tinh túy lục đạo",
+            "qty": 200
+          },
+          {
             "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
             "qty": 2
           },
           {
             "name": "Điểm chiêu mộ",
-            "qty": 110
+            "qty": 220
           },
           {
             "name": "Danh vọng",
-            "qty": 34500
+            "qty": 315000
           }
         ],
         "note": "Cần thêm 1 bản sao đồng hành (bậc trước)"
       },
       {
         "label": "SS+5",
-        "reqLevel": 70,
+        "reqLevel": 71,
         "unlockTalent": 0,
         "items": [
           {
@@ -7411,16 +7427,20 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 9
           },
           {
+            "name": "Tinh túy lục đạo",
+            "qty": 250
+          },
+          {
             "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
             "qty": 2
           },
           {
             "name": "Điểm chiêu mộ",
-            "qty": 120
+            "qty": 240
           },
           {
             "name": "Danh vọng",
-            "qty": 42000
+            "qty": 360000
           }
         ],
         "note": "Cần thêm 1 bản sao đồng hành (bậc trước)"
@@ -7435,16 +7455,20 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 11
           },
           {
+            "name": "Tinh túy lục đạo",
+            "qty": 300
+          },
+          {
             "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
             "qty": 2
           },
           {
             "name": "Điểm chiêu mộ",
-            "qty": 130
+            "qty": 260
           },
           {
             "name": "Danh vọng",
-            "qty": 49500
+            "qty": 405000
           }
         ],
         "note": "Cần thêm 1 bản sao đồng hành (bậc trước)"
@@ -7459,16 +7483,20 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 13
           },
           {
+            "name": "Tinh túy lục đạo",
+            "qty": 350
+          },
+          {
             "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
             "qty": 2
           },
           {
             "name": "Điểm chiêu mộ",
-            "qty": 140
+            "qty": 280
           },
           {
             "name": "Danh vọng",
-            "qty": 57000
+            "qty": 450000
           }
         ],
         "note": "Cần thêm 1 bản sao đồng hành (bậc trước)"
@@ -7483,16 +7511,20 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 15
           },
           {
+            "name": "Tinh túy lục đạo",
+            "qty": 400
+          },
+          {
             "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
             "qty": 2
           },
           {
             "name": "Điểm chiêu mộ",
-            "qty": 150
+            "qty": 300
           },
           {
             "name": "Danh vọng",
-            "qty": 64500
+            "qty": 495000
           }
         ],
         "note": "Cần thêm 1 bản sao đồng hành (bậc trước)"
@@ -7507,16 +7539,20 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 17
           },
           {
+            "name": "Tinh túy lục đạo",
+            "qty": 450
+          },
+          {
             "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
             "qty": 2
           },
           {
             "name": "Điểm chiêu mộ",
-            "qty": 160
+            "qty": 320
           },
           {
             "name": "Danh vọng",
-            "qty": 72000
+            "qty": 540000
           }
         ],
         "note": "Cần thêm 1 bản sao đồng hành (bậc trước)"
@@ -7531,16 +7567,20 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 19
           },
           {
+            "name": "Tinh túy lục đạo",
+            "qty": 500
+          },
+          {
             "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
             "qty": 2
           },
           {
             "name": "Điểm chiêu mộ",
-            "qty": 170
+            "qty": 340
           },
           {
             "name": "Danh vọng",
-            "qty": 79500
+            "qty": 585000
           }
         ],
         "note": "Cần thêm 1 bản sao đồng hành (bậc trước)"
@@ -7555,16 +7595,20 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 21
           },
           {
+            "name": "Tinh túy lục đạo",
+            "qty": 550
+          },
+          {
             "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
             "qty": 2
           },
           {
             "name": "Điểm chiêu mộ",
-            "qty": 180
+            "qty": 360
           },
           {
             "name": "Danh vọng",
-            "qty": 87000
+            "qty": 630000
           }
         ],
         "note": "Cần thêm 1 bản sao đồng hành (bậc trước)"
@@ -7579,16 +7623,20 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 23
           },
           {
+            "name": "Tinh túy lục đạo",
+            "qty": 600
+          },
+          {
             "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
             "qty": 2
           },
           {
             "name": "Điểm chiêu mộ",
-            "qty": 190
+            "qty": 380
           },
           {
             "name": "Danh vọng",
-            "qty": 94500
+            "qty": 675000
           }
         ],
         "note": "Cần thêm 1 bản sao đồng hành (bậc trước)"
@@ -7603,16 +7651,20 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 25
           },
           {
+            "name": "Tinh túy lục đạo",
+            "qty": 650
+          },
+          {
             "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
             "qty": 2
           },
           {
             "name": "Điểm chiêu mộ",
-            "qty": 200
+            "qty": 400
           },
           {
             "name": "Danh vọng",
-            "qty": 102000
+            "qty": 720000
           }
         ],
         "note": "Cần thêm 1 bản sao đồng hành (bậc trước)"
@@ -7627,16 +7679,20 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 27
           },
           {
+            "name": "Tinh túy lục đạo",
+            "qty": 700
+          },
+          {
             "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
             "qty": 2
           },
           {
             "name": "Điểm chiêu mộ",
-            "qty": 210
+            "qty": 420
           },
           {
             "name": "Danh vọng",
-            "qty": 109500
+            "qty": 765000
           }
         ],
         "note": "Cần thêm 1 bản sao đồng hành (bậc trước)"
@@ -7651,16 +7707,20 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 29
           },
           {
+            "name": "Tinh túy lục đạo",
+            "qty": 750
+          },
+          {
             "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
             "qty": 2
           },
           {
             "name": "Điểm chiêu mộ",
-            "qty": 220
+            "qty": 440
           },
           {
             "name": "Danh vọng",
-            "qty": 117000
+            "qty": 810000
           }
         ],
         "note": "Cần thêm 1 bản sao đồng hành (bậc trước)"
@@ -7675,16 +7735,20 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 31
           },
           {
+            "name": "Tinh túy lục đạo",
+            "qty": 800
+          },
+          {
             "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
             "qty": 2
           },
           {
             "name": "Điểm chiêu mộ",
-            "qty": 230
+            "qty": 460
           },
           {
             "name": "Danh vọng",
-            "qty": 124500
+            "qty": 855000
           }
         ],
         "note": "Cần thêm 1 bản sao đồng hành (bậc trước)"
@@ -7699,16 +7763,20 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 33
           },
           {
+            "name": "Tinh túy lục đạo",
+            "qty": 850
+          },
+          {
             "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
             "qty": 2
           },
           {
             "name": "Điểm chiêu mộ",
-            "qty": 240
+            "qty": 480
           },
           {
             "name": "Danh vọng",
-            "qty": 132000
+            "qty": 900000
           }
         ],
         "note": "Cần thêm 1 bản sao đồng hành (bậc trước)"
@@ -7723,16 +7791,20 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 35
           },
           {
+            "name": "Tinh túy lục đạo",
+            "qty": 900
+          },
+          {
             "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
             "qty": 2
           },
           {
             "name": "Điểm chiêu mộ",
-            "qty": 250
+            "qty": 500
           },
           {
             "name": "Danh vọng",
-            "qty": 139500
+            "qty": 945000
           }
         ],
         "note": "Cần thêm 1 bản sao đồng hành (bậc trước)"
@@ -7747,16 +7819,20 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 37
           },
           {
+            "name": "Tinh túy lục đạo",
+            "qty": 950
+          },
+          {
             "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
             "qty": 2
           },
           {
             "name": "Điểm chiêu mộ",
-            "qty": 260
+            "qty": 520
           },
           {
             "name": "Danh vọng",
-            "qty": 147000
+            "qty": 990000
           }
         ],
         "note": "Cần thêm 1 bản sao đồng hành (bậc trước)"
@@ -7771,16 +7847,20 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 39
           },
           {
+            "name": "Tinh túy lục đạo",
+            "qty": 1000
+          },
+          {
             "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
             "qty": 2
           },
           {
             "name": "Điểm chiêu mộ",
-            "qty": 270
+            "qty": 540
           },
           {
             "name": "Danh vọng",
-            "qty": 154500
+            "qty": 1035000
           }
         ],
         "note": "Cần thêm 1 bản sao đồng hành (bậc trước)"
@@ -7795,16 +7875,20 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 41
           },
           {
+            "name": "Tinh túy lục đạo",
+            "qty": 1050
+          },
+          {
             "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
             "qty": 2
           },
           {
             "name": "Điểm chiêu mộ",
-            "qty": 280
+            "qty": 560
           },
           {
             "name": "Danh vọng",
-            "qty": 162000
+            "qty": 1080000
           }
         ],
         "note": "Cần thêm 1 bản sao đồng hành (bậc trước)"
@@ -7819,16 +7903,20 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 43
           },
           {
+            "name": "Tinh túy lục đạo",
+            "qty": 1100
+          },
+          {
             "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
             "qty": 2
           },
           {
             "name": "Điểm chiêu mộ",
-            "qty": 290
+            "qty": 580
           },
           {
             "name": "Danh vọng",
-            "qty": 169500
+            "qty": 1125000
           }
         ],
         "note": "Cần thêm 1 bản sao đồng hành (bậc trước)"
@@ -7843,16 +7931,20 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 45
           },
           {
+            "name": "Tinh túy lục đạo",
+            "qty": 1150
+          },
+          {
             "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
             "qty": 2
           },
           {
             "name": "Điểm chiêu mộ",
-            "qty": 300
+            "qty": 600
           },
           {
             "name": "Danh vọng",
-            "qty": 177000
+            "qty": 1170000
           }
         ],
         "note": "Cần thêm 1 bản sao đồng hành (bậc trước)"
@@ -7867,16 +7959,20 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 47
           },
           {
+            "name": "Tinh túy lục đạo",
+            "qty": 1200
+          },
+          {
             "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
             "qty": 2
           },
           {
             "name": "Điểm chiêu mộ",
-            "qty": 310
+            "qty": 620
           },
           {
             "name": "Danh vọng",
-            "qty": 184500
+            "qty": 1215000
           }
         ],
         "note": "Cần thêm 1 bản sao đồng hành (bậc trước)"
@@ -7891,16 +7987,20 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 49
           },
           {
+            "name": "Tinh túy lục đạo",
+            "qty": 1250
+          },
+          {
             "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
             "qty": 2
           },
           {
             "name": "Điểm chiêu mộ",
-            "qty": 320
+            "qty": 640
           },
           {
             "name": "Danh vọng",
-            "qty": 192000
+            "qty": 1260000
           }
         ],
         "note": "Cần thêm 1 bản sao đồng hành (bậc trước)"
@@ -7915,16 +8015,20 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 51
           },
           {
+            "name": "Tinh túy lục đạo",
+            "qty": 1300
+          },
+          {
             "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
             "qty": 2
           },
           {
             "name": "Điểm chiêu mộ",
-            "qty": 330
+            "qty": 660
           },
           {
             "name": "Danh vọng",
-            "qty": 199500
+            "qty": 1305000
           }
         ],
         "note": "Cần thêm 1 bản sao đồng hành (bậc trước)"
@@ -7939,16 +8043,20 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 53
           },
           {
+            "name": "Tinh túy lục đạo",
+            "qty": 1350
+          },
+          {
             "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
             "qty": 2
           },
           {
             "name": "Điểm chiêu mộ",
-            "qty": 340
+            "qty": 680
           },
           {
             "name": "Danh vọng",
-            "qty": 207000
+            "qty": 1350000
           }
         ],
         "note": "Cần thêm 1 bản sao đồng hành (bậc trước)"
@@ -7963,16 +8071,20 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 55
           },
           {
+            "name": "Tinh túy lục đạo",
+            "qty": 1400
+          },
+          {
             "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
             "qty": 2
           },
           {
             "name": "Điểm chiêu mộ",
-            "qty": 350
+            "qty": 700
           },
           {
             "name": "Danh vọng",
-            "qty": 214500
+            "qty": 1395000
           }
         ],
         "note": "Cần thêm 1 bản sao đồng hành (bậc trước)"
@@ -7987,16 +8099,20 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 57
           },
           {
+            "name": "Tinh túy lục đạo",
+            "qty": 1450
+          },
+          {
             "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
             "qty": 2
           },
           {
             "name": "Điểm chiêu mộ",
-            "qty": 360
+            "qty": 720
           },
           {
             "name": "Danh vọng",
-            "qty": 222000
+            "qty": 1440000
           }
         ],
         "note": "Cần thêm 1 bản sao đồng hành (bậc trước)"
@@ -8011,22 +8127,26 @@ window.DEFAULT_PARTNER_COSTS = {
             "qty": 59
           },
           {
+            "name": "Tinh túy lục đạo",
+            "qty": 1500
+          },
+          {
             "name": "Thẻ chiêu mộ đồng đội S ngẫu nhiên",
             "qty": 2
           },
           {
             "name": "Điểm chiêu mộ",
-            "qty": 370
+            "qty": 740
           },
           {
             "name": "Danh vọng",
-            "qty": 229500
+            "qty": 1485000
           }
         ],
         "note": "Cần thêm 1 bản sao đồng hành (bậc trước)"
       }
     ],
-    "updatedBy": "Test thực tế in-game (Hidan & Deidara SS)"
+    "updatedBy": "Test thực tế in-game (Kisame & Akatsuki SS - bản mới có TTLĐ)"
   },
   "tier:SS-LUCDAO-50": {
     "costKey": "tier:SS-LUCDAO-50",

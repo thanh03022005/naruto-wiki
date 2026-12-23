@@ -65,8 +65,8 @@
           profileKey: 'tier:SS-AKATSUKI',
           label: 'Hạng SS · Akatsuki',
           special: true,
-          materials: ['Danh vọng', 'Điểm chiêu mộ', 'Cuộn (SS)', 'Thẻ chiêu mộ đồng đội S ngẫu nhiên'],
-          note: 'Nhóm Akatsuki (SS): KHÔNG tốn Tinh túy lục đạo. Mỗi bậc cần thêm 1 bản sao + 2 Thẻ đồng đội S ngẫu nhiên.'
+          materials: ['Danh vọng', 'Điểm chiêu mộ', 'Cuộn (SS)', 'Tinh túy lục đạo', 'Thẻ chiêu mộ đồng đội S ngẫu nhiên'],
+          note: 'Nhóm Akatsuki (SS, Lv 71→95): tốn Tinh túy lục đạo (50/bậc, tổng 23.250) + mỗi bậc thêm 1 bản sao + 2 Thẻ đồng đội S ngẫu nhiên.'
         };
       }
       if (up === 'NARUTO CỬU VĨ' || up === 'NARUTO CHAKRA CỬU VĨ' || up === 'OBITO CUỒNG NỘ' || up === 'HEBI SASUKE' || up === 'SASUKE LƯU VONG') {
