@@ -38,6 +38,7 @@
   const state = {
     phase: 'all',
     filter: 'all',
+    reward: 'all',
     search: '',
     view: 'cards',
     collapsed: new Set(),
@@ -688,6 +689,10 @@
     if (state.filter === 'video' && !video) return false;
     if (state.filter === 'done' && !done) return false;
     if (state.filter === 'undone' && done) return false;
+    if (state.reward && state.reward !== 'all') {
+      const hasReward = (q.rewards || []).some(r => r.name === state.reward);
+      if (!hasReward) return false;
+    }
 
     if (state.search) {
       const g = state.guides[q.id] || {};
@@ -717,8 +722,10 @@
     document.getElementById('statVideos').textContent = videoCount;
     document.getElementById('guidePercent').textContent = `${guidePct}%`;
     document.getElementById('guideProgressFill').style.width = `${guidePct}%`;
-    document.getElementById('doneCount').textContent = `${doneCount}/${total}`;
+    document.getElementById('doneCount').textContent = `${doneCount}/${total} (${donePct}%)`;
     document.getElementById('doneProgressFill').style.width = `${donePct}%`;
+    const resetDoneBtn = document.getElementById('resetDoneBtn');
+    if (resetDoneBtn) resetDoneBtn.disabled = doneCount === 0;
 
     document.getElementById('countAll').textContent = total;
     document.getElementById('countP1').textContent = QUESTS.filter(q => q.phaseId === 'p1').length;
@@ -1400,7 +1407,11 @@
 
   // ==================== REWARD SUMMARY ====================
   function renderSummaryTable(scope) {
-    const target = scope === 'all' ? QUESTS : QUESTS.filter(q => q.phaseId === scope);
+    const target = scope === 'all'
+      ? QUESTS
+      : scope === 'undone'
+        ? QUESTS.filter(q => !state.done.has(q.id))
+        : QUESTS.filter(q => q.phaseId === scope);
     const map = new Map();
     for (const q of target) {
       for (const r of (q.rewards || [])) {
@@ -1929,6 +1940,68 @@
       observer.disconnect();
       document.querySelectorAll('.group-section').forEach(sec => observer.observe(sec));
     };
+
+    const markVisBtn = document.getElementById('markVisibleDoneBtn');
+    if (markVisBtn) {
+      markVisBtn.addEventListener('click', () => {
+        const ids = [...document.querySelectorAll('[data-qid]')].map(el => el.dataset.qid).filter(Boolean);
+        if (!ids.length) return;
+        let added = 0;
+        for (const id of ids) {
+          if (!state.done.has(id)) { state.done.add(id); added++; }
+        }
+        persistDone();
+        renderQuests();
+        showToast(added ? `Đã đánh dấu xong ${added} nhiệm vụ!` : 'Các nhiệm vụ đang hiển thị đều đã xong.');
+      });
+    }
+
+    const resetDoneBtn = document.getElementById('resetDoneBtn');
+    if (resetDoneBtn) {
+      resetDoneBtn.addEventListener('click', () => {
+        if (!state.done.size) return;
+        if (!window.confirm(`Xóa toàn bộ ${state.done.size} dấu hoàn thành cá nhân?`)) return;
+        state.done.clear();
+        persistDone();
+        renderQuests();
+        showToast('Đã đặt lại checklist cá nhân.');
+      });
+    }
+
+    const rewardSel = document.getElementById('rewardFilter');
+    if (rewardSel) {
+      const counts = new Map();
+      for (const q of QUESTS) {
+        const seen = new Set();
+        for (const r of (q.rewards || [])) {
+          if (!r?.name || seen.has(r.name)) continue;
+          seen.add(r.name);
+          counts.set(r.name, (counts.get(r.name) || 0) + 1);
+        }
+      }
+      const sorted = [...counts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'vi'));
+      rewardSel.innerHTML = `<option value="all">🎁 Mọi phần thưởng (${sorted.length})</option>` +
+        sorted.map(([name, cnt]) => `<option value="${escHtml(name)}">${escHtml(name)} (${cnt})</option>`).join('');
+      rewardSel.addEventListener('change', () => {
+        state.reward = rewardSel.value || 'all';
+        renderQuests();
+      });
+    }
+
+    document.addEventListener('keydown', e => {
+      const tag = (e.target?.tagName || '').toLowerCase();
+      const typing = tag === 'input' || tag === 'textarea' || tag === 'select' || e.target?.isContentEditable;
+      const searchEl = document.getElementById('searchInput');
+      if (!searchEl) return;
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        searchEl.focus();
+        searchEl.select();
+      } else if (!typing && e.key === '/') {
+        e.preventDefault();
+        searchEl.focus();
+      }
+    });
   }
 
   // ==================== INIT ====================

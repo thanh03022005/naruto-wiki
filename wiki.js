@@ -382,11 +382,19 @@
       };
       const flushCodes = () => {
         if (codeBuf.length) {
-          bodyParts.push(`<div class="wiki-codes-grid">${codeBuf.map(c => `
-            <div class="wiki-code-card">
-              <code>${esc(c)}</code>
+          let used = new Set();
+          try { used = new Set(JSON.parse(localStorage.getItem('naruto_used_codes_v1') || '[]')); } catch {}
+          bodyParts.push(`<div class="wiki-codes-grid">${codeBuf.map(c => {
+            const isUsed = used.has(c);
+            return `
+            <div class="wiki-code-card ${isUsed ? 'is-used' : ''}">
+              <label class="code-used-lbl" title="Đánh dấu code đã nhập">
+                <input type="checkbox" class="code-used-cb" data-code="${esc(c)}" ${isUsed ? 'checked' : ''} />
+                <code>${esc(c)}</code>
+              </label>
               <button type="button" class="btn btn-sm btn-ghost" data-copycode="${esc(c)}">Copy</button>
-            </div>`).join('')}</div>`);
+            </div>`;
+          }).join('')}</div>`);
           codeBuf = [];
         }
       };
@@ -592,16 +600,32 @@
   function renderHomePortal() {
     const donateId = findPageIdBySlug('nạp-xèng-code');
     const regId = findPageIdBySlug('hướng-dẫn-đăng-ký/đăng-ký');
+    const buildId = findPageIdBySlug('build-đồng-hành') || 'p40';
+    const duoId = findPageIdBySlug('tính-build-cặp-đồng-hành') || 'p40b';
     const mainCats = CATS.filter(c => c.id !== 'home' && getCategoryPages(c.id).length > 0);
+    let recentIds = [];
+    try { recentIds = JSON.parse(localStorage.getItem('naruto_wiki_recent_v1') || '[]'); } catch {}
+    const recentPages = Array.isArray(recentIds)
+      ? recentIds.map(id => PAGES.find(p => p.id === id)).filter(Boolean).slice(0, 6)
+      : [];
     return `
       <div class="wiki-welcome-banner">
         <h3>Chào mừng đến với Naruto Wiki</h3>
-        <p>Tổng hợp đầy đủ <b>44 trang hướng dẫn</b>, <b>Cẩm nang 103 Nhiệm vụ</b> (sửa trực tiếp &amp; upload MP4) và <b>Thư viện Video</b> trong cùng một chỗ.</p>
+        <p>Tổng hợp đầy đủ <b>${PAGES.length} trang hướng dẫn</b>, <b>Cẩm nang 103 Nhiệm vụ</b> (checklist &amp; còn thiếu), <b>Duo Builder</b> và <b>Thư viện Video</b> trong cùng một chỗ.</p>
+        <div class="bg-quick-actions" style="margin-top:10px">
+          <button type="button" class="btn btn-sm btn-primary" data-jump="${esc(duoId)}">🛠️ Duo Builder</button>
+          <button type="button" class="btn btn-sm btn-ghost" data-jump="${esc(buildId)}">⚔️ Build Đồng hành</button>
+          <button type="button" class="btn btn-sm btn-ghost" id="backupExportBtn">💾 Xuất backup cá nhân (.json)</button>
+          <label class="btn btn-sm btn-ghost" style="cursor:pointer;margin:0">
+            📥 Nhập backup
+            <input type="file" id="backupImportInp" accept=".json,application/json" hidden />
+          </label>
+        </div>
       </div>
       <div class="wiki-hero-grid">
         <a class="wiki-hero-card primary" href="quests.html${qsSuffix}">
           <strong>📜 Cẩm nang Nhiệm vụ</strong>
-          <span>103 mốc GĐ 1 &amp; 2 · Phần thưởng, viết cách làm trực tiếp &amp; upload MP4</span>
+          <span>103 mốc GĐ 1 &amp; 2 · Checklist, phần thưởng còn thiếu &amp; upload MP4</span>
         </a>
         <a class="wiki-hero-card" href="videos.html${qsSuffix}">
           <strong>🎬 Thư viện Video</strong>
@@ -613,9 +637,10 @@
         </button>` : ''}
         ${donateId ? `<button type="button" class="wiki-hero-card" data-jump="${esc(donateId)}">
           <strong>🎁 Donate &amp; Giftcode</strong>
-          <span>Thông tin vũ khí VIP và 8 mã code mới nhất (bấm Copy nhanh)</span>
+          <span>Thông tin vũ khí VIP, Copy nhanh &amp; tick mã code đã nhập</span>
         </button>` : ''}
       </div>
+      ${recentPages.length ? renderDirectoryCards(recentPages, '🕘 Vừa xem gần đây') : ''}
       ${mainCats.map(cat => {
         const sub = getCategoryPages(cat.id).filter(p => !HUB_SLUGS.has(p.slug));
         return renderDirectoryCards(sub.slice(0, 6), `${CAT_ICONS[cat.id] || '📄'} ${esc(cat.title)} (${sub.length})`);
@@ -1037,6 +1062,23 @@
             </div>
             <h2>🛠️ ${esc(page.title)}</h2>
             <p style="margin:6px 0 0;color:var(--text-2);font-size:13.5px">Chọn 2 đồng hành, bậc mục tiêu và các Thiên phú muốn mở để tính tổng tài nguyên nâng cấp, điều kiện kích Thiên phú và độ tương thích đội hình.</p>
+            <div class="bg-quick-actions">
+              <button type="button" class="btn btn-sm btn-primary" id="duoShareBtn">🔗 Copy link cặp này</button>
+              <button type="button" class="btn btn-sm btn-ghost" id="duoSavePresetBtn">💾 Lưu preset</button>
+              <button type="button" class="btn btn-sm btn-ghost" data-jump="${esc(findPageIdBySlug('build-đồng-hành') || 'p40')}">⚔️ Xem Build Đồng hành</button>
+            </div>
+            ${(() => {
+              let presets = [];
+              try { presets = JSON.parse(localStorage.getItem('naruto_duo_presets_v1') || '[]'); } catch {}
+              if (!Array.isArray(presets) || !presets.length) return '';
+              return `<div class="bg-quick-actions" style="margin-top:8px">
+                <span class="field-hint">Preset đã lưu:</span>
+                ${presets.map((pr, idx) => `<span class="duo-preset-pill">
+                  <button type="button" class="chip duo-load-preset" data-pidx="${idx}">${esc(pr.label)}</button>
+                  <button type="button" class="duo-del-preset" data-pidx="${idx}" title="Xóa preset" aria-label="Xóa preset">&times;</button>
+                </span>`).join('')}
+              </div>`;
+            })()}
           </header>
 
           <div class="duo-grid">
@@ -1112,17 +1154,103 @@
                 : '<span class="field-hint">Các Thiên phú đã chọn không yêu cầu cấp Huyết kế.</span>'}
             </div>
             <div class="duo-subbox">
-              <div class="duo-subbox-title"><span>👥 Toàn bộ đồng hành cần có để kích hết các Thiên phú đã chọn (${combinedActivators.size} người)</span></div>
+              <div class="duo-subbox-title">
+                <span>👥 Toàn bộ đồng hành cần có để kích hết các Thiên phú đã chọn (${combinedActivators.size} người)</span>
+                <span class="field-hint">Bấm để đánh dấu đã sở hữu</span>
+              </div>
               <div class="pc-totals-grid">
-                ${combinedActivators.size
-                  ? [...combinedActivators.values()].map(a => {
-                      const inPair = a.normName === sumA.selfNorm || a.normName === sumB.selfNorm;
-                      return `<span class="reward-chip ${inPair ? 'cat-currency' : 'cat-material'}"><span class="reward-name">${esc(a.displayName)}${inPair ? ' (Có sẵn trong cặp!)' : ''}</span><span class="reward-qty">${esc(a.maxReq || 'Có mặt')}</span></span>`;
-                    }).join('')
-                  : '<span class="field-hint">Chưa có điều kiện đồng hành cho lựa chọn hiện tại.</span>'}
+                ${(() => {
+                  if (!combinedActivators.size) return '<span class="field-hint">Chưa có điều kiện đồng hành cho lựa chọn hiện tại.</span>';
+                  let owned = new Set();
+                  try { owned = new Set(JSON.parse(localStorage.getItem('naruto_owned_partners_v1') || '[]')); } catch {}
+                  return [...combinedActivators.values()].map(a => {
+                    const inPair = a.normName === sumA.selfNorm || a.normName === sumB.selfNorm;
+                    const isOwned = inPair || owned.has(a.normName);
+                    return `<button type="button" class="reward-chip duo-owned-toggle ${isOwned ? 'cat-exp is-owned' : 'cat-material'}" data-ownkey="${esc(a.normName)}" title="Bấm để đánh dấu đã sở hữu"><span class="reward-name">${isOwned ? '✅ ' : ''}${esc(a.displayName)}${inPair ? ' (Trong cặp)' : ''}</span><span class="reward-qty">${esc(a.maxReq || 'Có mặt')}</span></button>`;
+                  }).join('');
+                })()}
               </div>
             </div>
           </div>
+
+          <details class="duo-compat-card" open>
+            <summary style="cursor:pointer;font-weight:700;font-size:14px">⚖️ So sánh nhanh 2 đồng hành: ${esc(sumA.char.name)} vs ${esc(sumB.char.name)}</summary>
+            <div class="summary-table-wrap" style="margin-top:10px;overflow-x:auto">
+              <table class="summary-table bg-table">
+                <thead>
+                  <tr>
+                    <th>Tiêu chí</th>
+                    <th>${esc(sumA.char.name)} (${esc(sumA.char.tier)})</th>
+                    <th>${esc(sumB.char.name)} (${esc(sumB.char.tier)})</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Độ dễ nâng</strong></td>
+                    <td><span class="badge ${sumA.char.ease.cls}">${esc(sumA.char.ease.label)}</span></td>
+                    <td><span class="badge ${sumB.char.ease.cls}">${esc(sumB.char.ease.label)}</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Khoảng bậc đang tính</strong></td>
+                    <td>+${sumA.fromLv} → +${sumA.toLv}</td>
+                    <td>+${sumB.fromLv} → +${sumB.toLv}</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Bậc tối thiểu mở TP đã chọn</strong></td>
+                    <td>${sumA.minTpStep > 0 ? `${esc(sumA.char.tier)}+${sumA.minTpStep}` : '—'}</td>
+                    <td>${sumB.minTpStep > 0 ? `${esc(sumB.char.tier)}+${sumB.minTpStep}` : '—'}</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Huyết kế (KK) yêu cầu</strong></td>
+                    <td>${sumA.maxHuyetKe > 0 ? `KK ${sumA.maxHuyetKe} (đang có ${curKkA})` : 'Không yêu cầu'}</td>
+                    <td>${sumB.maxHuyetKe > 0 ? `KK ${sumB.maxHuyetKe} (đang có ${curKkB})` : 'Không yêu cầu'}</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Cấp nhân vật tối thiểu</strong></td>
+                    <td>${Math.max(sumA.upgradeReqLv, sumA.tpReqLv, hkA?.reqCharLv || 0) || '—'}</td>
+                    <td>${Math.max(sumB.upgradeReqLv, sumB.tpReqLv, hkB?.reqCharLv || 0) || '—'}</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Số đồng hành kích TP</strong></td>
+                    <td>${sumA.activators.size} người</td>
+                    <td>${sumB.activators.size} người</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Tài nguyên nâng (+${sumA.fromLv}→+${sumA.toLv} / +${sumB.fromLv}→+${sumB.toLv})</strong></td>
+                    <td>${sumA.upgradeTotals.length ? sumA.upgradeTotals.map(t => `${esc(t.name)}: <b>${fmtNum(t.qty)}</b>`).join('<br/>') : '<span class="field-hint">Chưa có bảng giá</span>'}</td>
+                    <td>${sumB.upgradeTotals.length ? sumB.upgradeTotals.map(t => `${esc(t.name)}: <b>${fmtNum(t.qty)}</b>`).join('<br/>') : '<span class="field-hint">Chưa có bảng giá</span>'}</td>
+                  </tr>
+                  ${[1, 2, 3, 4].map(n => {
+                    const bA = sumA.bonds.find(x => Number(x.num) === n);
+                    const bB = sumB.bonds.find(x => Number(x.num) === n);
+                    const tA = bA ? `<strong>${esc(bA.name || `TP ${n}`)}</strong>${(bA.effects||[]).length ? `<br/><small>${esc(bA.effects.join(' · '))}</small>` : ''}` : '<span class="field-hint">—</span>';
+                    const tB = bB ? `<strong>${esc(bB.name || `TP ${n}`)}</strong>${(bB.effects||[]).length ? `<br/><small>${esc(bB.effects.join(' · '))}</small>` : ''}` : '<span class="field-hint">—</span>';
+                    return `<tr><td><strong>Thiên phú ${n}</strong></td><td>${tA}</td><td>${tB}</td></tr>`;
+                  }).join('')}
+                </tbody>
+              </table>
+            </div>
+          </details>
+
+          <details class="duo-compat-card" id="duoBudgetDetails">
+            <summary style="cursor:pointer;font-weight:700;font-size:14px">🧮 Máy tính ngân sách: Tôi đang có X tài nguyên → nâng được tới +mấy?</summary>
+            <div style="margin-top:10px;display:flex;flex-direction:column;gap:10px">
+              <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+                <span class="field-hint">Tính cho:</span>
+                <select id="budgetSlotSel" style="background:var(--bg);color:var(--text);border:1px solid var(--border);border-radius:7px;padding:6px 10px;font-size:13px">
+                  <option value="a">ĐH 1: ${esc(sumA.char.name)} (${esc(sumA.char.tier)} · từ +${sumA.fromLv})</option>
+                  <option value="b">ĐH 2: ${esc(sumB.char.name)} (${esc(sumB.char.tier)} · từ +${sumB.fromLv})</option>
+                </select>
+                <span class="field-hint">Nhập số lượng bạn đang có rồi bấm <strong>Tính ngay</strong>:</span>
+              </div>
+              <div id="budgetInputsWrap" class="bg-set-grid"></div>
+              <div style="display:flex;gap:8px;flex-wrap:wrap">
+                <button type="button" class="btn btn-sm btn-primary" id="budgetCalcBtn">🧮 Tính bậc tối đa</button>
+                <button type="button" class="btn btn-sm btn-ghost" id="budgetResetBtn">↺ Xóa số đã nhập</button>
+              </div>
+              <div id="budgetResultBox" class="duo-subbox" style="display:none"></div>
+            </div>
+          </details>
 
           <details class="duo-compat-card">
             <summary style="cursor:pointer;font-weight:700;font-size:14px">📜 Bảng tra cứu Huyết kế chuẩn (KK 1 → 179 · Đã test thực tế tới Max Lv.119)</summary>
@@ -1214,6 +1342,875 @@
         renderArticle();
       });
     });
+
+    const shareBtn = document.getElementById('duoShareBtn');
+    if (shareBtn) {
+      shareBtn.addEventListener('click', () => {
+        const encSlot = (s) => [s.tier, s.name, s.fromLv, s.toLv, s.curKk || 0, [...(s.tps || [1,2,3,4])].join('.')].join(':');
+        const payload = encodeURIComponent(`${encSlot(state.duoBuilder.a)}|${encSlot(state.duoBuilder.b)}`);
+        const url = `${window.location.origin}${window.location.pathname}${window.location.search}#page-${encodeURIComponent(page.id)}&duo=${payload}`;
+        history.replaceState(null, '', url);
+        if (navigator.clipboard?.writeText) {
+          navigator.clipboard.writeText(url).then(() => showToast('Đã copy link cặp đồng hành!')).catch(() => showToast('Đã cập nhật URL để copy!'));
+        } else {
+          showToast('Đã cập nhật URL — bạn có thể copy trên thanh địa chỉ.');
+        }
+      });
+    }
+    const savePresetBtn = document.getElementById('duoSavePresetBtn');
+    if (savePresetBtn) {
+      savePresetBtn.addEventListener('click', () => {
+        const defaultName = `${sumA.char.name} + ${sumB.char.name}`;
+        const label = (window.prompt('Đặt tên cho preset đội hình:', defaultName) || '').trim();
+        if (!label) return;
+        let presets = [];
+        try { presets = JSON.parse(localStorage.getItem('naruto_duo_presets_v1') || '[]'); } catch {}
+        if (!Array.isArray(presets)) presets = [];
+        const pack = (s) => ({ tier: s.tier, name: s.name, fromLv: s.fromLv, toLv: s.toLv, curKk: s.curKk || 0, tps: [...(s.tps || [1,2,3,4])] });
+        presets.unshift({ label, a: pack(state.duoBuilder.a), b: pack(state.duoBuilder.b) });
+        if (presets.length > 12) presets = presets.slice(0, 12);
+        localStorage.setItem('naruto_duo_presets_v1', JSON.stringify(presets));
+        showToast(`Đã lưu preset "${label}"`);
+        renderArticle();
+      });
+    }
+    art.querySelectorAll('.duo-load-preset').forEach(btn => {
+      btn.addEventListener('click', () => {
+        let presets = [];
+        try { presets = JSON.parse(localStorage.getItem('naruto_duo_presets_v1') || '[]'); } catch {}
+        const pr = presets[Number(btn.dataset.pidx)];
+        if (!pr) return;
+        state.duoBuilder.a = { ...pr.a, tps: new Set(pr.a.tps || [1,2,3,4]) };
+        state.duoBuilder.b = { ...pr.b, tps: new Set(pr.b.tps || [1,2,3,4]) };
+        showToast(`Đã nạp preset "${pr.label}"`);
+        renderArticle();
+      });
+    });
+    art.querySelectorAll('.duo-del-preset').forEach(btn => {
+      btn.addEventListener('click', () => {
+        let presets = [];
+        try { presets = JSON.parse(localStorage.getItem('naruto_duo_presets_v1') || '[]'); } catch {}
+        presets.splice(Number(btn.dataset.pidx), 1);
+        localStorage.setItem('naruto_duo_presets_v1', JSON.stringify(presets));
+        renderArticle();
+      });
+    });
+    art.querySelectorAll('.duo-owned-toggle').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const key = btn.dataset.ownkey;
+        if (!key) return;
+        let owned = new Set();
+        try { owned = new Set(JSON.parse(localStorage.getItem('naruto_owned_partners_v1') || '[]')); } catch {}
+        if (owned.has(key)) owned.delete(key);
+        else owned.add(key);
+        localStorage.setItem('naruto_owned_partners_v1', JSON.stringify([...owned]));
+        renderArticle();
+      });
+    });
+
+    // Budget Planner: "I have X resources -> how high can I upgrade?"
+    const budgetSel = document.getElementById('budgetSlotSel');
+    const budgetWrap = document.getElementById('budgetInputsWrap');
+    const budgetOut = document.getElementById('budgetResultBox');
+    const renderBudgetInputs = () => {
+      if (!budgetSel || !budgetWrap) return;
+      const sum = budgetSel.value === 'b' ? sumB : sumA;
+      if (!sum.hasPriceData || !sum.tiers.length) {
+        budgetWrap.innerHTML = `<span class="field-hint">Chưa có bảng giá số lượng cho <b>${esc(sum.char.name)}</b>.</span>`;
+        if (budgetOut) budgetOut.style.display = 'none';
+        return;
+      }
+      const itemNames = new Set();
+      for (let i = sum.fromLv; i < sum.tiers.length; i++) {
+        for (const it of (sum.tiers[i]?.items || [])) itemNames.add(it.name);
+      }
+      let saved = {};
+      try { saved = JSON.parse(localStorage.getItem('naruto_budget_v1') || '{}'); } catch {}
+      budgetWrap.innerHTML = [...itemNames].map(name => `
+        <label class="duo-field">${esc(name)} đang có
+          <input type="number" class="budget-inp" data-bitem="${esc(name)}" min="0" value="${Number(saved[name]) || 0}" />
+        </label>`).join('') || '<span class="field-hint">Không có nguyên liệu nào trong khoảng bậc này.</span>';
+      if (budgetOut) budgetOut.style.display = 'none';
+    };
+    const calcBudget = () => {
+      if (!budgetSel || !budgetWrap || !budgetOut) return;
+      const sum = budgetSel.value === 'b' ? sumB : sumA;
+      if (!sum.hasPriceData || !sum.tiers.length) return;
+      const have = {};
+      budgetWrap.querySelectorAll('.budget-inp').forEach(inp => {
+        have[inp.dataset.bitem] = Math.max(0, Number(inp.value) || 0);
+      });
+      try { localStorage.setItem('naruto_budget_v1', JSON.stringify(have)); } catch {}
+      const spent = {};
+      let maxStep = sum.fromLv;
+      let nextShortfall = [];
+      for (let i = sum.fromLv; i < sum.tiers.length; i++) {
+        const t = sum.tiers[i];
+        const trial = { ...spent };
+        let ok = true;
+        const misses = [];
+        for (const it of (t?.items || [])) {
+          const need = (trial[it.name] || 0) + (Number(it.qty) || 0);
+          trial[it.name] = need;
+          const curHave = have[it.name] || 0;
+          if (need > curHave) {
+            ok = false;
+            misses.push({ name: it.name, short: need - curHave });
+          }
+        }
+        if (ok) {
+          Object.assign(spent, trial);
+          maxStep = i + 1;
+        } else {
+          nextShortfall = misses;
+          break;
+        }
+      }
+      const nextStepLabel = maxStep < sum.tiers.length ? `${sum.char.tier}+${maxStep + 1}` : null;
+      const reachedTarget = maxStep >= sum.toLv;
+      budgetOut.style.display = 'flex';
+      budgetOut.innerHTML = `
+        <div class="duo-subbox-title">
+          <span>Kết quả cho <strong>${esc(sum.char.name)}</strong> (từ +${sum.fromLv})</span>
+          <span class="badge ${reachedTarget ? 'badge-guided' : 'badge-edited'}">Nâng tối đa: ${esc(sum.char.tier)}+${maxStep}</span>
+        </div>
+        ${reachedTarget
+          ? `<div class="field-hint" style="color:#22c55e">✅ Đủ tài nguyên để lên mục tiêu <b>${esc(sum.char.tier)}+${sum.toLv}</b>!</div>`
+          : `<div class="field-hint">Chưa đủ lên mục tiêu <b>${esc(sum.char.tier)}+${sum.toLv}</b> (hiện lên tối đa được <b>+${maxStep}</b>).</div>`}
+        ${nextStepLabel && nextShortfall.length
+          ? `<div class="pc-totals-grid">${nextShortfall.map(m => `<span class="reward-chip cat-material"><span class="reward-name">Thiếu lên ${esc(nextStepLabel)}: ${esc(m.name)}</span><span class="reward-qty">× ${fmtNum(m.short)}</span></span>`).join('')}</div>`
+          : `<div class="field-hint">Bạn đã đủ tài nguyên tới bậc cao nhất trong bảng giá!</div>`}
+      `;
+    };
+    renderBudgetInputs();
+    budgetSel?.addEventListener('change', renderBudgetInputs);
+    document.getElementById('budgetCalcBtn')?.addEventListener('click', calcBudget);
+    document.getElementById('budgetResetBtn')?.addEventListener('click', () => {
+      try { localStorage.removeItem('naruto_budget_v1'); } catch {}
+      renderBudgetInputs();
+    });
+  }
+
+  // ==================== BUILD ĐỒNG HÀNH GUIDE ====================
+  function renderBuildGuidePage(art, page, prev, next, cat, catHubPage) {
+    const thatKiemId = findPageIdBySlug('shop-lvl-100-thất-kiếm') || 'p32';
+    const daQuyId = findPageIdBySlug('đá-quý') || 'p16';
+    const duoId = findPageIdBySlug('tính-build-cặp-đồng-hành') || 'p40b';
+    const imgCount = page.imgs?.length || 0;
+    const links = (page.contentLinks || []).filter(l => l && safeUrl(l.href));
+
+    state.lbImages = (page.imgs || []).map((im, i) => ({
+      src: safeUrl(typeof im === 'string' ? im : im.src),
+      alt: (typeof im === 'object' && im.alt) ? im.alt : `${page.title} — ảnh ${i + 1} / ${imgCount}`
+    })).filter(x => x.src);
+
+    const srcToLbIdx = new Map();
+    state.lbImages.forEach((im, i) => srcToLbIdx.set(im.src, i));
+
+    const renderImgGroup = (srcs, caption) => {
+      const items = srcs.map(src => {
+        const lbIdx = srcToLbIdx.has(src) ? srcToLbIdx.get(src) : 0;
+        return `
+          <figure class="wiki-inline-img">
+            <img src="${esc(src)}" alt="${esc(caption)}" loading="lazy" data-lbidx="${lbIdx}" title="Bấm để phóng to" />
+            <span class="wiki-inline-img-cap">Ảnh #${lbIdx + 1} · Bấm để phóng to</span>
+          </figure>`;
+      }).join('');
+      return srcs.length === 1 ? items : `<div class="wiki-inline-img-row">${items}</div>`;
+    };
+
+    const analysisLinkFor = (label) => {
+      const k = String(label || '').toLowerCase();
+      if (/^jin9\b/.test(k)) return 'p42';
+      if (/^jin1\b/.test(k)) return 'p43';
+      if (/^d4\b/.test(k)) return 'p44';
+      if (/^jin6\b/.test(k)) return 'p45';
+      if (/^hidan\b/.test(k)) return 'p46';
+      if (/^hanzo\b/.test(k)) return 'p41';
+      if (/hebi/.test(k)) return 'p47';
+      return '';
+    };
+
+    const renderPartnerBadges = (tier, names) => `
+      <div class="bg-tier-row">
+        <span class="badge ${tier === 'SSS' ? 'badge-milestone' : 'badge-edited'}">${esc(tier)}</span>
+        <div class="bg-chip-list">
+          ${names.map(n => {
+            const pid = analysisLinkFor(n);
+            return pid
+              ? `<button type="button" class="bg-partner-chip is-link" data-jump="${esc(pid)}" title="Mở bài phân tích ${esc(n)}">${esc(n)} ↗</button>`
+              : `<span class="bg-partner-chip">${esc(n)}</span>`;
+          }).join('')}
+        </div>
+      </div>`;
+
+    const renderGemsBlock = (title, note, gems) => `
+      <div class="bg-gem-box">
+        <div class="bg-gem-head">
+          <strong>${esc(title)}</strong>
+          ${note ? `<span class="field-hint">${esc(note)}</span>` : ''}
+        </div>
+        <div class="bg-gem-grid">
+          ${gems.map(g => `
+            <div class="bg-gem-slot">
+              <span class="bg-gem-name">${esc(g.name)}</span>
+              ${g.note ? `<small>${esc(g.note)}</small>` : ''}
+            </div>`).join('')}
+        </div>
+      </div>`;
+
+    const renderWeapons = (items) => `
+      <ul class="bg-weapon-list">
+        ${items.map(w => `<li><strong>${esc(w.name)}</strong> — ${esc(w.desc)}</li>`).join('')}
+      </ul>`;
+
+    const toc = [
+      { id: 'bg-gear', label: 'Tổng quan Trang bị Lục Đạo' },
+      { id: 'bg-main', label: 'Main: Nhân Vật Chính' },
+      { id: 'bg-dps', label: 'Full Sát Thương' },
+      { id: 'bg-nocc', label: 'Không có khống chế (CC)' },
+      { id: 'bg-tankcc', label: 'Tank Dame có choáng (CC)' }
+    ];
+
+    const tabsHtml = `
+      <div class="wiki-media-tabs" id="wikiMediaTabs">
+        <button type="button" class="tab ${state.mediaTab === 'all' ? 'active' : ''}" data-mtab="all">Bài viết đầy đủ</button>
+        <button type="button" class="tab ${state.mediaTab === 'text' ? 'active' : ''}" data-mtab="text">Chỉ chữ</button>
+        ${imgCount ? `<button type="button" class="tab ${state.mediaTab === 'imgs' ? 'active' : ''}" data-mtab="imgs">Thư viện ảnh <span class="tab-count">${imgCount}</span></button>` : ''}
+        ${links.length ? `<button type="button" class="tab ${state.mediaTab === 'links' ? 'active' : ''}" data-mtab="links">Liên kết <span class="tab-count">${links.length}</span></button>` : ''}
+      </div>`;
+
+    art.innerHTML = `
+      <div class="wiki-doc-layout">
+        <div class="wiki-doc-body">
+          <header class="wiki-art-head">
+            <div class="wiki-breadcrumb">
+              <button type="button" class="wiki-bc-btn" data-jump="${esc(PAGES[0].id)}">Trang chủ</button>
+              ${cat ? `<span>›</span>${catHubPage && catHubPage.id !== page.id ? `<button type="button" class="wiki-bc-btn" data-jump="${esc(catHubPage.id)}">${esc(cat.title)}</button>` : `<span>${esc(cat.title)}</span>`}` : ''}
+              <span>›</span><span>${esc(page.title)}</span>
+            </div>
+            <h2>⚔️ ${esc(page.title)}</h2>
+            <p class="bg-lead">Tổng hợp cách phối <strong>trang bị Lục Đạo (Lv 50 / 90 / 100)</strong>, <strong>Thất Kiếm</strong> và <strong>đá quý</strong> theo từng nhóm vai trò đồng hành.</p>
+            <div class="bg-quick-actions">
+              <button type="button" class="btn btn-sm btn-primary" data-jump="${esc(duoId)}">🛠️ Tính Build &amp; Ghép cặp</button>
+              <button type="button" class="btn btn-sm btn-ghost" data-jump="${esc(thatKiemId)}">🗡️ Xem SHOP LVL 100 (Thất Kiếm)</button>
+              <button type="button" class="btn btn-sm btn-ghost" data-jump="${esc(daQuyId)}">💎 Xem trang Đá Quý</button>
+              <span class="badge badge-edited">🖼 ${imgCount} ảnh</span>
+            </div>
+          </header>
+
+          ${tabsHtml}
+
+          <details class="wiki-toc-mobile">
+            <summary>Mục lục nhanh (${toc.length} phần)</summary>
+            <div class="wiki-toc-list">
+              ${toc.map(t => `<button type="button" class="wiki-toc-chip" data-toc="${esc(t.id)}">${esc(t.label)}</button>`).join('')}
+            </div>
+          </details>
+
+          <section class="wiki-sec-card" id="bg-gear">
+            <div class="wiki-sec-card-head">
+              <h3><span class="wiki-sec-num">#1</span><span>Tổng quan Trang bị Lục Đạo &amp; Thất Kiếm</span></h3>
+            </div>
+            <div class="wiki-sec-body">
+              <p>Ở các mốc <strong>Lv 50, Lv 90 và Lv 100</strong>, trang bị Lục Đạo có hiệu ứng đặc biệt — <strong>chỉ cần đeo 1 món</strong> là kích hoạt hiệu ứng của bộ đó.</p>
+              <div class="summary-table-wrap bg-table-wrap">
+                <table class="summary-table bg-table">
+                  <thead>
+                    <tr>
+                      <th>Giai đoạn</th>
+                      <th>Vị trí gợi ý</th>
+                      <th>Set / Trang bị</th>
+                      <th>Hiệu ứng chính</th>
+                      <th>Phù hợp với</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><span class="badge badge-note">Lv 50</span></td>
+                      <td rowspan="3">Áo, Đai lưng, Dây chuyền<br/><small>(Phòng TT / NT / AT)</small></td>
+                      <td><strong>Gama (Cóc)</strong></td>
+                      <td>Sát thương kỹ năng <strong>+15%</strong></td>
+                      <td>Tất cả đồng hành — <strong>bắt buộc nên có 1 món</strong></td>
+                    </tr>
+                    <tr>
+                      <td><span class="badge badge-note">Lv 50</span></td>
+                      <td><strong>Manda (Rắn)</strong></td>
+                      <td>Rút <strong>2% máu hiện tại</strong> của đối thủ mỗi hiệp</td>
+                      <td>Đồng hành chuyên boss (Hanzo) hoặc ăn boss nhanh</td>
+                    </tr>
+                    <tr>
+                      <td><span class="badge badge-note">Lv 50</span></td>
+                      <td><strong>Katsuyu (Sên)</strong></td>
+                      <td>Tăng <strong>15% sát thương chí mạng</strong></td>
+                      <td>Full dame / bạo kích cao (Tank không cần)</td>
+                    </tr>
+                    <tr>
+                      <td><span class="badge badge-edited">Lv 90</span></td>
+                      <td rowspan="3">Mũ (Phòng TK),<br/>Hộ Ngạch (HP)</td>
+                      <td><strong>Thể 9x</strong></td>
+                      <td><strong>+15% tỉ lệ choáng</strong></td>
+                      <td>Mọi đồng hành có CC (trừ Jin3, Jin4…)</td>
+                    </tr>
+                    <tr>
+                      <td><span class="badge badge-edited">Lv 90</span></td>
+                      <td><strong>Nhẫn 9x</strong></td>
+                      <td>Tăng <strong>15% sát thương gây ra</strong></td>
+                      <td>Tất cả đồng hành — <strong>nên có 1 món</strong></td>
+                    </tr>
+                    <tr>
+                      <td><span class="badge badge-edited">Lv 90</span></td>
+                      <td><strong>Ảo 9x</strong></td>
+                      <td>Hút máu = <strong>10% ST gây ra</strong> (tối đa 10k, theo liên kích)</td>
+                      <td>Nhiều skill liên kích (Jin9, Naruto SS, Kazekage, Jin1…)</td>
+                    </tr>
+                    <tr>
+                      <td><span class="badge badge-milestone">Lv 100</span></td>
+                      <td>Vũ khí</td>
+                      <td><strong>7 thanh Thất Kiếm</strong></td>
+                      <td>Hiệu ứng riêng theo từng thanh</td>
+                      <td>
+                        Build theo tình huống —
+                        <button type="button" class="link-btn" data-jump="${esc(thatKiemId)}">Mở chi tiết Thất Kiếm →</button>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="w-callout">Ví dụ hiệu ứng <strong>Manda (Rắn)</strong>: mục tiêu có 100M máu thì hiệp 1 rút 2% (2M), hiệp 2 rút 2% của 98M… rất mạnh khi đánh boss máu lớn.</div>
+            </div>
+          </section>
+
+          <section class="wiki-sec-card bg-arch-card" id="bg-main">
+            <div class="wiki-sec-card-head">
+              <h3><span class="wiki-sec-num">#2</span><span>Main: Nhân Vật Chính</span></h3>
+              <span class="badge badge-guided">Hướng Tank / CC</span>
+            </div>
+            <div class="wiki-sec-body">
+              ${renderImgGroup([
+                'images/wiki/build-dong-hanh/img-00.png',
+                'images/wiki/build-dong-hanh/img-01.png',
+                'images/wiki/build-dong-hanh/img-02.png'
+              ], 'Build Main - Nhân Vật Chính')}
+
+              <h4 class="bg-subhead">🗡️ Vũ khí khuyên dùng</h4>
+              ${renderWeapons([
+                { name: 'Shibuki (Cây Ảo)', desc: 'Khỏi xài đá tốc vì tự động được ra đòn trước nếu thua tốc và né hiệp đầu tiên. Nếu không sốc được trong 1 chuỗi CC sẽ mất lợi thế khi đánh dài hơi.' },
+                { name: 'VIP 9', desc: 'Vũ khí OP thứ 2 của Main. Chỉ số thủ của Main vượt trội hơn cả đồng hành SS nên sát thương kết liễu phụ thuộc vào dame đốt.' },
+                { name: 'VIP 11', desc: 'Main cầm VIP 11 cực mạnh, gần như chỉ ngại kèo Jin6 / Hanzo.' }
+              ])}
+
+              <h4 class="bg-subhead">🛡️ Trang bị Lục Đạo, Ashi &amp; Pet</h4>
+              <div class="bg-set-grid">
+                <div class="bg-set-box">
+                  <strong>Trước Lv 120</strong>
+                  <ul class="w-list">
+                    <li><strong>3 món Thể 9x</strong> — lấy khống chế (CC)</li>
+                    <li><strong>1 Nhẫn 9x</strong> — thêm sát thương</li>
+                    <li><strong>1 Ảo 9x</strong> — lấy hồi phục</li>
+                  </ul>
+                </div>
+                <div class="bg-set-box">
+                  <strong>Khi lên Lv 120</strong>
+                  <ul class="w-list">
+                    <li><strong>1 món 120</strong> (HP)</li>
+                    <li><strong>1 Ảo 9x · 1 Nhẫn 9x · 1 Thể 9x · 1 Gama 50</strong></li>
+                  </ul>
+                </div>
+              </div>
+              <div class="bg-extra-pills">
+                <span class="reward-chip cat-material"><span class="reward-name">Ashi</span><span class="reward-qty">Full Thủ + Chống + Máu</span></span>
+                <span class="reward-chip cat-currency"><span class="reward-name">Pet</span><span class="reward-qty">7 Vĩ / 8 Vĩ</span></span>
+              </div>
+
+              <h4 class="bg-subhead">💎 Cơ cấu đá quý tham khảo</h4>
+              ${renderGemsBlock('Main hướng Tank', 'Đủ bền để câu CC & dame đốt', [
+                { name: 'Chính xác' },
+                { name: 'Dẻo dai' },
+                { name: 'Sinh Mệnh (HP)' },
+                { name: 'Phòng TK' },
+                { name: 'Chống đỡ' },
+                { name: 'Phòng HP / Bị động' }
+              ])}
+              <div class="w-callout">Lưu ý: <strong>Đá Né</strong> chỉ dùng cho Main Ảo cầm VIP 9 để one-hit boss, cơ bản không cần thiết.</div>
+              ${renderImgGroup([
+                'images/wiki/build-dong-hanh/img-03.png',
+                'images/wiki/build-dong-hanh/img-04.png'
+              ], 'Đá quý Main tham khảo')}
+            </div>
+          </section>
+
+          <section class="wiki-sec-card bg-arch-card" id="bg-dps">
+            <div class="wiki-sec-card-head">
+              <h3><span class="wiki-sec-num">#3</span><span>Đồng hành Full Sát Thương</span></h3>
+              <span class="badge badge-video">Full DPS / Sốc dame</span>
+            </div>
+            <div class="wiki-sec-body">
+              <div class="bg-tier-box">
+                ${renderPartnerBadges('SSS', ['Jin7', 'Jin9', 'Jin8 (full dame)', 'Kabuto (full dame)', 'Jin1 (full dame)'])}
+                ${renderPartnerBadges('SS', ['Mizukage (full dame)', 'Tsuchikage', 'Naruto SS', 'D3', 'Raikage', 'Kazekage (full dame)'])}
+              </div>
+              ${renderImgGroup(['images/wiki/build-dong-hanh/img-05.png'], 'Build đồng hành Full Sát Thương')}
+
+              <h4 class="bg-subhead">🗡️ Vũ khí khuyên dùng</h4>
+              ${renderWeapons([
+                { name: 'Nuibari (Cây Roi)', desc: 'Phù hợp cho đồng hành Nhẫn thuật one-hit nhờ bỏ qua phòng thủ và cộng thêm chỉ số tất sát.' },
+                { name: 'Hiramekarei (Cây Ván)', desc: 'Buff dame ổn định lâu dài, không phụ thuộc may rủi như Nuibari.' },
+                { name: 'Kabutowari (Cây Phá Kích)', desc: 'Khắc chế các đồng hành có bị động cao như Mizukage, Jin1, D1.' },
+                { name: 'Shibuki', desc: 'Không cần đá tốc (ưu tiên dame trước nếu thua tốc và né hiệp đầu). Nếu không sốc được trong 1 chuỗi CC sẽ mất lợi thế khi đánh dài hơi.' },
+                { name: 'Kiba (Cây Chính Xác)', desc: 'Dùng khi đối thủ có né cao hơn chính xác bản thân khoảng 4–5k.' }
+              ])}
+
+              <h4 class="bg-subhead">🛡️ Trang bị Lục Đạo</h4>
+              <div class="bg-set-grid">
+                <div class="bg-set-box">
+                  <strong>3 món bắt buộc</strong>
+                  <ul class="w-list">
+                    <li><strong>1 Gama 50</strong> (+15% ST kỹ năng)</li>
+                    <li><strong>1 Nhẫn 90</strong> (+15% ST gây ra)</li>
+                    <li><strong>1 Sên / Katsuyu 50</strong> (+15% ST chí mạng)</li>
+                  </ul>
+                </div>
+                <div class="bg-set-box">
+                  <strong>2 món phụ</strong>
+                  <ul class="w-list">
+                    <li><strong>1 Thể thuật</strong> — lấy hiệu ứng CC</li>
+                    <li><strong>1 Ảo 90</strong> — hút máu (hợp nhiều liên kích)</li>
+                    <li>Không có liên kích → thay Ảo bằng <strong>món Máu 120</strong></li>
+                  </ul>
+                </div>
+              </div>
+
+              <h4 class="bg-subhead">💎 Cơ cấu đá quý tham khảo</h4>
+              <div class="bg-gem-pair">
+                ${renderGemsBlock('All-in (Được ăn cả ngã về không)', 'Jin7, Mizukage, Tsuchikage, Naruto SS', [
+                  { name: 'Công TK' },
+                  { name: 'Công HP' },
+                  { name: 'Tốc đánh' },
+                  { name: 'Chính xác' },
+                  { name: 'Phá kích' },
+                  { name: 'Bạo kích' }
+                ])}
+                ${renderGemsBlock('Tank Dame đánh lâu dài', 'Jin9, Kabuto, Mizukage', [
+                  { name: 'Máu (HP)', note: 'Đá 5 là dùng được' },
+                  { name: 'Dẻo dai', note: 'Chống sốc dame ngược' },
+                  { name: 'Tốc đánh', note: 'Thua tốc → thay Phòng TK' },
+                  { name: 'Chính xác' },
+                  { name: 'Phá kích' },
+                  { name: 'Bạo kích' }
+                ])}
+              </div>
+            </div>
+          </section>
+
+          <section class="wiki-sec-card bg-arch-card" id="bg-nocc">
+            <div class="wiki-sec-card-head">
+              <h3><span class="wiki-sec-num">#4</span><span>Đồng hành không có kỹ năng khống chế (CC)</span></h3>
+              <span class="badge badge-note">Khuyên dùng Full Tank</span>
+            </div>
+            <div class="wiki-sec-body">
+              <div class="bg-tier-box">
+                ${renderPartnerBadges('SSS', ['Jin3', 'Jin4'])}
+                ${renderPartnerBadges('SS', ['Zetsu', 'D5', 'Deidara', 'Tobi', 'Sasori', 'Uchiha Obito'])}
+              </div>
+              ${renderImgGroup(['images/wiki/build-dong-hanh/img-06.png'], 'Build đồng hành không có khống chế (CC)')}
+
+              <h4 class="bg-subhead">🗡️ Vũ khí khuyên dùng</h4>
+              ${renderWeapons([
+                { name: 'Kabutowari (Cây Phá Kích)', desc: 'Khắc chế đồng hành có bị động như Mizukage, Jin1, D1; tương tác dame cực tốt với Jin3, Jin4, Madara Lục Đạo.' },
+                { name: 'VIP 9', desc: 'Dame đốt cực ngon cho các trận đấu dài hơi.' }
+              ])}
+
+              <h4 class="bg-subhead">🛡️ Trang bị Lục Đạo (Bắt buộc)</h4>
+              <div class="bg-extra-pills">
+                <span class="reward-chip cat-currency"><span class="reward-name">1 Gama 50</span></span>
+                <span class="reward-chip cat-currency"><span class="reward-name">3 Nhẫn 90</span></span>
+                <span class="reward-chip cat-currency"><span class="reward-name">1 Ảo 90</span></span>
+              </div>
+
+              <h4 class="bg-subhead">💎 Cơ cấu đá quý tham khảo</h4>
+              ${renderGemsBlock('Full Tank', 'Jin3, Jin4, Zetsu', [
+                { name: 'Máu (HP)', note: 'Đá 5 là dùng được' },
+                { name: 'Dẻo dai', note: 'Chống sốc dame ngược' },
+                { name: 'Chính xác' },
+                { name: 'Phòng TK' },
+                { name: 'Phá kích' },
+                { name: 'Chống đỡ', note: 'Nên dùng set Chống đỡ 10' }
+              ])}
+            </div>
+          </section>
+
+          <section class="wiki-sec-card bg-arch-card" id="bg-tankcc">
+            <div class="wiki-sec-card-head">
+              <h3><span class="wiki-sec-num">#5</span><span>Đồng hành Tank Dame có kỹ năng choáng (CC)</span></h3>
+              <span class="badge badge-edited">Đa dụng / Bền</span>
+            </div>
+            <div class="wiki-sec-body">
+              <div class="bg-tier-box">
+                ${renderPartnerBadges('SSS', ['Jin5', 'Kabuto', 'Jin8', 'Jin1', 'Madara Lục Đạo'])}
+                ${renderPartnerBadges('SS', ['Tsuchikage', 'Mizukage', 'D4'])}
+              </div>
+              ${renderImgGroup([
+                'images/wiki/build-dong-hanh/img-07.png',
+                'images/wiki/build-dong-hanh/img-08.png'
+              ], 'Build đồng hành Tank Dame có CC')}
+
+              <h4 class="bg-subhead">🗡️ Vũ khí khuyên dùng</h4>
+              ${renderWeapons([
+                { name: 'Thất Kiếm theo nhu cầu', desc: 'Tùy đội hình chọn Thể / Samehada / VIP 9 / Chính xác (Kiba).' },
+                { name: 'Ưu tiên khi ít buff', desc: 'Nên lấy cây Thất Kiếm Thể 9x.' }
+              ])}
+
+              <h4 class="bg-subhead">🛡️ Trang bị Lục Đạo</h4>
+              <p><strong>Khung bắt buộc:</strong> 1 Gama 50 · 1 Nhẫn 90 · 1 Thể 90.</p>
+              <div class="bg-set-grid">
+                <div class="bg-set-box">
+                  <strong>Set 1: Tank Dame (Jin8, Kabuto)</strong>
+                  <p>Thất Kiếm · 1 Thể · 1 món Phòng TK 120 · 1 Ảo 9x · 1 Gama · 1 Nhẫn.</p>
+                </div>
+                <div class="bg-set-box">
+                  <strong>Set 2: Thuần Tank Dame (D4, Jin8, Raikage)</strong>
+                  <p>Thất Kiếm · 3 Thể · 1 Nhẫn · 1 Gama.<br/><small>Tối ưu set 3 món lấy <strong>54k máu</strong> cho đồng hành ít liên kích (bỏ Ảo 90).</small></p>
+                </div>
+              </div>
+
+              <h4 class="bg-subhead">💎 Cơ cấu đá quý tham khảo</h4>
+              ${renderGemsBlock('Tank Dame cân bằng', 'Đủ trâu & giữ được áp lực CC', [
+                { name: 'Máu (HP)', note: 'Đá 5 là dùng được' },
+                { name: 'Dẻo dai', note: 'Chống sốc dame ngược' },
+                { name: 'Chính xác' },
+                { name: 'Phòng TK' },
+                { name: 'Phá kích', note: 'Hoặc thay bằng Phòng HP' },
+                { name: 'Chống đỡ', note: 'Nên dùng set Chống đỡ 10' }
+              ])}
+            </div>
+          </section>
+
+          <div class="wiki-pager">
+            ${prev ? `<button type="button" class="btn btn-ghost" data-jump="${esc(prev.id)}">← ${esc(prev.title)}</button>` : '<span></span>'}
+            ${next ? `<button type="button" class="btn btn-primary" data-jump="${esc(next.id)}">${esc(next.title)} →</button>` : '<span></span>'}
+          </div>
+        </div>
+
+        <aside class="wiki-toc-rail" aria-label="Mục lục trang">
+          <div class="wiki-toc-rail-title">Trong trang này (${toc.length})</div>
+          <div class="wiki-toc-rail-list">
+            ${toc.map((t, i) => `<button type="button" class="wiki-toc-link ${i === 0 ? 'active' : ''}" data-toc="${esc(t.id)}">${esc(t.label)}</button>`).join('')}
+          </div>
+        </aside>
+      </div>`;
+
+    art.querySelectorAll('[data-jump]').forEach(btn => btn.addEventListener('click', () => selectPage(btn.dataset.jump)));
+    art.querySelectorAll('[data-mtab]').forEach(btn => btn.addEventListener('click', () => {
+      state.mediaTab = btn.dataset.mtab;
+      renderArticle();
+    }));
+    art.querySelectorAll('[data-lbidx]').forEach(img => {
+      img.addEventListener('click', () => openLightbox(Number(img.dataset.lbidx)));
+    });
+    art.querySelectorAll('[data-toc]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const el = document.getElementById(btn.dataset.toc);
+        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        const det = btn.closest('details');
+        if (det) det.removeAttribute('open');
+      });
+    });
+
+    if (tocObserver) tocObserver.disconnect();
+    const tocLinks = [...art.querySelectorAll('.wiki-toc-link')];
+    if (tocLinks.length && 'IntersectionObserver' in window) {
+      tocObserver = new IntersectionObserver(entries => {
+        const visible = entries.filter(e => e.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+        if (!visible.length) return;
+        const id = visible[0].target.id;
+        tocLinks.forEach(l => l.classList.toggle('active', l.dataset.toc === id));
+      }, { rootMargin: '-90px 0px -65% 0px', threshold: 0.01 });
+      toc.forEach(t => {
+        const el = document.getElementById(t.id);
+        if (el) tocObserver.observe(el);
+      });
+    }
+  }
+
+  // ==================== PARTNER ANALYSIS PAGES (p41–p47) ====================
+  function renderAnalysisCharPage(art, page, prev, next, cat, catHubPage, analysisChar) {
+    const buildId = findPageIdBySlug('build-đồng-hành') || 'p40';
+    const duoId = findPageIdBySlug('tính-build-cặp-đồng-hành') || 'p40b';
+    const thatKiemId = findPageIdBySlug('shop-lvl-100-thất-kiếm') || 'p32';
+    const imgCount = page.imgs?.length || 0;
+    const vidCount = page.iframes?.length || 0;
+    const links = (page.contentLinks || []).filter(l => l && safeUrl(l.href));
+
+    state.lbImages = (page.imgs || []).map((im, i) => ({
+      src: safeUrl(typeof im === 'string' ? im : im.src),
+      alt: (typeof im === 'object' && im.alt) ? im.alt : `${page.title} — ảnh ${i + 1} / ${imgCount}`
+    })).filter(x => x.src);
+
+    const srcToLbIdx = new Map();
+    state.lbImages.forEach((im, i) => srcToLbIdx.set(im.src, i));
+
+    // Group blocks into clean sections
+    const sections = [];
+    let current = { id: 'an-sec-0', title: null, items: [], kind: 'default' };
+    const detectKind = (title) => {
+      const t = String(title || '').toLowerCase();
+      if (/^ưu điểm/i.test(t)) return 'pros';
+      if (/^nhược điểm/i.test(t)) return 'cons';
+      if (/^kỹ năng/i.test(t)) return 'skills';
+      if (/^thiên phú/i.test(t)) return 'talents';
+      if (/video/i.test(t)) return 'video';
+      return 'default';
+    };
+
+    for (const b of (page.blocks || [])) {
+      if (!b || !b.type) continue;
+      if (b.type === 'heading') {
+        if (current.title !== null || current.items.length > 0) sections.push(current);
+        const hTitle = String(b.text || '').trim();
+        current = { id: `an-sec-${sections.length + 1}`, title: hTitle, items: [], kind: detectKind(hTitle) };
+      } else {
+        current.items.push(b);
+      }
+    }
+    if (current.title !== null || current.items.length > 0) sections.push(current);
+
+    const formatRichLine = (line) => {
+      const lm = line.match(/^([A-Za-zÀ-ỹ0-9\s/()]+?)\s*:\s*(.+)$/);
+      if (lm && lm[1].length <= 36 && /^(Ashi|Đá|Đá quý|Bát môn|Pet|Trang bị|Vũ khí|Combo|Đồng hành đi cùng|Lối chơi|Hồi chiêu|Tiêu hao|Lưu ý|Tóm lại|Đặc biệt|Cấp SSS|Cấp SS|QTE|Shibuki|Nuibari|Hiramekarei|Kabutowari|Kiba|VIP\s*\d+)/i.test(lm[1])) {
+        return `<strong>${esc(lm[1])}:</strong> ${esc(lm[2])}`;
+      }
+      return esc(line);
+    };
+
+    const renderSectionBody = (sec) => {
+      const parts = [];
+      let imgBuf = [];
+      let vidBuf = [];
+      let skillBuf = null;
+
+      const flushImgs = () => {
+        if (!imgBuf.length) return;
+        const html = imgBuf.map(im => {
+          const lbIdx = srcToLbIdx.has(im.src) ? srcToLbIdx.get(im.src) : 0;
+          return `
+            <figure class="wiki-inline-img">
+              <img src="${esc(im.src)}" alt="${esc(im.alt || sec.title || page.title)}" loading="lazy" data-lbidx="${lbIdx}" title="Bấm để phóng to" />
+              <span class="wiki-inline-img-cap">Ảnh #${lbIdx + 1} · Bấm để phóng to</span>
+            </figure>`;
+        }).join('');
+        parts.push(imgBuf.length === 1 ? html : `<div class="wiki-inline-img-row">${html}</div>`);
+        imgBuf = [];
+      };
+
+      const flushVids = () => {
+        if (!vidBuf.length) return;
+        vidBuf.forEach(v => {
+          parts.push(`
+            <div class="wiki-inline-video">
+              <div class="wiki-vid-head">
+                <span>🎬 ${esc(v.title || 'Video tham khảo')}</span>
+                <a href="${esc(v.embSrc.replace('/embed/', '/watch?v='))}" target="_blank" rel="noopener noreferrer">Mở ↗</a>
+              </div>
+              <div class="video-frame"><iframe src="${esc(v.embSrc)}" title="${esc(v.title || 'Video')}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+            </div>`);
+        });
+        vidBuf = [];
+      };
+
+      const flushSkill = () => {
+        if (!skillBuf) return;
+        parts.push(`
+          <div class="an-skill-card">
+            <div class="an-skill-head">
+              <strong>${esc(skillBuf.title)}</strong>
+              <div class="an-skill-meta">
+                ${skillBuf.cd ? `<span class="badge badge-note">⏱ ${esc(skillBuf.cd)}</span>` : ''}
+                ${skillBuf.cost ? `<span class="badge badge-edited">⚡ ${esc(skillBuf.cost)}</span>` : ''}
+              </div>
+            </div>
+            ${skillBuf.lines.map(l => `<p>${formatRichLine(l)}</p>`).join('')}
+          </div>`);
+        skillBuf = null;
+      };
+
+      for (const item of sec.items) {
+        if (item.type === 'img') {
+          const src = safeUrl(item.src);
+          if (!src) continue;
+          flushSkill(); flushVids();
+          imgBuf.push({ src, alt: item.alt || null });
+          continue;
+        }
+        flushImgs();
+
+        if (item.type === 'video') {
+          const embSrc = normalizeEmbedSrc(item);
+          if (!embSrc) continue;
+          flushSkill();
+          vidBuf.push({ embSrc, title: item.title || sec.title || 'Video tham khảo' });
+          continue;
+        }
+        flushVids();
+
+        const line = String(item.text || '').trim();
+        if (!line) continue;
+
+        if (sec.kind === 'skills') {
+          if (/^Kỹ năng\s+\d+/i.test(line)) {
+            flushSkill();
+            skillBuf = { title: line, cd: '', cost: '', lines: [] };
+            continue;
+          }
+          if (skillBuf) {
+            if (/^Hồi chiêu\s*:/i.test(line)) {
+              skillBuf.cd = line.replace(/^Hồi chiêu\s*:\s*/i, '').trim();
+              continue;
+            }
+            if (/^Tiêu hao\s*:/i.test(line) && line.length < 40) {
+              skillBuf.cost = line.replace(/^Tiêu hao\s*:\s*/i, '').trim();
+              continue;
+            }
+            skillBuf.lines.push(line);
+            continue;
+          }
+        }
+
+        if (/^(=>|Lưu ý|Mẹo|Chú ý|Quan trọng|Tóm lại)/i.test(line)) {
+          parts.push(`<div class="w-callout">${formatRichLine(line)}</div>`);
+          continue;
+        }
+
+        parts.push(`<p>${formatRichLine(line)}</p>`);
+      }
+      flushSkill();
+      flushImgs();
+      flushVids();
+      return parts.join('') || '<p style="color:var(--text-3);font-style:italic">(Xem tiếp mục bên dưới)</p>';
+    };
+
+    const toc = sections.filter(s => s.title).map(s => ({
+      id: s.id,
+      label: s.title.length > 42 ? `${s.title.slice(0, 40)}…` : s.title
+    }));
+
+    const tabsHtml = `
+      <div class="wiki-media-tabs" id="wikiMediaTabs">
+        <button type="button" class="tab ${state.mediaTab === 'all' ? 'active' : ''}" data-mtab="all">Bài viết đầy đủ</button>
+        <button type="button" class="tab ${state.mediaTab === 'text' ? 'active' : ''}" data-mtab="text">Chỉ chữ</button>
+        ${vidCount ? `<button type="button" class="tab ${state.mediaTab === 'vids' ? 'active' : ''}" data-mtab="vids">Video <span class="tab-count">${vidCount}</span></button>` : ''}
+        ${imgCount ? `<button type="button" class="tab ${state.mediaTab === 'imgs' ? 'active' : ''}" data-mtab="imgs">Thư viện ảnh <span class="tab-count">${imgCount}</span></button>` : ''}
+        ${links.length ? `<button type="button" class="tab ${state.mediaTab === 'links' ? 'active' : ''}" data-mtab="links">Liên kết <span class="tab-count">${links.length}</span></button>` : ''}
+      </div>`;
+
+    const sp = analysisChar ? hasSpecialCost(analysisChar.tier, analysisChar.name) : false;
+
+    const sectionIcon = (kind) => {
+      if (kind === 'pros') return '✅ ';
+      if (kind === 'cons') return '⚠️ ';
+      if (kind === 'skills') return '🔥 ';
+      if (kind === 'talents') return '✨ ';
+      if (kind === 'video') return '🎬 ';
+      return '';
+    };
+
+    const cardsHtml = sections.map((sec, sIdx) => {
+      const cls = sec.kind === 'pros' ? 'an-card-pros'
+        : sec.kind === 'cons' ? 'an-card-cons'
+        : '';
+      const head = sec.title ? `
+        <div class="wiki-sec-card-head">
+          <h3><span class="wiki-sec-num">#${sIdx + 1}</span><span>${sectionIcon(sec.kind)}${esc(sec.title)}</span></h3>
+        </div>` : '';
+      return `
+        <section class="wiki-sec-card an-sec-card ${cls}" id="${esc(sec.id)}">
+          ${head}
+          <div class="wiki-sec-body">${renderSectionBody(sec)}</div>
+        </section>`;
+    }).join('');
+
+    const showRail = toc.length >= 2;
+    art.innerHTML = `
+      <div class="wiki-doc-layout ${showRail ? '' : 'no-rail'}">
+        <div class="wiki-doc-body">
+          <header class="wiki-art-head">
+            <div class="wiki-breadcrumb">
+              <button type="button" class="wiki-bc-btn" data-jump="${esc(PAGES[0].id)}">Trang chủ</button>
+              ${cat ? `<span>›</span>${catHubPage && catHubPage.id !== page.id ? `<button type="button" class="wiki-bc-btn" data-jump="${esc(catHubPage.id)}">${esc(cat.title)}</button>` : `<span>${esc(cat.title)}</span>`}` : ''}
+              <span>›</span><span>${esc(page.title)}</span>
+            </div>
+            <h2>${esc(page.title)}</h2>
+            <div class="bg-quick-actions">
+              ${analysisChar ? `<button type="button" class="wiki-char-cost-btn ${sp ? 'is-special' : ''}" data-charcost="${esc(analysisChar.name)}" data-chartier="${esc(analysisChar.tier)}">${sp ? '⭐ Giá nâng bậc riêng' : `💰 Giá nâng bậc (${analysisChar.tier})`}</button>` : ''}
+              <button type="button" class="btn btn-sm btn-primary" data-jump="${esc(duoId)}">🛠️ Ghép cặp (Duo Builder)</button>
+              <button type="button" class="btn btn-sm btn-ghost" data-jump="${esc(buildId)}">⚔️ Build Đồng hành</button>
+              <button type="button" class="btn btn-sm btn-ghost" data-jump="${esc(thatKiemId)}">🗡️ Thất Kiếm (Lv 100)</button>
+              ${vidCount ? `<span class="badge badge-video">🎬 ${vidCount} video</span>` : ''}
+              ${imgCount ? `<span class="badge badge-edited">🖼 ${imgCount} ảnh</span>` : ''}
+            </div>
+          </header>
+
+          ${tabsHtml}
+
+          ${showRail ? `
+            <details class="wiki-toc-mobile">
+              <summary>Mục lục nhanh (${toc.length} phần)</summary>
+              <div class="wiki-toc-list">
+                ${toc.map(t => `<button type="button" class="wiki-toc-chip" data-toc="${esc(t.id)}">${esc(t.label)}</button>`).join('')}
+              </div>
+            </details>` : ''}
+
+          ${cardsHtml}
+
+          <div class="wiki-pager">
+            ${prev ? `<button type="button" class="btn btn-ghost" data-jump="${esc(prev.id)}">← ${esc(prev.title)}</button>` : '<span></span>'}
+            ${next ? `<button type="button" class="btn btn-primary" data-jump="${esc(next.id)}">${esc(next.title)} →</button>` : '<span></span>'}
+          </div>
+        </div>
+
+        ${showRail ? `
+          <aside class="wiki-toc-rail" aria-label="Mục lục trang">
+            <div class="wiki-toc-rail-title">Trong trang này (${toc.length})</div>
+            <div class="wiki-toc-rail-list">
+              ${toc.map((t, i) => `<button type="button" class="wiki-toc-link ${i === 0 ? 'active' : ''}" data-toc="${esc(t.id)}">${esc(t.label)}</button>`).join('')}
+            </div>
+          </aside>` : ''}
+      </div>`;
+
+    art.querySelectorAll('[data-jump]').forEach(btn => btn.addEventListener('click', () => selectPage(btn.dataset.jump)));
+    art.querySelectorAll('[data-mtab]').forEach(btn => btn.addEventListener('click', () => {
+      state.mediaTab = btn.dataset.mtab;
+      renderArticle();
+    }));
+    art.querySelectorAll('[data-lbidx]').forEach(img => {
+      img.addEventListener('click', () => openLightbox(Number(img.dataset.lbidx)));
+    });
+    art.querySelectorAll('[data-charcost]').forEach(btn => {
+      btn.addEventListener('click', () => openPartnerModal(btn.dataset.chartier, btn.dataset.charcost, 'view'));
+    });
+    art.querySelectorAll('[data-toc]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const el = document.getElementById(btn.dataset.toc);
+        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        const det = btn.closest('details');
+        if (det) det.removeAttribute('open');
+      });
+    });
+
+    if (tocObserver) tocObserver.disconnect();
+    const tocLinks = [...art.querySelectorAll('.wiki-toc-link')];
+    if (tocLinks.length && 'IntersectionObserver' in window) {
+      tocObserver = new IntersectionObserver(entries => {
+        const visible = entries.filter(e => e.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+        if (!visible.length) return;
+        const id = visible[0].target.id;
+        tocLinks.forEach(l => l.classList.toggle('active', l.dataset.toc === id));
+      }, { rootMargin: '-90px 0px -65% 0px', threshold: 0.01 });
+      toc.forEach(t => {
+        const el = document.getElementById(t.id);
+        if (el) tocObserver.observe(el);
+      });
+    }
   }
 
   // ==================== ARTICLE ====================
@@ -1234,6 +2231,17 @@
     if (page.slug === 'phân-tích-đồng-hành/tính-build-cặp-đồng-hành') {
       if (tocObserver) tocObserver.disconnect();
       renderDuoBuilderPage(art, page, prev, next, cat, catHubPage);
+      return;
+    }
+
+    if (page.slug === 'phân-tích-đồng-hành/build-đồng-hành' && state.mediaTab === 'all') {
+      renderBuildGuidePage(art, page, prev, next, cat, catHubPage);
+      return;
+    }
+
+    const analysisCharForPage = ANALYSIS_CHAR_MAP[page.slug] || null;
+    if (analysisCharForPage && state.mediaTab === 'all') {
+      renderAnalysisCharPage(art, page, prev, next, cat, catHubPage, analysisCharForPage);
       return;
     }
 
@@ -1447,6 +2455,64 @@
           showToast(btn.dataset.copycode);
         }
       });
+    });
+    art.querySelectorAll('.code-used-cb').forEach(cb => {
+      cb.addEventListener('change', () => {
+        let used = new Set();
+        try { used = new Set(JSON.parse(localStorage.getItem('naruto_used_codes_v1') || '[]')); } catch {}
+        if (cb.checked) used.add(cb.dataset.code);
+        else used.delete(cb.dataset.code);
+        localStorage.setItem('naruto_used_codes_v1', JSON.stringify([...used]));
+        cb.closest('.wiki-code-card')?.classList.toggle('is-used', cb.checked);
+      });
+    });
+    art.querySelector('#backupExportBtn')?.addEventListener('click', () => {
+      const keys = [
+        'ninja_quest_done_v1',
+        'naruto_duo_presets_v1',
+        'naruto_used_codes_v1',
+        'naruto_owned_partners_v1',
+        'naruto_wiki_recent_v1'
+      ];
+      const data = { version: 1, exportedAt: new Date().toISOString(), items: {} };
+      for (const k of keys) {
+        try {
+          const val = localStorage.getItem(k);
+          if (val !== null) data.items[k] = JSON.parse(val);
+        } catch {}
+      }
+      const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `naruto-wiki-backup-${new Date().toISOString().slice(0, 10)}.json`;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(url);
+      showToast('Đã tải file backup cá nhân (.json)!');
+    });
+    art.querySelector('#backupImportInp')?.addEventListener('change', async (e) => {
+      const file = e.target.files?.[0];
+      if (!file) return;
+      try {
+        const parsed = JSON.parse(await file.text());
+        const items = parsed?.items || parsed;
+        if (!items || typeof items !== 'object') throw new Error('Invalid backup');
+        const allowed = ['ninja_quest_done_v1', 'naruto_duo_presets_v1', 'naruto_used_codes_v1', 'naruto_owned_partners_v1', 'naruto_wiki_recent_v1'];
+        let count = 0;
+        for (const k of allowed) {
+          if (k in items) {
+            localStorage.setItem(k, JSON.stringify(items[k]));
+            count++;
+          }
+        }
+        showToast(`Đã khôi phục ${count} mục dữ liệu cá nhân!`);
+        renderArticle();
+      } catch {
+        showToast('File backup không hợp lệ.');
+      }
+      e.target.value = '';
     });
     art.querySelector('#showAllImgsBtn')?.addEventListener('click', () => {
       state.showAllImgs = true;
@@ -2361,7 +3427,17 @@
     state.showAllImgs = false;
     state.charFilter = { q: '', group: 'all', traits: new Set() };
     const p = PAGES.find(x => x.id === id);
-    if (p) state.openCats.add(p.category);
+    if (p) {
+      state.openCats.add(p.category);
+      if (p.slug !== 'trang-chủ') {
+        try {
+          let recent = JSON.parse(localStorage.getItem('naruto_wiki_recent_v1') || '[]');
+          if (!Array.isArray(recent)) recent = [];
+          recent = [id, ...recent.filter(x => x !== id)].slice(0, 6);
+          localStorage.setItem('naruto_wiki_recent_v1', JSON.stringify(recent));
+        } catch {}
+      }
+    }
     history.replaceState(null, '', `${window.location.pathname}${window.location.search}#page-${encodeURIComponent(id)}`);
     renderSidebar();
     renderArticle();
@@ -2462,6 +3538,19 @@
   });
 
   document.addEventListener('keydown', e => {
+    const tag = (e.target?.tagName || '').toLowerCase();
+    const typing = tag === 'input' || tag === 'textarea' || tag === 'select' || e.target?.isContentEditable;
+    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+      e.preventDefault();
+      searchInput.focus();
+      searchInput.select();
+      return;
+    }
+    if (!typing && e.key === '/') {
+      e.preventDefault();
+      searchInput.focus();
+      return;
+    }
     if (e.key === 'Escape') {
       document.getElementById('lightbox').hidden = true;
       closePartnerModal();
@@ -2470,11 +3559,54 @@
     else if (e.key === 'ArrowRight') stepLightbox(1);
   });
 
+  function applyHashRoute() {
+    const raw = (window.location.hash || '').replace(/^#/, '');
+    if (!raw) return;
+    const parts = raw.split('&');
+    const pagePart = parts.find(p => p.startsWith('page-'));
+    if (pagePart) {
+      const pid = decodeURIComponent(pagePart.slice(5));
+      const found = PAGES.find(x => x.id === pid);
+      if (found) {
+        state.activeId = found.id;
+        state.openCats.add(found.category);
+      }
+    }
+    const duoPart = parts.find(p => p.startsWith('duo='));
+    if (duoPart) {
+      try {
+        const decoded = decodeURIComponent(duoPart.slice(4));
+        const [rawA, rawB] = decoded.split('|');
+        const parseSlot = (str, fallback) => {
+          if (!str) return fallback;
+          const [tier, name, fromLv, toLv, curKk, tpsStr] = str.split(':');
+          return {
+            tier: tier || fallback.tier,
+            name: name || fallback.name,
+            fromLv: Number(fromLv) || 0,
+            toLv: Number(toLv) || 1,
+            curKk: Number(curKk) || 0,
+            tps: new Set((tpsStr || '1.2.3.4').split('.').map(Number).filter(n => n >= 1 && n <= 4))
+          };
+        };
+        state.duoBuilder.a = parseSlot(rawA, state.duoBuilder.a);
+        state.duoBuilder.b = parseSlot(rawB, state.duoBuilder.b);
+      } catch {}
+    }
+  }
+
+  window.addEventListener('hashchange', () => {
+    applyHashRoute();
+    renderSidebar();
+    renderArticle();
+  });
+
   const fab = document.getElementById('wikiScrollTopBtn');
   window.addEventListener('scroll', () => { fab.hidden = window.scrollY < 450; }, { passive: true });
   fab.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
 
   loadLocalPartnerCosts();
+  applyHashRoute();
   renderSidebar();
   renderArticle();
   initPartnerCostsSync();

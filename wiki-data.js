@@ -50,12 +50,8 @@ window.WIKI_PAGES = [
         "text": "TẢI FLASH BROWER"
       },
       {
-        "href": "/view/naruto-infinity/thông-tin-cơ-bản",
+        "href": "#p5",
         "text": "Hướng dẫn chơi game"
-      },
-      {
-        "href": "/view/naruto-infinity/thông-tin-cơ-bản/hướng-dẫn-việt-hóa",
-        "text": "Hướng Dẫn Việt Hóa game ( mở lại vào 2/9 )"
       }
     ],
     "imgs": [],
@@ -238,71 +234,67 @@ window.WIKI_PAGES = [
     "tables": [],
     "contentLinks": [
       {
-        "href": "/view/naruto-infinity/thông-tin-cơ-bản/hướng-dẫn-đăng-ký/đăng-ký",
+        "href": "#p7",
         "text": "ĐĂNG KÝ"
       },
       {
-        "href": "/view/naruto-infinity/thông-tin-cơ-bản/hướng-dẫn-việt-hóa",
-        "text": "Hướng Dẫn Việt Hóa"
-      },
-      {
-        "href": "/view/naruto-infinity/thông-tin-cơ-bản/tips-chơi-game",
+        "href": "#p11",
         "text": "TIPS CHƠI GAME"
       },
       {
-        "href": "/view/naruto-infinity/thông-tin-cơ-bản/lộ-trình-chơi-game",
+        "href": "#p10",
         "text": "Lộ Trình Chơi Game Từ lv 1-> lv 100"
       },
       {
-        "href": "/view/naruto-infinity/thông-tin-cơ-bản/how-to-cày",
+        "href": "#p12",
         "text": "Cày acc cần làm gì mỗi ngày ?"
       },
       {
-        "href": "/view/naruto-infinity/thông-tin-cơ-bản/chi-tiết-đồng-hành",
+        "href": "#p14",
         "text": "ĐỒNG HÀNH / CHỈ SỐ / THIÊN PHÚ"
       },
       {
-        "href": "/view/naruto-infinity/thông-tin-cơ-bản/item-cơ-bản-tác-vụ-cơ-bản-của-game",
+        "href": "#p15",
         "text": "ITEM CƠ BẢN / TÁC VỤ CƠ BẢN CỦA GAME"
       },
       {
-        "href": "/view/naruto-infinity/thông-tin-cơ-bản/đá-quý",
+        "href": "#p16",
         "text": "ĐÁ QUÝ"
       },
       {
-        "href": "/view/naruto-infinity/thông-tin-cơ-bản/buffs-huy-hiệu",
+        "href": "#p17",
         "text": "BUFFS"
       },
       {
-        "href": "/view/naruto-infinity/thông-tin-cơ-bản/cấm-thuật",
+        "href": "#p19",
         "text": "SKILL"
       },
       {
-        "href": "/view/naruto-infinity/thông-tin-cơ-bản/ashi",
+        "href": "#p20",
         "text": "ASHI ( DUYÊN PHẬN )"
       },
       {
-        "href": "/view/naruto-infinity/thông-tin-cơ-bản/8-môn",
+        "href": "#p21",
         "text": "BÁT MÔN"
       },
       {
-        "href": "/view/naruto-infinity/thông-tin-cơ-bản/kenkei",
+        "href": "#p18",
         "text": "KENKEI ( HUYẾT KẾ GIỚI HẠN )"
       },
       {
-        "href": "/view/naruto-infinity/thông-tin-cơ-bản/pet-linh-thú",
+        "href": "#p13",
         "text": "Linh Thú ( Pet )"
       },
       {
-        "href": "/view/naruto-infinity/phân-tích-đồng-hành/build-đồng-hành",
+        "href": "#p40",
         "text": "Cách Mix Trang Bị Cho Đồng Hành"
       },
       {
-        "href": "/view/naruto-infinity/thông-tin-cơ-bản/hướng-dẫn-đăng-ký/cheat-auto-click-hách-tốc-độ-game",
+        "href": "#p9",
         "text": "Cheat auto click - Hướng Dân Chơi game"
       },
       {
-        "href": "/view/naruto-infinity/thông-tin-cơ-bản/hướng-dẫn-đăng-ký/đổi-mật-khẩu",
+        "href": "#p8",
         "text": "ĐỔI MẬT KHẨU"
       }
     ],
@@ -325,12 +317,12 @@ window.WIKI_PAGES = [
     "tables": [],
     "contentLinks": [
       {
-        "text": "Trang chủ Naruto Đại Chiến (Beta)",
-        "href": "https://beta.naruto-konoha.online/trang-chu/"
+        "href": "https://beta.naruto-konoha.online/trang-chu/",
+        "text": "Trang chủ Naruto Đại Chiến (Beta)"
       },
       {
-        "text": "Discord hỗ trợ chính thức",
-        "href": "https://discord.gg/dNDsJSQAd2"
+        "href": "https://discord.gg/dNDsJSQAd2",
+        "text": "Discord hỗ trợ chính thức"
       }
     ],
     "imgs": [
@@ -399,16 +391,16 @@ window.WIKI_PAGES = [
     "tables": [],
     "contentLinks": [
       {
-        "text": "Trang chủ Naruto Đại Chiến (Beta)",
-        "href": "https://beta.naruto-konoha.online/trang-chu/"
+        "href": "https://beta.naruto-konoha.online/trang-chu/",
+        "text": "Trang chủ Naruto Đại Chiến (Beta)"
       },
       {
-        "text": "Tin tức",
-        "href": "https://beta.naruto-konoha.online/trang-chu/tin-tuc/"
+        "href": "https://beta.naruto-konoha.online/trang-chu/tin-tuc/",
+        "text": "Tin tức"
       },
       {
-        "text": "Discord cộng đồng",
-        "href": "https://discord.gg/dNDsJSQAd2"
+        "href": "https://discord.gg/dNDsJSQAd2",
+        "text": "Discord cộng đồng"
       }
     ],
     "imgs": [
@@ -532,12 +524,12 @@ window.WIKI_PAGES = [
     "tables": [],
     "contentLinks": [
       {
-        "text": "Discord hỗ trợ chính thức",
-        "href": "https://discord.gg/dNDsJSQAd2"
+        "href": "https://discord.gg/dNDsJSQAd2",
+        "text": "Discord hỗ trợ chính thức"
       },
       {
-        "text": "Trang chủ Naruto Đại Chiến (Beta)",
-        "href": "https://beta.naruto-konoha.online/trang-chu/"
+        "href": "https://beta.naruto-konoha.online/trang-chu/",
+        "text": "Trang chủ Naruto Đại Chiến (Beta)"
       }
     ],
     "imgs": [
@@ -733,7 +725,7 @@ window.WIKI_PAGES = [
         "text": "việt hóa"
       },
       {
-        "href": "/view/naruto-infinity/thông-tin-cơ-bản/hướng-dẫn-đăng-ký/cheat-auto-click-hách-tốc-độ-game",
+        "href": "#p9",
         "text": "Cheat + Auto Click"
       },
       {
@@ -741,35 +733,35 @@ window.WIKI_PAGES = [
         "text": "How To Cày"
       },
       {
-        "href": "/view/naruto-infinity/thông-tin-cơ-bản/tips-chơi-game",
+        "href": "#p11",
         "text": "TIPS CHƠI GAME"
       },
       {
-        "href": "/view/naruto-infinity/thông-tin-cơ-bản/chi-tiết-đồng-hành",
+        "href": "#p14",
         "text": "Chỉ số"
       },
       {
-        "href": "/view/naruto-infinity/thông-tin-cơ-bản/item-cơ-bản-tác-vụ-cơ-bản-của-game",
+        "href": "#p15",
         "text": "Item Game"
       },
       {
-        "href": "/view/naruto-infinity/thông-tin-cơ-bản/đá-quý",
+        "href": "#p16",
         "text": "Đá quý"
       },
       {
-        "href": "/view/naruto-infinity/thông-tin-cơ-bản/đá-quý",
+        "href": "#p16",
         "text": "Đá Quý"
       },
       {
-        "href": "/view/naruto-infinity/thông-tin-cơ-bản/pet-linh-thú",
+        "href": "#p13",
         "text": "Bung Pet"
       },
       {
-        "href": "/view/naruto-infinity/thông-tin-cơ-bản/cấm-thuật",
+        "href": "#p19",
         "text": "Cấm Thuật"
       },
       {
-        "href": "/view/naruto-infinity/shop/shop-sự-kiện",
+        "href": "#p25",
         "text": "SHOP SỰ KIỆN"
       },
       {
@@ -781,11 +773,11 @@ window.WIKI_PAGES = [
         "text": "aaabbb20@gmail.com"
       },
       {
-        "href": "/view/naruto-infinity/shop/đấu-trường-đồ-lục-đạo/shop-lvl-50-đồ-lục-đạo",
+        "href": "#p30",
         "text": "Shop đấu trường lv 50"
       },
       {
-        "href": "/view/naruto-infinity/thông-tin-cơ-bản/tips-chơi-game",
+        "href": "#p11",
         "text": "Tips Chơi Game"
       },
       {
@@ -793,8 +785,20 @@ window.WIKI_PAGES = [
         "text": "Hướng dẫn build all đồng hành"
       },
       {
-        "href": "/view/naruto-infinity/shop/đấu-trường-đồ-lục-đạo",
+        "href": "#p29",
         "text": "Chi tiết thất kiếm phân tích 7 cây"
+      },
+      {
+        "href": "#p40",
+        "text": "Build Đồng hành"
+      },
+      {
+        "href": "#p40b",
+        "text": "Tính Build & Ghép cặp (Duo Builder)"
+      },
+      {
+        "href": "#p32",
+        "text": "SHOP LVL 100 (Thất Kiếm)"
       }
     ],
     "imgs": [
@@ -4999,7 +5003,20 @@ window.WIKI_PAGES = [
       "BUFF BANG"
     ],
     "tables": [],
-    "contentLinks": [],
+    "contentLinks": [
+      {
+        "href": "#p40",
+        "text": "Build Đồng hành"
+      },
+      {
+        "href": "#p40b",
+        "text": "Tính Build & Ghép cặp (Duo Builder)"
+      },
+      {
+        "href": "#p10",
+        "text": "Lộ Trình Chơi Game"
+      }
+    ],
     "imgs": [
       {
         "src": "images/wiki/da-quy/img-00.png",
@@ -5374,7 +5391,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "text",
-        "text": "Khi anh em chơi sỡ hữu rất nhiều loại đá với số lượng lớn . mà không biết có nên up lên cấp hay không  Tham khảo bảng đá sau đây"
+        "text": "Khi anh em chơi sở hữu rất nhiều loại đá với số lượng lớn . mà không biết có nên up lên cấp hay không  Tham khảo bảng đá sau đây"
       },
       {
         "type": "img",
@@ -5391,7 +5408,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "text",
-        "text": "Bản thân sỡ hữu 18 viên đá chính xác 6 , mỗi viên tăng 300 điểm chính xác"
+        "text": "Bản thân sở hữu 18 viên đá chính xác 6 , mỗi viên tăng 300 điểm chính xác"
       },
       {
         "type": "text",
@@ -6440,39 +6457,39 @@ window.WIKI_PAGES = [
     "tables": [],
     "contentLinks": [
       {
-        "href": "/view/naruto-infinity/shop/shop-sự-kiện",
+        "href": "#p25",
         "text": "SHOP SỰ KIỆN"
       },
       {
-        "href": "/view/naruto-infinity/shop/shop-thiên-địa-ngọc-bài",
+        "href": "#p26",
         "text": "SHOP THIÊN ĐỊA NGỌC BÀI"
       },
       {
-        "href": "/view/naruto-infinity/shop/shop-nb-lễ-kim",
+        "href": "#p27",
         "text": "SHOP NB / LỄ KIM"
       },
       {
-        "href": "/view/naruto-infinity/chiêu-mộ-đồng-hành/shop-chiêu-mộ",
+        "href": "#p34",
         "text": "SHOP CHIÊU MỘ ( SHOP CHIÊU MỘ ĐỒNG HÀNH )"
       },
       {
-        "href": "/view/naruto-infinity/shop/shop-điểm-mỹ-thực",
+        "href": "#p28",
         "text": "SHOP ĐIỂM MỸ THỰC"
       },
       {
-        "href": "/view/naruto-infinity/shop/đấu-trường-đồ-lục-đạo",
+        "href": "#p29",
         "text": "Shop Đấu Trường ( SHOP ĐỒ LỤC ĐẠO )"
       },
       {
-        "href": "/view/naruto-infinity/shop/đấu-trường-đồ-lục-đạo/shop-lvl-50-đồ-lục-đạo",
+        "href": "#p30",
         "text": "Shop Đấu Trường 50 ( Đồ Lục đạo 50 )"
       },
       {
-        "href": "/view/naruto-infinity/shop/đấu-trường-đồ-lục-đạo/shop-lvl-90-đồ-lục-đạo",
+        "href": "#p31",
         "text": "Shop Đấu Trường 90 ( Đồ Lục đạo 90 )"
       },
       {
-        "href": "/view/naruto-infinity/shop/đấu-trường-đồ-lục-đạo/shop-lvl-100-thất-kiếm",
+        "href": "#p32",
         "text": "Shop Đấu Trường 100 ( Shop Thất Kiếm )"
       }
     ],
@@ -6554,11 +6571,11 @@ window.WIKI_PAGES = [
     "tables": [],
     "contentLinks": [
       {
-        "href": "/view/naruto-infinity/shop",
+        "href": "#p24",
         "text": "TRANG ĐẦU"
       },
       {
-        "href": "/view/naruto-infinity/shop/shop-thiên-địa-ngọc-bài",
+        "href": "#p26",
         "text": "TRANG KẾ"
       }
     ],
@@ -7815,11 +7832,11 @@ window.WIKI_PAGES = [
     "tables": [],
     "contentLinks": [
       {
-        "href": "/view/naruto-infinity/shop/shop-sự-kiện",
+        "href": "#p25",
         "text": "QUAY LẠI"
       },
       {
-        "href": "/view/naruto-infinity/shop/shop-nb-lễ-kim",
+        "href": "#p27",
         "text": "TRANG KẾ"
       }
     ],
@@ -8046,11 +8063,11 @@ window.WIKI_PAGES = [
     "tables": [],
     "contentLinks": [
       {
-        "href": "/view/naruto-infinity/shop/shop-thiên-địa-ngọc-bài",
+        "href": "#p26",
         "text": "QUAY LẠI"
       },
       {
-        "href": "/view/naruto-infinity/shop/shop-điểm-mỹ-thực",
+        "href": "#p28",
         "text": "TRANG KẾ"
       }
     ],
@@ -8115,11 +8132,11 @@ window.WIKI_PAGES = [
     "tables": [],
     "contentLinks": [
       {
-        "href": "/view/naruto-infinity/shop/shop-nb-lễ-kim",
+        "href": "#p27",
         "text": "QUAY LẠI"
       },
       {
-        "href": "/view/naruto-infinity/shop",
+        "href": "#p24",
         "text": "TRANG ĐẦU"
       }
     ],
@@ -8166,15 +8183,15 @@ window.WIKI_PAGES = [
     "tables": [],
     "contentLinks": [
       {
-        "href": "/view/naruto-infinity/shop/đấu-trường-đồ-lục-đạo/shop-lvl-50-đồ-lục-đạo",
+        "href": "#p30",
         "text": "SHOP LVL 50 ( ĐỒ LỤC ĐẠO LV 50 )"
       },
       {
-        "href": "/view/naruto-infinity/shop/đấu-trường-đồ-lục-đạo/shop-lvl-90-đồ-lục-đạo",
+        "href": "#p31",
         "text": "SHOP LVL 90 ( ĐỒ LỤC ĐẠO LV 90 )"
       },
       {
-        "href": "/view/naruto-infinity/shop/đấu-trường-đồ-lục-đạo/shop-lvl-100-thất-kiếm",
+        "href": "#p32",
         "text": "SHOP LVL 100 ( Thất kiếm )"
       }
     ],
@@ -10698,7 +10715,20 @@ window.WIKI_PAGES = [
       "THẤT KIẾM SƯƠNG MÙ"
     ],
     "tables": [],
-    "contentLinks": [],
+    "contentLinks": [
+      {
+        "href": "#p40",
+        "text": "Build Đồng hành"
+      },
+      {
+        "href": "#p40b",
+        "text": "Tính Build & Ghép cặp (Duo Builder)"
+      },
+      {
+        "href": "#p16",
+        "text": "ĐÁ QUÝ"
+      }
+    ],
     "imgs": [
       {
         "src": "images/wiki/shop-lvl-100/img-00.png",
@@ -10780,15 +10810,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "text",
-        "text": "---"
-      },
-      {
-        "type": "text",
         "text": "Giá: 1000 TTVT"
-      },
-      {
-        "type": "text",
-        "text": "---"
       },
       {
         "type": "text",
@@ -10805,10 +10827,6 @@ window.WIKI_PAGES = [
       {
         "type": "text",
         "text": "Khi tấn công 25% CƠ HỘI HỒI PHỤC HP BẰNG 20% SÁT THƯƠNG GÂY RA, có tác dụng trên từng liên kích ( TỐI ĐA 100k) VÀ PHỤC HỔI 5% HP (tối đa 40k) mỗi hiệp."
-      },
-      {
-        "type": "text",
-        "text": "---"
       },
       {
         "type": "text",
@@ -10845,15 +10863,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "text",
-        "text": "---"
-      },
-      {
-        "type": "text",
         "text": "Giá: 1000 TTVT"
-      },
-      {
-        "type": "text",
-        "text": "---"
       },
       {
         "type": "text",
@@ -10870,10 +10880,6 @@ window.WIKI_PAGES = [
       {
         "type": "text",
         "text": "Khi tấn công có 35% CƠ HỘI BỎ QUA MỌI PHÒNG THỦ ĐỐI PHƯƠNG(bỏ qua phòng tuyệt kỹ và phòng hp, không bỏ qua Chống Đỡ và Né Tránh)"
-      },
-      {
-        "type": "text",
-        "text": "---"
       },
       {
         "type": "text",
@@ -10910,15 +10916,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "text",
-        "text": "---"
-      },
-      {
-        "type": "text",
         "text": "Giá: 1000 TTVT"
-      },
-      {
-        "type": "text",
-        "text": "---"
       },
       {
         "type": "text",
@@ -10935,10 +10933,6 @@ window.WIKI_PAGES = [
       {
         "type": "text",
         "text": "Lượt đầu tiên Né Tránh tất cả sát thương của kẻ địch nếu Tốc Độ của bạn thấp hơn đối thủ. Có 5% cơ hội sống sót với 1HP khi dính sát thương kết liễu."
-      },
-      {
-        "type": "text",
-        "text": "---"
       },
       {
         "type": "text",
@@ -10975,15 +10969,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "text",
-        "text": "---"
-      },
-      {
-        "type": "text",
         "text": "Giá: 1000 TTVT"
-      },
-      {
-        "type": "text",
-        "text": "---"
       },
       {
         "type": "text",
@@ -11000,10 +10986,6 @@ window.WIKI_PAGES = [
       {
         "type": "text",
         "text": "15% CƠ HỘI TẤN CÔNG thêm 1 LẦN"
-      },
-      {
-        "type": "text",
-        "text": "---"
       },
       {
         "type": "text",
@@ -11040,15 +11022,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "text",
-        "text": "---"
-      },
-      {
-        "type": "text",
         "text": "Giá: 1000 TTVT"
-      },
-      {
-        "type": "text",
-        "text": "---"
       },
       {
         "type": "text",
@@ -11065,10 +11039,6 @@ window.WIKI_PAGES = [
       {
         "type": "text",
         "text": "BỎ QUA KỸ NĂNG BỊ ĐỘNG CHẶN SÁT THƯƠNG CỦA ĐỐI PHƯƠNG( ví dụ skill 1 Jin1, skill 3 Đệ 1,skill 1 Minato.... )"
-      },
-      {
-        "type": "text",
-        "text": "---"
       },
       {
         "type": "text",
@@ -11105,15 +11075,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "text",
-        "text": "---"
-      },
-      {
-        "type": "text",
         "text": "Giá: 1000 TTVT"
-      },
-      {
-        "type": "text",
-        "text": "---"
       },
       {
         "type": "text",
@@ -11130,10 +11092,6 @@ window.WIKI_PAGES = [
       {
         "type": "text",
         "text": "Khi tấn công có 40% CƠ HỘI TĂNG 25% công tuyệt kỹ cho đòn tấn công đó. HOẠT ĐỘNG TRÊN TỪNG LIÊN KÍCH"
-      },
-      {
-        "type": "text",
-        "text": "---"
       },
       {
         "type": "text",
@@ -11170,15 +11128,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "text",
-        "text": "---"
-      },
-      {
-        "type": "text",
         "text": "Giá: 1000 TTVT"
-      },
-      {
-        "type": "text",
-        "text": "---"
       },
       {
         "type": "text",
@@ -11195,10 +11145,6 @@ window.WIKI_PAGES = [
       {
         "type": "text",
         "text": "Khi tấn công 25% CƠ HÔI HÚT 10% CHAKRA CỦA ĐỐI PHƯƠNG ( TỐI ĐA 75 ) có tác dụng trên từng liên kích VÀ HỒI THÊM 10 CHAKRA MỖI HIỆP"
-      },
-      {
-        "type": "text",
-        "text": "---"
       },
       {
         "type": "text",
@@ -11412,27 +11358,27 @@ window.WIKI_PAGES = [
     "tables": [],
     "contentLinks": [
       {
-        "href": "/view/naruto-infinity/chiêu-mộ-đồng-hành/shop-chiêu-mộ",
+        "href": "#p34",
         "text": "SHOP CHIÊU MỘ"
       },
       {
-        "href": "/view/naruto-infinity/chiêu-mộ-đồng-hành/đồng-hành-a",
+        "href": "#p35",
         "text": "ĐỒNG HÀNH A"
       },
       {
-        "href": "/view/naruto-infinity/chiêu-mộ-đồng-hành/đồng-hành-s",
+        "href": "#p36",
         "text": "ĐỒNG HÀNH S"
       },
       {
-        "href": "/view/naruto-infinity/chiêu-mộ-đồng-hành/đồng-hành-ss",
+        "href": "#p37",
         "text": "ĐỒNG HÀNH SS"
       },
       {
-        "href": "/view/naruto-infinity/chiêu-mộ-đồng-hành/đồng-hành-sss",
+        "href": "#p38",
         "text": "ĐỒNG HÀNH SSS"
       },
       {
-        "href": "/view/naruto-infinity/chiêu-mộ-đồng-hành/đồng-hành-sss",
+        "href": "#p38",
         "text": "Phân Tích Đồng Hành"
       }
     ],
@@ -11455,11 +11401,11 @@ window.WIKI_PAGES = [
     "tables": [],
     "contentLinks": [
       {
-        "href": "/view/naruto-infinity/chiêu-mộ-đồng-hành",
+        "href": "#p33",
         "text": "TRANG ĐẦU"
       },
       {
-        "href": "/view/naruto-infinity/chiêu-mộ-đồng-hành/đồng-hành-a",
+        "href": "#p35",
         "text": "TRANG KẾ"
       }
     ],
@@ -11682,11 +11628,11 @@ window.WIKI_PAGES = [
     "tables": [],
     "contentLinks": [
       {
-        "href": "/view/naruto-infinity/chiêu-mộ-đồng-hành",
+        "href": "#p33",
         "text": "QUAY LẠI"
       },
       {
-        "href": "/view/naruto-infinity/chiêu-mộ-đồng-hành/đồng-hành-s",
+        "href": "#p36",
         "text": "TRANG KẾ"
       }
     ],
@@ -11820,11 +11766,11 @@ window.WIKI_PAGES = [
     "tables": [],
     "contentLinks": [
       {
-        "href": "/view/naruto-infinity/chiêu-mộ-đồng-hành/đồng-hành-a",
+        "href": "#p35",
         "text": "QUAY LẠI"
       },
       {
-        "href": "/view/naruto-infinity/chiêu-mộ-đồng-hành/đồng-hành-ss",
+        "href": "#p37",
         "text": "TRANG KẾ"
       }
     ],
@@ -11874,10 +11820,6 @@ window.WIKI_PAGES = [
         "type": "img",
         "src": "images/wiki/dong-hanh-s/img-00.png",
         "alt": null
-      },
-      {
-        "type": "text",
-        "text": "KỸ NĂNG"
       },
       {
         "type": "text",
@@ -12166,11 +12108,11 @@ window.WIKI_PAGES = [
     "tables": [],
     "contentLinks": [
       {
-        "href": "/view/naruto-infinity/chiêu-mộ-đồng-hành/đồng-hành-s",
+        "href": "#p36",
         "text": "QUAY LẠI"
       },
       {
-        "href": "/view/naruto-infinity/chiêu-mộ-đồng-hành/đồng-hành-sss",
+        "href": "#p38",
         "text": "TRANG KẾ"
       }
     ],
@@ -15549,11 +15491,11 @@ window.WIKI_PAGES = [
     "tables": [],
     "contentLinks": [
       {
-        "href": "/view/naruto-infinity/chiêu-mộ-đồng-hành/đồng-hành-ss",
+        "href": "#p37",
         "text": "QUAY LẠI"
       },
       {
-        "href": "/view/naruto-infinity/chiêu-mộ-đồng-hành",
+        "href": "#p33",
         "text": "TRANG ĐẦU"
       }
     ],
@@ -15629,7 +15571,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "text",
-        "text": "JINCHURIKY NHẤT VĨ"
+        "text": "JINCHURIKI NHẤT VĨ"
       },
       {
         "type": "img",
@@ -15734,7 +15676,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "text",
-        "text": "JINCHURIKY NHỊ VĨ"
+        "text": "JINCHURIKI NHỊ VĨ"
       },
       {
         "type": "img",
@@ -15835,7 +15777,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "text",
-        "text": "JINCHURIKY TAM VĨ"
+        "text": "JINCHURIKI TAM VĨ"
       },
       {
         "type": "img",
@@ -15940,7 +15882,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "text",
-        "text": "JINCHURIKY TỨ VĨ"
+        "text": "JINCHURIKI TỨ VĨ"
       },
       {
         "type": "img",
@@ -16049,7 +15991,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "text",
-        "text": "JINCHURIKY NGŨ VĨ"
+        "text": "JINCHURIKI NGŨ VĨ"
       },
       {
         "type": "img",
@@ -16162,7 +16104,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "text",
-        "text": "JINCHURIKY LỤC VĨ"
+        "text": "JINCHURIKI LỤC VĨ"
       },
       {
         "type": "img",
@@ -16271,7 +16213,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "text",
-        "text": "JINCHURIKY THẤT VĨ"
+        "text": "JINCHURIKI THẤT VĨ"
       },
       {
         "type": "img",
@@ -16392,7 +16334,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "text",
-        "text": "JINCHURIKY BÁT VĨ"
+        "text": "JINCHURIKI BÁT VĨ"
       },
       {
         "type": "img",
@@ -16509,7 +16451,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "text",
-        "text": "JINCHURIKY CỬU VĨ"
+        "text": "JINCHURIKI CỬU VĨ"
       },
       {
         "type": "img",
@@ -16622,7 +16564,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "text",
-        "text": "JINCHURIKY THẬP VĨ"
+        "text": "JINCHURIKI THẬP VĨ"
       },
       {
         "type": "img",
@@ -17108,35 +17050,35 @@ window.WIKI_PAGES = [
     "tables": [],
     "contentLinks": [
       {
-        "href": "/view/naruto-infinity/phân-tích-đồng-hành/build-đồng-hành",
+        "href": "#p40",
         "text": "Cách Build / Mix Đồ cho đồng hành"
       },
       {
-        "href": "/view/naruto-infinity/phân-tích-đồng-hành/phân-tích-hanzo-s",
+        "href": "#p41",
         "text": "Phân Tích Hanzo S ( Dưới V9 phải có )"
       },
       {
-        "href": "/view/naruto-infinity/phân-tích-đồng-hành/phân-tích-jin9",
+        "href": "#p42",
         "text": "Phân tích Jin9 - NarSSS"
       },
       {
-        "href": "/view/naruto-infinity/phân-tích-đồng-hành/phân-tích-jin1",
+        "href": "#p43",
         "text": "Phân Tích Jinchuriki 1 vỹ"
       },
       {
-        "href": "/view/naruto-infinity/phân-tích-đồng-hành/phân-tích-d4",
+        "href": "#p44",
         "text": "Phân tích D4"
       },
       {
-        "href": "/view/naruto-infinity/phân-tích-đồng-hành/phân-tích-jin6",
+        "href": "#p45",
         "text": "Phân tích Jin6"
       },
       {
-        "href": "/view/naruto-infinity/phân-tích-đồng-hành/phân-tích-hidan",
+        "href": "#p46",
         "text": "Phân Tích Hidan"
       },
       {
-        "href": "/view/naruto-infinity/phân-tích-đồng-hành/phân-tích-hebi-sasuke",
+        "href": "#p47",
         "text": "Phân Tích Hebi SSK"
       }
     ],
@@ -17152,36 +17094,31 @@ window.WIKI_PAGES = [
     "depth": 2,
     "title": "Build Đồng hành",
     "url": "https://sites.google.com/view/naruto-infinity/ph%C3%A2n-t%C3%ADch-%C4%91%E1%BB%93ng-h%C3%A0nh/build-%C4%91%E1%BB%93ng-h%C3%A0nh",
-    "bodyText": "NARUTO WIKI\nTrang chủ\nLộ trình chơi game - Bản dễ hiểu\nNẠP XÈNG ( code )\nTHÔNG TIN CƠ BẢN\nMore\nTrang bị và đá quý cho đồng hành\n\nQUAY LẠI\nTRANG ĐẦU\nTẠI SAO CẦN PHẢI MIX TRANG BỊ VÀ ĐÁ QUÝ CHO ĐỒNG HÀNH ?\nỞ Game Ở các gia đoạn lv 50 -90- lv 100 đều sẽ có các món trang bị lục đạo có buff đặc biệt chỉ cần đeo 1 món sẽ có hiệu ứng đặc biệt . Để mix đồ ta cần phải nắm được các hiệu ứng cơ bản của 6 món đồ lục đạo /  7 thanh thất kiếm\n______________________\nLv 50 : Nên dùng cho 3 món Phòng TT - Phòng NT - Phòng AT ( Áo - Đai lưng - Dây chuyền )\n+ Đồ Gama ( Cóc ) :  Sát thương kỹ năng + 15% \n=> Phù hợp cho tất cả đồng hành . Ai ai cũng Phải sỡ hữu 1 món trong set đồ \n+ Đồ Manda ( Rắn ) :  rút 2% máu hiện tại của đối thủ ( Ví dụ 100m máu hiệp đầu sẽ rút 2% của 100m là 2m - hiệp 2 rút 2% máu của 98m v.v.v... ) \n=> Chỉ nên mix cho đồng hành chuyên boss như hanzo Hoặc nếu muốn ăn boss nhanh thì nên lắp vào\n+ Đồ Katsuyu ( Sên ) : Tăng 15% sát thương chí mạng \n=> Mix cho đồng hành lên full dame full bạo ( Chí mạng cao ) Đồng hành tank không cần món này\n______________________\nLv 90 :  Nên dùng cho 2 món Mũ (PhòngTK)  - Hộ Ngạch (HP) \n+ ĐỒ THỂ 9X :  +15% tỉ lệ choáng\n=> Miễn là đồng hành có kỹ năng choáng là nên sỡ hữu 1 món . Trừ vài đồng hành không có choáng như : Jin3 Jin4 ra thì hầu như đồng hành nào cũng cần \n+ ĐỒ NHẪN 9X (TĂNG SÁT THƯƠNG GÂY RA 15% ). \n=> Phù hợp cho tất cả đồng hành . Ai ai cũng Phải sỡ hữu 1 món trong set đồ \n+ ĐỒ ẢO 9X (HÚT MÁU=10%ST GÂY RA(tối đa 10k, hoạt động theo liên kích) \n=> Phù hợp cho tất cả đồng hành có nhiều skill liên kích : Như Jin9 /narSS / kaze / jin1 .v.v.. \nLv 100 : Thất Kiếm : Build theo từng tình huống . Mỗi đồng hành đều có thể sử dụng 7 thanh thất kiếm \nPhân tích Đọc ở wiki thất kiếm :  [ Link ]\n\nMain : Nhân Vật Chính\nCách mang trang bị Tham Khảo \nCơ cấu trang bị \nVũ khí :\nSHIBUKI  (Cây Ảo ): Mang cây này khỏi sài đá tốc vì auto đc dame trước nếu thua tốc được né hiệp đầu tiên . K sốc được trong 1 chuỗi cc thì sẽ bị mất lợi thế nếu đánh lâu dài \nVip 9 : Cây này khỏi bàn vũ khí OP thứ 2 của main . Chỉ số thủ của main còn vượt trội hơn đồng hành SS nên dame kết liễu phụ thuộc vào dame đốt\nVip 11 : Khỏi bàn cãi main mang vip11 chỉ sợ kèo jin6 hanzo còn lại bú sạch :))) \nTrang bị lục đạo \nTrước lv 120\n3 món thể 9x : Lấy cc\n1 nhẫn 9x  : Lấy thêm 1 chút dame\n1 ảo 9x : Lấy hồi phục\n_____\nKhi lên 120 :\n1 Món 120 : HP\n1 Ảo 9x\n1 Nhẫn \n1 Thể\n1 Gama\n\nAshi : Full thủ + chống + Máu\nPet : 7 vỹ - 8 vỹ \nCách lắp Đá Quý tham khảo\nCơ cấu đá quý\nMain chỉ hướng tank là ok\nChính xác\nDẻo dai\nSinh Mệnh HP \nPhòng tk\nChống\nPhòng HP /  Bị Động / \nĐá Né dùng cho main ảo cầm vip 9 để one hit boss   còn cơ bản không cần thiết\nĐồng hành full sát thương \nĐồng hành áp dụng sét đồ này : \nCấp SSS  : Jin7 - jin9 - Jin8 full dame - Kabuto full dame - Jin1 Full dame \nCấp SS : Mizu full dame - Tsuchikage - NarSS   - D3 - Raikage  - kaze kage full dame\nĐá quý và trang bị tham khảo\nCách mang trang bị Tham Khảo \nCơ cấu trang bị \nVũ khí :\nNuibari ( Cây Roi) Phù hợp cho đồng hành Nhẫn thuật One Hit với skill khi bỏ qua phòng thủ cực ngon . !!! Chưa kể chỉ số tất sát cộng thêm \nHIRAMEKAREI ( Cây ván ): Cũng là buff dame . Đầu ra sát thương lâu dài ổn định hơn không phải hệ cầu may như nuibarri \nKABUTOWARI ( Cây phá kích ) : Gặp khác chế các đồng hành có bị động như Mizu / jin1 / D1\nSHIBUKI : Mang cây này khỏi sài đá tốc vì auto đc dame trước nếu thua tốc được né hiệp đầu tiên . K sốc được trong 1 chuỗi cc thì sẽ bị mất lợi thế nếu đánh lâu dài \nKIBA : Cây Chính xác : Dùng khi đối đầu với đối thủ khi có né cao hơn chính xác của bản thân  khoảng 4-5k \nTrang bị lục đạo \nBắt buộc : \n1 Món gama lv 50\n1 Món nhẫn 90\n1 Món Sên 50 \n_____\n2 Món Phụ\n1 Thể Thuật ( lấy hiệu ứng cc ) \n1 ảo lấy hút máu ( phù hợp cho ae có nhiều liên kích )\nNếu không có skill liên kích k cần hồi phục thì thay món ảo = món máu 120 \nCách lắp Đá Quý tham khảo\nCơ cấu đá quý\nALL IN ĐƯỢC ĂN CẢ NGÃ VỀ MO \n( Jin7 - Mizu  - Tuchikage - NarSS)\nCông TK           \nCông HP       \nTỐC ĐÁNH\nChính xác\nPhá Kích\nBạo Kích\nTANK DAME ĐÁNH LÂU DÀI \n( Jin9 - kabu - mizu )\nMáu ( HP )\n Đá 5 là dùng được \nDẻo Dai\n ( Chống bị sốc dame ngược ) \nTốc đánh\nNếu thua tốc thì thay bằng phòng tk \nChính xác\nPhá Kích\nBạo Kích \n\nĐồng hành không có kỹ năng khống khế  ( CC )\nĐồng hành áp dụng sét đồ này : \nCấp SSS  : Jin3 - Jin4 \nCấp SS : Zetsu - D5 - DEIDARA - Tobi - SASORI - UCHIHA OBITO\nCách mang trang bị Tham Khảo \nCơ cấu trang bị \nVũ khí :\nKABUTOWARI ( Cây phá kích ) : Gặp khác chế các đồng hành có bị động như Mizu / jin1 / D1 : \nĐặc biệt cây phá kích tương tác dame cực tốt với các đồng hành như jin3 jin4 mad lục đạo \nVip9 : Dame đốt cực ngon cho trận đấu hài hơi \nTrang bị lục đạo \nBắt buộc : \n1 Món gama lv 50\n3 Món nhẫn 90\n1 Món ảo 90 \nCách lắp Đá Quý tham khảo\nCơ cấu đá quý\n\nKhuyên dùng  Full Tank \n( Jin3  -Jin4 - Zetsu )\nMáu ( HP )\n Đá 5 là dùng được \nDẻo Dai\n ( Chống bị sốc dame ngược ) \nChính xác\nPhòng TK\nPhá Kích\nChống Đỡ \n ( Nên dùng set chống đỡ 10 ) \n\n\nĐồng hành Tank Dame có kỹ năng choáng ( CC )\nĐồng hành áp dụng sét đồ này : \nCấp SSS  : Jin5 - kabu - jin8 - Jin1  - Mad Lục đạo\nCấp SS : Tsuchikage - Mizu - D4 \nCách mang trang bị Tham Khảo \nCơ cấu trang bị \nVũ khí :\nThất Kiếm Theo Nhu cầu : Thể - same - vip 9 - chính xác \nÍt buff nên lấy cây thất kiếm thể 9x \nTrang bị lục đạo \nBắt buộc : \n1 Món gama lv 50 / 1 Món nhẫn 90 / 1 Món thể 90\nSet 1: Cho đồng hành tank dame ( jin8 - kabu )\nThất kiếm / 1 thể / 1 món phòng TK 120 / 1 ảo 9x / 1 gama / 1 nhẫn\nSet 3:  Thuần tank dame = dame tốt tối ưu sét 3 món lấy 54k máu Đh có ít liên kích để bỏ món ảo 90 lấy set 3 món thể  \nD4 / Jin8 / Rai / Mấy con tank có cc dùng bao ngon\nThất kiếm / 3 thể / 1 nhẫn / 1 gama\nCách lắp Đá Quý tham khảo\nCơ cấu đá quý\nMáu ( HP )\n Đá 5 là dùng được \nDẻo Dai\n ( Chống bị sốc dame ngược ) \nChính xác\nPhòng TK \nPhá Kích \n ( Hoặc thay bằng phòng HP  ) \nChống Đỡ \n ( Nên dùng set chống đỡ 10 )",
+    "bodyText": "Trang bị và đá quý cho đồng hành\nỞ các giai đoạn Lv 50, Lv 90 và Lv 100 đều có các món trang bị Lục Đạo mang hiệu ứng đặc biệt (chỉ cần đeo 1 món là kích hoạt). Để mix đồ hiệu quả, cần nắm rõ hiệu ứng của 6 set đồ Lục Đạo và 7 thanh Thất Kiếm.\nLv 50 — Nên dùng cho 3 món Phòng TT / Phòng NT / Phòng AT (Áo, Đai lưng, Dây chuyền):\n- Đồ Gama (Cóc): Sát thương kỹ năng +15%. Phù hợp cho mọi đồng hành — ai cũng nên sở hữu 1 món trong set đồ.\n- Đồ Manda (Rắn): Rút 2% máu hiện tại của đối thủ mỗi hiệp (ví dụ 100M máu: hiệp 1 rút 2M, hiệp 2 rút 2% của 98M…). Chỉ nên mix cho đồng hành chuyên boss như Hanzo hoặc khi muốn ăn boss nhanh.\n- Đồ Katsuyu (Sên): Tăng 15% sát thương chí mạng. Mix cho đồng hành full dame, full bạo (chí mạng cao); đồng hành tank không cần món này.\nLv 90 — Nên dùng cho 2 món Mũ (Phòng TK) và Hộ Ngạch (HP):\n- Đồ Thể 9x: +15% tỉ lệ choáng. Đồng hành nào có kỹ năng choáng đều nên sở hữu 1 món (trừ vài đồng hành không có choáng như Jin3, Jin4).\n- Đồ Nhẫn 9x: Tăng 15% sát thương gây ra. Phù hợp cho tất cả đồng hành — ai cũng nên sở hữu 1 món.\n- Đồ Ảo 9x: Hút máu = 10% sát thương gây ra (tối đa 10k, hoạt động theo liên kích). Phù hợp cho đồng hành nhiều skill liên kích như Jin9, Naruto SS, Kazekage, Jin1…\nLv 100 — Thất Kiếm: Build theo từng tình huống. Mỗi đồng hành đều có thể sử dụng cả 7 thanh Thất Kiếm.\nXem phân tích chi tiết tại trang Wiki: SHOP LVL 100 (Thất Kiếm).\nMain: Nhân Vật Chính\nVũ khí khuyên dùng:\n- Shibuki (Cây Ảo): Khỏi xài đá tốc vì tự động được ra đòn trước nếu thua tốc và né hiệp đầu tiên. Lưu ý: nếu không sốc được trong 1 chuỗi CC sẽ mất lợi thế khi đánh dài hơi.\n- VIP 9: Vũ khí OP thứ 2 của Main. Chỉ số thủ của Main vượt trội hơn cả đồng hành SS nên sát thương kết liễu phụ thuộc vào dame đốt.\n- VIP 11: Main cầm VIP 11 rất mạnh, chỉ ngại kèo Jin6 / Hanzo còn lại xử tốt.\nTrang bị Lục Đạo — Trước Lv 120: 3 món Thể 9x (lấy CC), 1 Nhẫn 9x (thêm sát thương), 1 Ảo 9x (lấy hồi phục).\nTrang bị Lục Đạo — Khi lên Lv 120: 1 món 120 (HP), 1 Ảo 9x, 1 Nhẫn 9x, 1 Thể 9x, 1 Gama 50.\nAshi: Full thủ + Chống + Máu. Pet: 7 Vĩ hoặc 8 Vĩ.\nĐá quý (hướng Tank): Chính xác, Dẻo dai, Sinh Mệnh (HP), Phòng TK, Chống đỡ, Phòng HP (hoặc Bị động).\nLưu ý: Đá Né chỉ dùng cho Main Ảo cầm VIP 9 để one-hit boss, còn cơ bản không cần thiết.\nĐồng hành full sát thương\nCấp SSS: Jin7, Jin9, Jin8 (full dame), Kabuto (full dame), Jin1 (full dame).\nCấp SS: Mizukage (full dame), Tsuchikage, Naruto SS, D3, Raikage, Kazekage (full dame).\nVũ khí khuyên dùng:\n- Nuibari (Cây Roi): Phù hợp cho đồng hành Nhẫn thuật one-hit nhờ khả năng bỏ qua phòng thủ và cộng thêm chỉ số tất sát.\n- Hiramekarei (Cây Ván): Buff dame ổn định lâu dài, không phụ thuộc may rủi như Nuibari.\n- Kabutowari (Cây Phá Kích): Khắc chế các đồng hành có bị động cao như Mizukage, Jin1, D1.\n- Shibuki: Không cần đá tốc (ưu tiên dame trước nếu thua tốc và né hiệp đầu). Nếu không sốc được trong 1 chuỗi CC sẽ mất lợi thế khi đánh dài hơi.\n- Kiba (Cây Chính Xác): Dùng khi đối thủ có né cao hơn chính xác của bản thân khoảng 4–5k.\nTrang bị Lục Đạo — Bắt buộc: 1 Gama 50, 1 Nhẫn 90, 1 Sên (Katsuyu) 50.\nTrang bị Lục Đạo — 2 món phụ: 1 Thể thuật (lấy hiệu ứng CC), 1 Ảo 90 (hút máu — hợp đồng hành nhiều liên kích). Nếu không có skill liên kích thì thay món Ảo bằng món Máu 120.\nĐá quý — All-in (Jin7, Mizukage, Tsuchikage, Naruto SS): Công TK, Công HP, Tốc đánh, Chính xác, Phá kích, Bạo kích.\nĐá quý — Tank dame đánh lâu dài (Jin9, Kabuto, Mizukage): Máu HP (đá 5 là dùng được), Dẻo dai (chống bị sốc dame ngược), Tốc đánh (nếu thua tốc thì thay bằng Phòng TK), Chính xác, Phá kích, Bạo kích.\nĐồng hành không có kỹ năng khống chế (CC)\nCấp SSS: Jin3, Jin4.\nCấp SS: Zetsu, D5, Deidara, Tobi, Sasori, Uchiha Obito.\nVũ khí khuyên dùng:\n- Kabutowari (Cây Phá Kích): Khắc chế các đồng hành có bị động như Mizukage, Jin1, D1; tương tác dame rất tốt với Jin3, Jin4, Madara Lục Đạo.\n- VIP 9: Dame đốt cực ngon cho các trận đấu dài hơi.\nTrang bị Lục Đạo — Bắt buộc: 1 Gama 50, 3 Nhẫn 90, 1 Ảo 90.\nĐá quý — Khuyên dùng Full Tank (Jin3, Jin4, Zetsu): Máu HP (đá 5 là dùng được), Dẻo dai (chống sốc dame ngược), Chính xác, Phòng TK, Phá kích, Chống đỡ (nên dùng set Chống đỡ 10).\nĐồng hành Tank Dame có kỹ năng choáng (CC)\nCấp SSS: Jin5, Kabuto, Jin8, Jin1, Madara Lục Đạo.\nCấp SS: Tsuchikage, Mizukage, D4.\nVũ khí khuyên dùng:\n- Thất Kiếm theo nhu cầu: Thể / Samehada / VIP 9 / Chính xác (Kiba).\n- Lưu ý: Nếu ít buff nên ưu tiên lấy cây Thất Kiếm Thể 9x.\nTrang bị Lục Đạo — Bắt buộc: 1 Gama 50, 1 Nhẫn 90, 1 Thể 90.\nSet 1 (Tank dame — Jin8, Kabuto): Thất Kiếm / 1 Thể / 1 món Phòng TK 120 / 1 Ảo 9x / 1 Gama / 1 Nhẫn.\nSet 2 (Thuần tank dame — tối ưu set 3 món lấy 54k máu, hợp đồng hành ít liên kích như D4, Jin8, Raikage): Thất Kiếm / 3 Thể / 1 Nhẫn / 1 Gama.\nĐá quý — Tank Dame: Máu HP (đá 5 là dùng được), Dẻo dai (chống sốc dame ngược), Chính xác, Phòng TK, Phá kích (hoặc thay bằng Phòng HP), Chống đỡ (nên dùng set Chống đỡ 10).",
     "headings": [
       "Trang bị và đá quý cho đồng hành",
-      "Main : Nhân Vật Chính",
+      "Main: Nhân Vật Chính",
       "Đồng hành full sát thương",
-      "Đồng hành áp dụng sét đồ này :",
-      "Cấp SSS  : Jin7 - jin9 - Jin8 full dame - Kabuto full dame - Jin1 Full dame",
-      "Cấp SS : Mizu full dame - Tsuchikage - NarSS   - D3 - Raikage  - kaze kage full dame",
-      "Đồng hành không có kỹ năng khống khế  ( CC )",
-      "Đồng hành áp dụng sét đồ này :",
-      "Cấp SSS  : Jin3 - Jin4",
-      "Cấp SS : Zetsu - D5 - DEIDARA - Tobi - SASORI - UCHIHA OBITO",
-      "Đồng hành Tank Dame có kỹ năng choáng ( CC )",
-      "Đồng hành áp dụng sét đồ này :",
-      "Cấp SSS  : Jin5 - kabu - jin8 - Jin1  - Mad Lục đạo",
-      "Cấp SS : Tsuchikage - Mizu - D4"
+      "Đồng hành không có kỹ năng khống chế (CC)",
+      "Đồng hành Tank Dame có kỹ năng choáng (CC)"
     ],
     "tables": [],
     "contentLinks": [
       {
-        "href": "/view/naruto-infinity/chiêu-mộ-đồng-hành/đồng-hành-ss",
-        "text": "QUAY LẠI"
+        "href": "#p32",
+        "text": "SHOP LVL 100 (Thất Kiếm)"
       },
       {
-        "href": "/view/naruto-infinity/chiêu-mộ-đồng-hành",
-        "text": "TRANG ĐẦU"
+        "href": "#p16",
+        "text": "ĐÁ QUÝ"
       },
       {
-        "href": "/view/naruto-infinity/shop/đấu-trường-đồ-lục-đạo/shop-lvl-100-thất-kiếm",
-        "text": "Link"
+        "href": "#p40b",
+        "text": "Tính Build & Ghép cặp Đồng hành"
+      },
+      {
+        "href": "#p39",
+        "text": "Phân Tích Đồng Hành"
       }
     ],
     "imgs": [
@@ -17227,685 +17164,261 @@ window.WIKI_PAGES = [
     "expanded": false,
     "blocks": [
       {
-        "type": "text",
+        "type": "heading",
         "text": "Trang bị và đá quý cho đồng hành"
       },
       {
         "type": "text",
-        "text": "TẠI SAO CẦN PHẢI MIX TRANG BỊ VÀ ĐÁ QUÝ CHO ĐỒNG HÀNH ?"
+        "text": "Ở các giai đoạn Lv 50, Lv 90 và Lv 100 đều có các món trang bị Lục Đạo mang hiệu ứng đặc biệt (chỉ cần đeo 1 món là kích hoạt). Để mix đồ hiệu quả, cần nắm rõ hiệu ứng của 6 set đồ Lục Đạo và 7 thanh Thất Kiếm."
       },
       {
         "type": "text",
-        "text": "Ở Game Ở các gia đoạn lv 50 -90- lv 100 đều sẽ có các món trang bị lục đạo có buff đặc biệt chỉ cần đeo 1 món sẽ có hiệu ứng đặc biệt . Để mix đồ ta cần phải nắm được các hiệu ứng cơ bản của 6 món đồ lục đạo / 7 thanh thất kiếm"
+        "text": "Lv 50 — Nên dùng cho 3 món Phòng TT / Phòng NT / Phòng AT (Áo, Đai lưng, Dây chuyền):"
       },
       {
         "type": "text",
-        "text": "______________________"
+        "text": "- Đồ Gama (Cóc): Sát thương kỹ năng +15%. Phù hợp cho mọi đồng hành — ai cũng nên sở hữu 1 món trong set đồ."
       },
       {
         "type": "text",
-        "text": "Lv 50 : Nên dùng cho 3 món Phòng TT - Phòng NT - Phòng AT ( Áo - Đai lưng - Dây chuyền )"
+        "text": "- Đồ Manda (Rắn): Rút 2% máu hiện tại của đối thủ mỗi hiệp (ví dụ 100M máu: hiệp 1 rút 2M, hiệp 2 rút 2% của 98M…). Chỉ nên mix cho đồng hành chuyên boss như Hanzo hoặc khi muốn ăn boss nhanh."
       },
       {
         "type": "text",
-        "text": "+ Đồ Gama ( Cóc ) : Sát thương kỹ năng + 15%"
+        "text": "- Đồ Katsuyu (Sên): Tăng 15% sát thương chí mạng. Mix cho đồng hành full dame, full bạo (chí mạng cao); đồng hành tank không cần món này."
       },
       {
         "type": "text",
-        "text": "=> Phù hợp cho tất cả đồng hành . Ai ai cũng Phải sỡ hữu 1 món trong set đồ"
+        "text": "Lv 90 — Nên dùng cho 2 món Mũ (Phòng TK) và Hộ Ngạch (HP):"
       },
       {
         "type": "text",
-        "text": "+ Đồ Manda ( Rắn ) : rút 2% máu hiện tại của đối thủ ( Ví dụ 100m máu hiệp đầu sẽ rút 2% của 100m là 2m - hiệp 2 rút 2% máu của 98m v.v.v... )"
+        "text": "- Đồ Thể 9x: +15% tỉ lệ choáng. Đồng hành nào có kỹ năng choáng đều nên sở hữu 1 món (trừ vài đồng hành không có choáng như Jin3, Jin4)."
       },
       {
         "type": "text",
-        "text": "=> Chỉ nên mix cho đồng hành chuyên boss như hanzo Hoặc nếu muốn ăn boss nhanh thì nên lắp vào"
+        "text": "- Đồ Nhẫn 9x: Tăng 15% sát thương gây ra. Phù hợp cho tất cả đồng hành — ai cũng nên sở hữu 1 món."
       },
       {
         "type": "text",
-        "text": "+ Đồ Katsuyu ( Sên ) : Tăng 15% sát thương chí mạng"
+        "text": "- Đồ Ảo 9x: Hút máu = 10% sát thương gây ra (tối đa 10k, hoạt động theo liên kích). Phù hợp cho đồng hành nhiều skill liên kích như Jin9, Naruto SS, Kazekage, Jin1…"
       },
       {
         "type": "text",
-        "text": "=> Mix cho đồng hành lên full dame full bạo ( Chí mạng cao ) Đồng hành tank không cần món này"
+        "text": "Lv 100 — Thất Kiếm: Build theo từng tình huống. Mỗi đồng hành đều có thể sử dụng cả 7 thanh Thất Kiếm."
       },
       {
         "type": "text",
-        "text": "______________________"
+        "text": "Xem phân tích chi tiết tại trang Wiki: SHOP LVL 100 (Thất Kiếm)."
       },
       {
-        "type": "text",
-        "text": "Lv 90 : Nên dùng cho 2 món Mũ (PhòngTK) - Hộ Ngạch (HP)"
-      },
-      {
-        "type": "text",
-        "text": "+ ĐỒ THỂ 9X : +15% tỉ lệ choáng"
-      },
-      {
-        "type": "text",
-        "text": "=> Miễn là đồng hành có kỹ năng choáng là nên sỡ hữu 1 món . Trừ vài đồng hành không có choáng như : Jin3 Jin4 ra thì hầu như đồng hành nào cũng cần"
-      },
-      {
-        "type": "text",
-        "text": "+ ĐỒ NHẪN 9X (TĂNG SÁT THƯƠNG GÂY RA 15% )."
-      },
-      {
-        "type": "text",
-        "text": "=> Phù hợp cho tất cả đồng hành . Ai ai cũng Phải sỡ hữu 1 món trong set đồ"
-      },
-      {
-        "type": "text",
-        "text": "+ ĐỒ ẢO 9X (HÚT MÁU=10%ST GÂY RA(tối đa 10k, hoạt động theo liên kích)"
-      },
-      {
-        "type": "text",
-        "text": "=> Phù hợp cho tất cả đồng hành có nhiều skill liên kích : Như Jin9 /narSS / kaze / jin1 .v.v.."
-      },
-      {
-        "type": "text",
-        "text": "Lv 100 : Thất Kiếm : Build theo từng tình huống . Mỗi đồng hành đều có thể sử dụng 7 thanh thất kiếm"
-      },
-      {
-        "type": "text",
-        "text": "Phân tích Đọc ở wiki thất kiếm : [ Link ]"
-      },
-      {
-        "type": "text",
-        "text": "Main : Nhân Vật Chính"
+        "type": "heading",
+        "text": "Main: Nhân Vật Chính"
       },
       {
         "type": "img",
         "src": "images/wiki/build-dong-hanh/img-00.png",
-        "alt": null
+        "alt": "Build Main - Ảnh 1"
       },
       {
         "type": "img",
         "src": "images/wiki/build-dong-hanh/img-01.png",
-        "alt": null
+        "alt": "Build Main - Ảnh 2"
       },
       {
         "type": "img",
         "src": "images/wiki/build-dong-hanh/img-02.png",
-        "alt": null
+        "alt": "Build Main - Ảnh 3"
       },
       {
         "type": "text",
-        "text": "Cách mang trang bị Tham Khảo"
+        "text": "Vũ khí khuyên dùng:"
       },
       {
         "type": "text",
-        "text": "Cơ cấu trang bị"
+        "text": "- Shibuki (Cây Ảo): Khỏi xài đá tốc vì tự động được ra đòn trước nếu thua tốc và né hiệp đầu tiên. Lưu ý: nếu không sốc được trong 1 chuỗi CC sẽ mất lợi thế khi đánh dài hơi."
       },
       {
         "type": "text",
-        "text": "Vũ khí :"
+        "text": "- VIP 9: Vũ khí OP thứ 2 của Main. Chỉ số thủ của Main vượt trội hơn cả đồng hành SS nên sát thương kết liễu phụ thuộc vào dame đốt."
       },
       {
         "type": "text",
-        "text": "SHIBUKI (Cây Ảo ): Mang cây này khỏi sài đá tốc vì auto đc dame trước nếu thua tốc được né hiệp đầu tiên . K sốc được trong 1 chuỗi cc thì sẽ bị mất lợi thế nếu đánh lâu dài"
+        "text": "- VIP 11: Main cầm VIP 11 rất mạnh, chỉ ngại kèo Jin6 / Hanzo còn lại xử tốt."
       },
       {
         "type": "text",
-        "text": "Vip 9 : Cây này khỏi bàn vũ khí OP thứ 2 của main . Chỉ số thủ của main còn vượt trội hơn đồng hành SS nên dame kết liễu phụ thuộc vào dame đốt"
+        "text": "Trang bị Lục Đạo — Trước Lv 120: 3 món Thể 9x (lấy CC), 1 Nhẫn 9x (thêm sát thương), 1 Ảo 9x (lấy hồi phục)."
       },
       {
         "type": "text",
-        "text": "Vip 11 : Khỏi bàn cãi main mang vip11 chỉ sợ kèo jin6 hanzo còn lại bú sạch :)))"
+        "text": "Trang bị Lục Đạo — Khi lên Lv 120: 1 món 120 (HP), 1 Ảo 9x, 1 Nhẫn 9x, 1 Thể 9x, 1 Gama 50."
       },
       {
         "type": "text",
-        "text": "Trang bị lục đạo"
+        "text": "Ashi: Full thủ + Chống + Máu. Pet: 7 Vĩ hoặc 8 Vĩ."
       },
       {
         "type": "text",
-        "text": "Trước lv 120"
+        "text": "Đá quý (hướng Tank): Chính xác, Dẻo dai, Sinh Mệnh (HP), Phòng TK, Chống đỡ, Phòng HP (hoặc Bị động)."
       },
       {
         "type": "text",
-        "text": "3 món thể 9x : Lấy cc"
-      },
-      {
-        "type": "text",
-        "text": "1 nhẫn 9x : Lấy thêm 1 chút dame"
-      },
-      {
-        "type": "text",
-        "text": "1 ảo 9x : Lấy hồi phục"
-      },
-      {
-        "type": "text",
-        "text": "_____"
-      },
-      {
-        "type": "text",
-        "text": "Khi lên 120 :"
-      },
-      {
-        "type": "text",
-        "text": "1 Món 120 : HP"
-      },
-      {
-        "type": "text",
-        "text": "1 Ảo 9x"
-      },
-      {
-        "type": "text",
-        "text": "1 Nhẫn"
-      },
-      {
-        "type": "text",
-        "text": "1 Thể"
-      },
-      {
-        "type": "text",
-        "text": "1 Gama"
-      },
-      {
-        "type": "text",
-        "text": "Ashi : Full thủ + chống + Máu"
-      },
-      {
-        "type": "text",
-        "text": "Pet : 7 vỹ - 8 vỹ"
-      },
-      {
-        "type": "text",
-        "text": "Cách lắp Đá Quý tham khảo"
-      },
-      {
-        "type": "text",
-        "text": "Cơ cấu đá quý"
-      },
-      {
-        "type": "text",
-        "text": "Main chỉ hướng tank là ok"
-      },
-      {
-        "type": "text",
-        "text": "Chính xác"
-      },
-      {
-        "type": "text",
-        "text": "Dẻo dai"
-      },
-      {
-        "type": "text",
-        "text": "Sinh Mệnh HP"
-      },
-      {
-        "type": "text",
-        "text": "Phòng tk"
-      },
-      {
-        "type": "text",
-        "text": "Chống"
-      },
-      {
-        "type": "text",
-        "text": "Phòng HP / Bị Động /"
-      },
-      {
-        "type": "text",
-        "text": "Đá Né dùng cho main ảo cầm vip 9 để one hit boss còn cơ bản không cần thiết"
+        "text": "Lưu ý: Đá Né chỉ dùng cho Main Ảo cầm VIP 9 để one-hit boss, còn cơ bản không cần thiết."
       },
       {
         "type": "img",
         "src": "images/wiki/build-dong-hanh/img-03.png",
-        "alt": null
+        "alt": "Đá quý Main - Ảnh 1"
       },
       {
         "type": "img",
         "src": "images/wiki/build-dong-hanh/img-04.png",
-        "alt": null
+        "alt": "Đá quý Main - Ảnh 2"
       },
       {
-        "type": "text",
+        "type": "heading",
         "text": "Đồng hành full sát thương"
       },
       {
         "type": "text",
-        "text": "Đồng hành áp dụng sét đồ này :"
+        "text": "Cấp SSS: Jin7, Jin9, Jin8 (full dame), Kabuto (full dame), Jin1 (full dame)."
       },
       {
         "type": "text",
-        "text": "Cấp SSS : Jin7 - jin9 - Jin8 full dame - Kabuto full dame - Jin1 Full dame"
-      },
-      {
-        "type": "text",
-        "text": "Cấp SSS : Jin7 - jin9 - Jin8 full dame - Kabuto full dame - Jin1 Full dame"
-      },
-      {
-        "type": "text",
-        "text": "Cấp SS : Mizu full dame - Tsuchikage - NarSS - D3 - Raikage - kaze kage full dame"
-      },
-      {
-        "type": "text",
-        "text": "Cấp SS : Mizu full dame - Tsuchikage - NarSS - D3 - Raikage - kaze kage full dame"
+        "text": "Cấp SS: Mizukage (full dame), Tsuchikage, Naruto SS, D3, Raikage, Kazekage (full dame)."
       },
       {
         "type": "img",
         "src": "images/wiki/build-dong-hanh/img-05.png",
-        "alt": null
+        "alt": "Build đồng hành full sát thương"
       },
       {
         "type": "text",
-        "text": "Đá quý và trang bị tham khảo"
+        "text": "Vũ khí khuyên dùng:"
       },
       {
         "type": "text",
-        "text": "Cách mang trang bị Tham Khảo"
+        "text": "- Nuibari (Cây Roi): Phù hợp cho đồng hành Nhẫn thuật one-hit nhờ khả năng bỏ qua phòng thủ và cộng thêm chỉ số tất sát."
       },
       {
         "type": "text",
-        "text": "Cơ cấu trang bị"
+        "text": "- Hiramekarei (Cây Ván): Buff dame ổn định lâu dài, không phụ thuộc may rủi như Nuibari."
       },
       {
         "type": "text",
-        "text": "Vũ khí :"
+        "text": "- Kabutowari (Cây Phá Kích): Khắc chế các đồng hành có bị động cao như Mizukage, Jin1, D1."
       },
       {
         "type": "text",
-        "text": "Nuibari ( Cây Roi) Phù hợp cho đồng hành Nhẫn thuật One Hit với skill khi bỏ qua phòng thủ cực ngon . !!! Chưa kể chỉ số tất sát cộng thêm"
+        "text": "- Shibuki: Không cần đá tốc (ưu tiên dame trước nếu thua tốc và né hiệp đầu). Nếu không sốc được trong 1 chuỗi CC sẽ mất lợi thế khi đánh dài hơi."
       },
       {
         "type": "text",
-        "text": "HIRAMEKAREI ( Cây ván ): Cũng là buff dame . Đầu ra sát thương lâu dài ổn định hơn không phải hệ cầu may như nuibarri"
+        "text": "- Kiba (Cây Chính Xác): Dùng khi đối thủ có né cao hơn chính xác của bản thân khoảng 4–5k."
       },
       {
         "type": "text",
-        "text": "KABUTOWARI ( Cây phá kích ) : Gặp khác chế các đồng hành có bị động như Mizu / jin1 / D1"
+        "text": "Trang bị Lục Đạo — Bắt buộc: 1 Gama 50, 1 Nhẫn 90, 1 Sên (Katsuyu) 50."
       },
       {
         "type": "text",
-        "text": "SHIBUKI : Mang cây này khỏi sài đá tốc vì auto đc dame trước nếu thua tốc được né hiệp đầu tiên . K sốc được trong 1 chuỗi cc thì sẽ bị mất lợi thế nếu đánh lâu dài"
+        "text": "Trang bị Lục Đạo — 2 món phụ: 1 Thể thuật (lấy hiệu ứng CC), 1 Ảo 90 (hút máu — hợp đồng hành nhiều liên kích). Nếu không có skill liên kích thì thay món Ảo bằng món Máu 120."
       },
       {
         "type": "text",
-        "text": "KIBA : Cây Chính xác : Dùng khi đối đầu với đối thủ khi có né cao hơn chính xác của bản thân khoảng 4-5k"
+        "text": "Đá quý — All-in (Jin7, Mizukage, Tsuchikage, Naruto SS): Công TK, Công HP, Tốc đánh, Chính xác, Phá kích, Bạo kích."
       },
       {
         "type": "text",
-        "text": "Trang bị lục đạo"
+        "text": "Đá quý — Tank dame đánh lâu dài (Jin9, Kabuto, Mizukage): Máu HP (đá 5 là dùng được), Dẻo dai (chống bị sốc dame ngược), Tốc đánh (nếu thua tốc thì thay bằng Phòng TK), Chính xác, Phá kích, Bạo kích."
+      },
+      {
+        "type": "heading",
+        "text": "Đồng hành không có kỹ năng khống chế (CC)"
       },
       {
         "type": "text",
-        "text": "Bắt buộc :"
+        "text": "Cấp SSS: Jin3, Jin4."
       },
       {
         "type": "text",
-        "text": "1 Món gama lv 50"
-      },
-      {
-        "type": "text",
-        "text": "1 Món nhẫn 90"
-      },
-      {
-        "type": "text",
-        "text": "1 Món Sên 50"
-      },
-      {
-        "type": "text",
-        "text": "_____"
-      },
-      {
-        "type": "text",
-        "text": "2 Món Phụ"
-      },
-      {
-        "type": "text",
-        "text": "1 Thể Thuật ( lấy hiệu ứng cc )"
-      },
-      {
-        "type": "text",
-        "text": "1 ảo lấy hút máu ( phù hợp cho ae có nhiều liên kích )"
-      },
-      {
-        "type": "text",
-        "text": "Nếu không có skill liên kích k cần hồi phục thì thay món ảo = món máu 120"
-      },
-      {
-        "type": "text",
-        "text": "Cách lắp Đá Quý tham khảo"
-      },
-      {
-        "type": "text",
-        "text": "Cơ cấu đá quý"
-      },
-      {
-        "type": "text",
-        "text": "ALL IN ĐƯỢC ĂN CẢ NGÃ VỀ MO"
-      },
-      {
-        "type": "text",
-        "text": "( Jin7 - Mizu - Tuchikage - NarSS)"
-      },
-      {
-        "type": "text",
-        "text": "Công TK"
-      },
-      {
-        "type": "text",
-        "text": "Công HP"
-      },
-      {
-        "type": "text",
-        "text": "TỐC ĐÁNH"
-      },
-      {
-        "type": "text",
-        "text": "Chính xác"
-      },
-      {
-        "type": "text",
-        "text": "Phá Kích"
-      },
-      {
-        "type": "text",
-        "text": "Bạo Kích"
-      },
-      {
-        "type": "text",
-        "text": "TANK DAME ĐÁNH LÂU DÀI"
-      },
-      {
-        "type": "text",
-        "text": "( Jin9 - kabu - mizu )"
-      },
-      {
-        "type": "text",
-        "text": "Máu ( HP )"
-      },
-      {
-        "type": "text",
-        "text": "Đá 5 là dùng được"
-      },
-      {
-        "type": "text",
-        "text": "Dẻo Dai"
-      },
-      {
-        "type": "text",
-        "text": "( Chống bị sốc dame ngược )"
-      },
-      {
-        "type": "text",
-        "text": "Tốc đánh"
-      },
-      {
-        "type": "text",
-        "text": "Nếu thua tốc thì thay bằng phòng tk"
-      },
-      {
-        "type": "text",
-        "text": "Chính xác"
-      },
-      {
-        "type": "text",
-        "text": "Phá Kích"
-      },
-      {
-        "type": "text",
-        "text": "Bạo Kích"
-      },
-      {
-        "type": "text",
-        "text": "Đồng hành không có kỹ năng khống khế ( CC )"
-      },
-      {
-        "type": "text",
-        "text": "Đồng hành áp dụng sét đồ này :"
-      },
-      {
-        "type": "text",
-        "text": "Cấp SSS : Jin3 - Jin4"
-      },
-      {
-        "type": "text",
-        "text": "Cấp SSS : Jin3 - Jin4"
-      },
-      {
-        "type": "text",
-        "text": "Cấp SS : Zetsu - D5 - DEIDARA - Tobi - SASORI - UCHIHA OBITO"
-      },
-      {
-        "type": "text",
-        "text": "Cấp SS : Zetsu - D5 - DEIDARA - Tobi - SASORI - UCHIHA OBITO"
+        "text": "Cấp SS: Zetsu, D5, Deidara, Tobi, Sasori, Uchiha Obito."
       },
       {
         "type": "img",
         "src": "images/wiki/build-dong-hanh/img-06.png",
-        "alt": null
+        "alt": "Build đồng hành không có CC"
       },
       {
         "type": "text",
-        "text": "Cách mang trang bị Tham Khảo"
+        "text": "Vũ khí khuyên dùng:"
       },
       {
         "type": "text",
-        "text": "Cơ cấu trang bị"
+        "text": "- Kabutowari (Cây Phá Kích): Khắc chế các đồng hành có bị động như Mizukage, Jin1, D1; tương tác dame rất tốt với Jin3, Jin4, Madara Lục Đạo."
       },
       {
         "type": "text",
-        "text": "Vũ khí :"
+        "text": "- VIP 9: Dame đốt cực ngon cho các trận đấu dài hơi."
       },
       {
         "type": "text",
-        "text": "KABUTOWARI ( Cây phá kích ) : Gặp khác chế các đồng hành có bị động như Mizu / jin1 / D1 :"
+        "text": "Trang bị Lục Đạo — Bắt buộc: 1 Gama 50, 3 Nhẫn 90, 1 Ảo 90."
       },
       {
         "type": "text",
-        "text": "Đặc biệt cây phá kích tương tác dame cực tốt với các đồng hành như jin3 jin4 mad lục đạo"
+        "text": "Đá quý — Khuyên dùng Full Tank (Jin3, Jin4, Zetsu): Máu HP (đá 5 là dùng được), Dẻo dai (chống sốc dame ngược), Chính xác, Phòng TK, Phá kích, Chống đỡ (nên dùng set Chống đỡ 10)."
+      },
+      {
+        "type": "heading",
+        "text": "Đồng hành Tank Dame có kỹ năng choáng (CC)"
       },
       {
         "type": "text",
-        "text": "Vip9 : Dame đốt cực ngon cho trận đấu hài hơi"
+        "text": "Cấp SSS: Jin5, Kabuto, Jin8, Jin1, Madara Lục Đạo."
       },
       {
         "type": "text",
-        "text": "Trang bị lục đạo"
-      },
-      {
-        "type": "text",
-        "text": "Bắt buộc :"
-      },
-      {
-        "type": "text",
-        "text": "1 Món gama lv 50"
-      },
-      {
-        "type": "text",
-        "text": "3 Món nhẫn 90"
-      },
-      {
-        "type": "text",
-        "text": "1 Món ảo 90"
-      },
-      {
-        "type": "text",
-        "text": "Cách lắp Đá Quý tham khảo"
-      },
-      {
-        "type": "text",
-        "text": "Cơ cấu đá quý"
-      },
-      {
-        "type": "text",
-        "text": "Khuyên dùng Full Tank"
-      },
-      {
-        "type": "text",
-        "text": "( Jin3 -Jin4 - Zetsu )"
-      },
-      {
-        "type": "text",
-        "text": "Máu ( HP )"
-      },
-      {
-        "type": "text",
-        "text": "Đá 5 là dùng được"
-      },
-      {
-        "type": "text",
-        "text": "Dẻo Dai"
-      },
-      {
-        "type": "text",
-        "text": "( Chống bị sốc dame ngược )"
-      },
-      {
-        "type": "text",
-        "text": "Chính xác"
-      },
-      {
-        "type": "text",
-        "text": "Phòng TK"
-      },
-      {
-        "type": "text",
-        "text": "Phá Kích"
-      },
-      {
-        "type": "text",
-        "text": "Chống Đỡ"
-      },
-      {
-        "type": "text",
-        "text": "( Nên dùng set chống đỡ 10 )"
-      },
-      {
-        "type": "text",
-        "text": "Đồng hành Tank Dame có kỹ năng choáng ( CC )"
-      },
-      {
-        "type": "text",
-        "text": "Đồng hành áp dụng sét đồ này :"
-      },
-      {
-        "type": "text",
-        "text": "Cấp SSS : Jin5 - kabu - jin8 - Jin1 - Mad Lục đạo"
-      },
-      {
-        "type": "text",
-        "text": "Cấp SSS : Jin5 - kabu - jin8 - Jin1 - Mad Lục đạo"
-      },
-      {
-        "type": "text",
-        "text": "Cấp SS : Tsuchikage - Mizu - D4"
-      },
-      {
-        "type": "text",
-        "text": "Cấp SS : Tsuchikage - Mizu - D4"
+        "text": "Cấp SS: Tsuchikage, Mizukage, D4."
       },
       {
         "type": "img",
         "src": "images/wiki/build-dong-hanh/img-07.png",
-        "alt": null
+        "alt": "Build đồng hành Tank Dame có CC - Ảnh 1"
       },
       {
         "type": "img",
         "src": "images/wiki/build-dong-hanh/img-08.png",
-        "alt": null
+        "alt": "Build đồng hành Tank Dame có CC - Ảnh 2"
       },
       {
         "type": "text",
-        "text": "Cách mang trang bị Tham Khảo"
+        "text": "Vũ khí khuyên dùng:"
       },
       {
         "type": "text",
-        "text": "Cơ cấu trang bị"
+        "text": "- Thất Kiếm theo nhu cầu: Thể / Samehada / VIP 9 / Chính xác (Kiba)."
       },
       {
         "type": "text",
-        "text": "Vũ khí :"
+        "text": "- Lưu ý: Nếu ít buff nên ưu tiên lấy cây Thất Kiếm Thể 9x."
       },
       {
         "type": "text",
-        "text": "Thất Kiếm Theo Nhu cầu : Thể - same - vip 9 - chính xác"
+        "text": "Trang bị Lục Đạo — Bắt buộc: 1 Gama 50, 1 Nhẫn 90, 1 Thể 90."
       },
       {
         "type": "text",
-        "text": "Ít buff nên lấy cây thất kiếm thể 9x"
+        "text": "Set 1 (Tank dame — Jin8, Kabuto): Thất Kiếm / 1 Thể / 1 món Phòng TK 120 / 1 Ảo 9x / 1 Gama / 1 Nhẫn."
       },
       {
         "type": "text",
-        "text": "Trang bị lục đạo"
+        "text": "Set 2 (Thuần tank dame — tối ưu set 3 món lấy 54k máu, hợp đồng hành ít liên kích như D4, Jin8, Raikage): Thất Kiếm / 3 Thể / 1 Nhẫn / 1 Gama."
       },
       {
         "type": "text",
-        "text": "Bắt buộc :"
-      },
-      {
-        "type": "text",
-        "text": "1 Món gama lv 50 / 1 Món nhẫn 90 / 1 Món thể 90"
-      },
-      {
-        "type": "text",
-        "text": "Set 1: Cho đồng hành tank dame ( jin8 - kabu )"
-      },
-      {
-        "type": "text",
-        "text": "Thất kiếm / 1 thể / 1 món phòng TK 120 / 1 ảo 9x / 1 gama / 1 nhẫn"
-      },
-      {
-        "type": "text",
-        "text": "Set 3: Thuần tank dame = dame tốt tối ưu sét 3 món lấy 54k máu Đh có ít liên kích để bỏ món ảo 90 lấy set 3 món thể"
-      },
-      {
-        "type": "text",
-        "text": "D4 / Jin8 / Rai / Mấy con tank có cc dùng bao ngon"
-      },
-      {
-        "type": "text",
-        "text": "Thất kiếm / 3 thể / 1 nhẫn / 1 gama"
-      },
-      {
-        "type": "text",
-        "text": "Cách lắp Đá Quý tham khảo"
-      },
-      {
-        "type": "text",
-        "text": "Cơ cấu đá quý"
-      },
-      {
-        "type": "text",
-        "text": "Máu ( HP )"
-      },
-      {
-        "type": "text",
-        "text": "Đá 5 là dùng được"
-      },
-      {
-        "type": "text",
-        "text": "Dẻo Dai"
-      },
-      {
-        "type": "text",
-        "text": "( Chống bị sốc dame ngược )"
-      },
-      {
-        "type": "text",
-        "text": "Chính xác"
-      },
-      {
-        "type": "text",
-        "text": "Phòng TK"
-      },
-      {
-        "type": "text",
-        "text": "Phá Kích"
-      },
-      {
-        "type": "text",
-        "text": "( Hoặc thay bằng phòng HP )"
-      },
-      {
-        "type": "text",
-        "text": "Chống Đỡ"
-      },
-      {
-        "type": "text",
-        "text": "( Nên dùng set chống đỡ 10 )"
+        "text": "Đá quý — Tank Dame: Máu HP (đá 5 là dùng được), Dẻo dai (chống sốc dame ngược), Chính xác, Phòng TK, Phá kích (hoặc thay bằng Phòng HP), Chống đỡ (nên dùng set Chống đỡ 10)."
       }
     ]
   },
@@ -17936,22 +17449,37 @@ window.WIKI_PAGES = [
     "depth": 2,
     "title": "Phân tích Hanzo S",
     "url": "https://sites.google.com/view/naruto-infinity/ph%C3%A2n-t%C3%ADch-%C4%91%E1%BB%93ng-h%C3%A0nh/ph%C3%A2n-t%C3%ADch-hanzo-s",
-    "bodyText": "NARUTO WIKI\nTrang chủ\nLộ trình chơi game - Bản dễ hiểu\nNẠP XÈNG ( code )\nMore\nHanzo S ( Buộc phải có nếu chưa vip 9 ) \nQUAY LẠI\nTRANG ĐẦU\nHANZO\nKỸ NĂNG\nKỸ NĂNG\nkỹ năng 1\nhồi chiêu : 3 hiệp\n156% công tuyệt kỹ. Né Tránh đối thủ - 2000 kéo dài 3 hiệp\nTiêu hao : 30 chakra\nQTE: +5% dame\n\nkỹ năng 2\nhồi chiêu :4 hiệp\n204% công tuyệt kỹ. Chống Đỡ đối thủ - 1000 , Phòng Nhẫn đối thủ - 50%, kéo dài 3 hiệp\nTiêu hao : 50 chakra\nQTE: +5% dame\n\nkỹ năng 3\nHồi chiêu : 5 hiệp\n337% công tuyệt kỹ. Bỏ qua kỹ năng bị động, tấn công liên kích 2 lần mỗi lần gây 55% dame. 40% cơ hội làm choáng\nTiêu hao : 80 chakra\nQTE: +10% dame\n\nkỹ năng 4\nHồi chiêu : 6 hiệp\nLập tức hồi phục 16% HP. Né Tránh bản thân + 7500 trong 3 hiệp.\nTiêu hao : 150 chakra\nTHIÊN PHÚ\n1. Nhẫn, thể, ảo + 15%\n2.tài năng + 25%\nHP + 20%\nchakra+100\n3. Đảo ngược hiệu ứng rút máu (ví dụ dính độc bị rút máu sẽ thành hồi máu)\n4. Đối thủ dùng skill sẽ tự mất HP theo chakra của skill, mỗi 30 chakra = -1%HP (Có tác dụng với Boss) \n[Phân tích đồng hành]  Hanzo S \nĐồng hành chuyên boss Cho anh em chưa đạt vip 9 trước giai đoạn lv 110\nA\\ Giới thiệu chung\n1.Giới thiệu đồng hành\nHanzo là đồng hành nhẫn thuật phổ biến nhất khi ra server mới và ai cũng muốn sở hữu nó .! \nĐơn giản : Ngon - Bổ - Rẻ \nChiêu mộ nó chỉ cần điểm chiêu mộ . Hoàn toàn có thể kiếm được thông qua đi cừu .\nDame boss theo % máu của boss dựa trên chakra skill . .Skill4 buff né  ( 7k5 né trong 3 hiệp) \nKết hợp skill 4 với TP2 của Hanzo Dame boss dựa theo % máu tối đa của boss \n=> hanzo chỉ cần sống dai có thể gây hàng tá sát thương lên boss !!\nƯu điểm \nVô đối ở trước lv90 trong khoản đi boss . Là đồng hành nếu ae xác định ăn boss phải có \nThiên phú kết hợp skill4 là lý tưởng để ăn boss \nNhược điểm\nKhông làm đồng hành chính được do quá yếu . K có dmg .\nỞ đầu game chiêu mộ rất tốn điểm chiêu mộ\n\n\nB\\ Lối chơi cách build \nLối chơi\nNó là đồng hành chuyên ăn boss là đồng hành ăn boss tới end game nếu anh em không nạp tới vip 9 \nLuôn cho nó 1 sét đồ riêng pét riêng khi đến giờ boss thì sử dụng để ăn boss \nTrang bị\nHanzo là đồng hành phụ không quan trọng đồ đạc lắm : Cơ bản chỉ cần 1 món manda còn lại đồ gì cũng được miễn sao cho trâu một chút ( có thể dùng set 6x / 8x / 9x / 110 mà quét được từ maps )\nAshi : Chỉ cần né và né\nĐá : Chỉ cần đá né - chính xác và đá thủ rác \nBát môn : Chỉ cần nâng 2 cổng chính : Chính xác + Né Tránh \nPet : 9 vỹ S / 3 vỹ S / 7 vỹ S / 3 vỹ / 9 vỹ / 7 vỹ \nTóm lại chỉ cần cho nó sinh tồn đủ lâu khi dame boss là được ! do cơ chế nó sẽ gây dame theo % máu bằng thiên phú 2\nVideo tham khảo hanzo Full TP Boss lv 120\nCollapse",
+    "bodyText": "HANZO S (Bắt buộc có nếu chưa VIP 9)\nHANZO\nKỸ NĂNG\nkỹ năng 1\nhồi chiêu : 3 hiệp\n156% công tuyệt kỹ. Né Tránh đối thủ - 2000 kéo dài 3 hiệp\nTiêu hao : 30 chakra\nQTE: +5% dame\nkỹ năng 2\nhồi chiêu :4 hiệp\n204% công tuyệt kỹ. Chống Đỡ đối thủ - 1000 , Phòng Nhẫn đối thủ - 50%, kéo dài 3 hiệp\nTiêu hao : 50 chakra\nQTE: +5% dame\nkỹ năng 3\nHồi chiêu : 5 hiệp\n337% công tuyệt kỹ. Bỏ qua kỹ năng bị động, tấn công liên kích 2 lần mỗi lần gây 55% dame. 40% cơ hội làm choáng\nTiêu hao : 80 chakra\nQTE: +10% dame\nkỹ năng 4\nHồi chiêu : 6 hiệp\nLập tức hồi phục 16% HP. Né Tránh bản thân + 7500 trong 3 hiệp.\nTiêu hao : 150 chakra\nTHIÊN PHÚ\n1. Nhẫn, thể, ảo + 15%\n2.tài năng + 25%\nHP + 20%\nchakra+100\n3. Đảo ngược hiệu ứng rút máu (ví dụ dính độc bị rút máu sẽ thành hồi máu)\n4. Đối thủ dùng skill sẽ tự mất HP theo chakra của skill, mỗi 30 chakra = -1%HP (Có tác dụng với Boss)\n[Phân tích đồng hành] Hanzo S\nĐồng hành chuyên boss Cho anh em chưa đạt vip 9 trước giai đoạn lv 110\nGiới thiệu chung\n1.Giới thiệu đồng hành\nHanzo là đồng hành nhẫn thuật phổ biến nhất khi ra server mới và ai cũng muốn sở hữu nó .!\nĐơn giản : Ngon - Bổ - Rẻ\nChiêu mộ nó chỉ cần điểm chiêu mộ . Hoàn toàn có thể kiếm được thông qua đi cừu .\nDame boss theo % máu của boss dựa trên chakra skill . .Skill4 buff né ( 7k5 né trong 3 hiệp)\nKết hợp skill 4 với TP2 của Hanzo Dame boss dựa theo % máu tối đa của boss\n=> hanzo chỉ cần sống dai có thể gây hàng tá sát thương lên boss !!\nƯu điểm\nVô đối ở trước lv90 trong khoản đi boss . Là đồng hành nếu ae xác định ăn boss phải có\nThiên phú kết hợp skill4 là lý tưởng để ăn boss\nNhược điểm\nKhông làm đồng hành chính được do quá yếu . K có dmg .\nỞ đầu game chiêu mộ rất tốn điểm chiêu mộ\nLối chơi cách build\nLối chơi\nNó là đồng hành chuyên ăn boss là đồng hành ăn boss tới end game nếu anh em không nạp tới vip 9\nLuôn cho nó 1 sét đồ riêng pet riêng khi đến giờ boss thì sử dụng để ăn boss\nTrang bị\nHanzo là đồng hành phụ không quan trọng đồ đạc lắm : Cơ bản chỉ cần 1 món manda còn lại đồ gì cũng được miễn sao cho trâu một chút ( có thể dùng set 6x / 8x / 9x / 110 mà quét được từ maps )\nAshi : Chỉ cần né và né\nĐá : Chỉ cần đá né - chính xác và đá thủ rác\nBát môn : Chỉ cần nâng 2 cổng chính : Chính xác + Né Tránh\nPet : 9 vỹ S / 3 vỹ S / 7 vỹ S / 3 vỹ / 9 vỹ / 7 vỹ\nTóm lại chỉ cần cho nó sinh tồn đủ lâu khi dame boss là được ! do cơ chế nó sẽ gây dame theo % máu bằng thiên phú 2\nVideo tham khảo hanzo Full TP Boss lv 120",
     "headings": [
-      "Hanzo S ( Buộc phải có nếu chưa vip 9 )",
       "HANZO",
       "KỸ NĂNG",
-      "THIÊN PHÚ"
+      "THIÊN PHÚ",
+      "[Phân tích đồng hành] Hanzo S",
+      "Giới thiệu chung",
+      "Ưu điểm",
+      "Nhược điểm",
+      "Lối chơi cách build",
+      "Lối chơi",
+      "Trang bị",
+      "Video tham khảo hanzo Full TP Boss lv 120"
     ],
     "tables": [],
     "contentLinks": [
       {
-        "href": "/view/naruto-infinity/chiêu-mộ-đồng-hành/đồng-hành-ss",
-        "text": "QUAY LẠI"
+        "href": "#p40",
+        "text": "Build Đồng hành"
       },
       {
-        "href": "/view/naruto-infinity/chiêu-mộ-đồng-hành",
-        "text": "TRANG ĐẦU"
+        "href": "#p40b",
+        "text": "Tính Build & Ghép cặp Đồng hành"
+      },
+      {
+        "href": "#p32",
+        "text": "SHOP LVL 100 (Thất Kiếm)"
+      },
+      {
+        "href": "#p39",
+        "text": "Phân Tích Đồng Hành"
       }
     ],
     "imgs": [
@@ -17976,23 +17504,19 @@ window.WIKI_PAGES = [
     "blocks": [
       {
         "type": "text",
-        "text": "Hanzo S ( Buộc phải có nếu chưa vip 9 )"
+        "text": "HANZO S (Bắt buộc có nếu chưa VIP 9)"
       },
       {
-        "type": "text",
+        "type": "heading",
         "text": "HANZO"
       },
       {
         "type": "img",
         "src": "images/wiki/hanzo-s/img-00.png",
-        "alt": null
+        "alt": "Phân tích Hanzo S - Ảnh"
       },
       {
-        "type": "text",
-        "text": "KỸ NĂNG"
-      },
-      {
-        "type": "text",
+        "type": "heading",
         "text": "KỸ NĂNG"
       },
       {
@@ -18072,7 +17596,7 @@ window.WIKI_PAGES = [
         "text": "Tiêu hao : 150 chakra"
       },
       {
-        "type": "text",
+        "type": "heading",
         "text": "THIÊN PHÚ"
       },
       {
@@ -18100,7 +17624,7 @@ window.WIKI_PAGES = [
         "text": "4. Đối thủ dùng skill sẽ tự mất HP theo chakra của skill, mỗi 30 chakra = -1%HP (Có tác dụng với Boss)"
       },
       {
-        "type": "text",
+        "type": "heading",
         "text": "[Phân tích đồng hành] Hanzo S"
       },
       {
@@ -18108,8 +17632,8 @@ window.WIKI_PAGES = [
         "text": "Đồng hành chuyên boss Cho anh em chưa đạt vip 9 trước giai đoạn lv 110"
       },
       {
-        "type": "text",
-        "text": "A\\ Giới thiệu chung"
+        "type": "heading",
+        "text": "Giới thiệu chung"
       },
       {
         "type": "text",
@@ -18140,7 +17664,7 @@ window.WIKI_PAGES = [
         "text": "=> hanzo chỉ cần sống dai có thể gây hàng tá sát thương lên boss !!"
       },
       {
-        "type": "text",
+        "type": "heading",
         "text": "Ưu điểm"
       },
       {
@@ -18152,7 +17676,7 @@ window.WIKI_PAGES = [
         "text": "Thiên phú kết hợp skill4 là lý tưởng để ăn boss"
       },
       {
-        "type": "text",
+        "type": "heading",
         "text": "Nhược điểm"
       },
       {
@@ -18166,14 +17690,14 @@ window.WIKI_PAGES = [
       {
         "type": "img",
         "src": "images/wiki/hanzo-s/img-01.png",
-        "alt": null
+        "alt": "Phân tích Hanzo S - Ảnh"
       },
       {
-        "type": "text",
-        "text": "B\\ Lối chơi cách build"
+        "type": "heading",
+        "text": "Lối chơi cách build"
       },
       {
-        "type": "text",
+        "type": "heading",
         "text": "Lối chơi"
       },
       {
@@ -18182,10 +17706,10 @@ window.WIKI_PAGES = [
       },
       {
         "type": "text",
-        "text": "Luôn cho nó 1 sét đồ riêng pét riêng khi đến giờ boss thì sử dụng để ăn boss"
+        "text": "Luôn cho nó 1 sét đồ riêng pet riêng khi đến giờ boss thì sử dụng để ăn boss"
       },
       {
-        "type": "text",
+        "type": "heading",
         "text": "Trang bị"
       },
       {
@@ -18213,7 +17737,7 @@ window.WIKI_PAGES = [
         "text": "Tóm lại chỉ cần cho nó sinh tồn đủ lâu khi dame boss là được ! do cơ chế nó sẽ gây dame theo % máu bằng thiên phú 2"
       },
       {
-        "type": "text",
+        "type": "heading",
         "text": "Video tham khảo hanzo Full TP Boss lv 120"
       },
       {
@@ -18230,22 +17754,37 @@ window.WIKI_PAGES = [
     "depth": 2,
     "title": "Phân Tích Jin9",
     "url": "https://sites.google.com/view/naruto-infinity/ph%C3%A2n-t%C3%ADch-%C4%91%E1%BB%93ng-h%C3%A0nh/ph%C3%A2n-t%C3%ADch-jin9",
-    "bodyText": "NARUTO WIKI\nTrang chủ\nLộ trình chơi game - Bản dễ hiểu\nNẠP XÈNG ( code )\nTHÔNG TIN CƠ BẢN\nMore\nPhân tích Jin9\nQUAY LẠI\nTRANG ĐẦU\nJINCHURIKY CỬU VĨ \nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 50%\n4.Tài năng + 50% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP +40%\nChakra +200 \n1. Phục hồi 100HP với mỗi chakra hiện tại đang có.\nTrong PVP phản lại sát thương cho đối thủ dựa trên %HP của jin9 sau đòn tấn công đó , phản lại tối đa 100%(HP jin9 càng thấp %st phản lại còn nhiều) \n2.PVP mỗi hiệp có 50% cơ hội hồi ngay 1 kĩ năng đã sử dụng.\nBuff toàn nhóm tất cả chỉ số +10% ( trừ tốc độ ) \nKỸ NĂNG\n\nKỹ năng 1\nHồi chiêu : 4 hiệp\n290% công tuyệt kỹ. 4 đòn tấn công, mỗi đòn gây ra 26% sát thương ( bỏ qua kỹ năng bị động ), 25% cơ hội làm choáng kẻ địch trong 1 hiệp \nTiêu hao : 150 chakra\n\nKỹ năng 2\nHồi chiêu :5 hiệp\n300% công tuyệt kỹ. Tấn công 6 đòn, mỗi đòn gây 17% sát thương ( bỏ qua kỹ năng bị động ), hấp thụ 30% chakra kẻ thù\nTiêu hao : 200 chakra  \n\nKỹ năng 3 \nHồi chiêu : 6 hiệp\n390% công tuyệt kỹ. Tấn công 8 đòn, mỗi đnè gây 13% sát thương ( bỏ qua kỹ năng bị động ), sát thương ở hiệp tiếp theo + 50%. Đốt cháy kẻ địch, lấy đi 8% HP ( tối đa 150000), thời gian hoạt động 3 hiệp\nTiêu hao : 250 chakra  \n\nKỹ năng 4\nHồi chiêu : 7 hiệp\n330% công tuyệt kỹ. Giảm chí mạng kẻ địch -10000, 50% cơ hội giảm công tuyệt kỹ và thủ tuyệt kỹ kẻ địch 50% trong 5 hiệp, 30% cơ hội câm lặng kẻ địch ( không thể sử dụng kỹ năng ) thời gian hoạt động 2 hiệp \nTiêu hao : 300 chakra.\nQTE: 5% kết liễu kẻ địch lập tức \n\n[Phân tích đồng hành]  Jin9\nTên của game là gì anh em biết r đó . King of King \nA\\ Giới thiệu chung\n1.Giới thiệu đồng hành\nĐỒNG HÀNH KING OF KING VUA CỦA GAME VUA CỦA MỌI LOÀI BỘ SKILL + THIÊN PHÚ NGHỊCH THIÊN . \nChấp mọi kèo đấu win 90% ở kèo đấu với điều kiện ngang nhau\nĐơn giản nó quá mạnh lắp vào team buff 10% mọi chỉ số là đồng hành buff trong nhất trong các đồng hành buff . Kết hợp được với mọi đồng hành ( Con nào ghép với jin9 cũng được ) \nThiên Phú 3-4 tốn nhất game :))))) nâng 8 con SSS + 15 \nVề skill và thiên phú cực kỳ nghịch thiên Skill4 có Qte One hit đối thủ kèm 1 tỷ hiệu ứng cc ( Giảm bạo , giảm công phòng tk ) + Câm lặng 2 hiệp  ( 3 skill bỏ qua bị động )\nThiên Phú hồi HP + Phản dame cực khó chịu :))) \nĐặc biệt TP2 : Ví dụ máu tổng jin9 1m HP jin7 1m HP . Jin9 còn 200k máu jin7 còn 1m máu . Jin7 dame jin9 mất 2 máu thì jin7 và jin9 đồng quy nhưng kết quả ở PvP trong liên thì luôn tính jin9 thắng ==))\n=> Dame to thì bị jin9 đồng quy , Dame bé thì jin9 hồi phục + dame to + có Qte skill4 rỉa tới chết \nNhược điểm duy nhất là tốn charka cho ae ít buff ==)))\nƯu điểm \nVÔ ĐỐI . Cực kỳ mạnh mẽ . Gần như không sợ bất kỳ kèo đấu nào\nỞ Lv 110 có thể lên tp2 . Quá rẻ so với mad cs / Kabu / \nNhược điểm\nSKill rất tốn charka \nThiên phú 3 - 4 tốn kém nhất  game\nB\\ Lối chơi cách build \nLối chơi\nNó là đồng hành vua :))) Chỉ cần nâng SSS +20 kích tp2 là đủ vô liên bao ngon để tài nguyên build con khác \nCombo : Đơn giản nhồi skill4 vô mặt trước thì 90% win ==))) 4-3-2-1 ( skill 4 hồi thì bồi tiếp ) hên hên câm lặng tới chết ==)))  \nAshi : Full Bạo - tất sát ( mà cái mọe gì cũng mạnh ) \nĐồng hành đi cùng :  Đi với con nào cũng ngon :))))) Do 8 jinchuriki đều tiện lên tp của nó \nbuff cho jin9 có jin4 ( + 20% công TK ) - Jin8 + 20% máu khá ngon . Nếu tiết kiệm chơi jin8 -jin9 thể công chiêu + up tp   \nCách lắp Đá Quý tham khảo\nCơ cấu đá quý\nALL IN ĐƯỢC ĂN CẢ NGÃ VỀ MO \nKèo out tốc nhồi đc skill 4 sốc dame trong 3 hiệp là tốt nhất \nCông TK           \nCông HP       \nTỐC ĐÁNH\nChính xác\nPhá Kích\nBạo Kích\nTANK DAME ĐÁNH LÂU DÀI \ncombo đá ngon nhất trong mọi kèo\nMáu ( HP )\n Đá 5 là dùng được \nDẻo Dai\n ( Chống bị sốc dame ngược ) \nTốc đánh\nNếu thua tốc thì thay bằng phòng tk \nChính xác\nPhá Kích\nBạo Kích \n\nCách mang trang bị Tham Khảo \nCơ cấu trang bị \nVũ khí :\nNuibari ( Cây Roi) Phù hợp cho đồng hành Nhẫn thuật One Hit với skill khi bỏ qua phòng thủ cực ngon . !!! Chưa kể chỉ số tất sát cộng thêm \nHIRAMEKAREI ( Cây ván ): Cũng là buff dame . Đầu ra sát thương lâu dài ổn định hơn không phải hệ cầu may như nuibarri \nKABUTOWARI ( Cây phá kích ) : Gặp khác chế các đồng hành có bị động như Mizu / jin1 / D1\nSHIBUKI : Mang cây này khỏi sài đá tốc vì auto đc dame trước nếu thua tốc được né hiệp đầu tiên . K sốc được trong 1 chuỗi cc thì sẽ bị mất lợi thế nếu đánh lâu dài \nKIBA : Cây Chính xác : Dùng khi đối đầu với đối thủ khi có né cao hơn chính xác của bản thân  khoảng 4-5k \nTrang bị lục đạo \nBắt buộc : \n1 Món gama lv 50\n1 Món nhẫn 90\n1 Món Sên 50 \n_____\n2 Món Phụ\n1 Thể Thuật ( lấy hiệu ứng cc ) \n1 ảo lấy hút máu ( phù hợp cho ae có nhiều liên kích )",
+    "bodyText": "JINCHURIKI CỬU VĨ\nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 50%\n4.Tài năng + 50% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP +40%\nChakra +200\n1. Phục hồi 100HP với mỗi chakra hiện tại đang có.\nTrong PVP phản lại sát thương cho đối thủ dựa trên %HP của jin9 sau đòn tấn công đó , phản lại tối đa 100%(HP jin9 càng thấp %st phản lại còn nhiều)\n2.PVP mỗi hiệp có 50% cơ hội hồi ngay 1 kĩ năng đã sử dụng.\nBuff toàn nhóm tất cả chỉ số +10% ( trừ tốc độ )\nKỸ NĂNG\nKỹ năng 1\nHồi chiêu : 4 hiệp\n290% công tuyệt kỹ. 4 đòn tấn công, mỗi đòn gây ra 26% sát thương ( bỏ qua kỹ năng bị động ), 25% cơ hội làm choáng kẻ địch trong 1 hiệp\nTiêu hao : 150 chakra\nKỹ năng 2\nHồi chiêu :5 hiệp\n300% công tuyệt kỹ. Tấn công 6 đòn, mỗi đòn gây 17% sát thương ( bỏ qua kỹ năng bị động ), hấp thụ 30% chakra kẻ thù\nTiêu hao : 200 chakra\nKỹ năng 3\nHồi chiêu : 6 hiệp\n390% công tuyệt kỹ. Tấn công 8 đòn, mỗi đnè gây 13% sát thương ( bỏ qua kỹ năng bị động ), sát thương ở hiệp tiếp theo + 50%. Đốt cháy kẻ địch, lấy đi 8% HP ( tối đa 150000), thời gian hoạt động 3 hiệp\nTiêu hao : 250 chakra\nKỹ năng 4\nHồi chiêu : 7 hiệp\n330% công tuyệt kỹ. Giảm chí mạng kẻ địch -10000, 50% cơ hội giảm công tuyệt kỹ và thủ tuyệt kỹ kẻ địch 50% trong 5 hiệp, 30% cơ hội câm lặng kẻ địch ( không thể sử dụng kỹ năng ) thời gian hoạt động 2 hiệp\nTiêu hao : 300 chakra. QTE: 5% kết liễu kẻ địch lập tức\n[Phân tích đồng hành] Jin9\nTên của game là gì anh em biết r đó . King of King\nGiới thiệu chung\n1.Giới thiệu đồng hành\nĐỒNG HÀNH KING OF KING VUA CỦA GAME VUA CỦA MỌI LOÀI BỘ SKILL + THIÊN PHÚ NGHỊCH THIÊN .\nChấp mọi kèo đấu win 90% ở kèo đấu với điều kiện ngang nhau\nĐơn giản nó quá mạnh lắp vào team buff 10% mọi chỉ số là đồng hành buff trong nhất trong các đồng hành buff . Kết hợp được với mọi đồng hành ( Con nào ghép với jin9 cũng được )\nThiên Phú 3-4 tốn nhất game :))))) nâng 8 con SSS + 15\nVề skill và thiên phú cực kỳ nghịch thiên Skill4 có Qte One hit đối thủ kèm 1 tỷ hiệu ứng cc ( Giảm bạo , giảm công phòng tk ) + Câm lặng 2 hiệp ( 3 skill bỏ qua bị động )\nThiên Phú hồi HP + Phản dame cực khó chịu :)))\nĐặc biệt TP2 : Ví dụ máu tổng jin9 1m HP jin7 1m HP . Jin9 còn 200k máu jin7 còn 1m máu . Jin7 dame jin9 mất 2 máu thì jin7 và jin9 đồng quy nhưng kết quả ở PvP trong liên thì luôn tính jin9 thắng ==))\n=> Dame to thì bị jin9 đồng quy , Dame bé thì jin9 hồi phục + dame to + có Qte skill4 rỉa tới chết\nNhược điểm duy nhất là tốn chakra cho ae ít buff ==)))\nƯu điểm\nVÔ ĐỐI . Cực kỳ mạnh mẽ . Gần như không sợ bất kỳ kèo đấu nào\nỞ Lv 110 có thể lên tp2 . Quá rẻ so với mad cs / Kabu /\nNhược điểm\nSKill rất tốn chakra\nThiên phú 3 - 4 tốn kém nhất game\nLối chơi cách build\nLối chơi\nNó là đồng hành vua :))) Chỉ cần nâng SSS +20 kích tp2 là đủ vô liên bao ngon để tài nguyên build con khác\nCombo : Đơn giản nhồi skill4 vô mặt trước thì 90% win ==))) 4-3-2-1 ( skill 4 hồi thì bồi tiếp ) hên hên câm lặng tới chết ==)))\nAshi : Full Bạo - tất sát ( mà cái mọe gì cũng mạnh )\nĐồng hành đi cùng : Đi với con nào cũng ngon :))))) Do 8 jinchuriki đều tiện lên tp của nó\nbuff cho jin9 có jin4 ( + 20% công TK ) - Jin8 + 20% máu khá ngon . Nếu tiết kiệm chơi jin8 -jin9 thể công chiêu + up tp\nCách lắp Đá Quý tham khảo\nCơ cấu đá quý\nALL IN ĐƯỢC ĂN CẢ NGÃ VỀ MO\nKèo out tốc nhồi đc skill 4 sốc dame trong 3 hiệp là tốt nhất\nCông TK\nCông HP\nTỐC ĐÁNH\nChính xác\nPhá Kích\nBạo Kích\nTANK DAME ĐÁNH LÂU DÀI\ncombo đá ngon nhất trong mọi kèo\nMáu ( HP )\nĐá 5 là dùng được\nDẻo Dai\n( Chống bị sốc dame ngược )\nTốc đánh\nNếu thua tốc thì thay bằng phòng tk\nChính xác\nPhá Kích\nBạo Kích\nCách mang trang bị Tham Khảo\nCơ cấu trang bị\nVũ khí :\nNuibari ( Cây Roi) Phù hợp cho đồng hành Nhẫn thuật One Hit với skill khi bỏ qua phòng thủ cực ngon . !!! Chưa kể chỉ số tất sát cộng thêm\nHIRAMEKAREI ( Cây ván ): Cũng là buff dame . Đầu ra sát thương lâu dài ổn định hơn không phải hệ cầu may như Nuibari\nKABUTOWARI ( Cây phá kích ) : Gặp khác chế các đồng hành có bị động như Mizu / jin1 / D1\nSHIBUKI : Mang cây này khỏi xài đá tốc vì auto đc dame trước nếu thua tốc được né hiệp đầu tiên . K sốc được trong 1 chuỗi cc thì sẽ bị mất lợi thế nếu đánh lâu dài\nKIBA : Cây Chính xác : Dùng khi đối đầu với đối thủ khi có né cao hơn chính xác của bản thân khoảng 4-5k\nTrang bị lục đạo\nBắt buộc :\n1 Món gama lv 50\n1 Món nhẫn 90\n1 Món Sên 50\n2 Món Phụ\n1 Thể Thuật ( lấy hiệu ứng cc )\n1 ảo lấy hút máu ( phù hợp cho ae có nhiều liên kích )",
     "headings": [
-      "Phân tích Jin9",
-      "JINCHURIKY CỬU VĨ",
+      "JINCHURIKI CỬU VĨ",
       "THIÊN PHÚ",
-      "KỸ NĂNG"
+      "KỸ NĂNG",
+      "[Phân tích đồng hành] Jin9",
+      "Giới thiệu chung",
+      "Ưu điểm",
+      "Nhược điểm",
+      "Lối chơi cách build",
+      "Lối chơi",
+      "Cách lắp Đá Quý tham khảo",
+      "Cách mang trang bị Tham Khảo"
     ],
     "tables": [],
     "contentLinks": [
       {
-        "href": "/view/naruto-infinity/chiêu-mộ-đồng-hành/đồng-hành-ss",
-        "text": "QUAY LẠI"
+        "href": "#p40",
+        "text": "Build Đồng hành"
       },
       {
-        "href": "/view/naruto-infinity/chiêu-mộ-đồng-hành",
-        "text": "TRANG ĐẦU"
+        "href": "#p40b",
+        "text": "Tính Build & Ghép cặp Đồng hành"
+      },
+      {
+        "href": "#p32",
+        "text": "SHOP LVL 100 (Thất Kiếm)"
+      },
+      {
+        "href": "#p39",
+        "text": "Phân Tích Đồng Hành"
       }
     ],
     "imgs": [
@@ -18271,20 +17810,16 @@ window.WIKI_PAGES = [
     "expanded": false,
     "blocks": [
       {
-        "type": "text",
-        "text": "Phân tích Jin9"
-      },
-      {
-        "type": "text",
-        "text": "JINCHURIKY CỬU VĨ"
+        "type": "heading",
+        "text": "JINCHURIKI CỬU VĨ"
       },
       {
         "type": "img",
         "src": "images/wiki/jin9/img-00.png",
-        "alt": null
+        "alt": "Phân Tích Jin9 - Ảnh"
       },
       {
-        "type": "text",
+        "type": "heading",
         "text": "THIÊN PHÚ"
       },
       {
@@ -18320,7 +17855,7 @@ window.WIKI_PAGES = [
         "text": "Buff toàn nhóm tất cả chỉ số +10% ( trừ tốc độ )"
       },
       {
-        "type": "text",
+        "type": "heading",
         "text": "KỸ NĂNG"
       },
       {
@@ -18388,7 +17923,7 @@ window.WIKI_PAGES = [
         "text": "Tiêu hao : 300 chakra. QTE: 5% kết liễu kẻ địch lập tức"
       },
       {
-        "type": "text",
+        "type": "heading",
         "text": "[Phân tích đồng hành] Jin9"
       },
       {
@@ -18396,8 +17931,8 @@ window.WIKI_PAGES = [
         "text": "Tên của game là gì anh em biết r đó . King of King"
       },
       {
-        "type": "text",
-        "text": "A\\ Giới thiệu chung"
+        "type": "heading",
+        "text": "Giới thiệu chung"
       },
       {
         "type": "text",
@@ -18437,10 +17972,10 @@ window.WIKI_PAGES = [
       },
       {
         "type": "text",
-        "text": "Nhược điểm duy nhất là tốn charka cho ae ít buff ==)))"
+        "text": "Nhược điểm duy nhất là tốn chakra cho ae ít buff ==)))"
       },
       {
-        "type": "text",
+        "type": "heading",
         "text": "Ưu điểm"
       },
       {
@@ -18452,12 +17987,12 @@ window.WIKI_PAGES = [
         "text": "Ở Lv 110 có thể lên tp2 . Quá rẻ so với mad cs / Kabu /"
       },
       {
-        "type": "text",
+        "type": "heading",
         "text": "Nhược điểm"
       },
       {
         "type": "text",
-        "text": "SKill rất tốn charka"
+        "text": "SKill rất tốn chakra"
       },
       {
         "type": "text",
@@ -18466,14 +18001,14 @@ window.WIKI_PAGES = [
       {
         "type": "img",
         "src": "images/wiki/jin9/img-01.png",
-        "alt": null
+        "alt": "Phân Tích Jin9 - Ảnh"
       },
       {
-        "type": "text",
-        "text": "B\\ Lối chơi cách build"
+        "type": "heading",
+        "text": "Lối chơi cách build"
       },
       {
-        "type": "text",
+        "type": "heading",
         "text": "Lối chơi"
       },
       {
@@ -18499,15 +18034,15 @@ window.WIKI_PAGES = [
       {
         "type": "img",
         "src": "images/wiki/jin9/img-02.png",
-        "alt": null
+        "alt": "Phân Tích Jin9 - Ảnh"
       },
       {
         "type": "img",
         "src": "images/wiki/jin9/img-03.png",
-        "alt": null
+        "alt": "Phân Tích Jin9 - Ảnh"
       },
       {
-        "type": "text",
+        "type": "heading",
         "text": "Cách lắp Đá Quý tham khảo"
       },
       {
@@ -18591,7 +18126,7 @@ window.WIKI_PAGES = [
         "text": "Bạo Kích"
       },
       {
-        "type": "text",
+        "type": "heading",
         "text": "Cách mang trang bị Tham Khảo"
       },
       {
@@ -18608,7 +18143,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "text",
-        "text": "HIRAMEKAREI ( Cây ván ): Cũng là buff dame . Đầu ra sát thương lâu dài ổn định hơn không phải hệ cầu may như nuibarri"
+        "text": "HIRAMEKAREI ( Cây ván ): Cũng là buff dame . Đầu ra sát thương lâu dài ổn định hơn không phải hệ cầu may như Nuibari"
       },
       {
         "type": "text",
@@ -18616,7 +18151,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "text",
-        "text": "SHIBUKI : Mang cây này khỏi sài đá tốc vì auto đc dame trước nếu thua tốc được né hiệp đầu tiên . K sốc được trong 1 chuỗi cc thì sẽ bị mất lợi thế nếu đánh lâu dài"
+        "text": "SHIBUKI : Mang cây này khỏi xài đá tốc vì auto đc dame trước nếu thua tốc được né hiệp đầu tiên . K sốc được trong 1 chuỗi cc thì sẽ bị mất lợi thế nếu đánh lâu dài"
       },
       {
         "type": "text",
@@ -18644,10 +18179,6 @@ window.WIKI_PAGES = [
       },
       {
         "type": "text",
-        "text": "_____"
-      },
-      {
-        "type": "text",
         "text": "2 Món Phụ"
       },
       {
@@ -18667,22 +18198,32 @@ window.WIKI_PAGES = [
     "depth": 2,
     "title": "Phân Tích Jin1",
     "url": "https://sites.google.com/view/naruto-infinity/ph%C3%A2n-t%C3%ADch-%C4%91%E1%BB%93ng-h%C3%A0nh/ph%C3%A2n-t%C3%ADch-jin1",
-    "bodyText": "NARUTO WIKI\nTrang chủ\nLộ trình chơi game - Bản dễ hiểu\nNẠP XÈNG ( code )\nTHÔNG TIN CƠ BẢN\nMore\nJinchuriki 1 Vỹ \nQUAY LẠI\nTRANG ĐẦU\nJINCHURIKY NHẤT VĨ\nKỸ NĂNG\n\nKỹ năng 1 ( BỊ ĐỘNG )\nHồi chiêu : 4 hiệp\nChặn st và phản lại 50% st nhận vào cho đối thủ(tối đa phản 200k HP), sau đó nhận giảm 30% st trong 2 hiệp và 10k tất sát trong hiệp tiếp theo.\nTỉ lệ:30% \n\nKỹ năng 2\nHồi chiêu :4 hiệp\nGây 300% công tuyệt kỹ , giảm chống đỡ kẻ địch đi 2000,duy trì 3 hiệp. 40% làm choáng kẻ địch 1 hiệp.\nTiêu hao : 90 chakra\n\nKỹ năng 3\nHồi chiêu : 5 hiệp\nGây 290% công tuyệt kỹ. Tấn công liên kích 7 lần,mỗi lần gây 15% st, phòng nhẫn thuật đối thủ -30%, 25% câm lặng kẻ địch 2 hiệp\nTiêu hao : 125 chakra \n\nKỹ năng 4\nHồi chiêu : 6 hiệp\nGây 390% công tuyệt kỹ. Tấn công liên kích 10 lần ,mỗi lần gây 12% st. Hút 8% st gây ra thành HP cho bản thân (tối đa 25k mỗi liên kích). Gây trạng thái độc cho đối thủ ,rút 5% máu (tối đa 100k HP mỗi hiệp) trong 3 hiệp. \nTiêu hao : 180 chakra \nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 50%\n4.Tài năng + 50% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP + 40%\nChakra+200 \n1. Chakra vào trận + 300. Buff cả team + 2000 chống đỡ \n2. Kể từ hiệp thứ 5 giảm sát thương nhận vào đi 1% với mỗi 20 chakra hiện tại ( tối đa giảm  30% ), 4 hiệp đầu tiên chắc chắn chống đỡ. \n[Phân tích đồng hành] JINCHUURIKI 1 Gaara\nA\\ Giới thiệu chung\n1.Giới thiệu đồng hành\nJin1 là đồng hành hệ nhẫn được dùng nhiều nhất ,phổ biến nhất và đáng chiêu mộ nhất ở mọi server khi đạt cấp độ 101, cũng không quá ngạc nhiên bởi vì đây là 1 phiên bản nâng cấp của kaze với lượng shock dame cực to, dễ chơi , không đòi hỏi quá nhiều về gems và buffs và đây cũng là đồng hành cấp độ SSS dễ chiêu mộ nhất\nTuy là đồng hành SSS dễ chiêu mộ nhất nhưng để chiêu Jin1 vẫn phải cần có kaze +10 , chiyo +10 và 30 thẻ Jin1 ~ tương ứng với 4500 tsuki nome , vẫn khá là khoai cho các mems ở sv mới\nB\\ Phân tích đồng hành\n1.Ưu điểm\nLà đồng hành nhẫn thuật với lượng dame cực to bởi bộ skill đc Admin ưu ái ( giảm phòng đối thủ , phản dame tăng crit , tăng dame crit , đốt máu đối thủ cực khó chịu ) cho nên khi so sánh vs các đh chưa kích tp thì Jin1 dễ dàng thống trị PK và boss ở những level 90>105 , chỉ cần build tốc cho Jin1 đi trước , đối phương dễ dàng nằm sàn ngay từ round đầu tiên . Dame to là thế tuy nhiên Jin1 vẫn không hề thua kém các đh cù nhây như UO , D4 , D1 về phòng thủ bởi Jin1 sở hữu skill4 hút máu như Vinagame kèm nhiều hiệu ứng phòng thủ không khác gì 1 đh thể bán ảo >> Có thể nói Jin1 là 1 đh công thủ toàn diện.\nChỉ số của Jin1 vượt trội về các đặc tính nhẫn thuật so với đh hệ nhẫn khác, ngoài ra Jin1 còn được tặng kèm thêm chỉ số dẻo và chính xác , giúp đh này có thể biến ảo , và tạo ra nhiều lối chơi khác nhau ( chỉ hiệu quả khi đạt 1m5 HP trở lên )\nThiên phú 1,2 của Jin1 hỗ trợ 100% về khả năng phòng thủ , với tp1 hỗ trợ tới 2000 chống đỡ , kèm tp2 giảm sát thương 30% gấp 2 lần so với kaze và mạnh hơn UO 5%\n* Về công thì có giảm phòng đổi thủ , tăng TS , tăng crit , thiêu đốt\n* Về thủ thì có 1 tp tăng chống ,1 tp giảm ST,1 trầm mặc, 1 bị động , 2 hiệp giảm st từ bị động >> Có thể thấy Jin1 sẽ bá đạo như thế nào khi đh này đạt tiến cấp max và sỡ hữu nhiều buff.\nThiên phú 3,4 khi kích hoạt 2tp này thì Jin1 coi như đã được buff thêm 50% sức mạnh.\nBộ kỹ năng của Jin1 có thể kết hợp tốt vs nhau : dùng skill 3 để trầm mặc đối thủ , khi đánh thường đối thủ sẽ kích bị động cho Jin1 và khi được tăng 10000 TS thì đây là thời điểm đẹp để Jin1 knock out đối thủ , hoặc ít nhất cũng đưa đối thủ vào tình trạng cấp cứu :))\nMột ưu điểm cuối cùng của Jin1 là do Jin1 có 2k chống từ tp , có dẻo dai từ stats cơ bản vì vậy Jin1 trở nên đa dạng lối chơi và có thể dùng để đối đầu với mọi đh khác , ít bị đh khác khắc chế . Mix thể để đối đầu với các đh hệ ảo , hay mix bán ảo để đối đầu với các đh shock dame nhanh như nar SS hay nar 3S …..\nJin1 là đh có thể sử dụng lâu dài , lối chơi đa dạng giúp Jin1 chơi không nhàm chán , hay bạn đang cố tìm kiếm 1 đh để khắc chế đối thủ mà vẫn bế tắc , thì Jin1 là phương án nhanh gọn mà hiệu quả nhất .\n2. Nhược điểm\nKhen nhiều thế nhưng Jin1 vẫn có 1 vài điểm yếu nhất định , Jin1 chỉ trở nên trâu bò , đa dạng lối chơi , khi Jin1 đã kích full tp , vì vậy khi chưa có tp thì Jin1 chỉ thiên về thuần nhẫn và không có 1 lối build nào khác ngoài dồn tất cả vào lượng dame .\nBị hạn chế lối chơi khi chưa kích được tp , bộ tp của Jin1 lại cực kỳ khó kích hoạt nữa >> vì vậy đây chính là điểm trừ duy nhất của đồng hành này . Khi chơi ở giai đoạn này , bạn sẽ thật sự bế tắc khi cầm Jin1 đối đầu với 1 con UO hay đối đầu vs 1 con Hebi full tp và buộc phải tìm 1 đh khác thay thế Jin1 để tự tin hơn trong pk giai đoạn . Có lẽ Jin1 chỉ có mỗi nhược điểm này thôi , điều kiện kích tp khó dẫn đến dễ dàng bị thọt ở giai đoạn giữa (Khi những người chơi hệ SS đã kích được full tp) . Nhưng đối với các nhẫn giả rich , sỡ hữu từ 3x buff trở ở nhưng cấp độ 101 , thì việc nuôi ý tưởng kích full tp ngay từ bây giờ cũng là 1 ý tưởng tốt vì khi full tp và HP 1m trở lên , Jin1 có thể câu kéo boss ngon lành và phát huy được tối đa sức mạnh của Jin1.\nC\\ Lối chơi + cách build\n1. Cách mix đá cho Jin1\nKhẳng định là skill 1 bị động của Jin1 còn ngon hơn cả skill chủ động , vì vậy mặc định sẽ phải có đá %bị động cho Jin1 đặt tên tạm cho đá này là đá PS (passive) nhé\nVà dàn đá PS phải mặc định từ lv5 trở lên , nếu không thì hãy thay dàn đá này theo thứ tự ưu tiên sau : HP > Công HP > Chính xác > Tốc > Chống\n- Ít hơn 20 buff : HP + 2 Công + PS + Bạo + Tốc\n- 2x-3x buff :\n+ VS đh nhẫn : HP + Công TK + PS + Bạo + Dẻo + Tốc\n+ VS đh ảo : HP + 2 Công + PS + Chống + Chính xác\n+ VS đh thể : HP + 2 Công + PS + Bạo + Tốc\n- 4x buff trở lên :\n+ VS đh nhẫn : HP + Công TK + PS + Bạo + Dẻo + Tốc\n+ VS đh ảo : Công TK + PS + Dẻo + Chống + Chính xác + Né\n+ VS đh thể : HP + 2 Công + PS + Bạo + Phá kích\n2. Cách mix đồ :\nVũ khí thông dụng nhất đi với Jin1 vẫn là 2 món : Hiramekarei (7k dame) và cây Shibuki (7k tốc) . Ngoài ra các vk có thể đi kèm với Jin1 : Samehada ,Kubikiribouchou , 9x nhẫn ……… và với bộ skill nhiều hiệu ứng như Jin1 thì mọi cách mix đồ luôn phải xuất hiện ít nhất 1 món thể\nNote : Ai chưa biết mấy cây 7k này có thể tìm ở bài viết phân tích 7k trc , mình có viết trong group rồi nhé\n• Đi boss : vì đi boss mặc định ta sẽ được đánh trước , nên mọi đh nhẫn chỉ có 1 cách mix duy nhất như sau :\n1 cây 7k dame + 1 katsu (+35% dame chí mạng) + 1 gama (+15% TK) + 1 manda (đốt 2% máu / 1 skill ) + 1 ảo + 1 nhẫn  .\n• Về PK :\n- 20 Buff trở xuống + HP < 600k\n+ Khi đối đầu với các đh hệ nhẫn + thể ( Đây cũng là cách mix mặc định khi PK của mình dành cho Jin1 khi các nhẫn giả còn chưa đủ điều kiện phát huy sức mạnh của nó )\n>> 1 cây 7k tốc + 1 katsu + 1 gama + 1 nhẫn + 1 ảo + 1 thể\n+ Khi đối đầu với các đh ảo :\n>> 1 cây 7k dame + 1 katsu + 1 gama + 1 nhẫn + 1 ảo + 1 thể\nHoặc : 1 vk nhẫn + 1 katsu + 1 gama + 2 nhẫn + 1 thể\n2 cách mix trên chênh lệch nhau  ~ 54k5 HP , nên nhẫn giả hãy cân nhắc lượng HP của mình khi trang bị\n- Từ 2x buff trở lên , khi kích hoạt được 2 tp + HP vào trận từ 900k trở lên\n+ Khi đối đầu với các đh hệ nhẫn :\n>> 1 cây 7k tốc + 1 katsu + 1 gama + 1 nhẫn + 1 ảo + 1 thể\n+ Khi đối đầu với các đh hệ ảo :\nBạo > Dẻo đối thủ 2k trở lên :\n>> 1 cây 7k dame + 1 katsu + 1 gama + 1 nhẫn + 1 ảo + 1 thể\nBạo < Dẻo đối thủ :\n>> 1 cây Kubikiribouchou + 1 gama + 1 manda + 1 nhẫn + 1 ảo + 1 thể\n+ Khi đối đầu với các đh hệ thể :\n>> 1 cây 7k dame + 1 katsu + 1 gama + 1 nhẫn + 1 ảo + 1 thể\n- Từ 4x buff trở lên , khi đã kích hoạt full tp + HP vào trận từ 1m2 trở lên\n+ Khi đối đấu với các đh hệ nhẫn :\nTH knock out được đối thủ ngay lập tức\n( do người chơi trải nghiệm và phải biết tính sát thương )\n>> 1 cây 7k tốc + 1 katsu + 1 gama + 1 nhẫn + 1 ảo + 1 thể\nTH còn lại :\n>> 1 cây Kubikiri + 1 katsu + 1 gama + 1 nhẫn + 1 ảo + 1 thể\n+ Khi đối đầu với các đh hệ ảo :\nVs các đh ảo có dame to ( VD mad cs mix nhẫn ) :\n>> 1 cây Kubikiri + 1 gama + 1 manda + 1 nhẫn + 1 ảo + 1 thể\nVs các đh hệ ảo cù nhây ( UO + hebi ) :\n>> 1 cây Kubikiri + 1 gama + 1 manda + 1 nhẫn + 1 ảo + 1 thể\nHoặc : 1 cây Samehada + 1 gama + 1 manda + 1 nhẫn + 1 ảo + 1 thể\n+ Khi đối đầu với các đh hệ thể :\n>> 1 cây 7k dame + 1 katsu + 1 gama + 1 nhẫn + 1 ảo + 1 thể\n2. Pet đi kèm :\n- Từ 20 buff trở xuống :\nThua tốc hoàn toàn : 1 vĩ\nThua 2k tốc trở xuống : 3 vĩ , 9 vĩ\nHơn tốc tuyệt đối : 1 vĩ\n- Từ 2x – 3x buff + HP trên 900k\nKhi vs đh nhẫn : hơn tốc: 1 vĩ , 9 vĩ\nThua 2k tốc: 3 vĩ , 9 vĩ\nThua tốc tuyệt đối : 7 vĩ\nKhi vs đh ảo : bạo > dẻo 2k : 1 vĩ\nBạo < dẻo : 7 vĩ\nĐh thể : mặc định 1 vĩ\n- Từ 4x buff trở lên + full tp :\nKhi vs đh nhẫn :\nThua tốc tuyệt đối : 7 vĩ\nHơn tốc : 7 vĩ nếu muốn thủ , 1 vĩ nếu có thể knock out được ngay\nNguồn : Hoàng Dương",
+    "bodyText": "Jinchuriki 1 Vỹ\nJINCHURIKI NHẤT VĨ\nKỸ NĂNG\nKỹ năng 1 ( BỊ ĐỘNG )\nHồi chiêu : 4 hiệp\nChặn st và phản lại 50% st nhận vào cho đối thủ(tối đa phản 200k HP), sau đó nhận giảm 30% st trong 2 hiệp và 10k tất sát trong hiệp tiếp theo.\nTỉ lệ:30%\nKỹ năng 2\nHồi chiêu :4 hiệp\nGây 300% công tuyệt kỹ , giảm chống đỡ kẻ địch đi 2000,duy trì 3 hiệp. 40% làm choáng kẻ địch 1 hiệp.\nTiêu hao : 90 chakra\nKỹ năng 3\nHồi chiêu : 5 hiệp\nGây 290% công tuyệt kỹ. Tấn công liên kích 7 lần,mỗi lần gây 15% st, phòng nhẫn thuật đối thủ -30%, 25% câm lặng kẻ địch 2 hiệp\nTiêu hao : 125 chakra\nKỹ năng 4\nHồi chiêu : 6 hiệp\nGây 390% công tuyệt kỹ. Tấn công liên kích 10 lần ,mỗi lần gây 12% st. Hút 8% st gây ra thành HP cho bản thân (tối đa 25k mỗi liên kích). Gây trạng thái độc cho đối thủ ,rút 5% máu (tối đa 100k HP mỗi hiệp) trong 3 hiệp.\nTiêu hao : 180 chakra\nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 50%\n4.Tài năng + 50% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP + 40%\nChakra+200\n1. Chakra vào trận + 300. Buff cả team + 2000 chống đỡ\n2. Kể từ hiệp thứ 5 giảm sát thương nhận vào đi 1% với mỗi 20 chakra hiện tại ( tối đa giảm 30% ), 4 hiệp đầu tiên chắc chắn chống đỡ.\n[Phân tích đồng hành] JINCHURIKI 1 Gaara\nGiới thiệu chung\n1.Giới thiệu đồng hành\nJin1 là đồng hành hệ nhẫn được dùng nhiều nhất ,phổ biến nhất và đáng chiêu mộ nhất ở mọi server khi đạt cấp độ 101, cũng không quá ngạc nhiên bởi vì đây là 1 phiên bản nâng cấp của kaze với lượng shock dame cực to, dễ chơi , không đòi hỏi quá nhiều về gems và buffs và đây cũng là đồng hành cấp độ SSS dễ chiêu mộ nhất\nTuy là đồng hành SSS dễ chiêu mộ nhất nhưng để chiêu Jin1 vẫn phải cần có kaze +10 , chiyo +10 và 30 thẻ Jin1 ~ tương ứng với 4500 tsuki nome , vẫn khá là khoai cho các mems ở sv mới\nPhân tích đồng hành\n1.Ưu điểm\nLà đồng hành nhẫn thuật với lượng dame cực to bởi bộ skill đc Admin ưu ái ( giảm phòng đối thủ , phản dame tăng crit , tăng dame crit , đốt máu đối thủ cực khó chịu ) cho nên khi so sánh vs các đh chưa kích tp thì Jin1 dễ dàng thống trị PK và boss ở những level 90>105 , chỉ cần build tốc cho Jin1 đi trước , đối phương dễ dàng nằm sàn ngay từ round đầu tiên . Dame to là thế tuy nhiên Jin1 vẫn không hề thua kém các đh cù nhây như UO , D4 , D1 về phòng thủ bởi Jin1 sở hữu skill4 hút máu như Vinagame kèm nhiều hiệu ứng phòng thủ không khác gì 1 đh thể bán ảo >> Có thể nói Jin1 là 1 đh công thủ toàn diện.\nChỉ số của Jin1 vượt trội về các đặc tính nhẫn thuật so với đh hệ nhẫn khác, ngoài ra Jin1 còn được tặng kèm thêm chỉ số dẻo và chính xác , giúp đh này có thể biến ảo , và tạo ra nhiều lối chơi khác nhau ( chỉ hiệu quả khi đạt 1m5 HP trở lên )\nThiên phú 1,2 của Jin1 hỗ trợ 100% về khả năng phòng thủ , với tp1 hỗ trợ tới 2000 chống đỡ , kèm tp2 giảm sát thương 30% gấp 2 lần so với kaze và mạnh hơn UO 5%\n* Về công thì có giảm phòng đổi thủ , tăng TS , tăng crit , thiêu đốt\n* Về thủ thì có 1 tp tăng chống ,1 tp giảm ST,1 trầm mặc, 1 bị động , 2 hiệp giảm st từ bị động >> Có thể thấy Jin1 sẽ bá đạo như thế nào khi đh này đạt tiến cấp max và sở hữu nhiều buff.\nThiên phú 3,4 khi kích hoạt 2tp này thì Jin1 coi như đã được buff thêm 50% sức mạnh.\nBộ kỹ năng của Jin1 có thể kết hợp tốt vs nhau : dùng skill 3 để trầm mặc đối thủ , khi đánh thường đối thủ sẽ kích bị động cho Jin1 và khi được tăng 10000 TS thì đây là thời điểm đẹp để Jin1 knock out đối thủ , hoặc ít nhất cũng đưa đối thủ vào tình trạng cấp cứu :))\nMột ưu điểm cuối cùng của Jin1 là do Jin1 có 2k chống từ tp , có dẻo dai từ stats cơ bản vì vậy Jin1 trở nên đa dạng lối chơi và có thể dùng để đối đầu với mọi đh khác , ít bị đh khác khắc chế . Mix thể để đối đầu với các đh hệ ảo , hay mix bán ảo để đối đầu với các đh shock dame nhanh như nar SS hay nar 3S …..\nJin1 là đh có thể sử dụng lâu dài , lối chơi đa dạng giúp Jin1 chơi không nhàm chán , hay bạn đang cố tìm kiếm 1 đh để khắc chế đối thủ mà vẫn bế tắc , thì Jin1 là phương án nhanh gọn mà hiệu quả nhất .\n2. Nhược điểm\nKhen nhiều thế nhưng Jin1 vẫn có 1 vài điểm yếu nhất định , Jin1 chỉ trở nên trâu bò , đa dạng lối chơi , khi Jin1 đã kích full tp , vì vậy khi chưa có tp thì Jin1 chỉ thiên về thuần nhẫn và không có 1 lối build nào khác ngoài dồn tất cả vào lượng dame .\nBị hạn chế lối chơi khi chưa kích được tp , bộ tp của Jin1 lại cực kỳ khó kích hoạt nữa >> vì vậy đây chính là điểm trừ duy nhất của đồng hành này . Khi chơi ở giai đoạn này , bạn sẽ thật sự bế tắc khi cầm Jin1 đối đầu với 1 con UO hay đối đầu vs 1 con Hebi full tp và buộc phải tìm 1 đh khác thay thế Jin1 để tự tin hơn trong pk giai đoạn . Có lẽ Jin1 chỉ có mỗi nhược điểm này thôi , điều kiện kích tp khó dẫn đến dễ dàng bị thọt ở giai đoạn giữa (Khi những người chơi hệ SS đã kích được full tp) . Nhưng đối với các nhẫn giả rich , sở hữu từ 3x buff trở ở nhưng cấp độ 101 , thì việc nuôi ý tưởng kích full tp ngay từ bây giờ cũng là 1 ý tưởng tốt vì khi full tp và HP 1m trở lên , Jin1 có thể câu kéo boss ngon lành và phát huy được tối đa sức mạnh của Jin1.\nC\\ Lối chơi + cách build\n1. Cách mix đá cho Jin1\nKhẳng định là skill 1 bị động của Jin1 còn ngon hơn cả skill chủ động , vì vậy mặc định sẽ phải có đá %bị động cho Jin1 đặt tên tạm cho đá này là đá PS (passive) nhé\nVà dàn đá PS phải mặc định từ lv5 trở lên , nếu không thì hãy thay dàn đá này theo thứ tự ưu tiên sau : HP > Công HP > Chính xác > Tốc > Chống\n- Ít hơn 20 buff : HP + 2 Công + PS + Bạo + Tốc\n- 2x-3x buff :\n+ VS đh nhẫn : HP + Công TK + PS + Bạo + Dẻo + Tốc\n+ VS đh ảo : HP + 2 Công + PS + Chống + Chính xác\n+ VS đh thể : HP + 2 Công + PS + Bạo + Tốc\n- 4x buff trở lên :\n+ VS đh nhẫn : HP + Công TK + PS + Bạo + Dẻo + Tốc\n+ VS đh ảo : Công TK + PS + Dẻo + Chống + Chính xác + Né\n+ VS đh thể : HP + 2 Công + PS + Bạo + Phá kích\n2. Cách mix đồ :\nVũ khí thông dụng nhất đi với Jin1 vẫn là 2 món : Hiramekarei (7k dame) và cây Shibuki (7k tốc) . Ngoài ra các vk có thể đi kèm với Jin1 : Samehada ,Kubikiribouchou , 9x nhẫn ……… và với bộ skill nhiều hiệu ứng như Jin1 thì mọi cách mix đồ luôn phải xuất hiện ít nhất 1 món thể\nNote : Ai chưa biết mấy cây 7k này có thể tìm ở bài viết phân tích 7k trc , mình có viết trong group rồi nhé\n• Đi boss : vì đi boss mặc định ta sẽ được đánh trước , nên mọi đh nhẫn chỉ có 1 cách mix duy nhất như sau :\n1 cây 7k dame + 1 katsu (+35% dame chí mạng) + 1 gama (+15% TK) + 1 manda (đốt 2% máu / 1 skill ) + 1 ảo + 1 nhẫn .\n• Về PK :\n- 20 Buff trở xuống + HP < 600k\n+ Khi đối đầu với các đh hệ nhẫn + thể ( Đây cũng là cách mix mặc định khi PK của mình dành cho Jin1 khi các nhẫn giả còn chưa đủ điều kiện phát huy sức mạnh của nó )\n>> 1 cây 7k tốc + 1 katsu + 1 gama + 1 nhẫn + 1 ảo + 1 thể\n+ Khi đối đầu với các đh ảo :\n>> 1 cây 7k dame + 1 katsu + 1 gama + 1 nhẫn + 1 ảo + 1 thể\nHoặc : 1 vk nhẫn + 1 katsu + 1 gama + 2 nhẫn + 1 thể\n2 cách mix trên chênh lệch nhau ~ 54k5 HP , nên nhẫn giả hãy cân nhắc lượng HP của mình khi trang bị\n- Từ 2x buff trở lên , khi kích hoạt được 2 tp + HP vào trận từ 900k trở lên\n+ Khi đối đầu với các đh hệ nhẫn :\n>> 1 cây 7k tốc + 1 katsu + 1 gama + 1 nhẫn + 1 ảo + 1 thể\n+ Khi đối đầu với các đh hệ ảo :\nBạo > Dẻo đối thủ 2k trở lên :\n>> 1 cây 7k dame + 1 katsu + 1 gama + 1 nhẫn + 1 ảo + 1 thể\nBạo < Dẻo đối thủ :\n>> 1 cây Kubikiribouchou + 1 gama + 1 manda + 1 nhẫn + 1 ảo + 1 thể\n+ Khi đối đầu với các đh hệ thể :\n>> 1 cây 7k dame + 1 katsu + 1 gama + 1 nhẫn + 1 ảo + 1 thể\n- Từ 4x buff trở lên , khi đã kích hoạt full tp + HP vào trận từ 1m2 trở lên\n+ Khi đối đấu với các đh hệ nhẫn :\nTH knock out được đối thủ ngay lập tức\n( do người chơi trải nghiệm và phải biết tính sát thương )\n>> 1 cây 7k tốc + 1 katsu + 1 gama + 1 nhẫn + 1 ảo + 1 thể\nTH còn lại :\n>> 1 cây Kubikiri + 1 katsu + 1 gama + 1 nhẫn + 1 ảo + 1 thể\n+ Khi đối đầu với các đh hệ ảo :\nVs các đh ảo có dame to ( VD mad cs mix nhẫn ) :\n>> 1 cây Kubikiri + 1 gama + 1 manda + 1 nhẫn + 1 ảo + 1 thể\nVs các đh hệ ảo cù nhây ( UO + hebi ) :\n>> 1 cây Kubikiri + 1 gama + 1 manda + 1 nhẫn + 1 ảo + 1 thể\nHoặc : 1 cây Samehada + 1 gama + 1 manda + 1 nhẫn + 1 ảo + 1 thể\n+ Khi đối đầu với các đh hệ thể :\n>> 1 cây 7k dame + 1 katsu + 1 gama + 1 nhẫn + 1 ảo + 1 thể\n2. Pet đi kèm :\n- Từ 20 buff trở xuống :\nThua tốc hoàn toàn : 1 vĩ\nThua 2k tốc trở xuống : 3 vĩ , 9 vĩ\nHơn tốc tuyệt đối : 1 vĩ\n- Từ 2x – 3x buff + HP trên 900k\nKhi vs đh nhẫn : hơn tốc: 1 vĩ , 9 vĩ\nThua 2k tốc: 3 vĩ , 9 vĩ\nThua tốc tuyệt đối : 7 vĩ\nKhi vs đh ảo : bạo > dẻo 2k : 1 vĩ\nBạo < dẻo : 7 vĩ\nĐh thể : mặc định 1 vĩ\n- Từ 4x buff trở lên + full tp :\nKhi vs đh nhẫn :\nThua tốc tuyệt đối : 7 vĩ\nHơn tốc : 7 vĩ nếu muốn thủ , 1 vĩ nếu có thể knock out được ngay\nNguồn : Hoàng Dương",
     "headings": [
-      "Jinchuriki 1 Vỹ",
-      "JINCHURIKY NHẤT VĨ",
+      "JINCHURIKI NHẤT VĨ",
       "KỸ NĂNG",
-      "THIÊN PHÚ"
+      "THIÊN PHÚ",
+      "[Phân tích đồng hành] JINCHURIKI 1 Gaara",
+      "Giới thiệu chung",
+      "Phân tích đồng hành"
     ],
     "tables": [],
     "contentLinks": [
       {
-        "href": "/view/naruto-infinity/chiêu-mộ-đồng-hành/đồng-hành-ss",
-        "text": "QUAY LẠI"
+        "href": "#p40",
+        "text": "Build Đồng hành"
       },
       {
-        "href": "/view/naruto-infinity/chiêu-mộ-đồng-hành",
-        "text": "TRANG ĐẦU"
+        "href": "#p40b",
+        "text": "Tính Build & Ghép cặp Đồng hành"
+      },
+      {
+        "href": "#p32",
+        "text": "SHOP LVL 100 (Thất Kiếm)"
+      },
+      {
+        "href": "#p39",
+        "text": "Phân Tích Đồng Hành"
       }
     ],
     "imgs": [
@@ -18700,16 +18241,16 @@ window.WIKI_PAGES = [
         "text": "Jinchuriki 1 Vỹ"
       },
       {
-        "type": "text",
-        "text": "JINCHURIKY NHẤT VĨ"
+        "type": "heading",
+        "text": "JINCHURIKI NHẤT VĨ"
       },
       {
         "type": "img",
         "src": "images/wiki/jin1/img-00.png",
-        "alt": null
+        "alt": "Phân Tích Jin1 - Ảnh"
       },
       {
-        "type": "text",
+        "type": "heading",
         "text": "KỸ NĂNG"
       },
       {
@@ -18777,7 +18318,7 @@ window.WIKI_PAGES = [
         "text": "Tiêu hao : 180 chakra"
       },
       {
-        "type": "text",
+        "type": "heading",
         "text": "THIÊN PHÚ"
       },
       {
@@ -18805,12 +18346,12 @@ window.WIKI_PAGES = [
         "text": "2. Kể từ hiệp thứ 5 giảm sát thương nhận vào đi 1% với mỗi 20 chakra hiện tại ( tối đa giảm 30% ), 4 hiệp đầu tiên chắc chắn chống đỡ."
       },
       {
-        "type": "text",
-        "text": "[Phân tích đồng hành] JINCHUURIKI 1 Gaara"
+        "type": "heading",
+        "text": "[Phân tích đồng hành] JINCHURIKI 1 Gaara"
       },
       {
-        "type": "text",
-        "text": "A\\ Giới thiệu chung"
+        "type": "heading",
+        "text": "Giới thiệu chung"
       },
       {
         "type": "text",
@@ -18825,8 +18366,8 @@ window.WIKI_PAGES = [
         "text": "Tuy là đồng hành SSS dễ chiêu mộ nhất nhưng để chiêu Jin1 vẫn phải cần có kaze +10 , chiyo +10 và 30 thẻ Jin1 ~ tương ứng với 4500 tsuki nome , vẫn khá là khoai cho các mems ở sv mới"
       },
       {
-        "type": "text",
-        "text": "B\\ Phân tích đồng hành"
+        "type": "heading",
+        "text": "Phân tích đồng hành"
       },
       {
         "type": "text",
@@ -18850,7 +18391,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "text",
-        "text": "* Về thủ thì có 1 tp tăng chống ,1 tp giảm ST,1 trầm mặc, 1 bị động , 2 hiệp giảm st từ bị động >> Có thể thấy Jin1 sẽ bá đạo như thế nào khi đh này đạt tiến cấp max và sỡ hữu nhiều buff."
+        "text": "* Về thủ thì có 1 tp tăng chống ,1 tp giảm ST,1 trầm mặc, 1 bị động , 2 hiệp giảm st từ bị động >> Có thể thấy Jin1 sẽ bá đạo như thế nào khi đh này đạt tiến cấp max và sở hữu nhiều buff."
       },
       {
         "type": "text",
@@ -18878,7 +18419,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "text",
-        "text": "Bị hạn chế lối chơi khi chưa kích được tp , bộ tp của Jin1 lại cực kỳ khó kích hoạt nữa >> vì vậy đây chính là điểm trừ duy nhất của đồng hành này . Khi chơi ở giai đoạn này , bạn sẽ thật sự bế tắc khi cầm Jin1 đối đầu với 1 con UO hay đối đầu vs 1 con Hebi full tp và buộc phải tìm 1 đh khác thay thế Jin1 để tự tin hơn trong pk giai đoạn . Có lẽ Jin1 chỉ có mỗi nhược điểm này thôi , điều kiện kích tp khó dẫn đến dễ dàng bị thọt ở giai đoạn giữa (Khi những người chơi hệ SS đã kích được full tp) . Nhưng đối với các nhẫn giả rich , sỡ hữu từ 3x buff trở ở nhưng cấp độ 101 , thì việc nuôi ý tưởng kích full tp ngay từ bây giờ cũng là 1 ý tưởng tốt vì khi full tp và HP 1m trở lên , Jin1 có thể câu kéo boss ngon lành và phát huy được tối đa sức mạnh của Jin1."
+        "text": "Bị hạn chế lối chơi khi chưa kích được tp , bộ tp của Jin1 lại cực kỳ khó kích hoạt nữa >> vì vậy đây chính là điểm trừ duy nhất của đồng hành này . Khi chơi ở giai đoạn này , bạn sẽ thật sự bế tắc khi cầm Jin1 đối đầu với 1 con UO hay đối đầu vs 1 con Hebi full tp và buộc phải tìm 1 đh khác thay thế Jin1 để tự tin hơn trong pk giai đoạn . Có lẽ Jin1 chỉ có mỗi nhược điểm này thôi , điều kiện kích tp khó dẫn đến dễ dàng bị thọt ở giai đoạn giữa (Khi những người chơi hệ SS đã kích được full tp) . Nhưng đối với các nhẫn giả rich , sở hữu từ 3x buff trở ở nhưng cấp độ 101 , thì việc nuôi ý tưởng kích full tp ngay từ bây giờ cũng là 1 ý tưởng tốt vì khi full tp và HP 1m trở lên , Jin1 có thể câu kéo boss ngon lành và phát huy được tối đa sức mạnh của Jin1."
       },
       {
         "type": "text",
@@ -19161,22 +18702,32 @@ window.WIKI_PAGES = [
     "depth": 2,
     "title": "Phân tích - D4",
     "url": "https://sites.google.com/view/naruto-infinity/ph%C3%A2n-t%C3%ADch-%C4%91%E1%BB%93ng-h%C3%A0nh/ph%C3%A2n-t%C3%ADch-d4",
-    "bodyText": "NARUTO WIKI\nTrang chủ\nLộ trình chơi game - Bản dễ hiểu\nNẠP XÈNG ( code )\nMore\nPhân tích - D4  ( HOKAGE ĐỆ TỨ )\nQUAY LẠI\nTRANG ĐẦU\nMINATO- HOKAGE\nKỸ NĂNG\nKỹ năng 1 (bị động)\nHồi chiêu : 3 hiệp\nChặn st , phản lại 10% st đáng ra phải nhận cho kẻ địch và hồi máu bằng st gây ra đó (tối đa 100k).\nTỉ lệ : 20%\n\nKỹ năng 2\nHồi chiêu :4 hiệp\n275% công tuyệt kỹ. 35% choáng 1 hiệp, bản thân +1500 chính xác 3 hiệp\nTiêu hao : 50 chakra\n\nKỹ năng 3\nHồi chiêu : 5 hiệp\n280% công tuyệt kỹ. 35% choáng 1 hiệp, né tránh đối thủ -1500 5 hiệp.\nTiêu hao : 90 chakra \n\nKỹ năng 4\nHồi chiêu : 6 hiệp\n355% công tk , công tk đối thủ -50% trong 5 hiệp ,35% choáng 1 hiệp.\nTiêu hao : 125 chakra \nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 40%\n4.Tài năng + 45% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP + 20%\nChakra+100\n1. Giảm 50% hồi máu và giảm 5%st của kẻ địch cộng dồn tối đa 3 lần (chỉ PVP) \n2. Nếu chống đỡ bản thân > phá kích đối thủ thì cứ 2 hiệp sẽ có 1 hiệp chắc chắn chống đỡ.(chỉ PVP) \n[Phân tích đồng hành] Hokage đệ tứ\nA\\ Giới thiệu chung\nĐồng hành ngon bổ rẻ nhất ở dưới lv 100 . Khó có thể tìm được sự lựa chọn tốt hơn để làm vua hoang mạc cho ae cày chay . Dựa vào Thiên phú 1 và skill4 đủ để farm HM khỏe ở giai đoạn 96-110 . Khi full cấm và có tp2 \nĐiều kiện thiết yếu đề chiêu mộ và kích thiên phú cực kỳ nhiều đồng hành SSS ở late game.\nBộ skill với 3 skill choáng 1 skill bị động / Skill4 - 50% công tk kết hợp thiên phú giảm dame + chỉ số chống đỡ ổn nên khiến D4 trở thành đồng hành cực kỳ trâu bò\nTP 1 cực ngon mà điều kiện kích cực dễ lv 80 có thể kích hoạt . Tiện đường lên nhiều đồng hành . Trước lv 100 là lựa chọn tối ưu nhất để làm vua hoang mạc :))) Bất tử khi không có nhiều buff . TP 2 thì có thể chơi tới lv 105 - 110 vẫn ổn\n\n\nB\\ Lối chơi cách build \nLối chơi : \nNó là đồng hành ngon bổ rẻ . ổn định farm Hoang Mạc cực ngon \nCombo cơ bản : Skill4 - 3 - 2 \nAshi : Ưu tiên Chống đỡ / Phòng TK / Máu / Tỉ lệ choáng\nPet :   8 vỹ / 7 vỹ / 2 vỹ\nĐồng hành đi cùng : \nHazno : Ngon bổ rẻ nhất để đi boss \nNarSS : cũng thiên phú kích xong 1 con là gần được 2 con ==))\nJin1 : Ở giai đoạn 102 khi mới lên được 1 con SSS jin1 - D4 là chân ái :)) Ngon bổ rẻ\nCơ cấu đá quý\nTANK DAME ĐÁNH LÂU DÀI \ncombo đá ngon nhất trong mọi kèo\nMáu ( HP )\nDẻo Dai\nChính xác\nPhòng TK\nChống Đỡ\nPhòng HP / Bị động / Công TK \nCơ cấu trang bị \nVũ khí :\nThất Kiếm Theo Nhu cầu : Cây Thể / Kiba / phá kích\nÍt buff nên lấy cây thất kiếm thể 9x \nTrang bị lục đạo \nBắt buộc : \n1 Món gama lv 50 / 1 Món nhẫn 90 / 1 Món thể 90\nTrang bị gợi ý :  3 nhẫn - 1 thể - 1 gama - 7 kiếm\nThất kiếm thể \n3 món nhẫn 9x \n1 món thể 9x\n1 món gama 9x",
+    "bodyText": "Phân tích - D4 ( HOKAGE ĐỆ TỨ )\nMINATO- HOKAGE\nKỸ NĂNG\nKỹ năng 1 (bị động)\nHồi chiêu : 3 hiệp\nChặn st , phản lại 10% st đáng ra phải nhận cho kẻ địch và hồi máu bằng st gây ra đó (tối đa 100k).\nTỉ lệ : 20%\nKỹ năng 2\nHồi chiêu :4 hiệp\n275% công tuyệt kỹ. 35% choáng 1 hiệp, bản thân +1500 chính xác 3 hiệp\nTiêu hao : 50 chakra\nKỹ năng 3\nHồi chiêu : 5 hiệp\n280% công tuyệt kỹ. 35% choáng 1 hiệp, né tránh đối thủ -1500 5 hiệp.\nTiêu hao : 90 chakra\nKỹ năng 4\nHồi chiêu : 6 hiệp\n355% công tk , công tk đối thủ -50% trong 5 hiệp ,35% choáng 1 hiệp.\nTiêu hao : 125 chakra\nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 40%\n4.Tài năng + 45% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP + 20%\nChakra+100\n1. Giảm 50% hồi máu và giảm 5%st của kẻ địch cộng dồn tối đa 3 lần (chỉ PVP)\n2. Nếu chống đỡ bản thân > phá kích đối thủ thì cứ 2 hiệp sẽ có 1 hiệp chắc chắn chống đỡ.(chỉ PVP)\n[Phân tích đồng hành] Hokage đệ tứ\nGiới thiệu chung\nĐồng hành ngon bổ rẻ nhất ở dưới lv 100 . Khó có thể tìm được sự lựa chọn tốt hơn để làm vua hoang mạc cho ae cày chay . Dựa vào Thiên phú 1 và skill4 đủ để farm HM khỏe ở giai đoạn 96-110 . Khi full cấm và có tp2\nĐiều kiện thiết yếu đề chiêu mộ và kích thiên phú cực kỳ nhiều đồng hành SSS ở late game.\nBộ skill với 3 skill choáng 1 skill bị động / Skill4 - 50% công tk kết hợp thiên phú giảm dame + chỉ số chống đỡ ổn nên khiến D4 trở thành đồng hành cực kỳ trâu bò\nTP 1 cực ngon mà điều kiện kích cực dễ lv 80 có thể kích hoạt . Tiện đường lên nhiều đồng hành . Trước lv 100 là lựa chọn tối ưu nhất để làm vua hoang mạc :))) Bất tử khi không có nhiều buff . TP 2 thì có thể chơi tới lv 105 - 110 vẫn ổn\nLối chơi cách build\nLối chơi :\nNó là đồng hành ngon bổ rẻ . ổn định farm Hoang Mạc cực ngon\nCombo cơ bản : Skill4 - 3 - 2\nAshi : Ưu tiên Chống đỡ / Phòng TK / Máu / Tỉ lệ choáng\nPet : 8 vỹ / 7 vỹ / 2 vỹ\nĐồng hành đi cùng :\nHazno : Ngon bổ rẻ nhất để đi boss\nNarSS : cũng thiên phú kích xong 1 con là gần được 2 con ==))\nJin1 : Ở giai đoạn 102 khi mới lên được 1 con SSS jin1 - D4 là chân ái :)) Ngon bổ rẻ\nCơ cấu đá quý\nTANK DAME ĐÁNH LÂU DÀI\ncombo đá ngon nhất trong mọi kèo\nMáu ( HP )\nDẻo Dai\nChính xác\nPhòng TK\nChống Đỡ\nPhòng HP / Bị động / Công TK\nCơ cấu trang bị\nVũ khí :\nThất Kiếm Theo Nhu cầu : Cây Thể / Kiba / phá kích\nÍt buff nên lấy cây thất kiếm thể 9x\nTrang bị lục đạo\nBắt buộc :\n1 Món gama lv 50 / 1 Món nhẫn 90 / 1 Món thể 90\nTrang bị gợi ý : 3 nhẫn - 1 thể - 1 gama - 7 kiếm\nThất kiếm thể\n3 món nhẫn 9x\n1 món thể 9x\n1 món gama 9x",
     "headings": [
-      "Phân tích - D4  ( HOKAGE ĐỆ TỨ )",
       "MINATO- HOKAGE",
       "KỸ NĂNG",
-      "THIÊN PHÚ"
+      "THIÊN PHÚ",
+      "[Phân tích đồng hành] Hokage đệ tứ",
+      "Giới thiệu chung",
+      "Lối chơi cách build"
     ],
     "tables": [],
     "contentLinks": [
       {
-        "href": "/view/naruto-infinity/chiêu-mộ-đồng-hành/đồng-hành-ss",
-        "text": "QUAY LẠI"
+        "href": "#p40",
+        "text": "Build Đồng hành"
       },
       {
-        "href": "/view/naruto-infinity/chiêu-mộ-đồng-hành",
-        "text": "TRANG ĐẦU"
+        "href": "#p40b",
+        "text": "Tính Build & Ghép cặp Đồng hành"
+      },
+      {
+        "href": "#p32",
+        "text": "SHOP LVL 100 (Thất Kiếm)"
+      },
+      {
+        "href": "#p39",
+        "text": "Phân Tích Đồng Hành"
       }
     ],
     "imgs": [
@@ -19210,16 +18761,16 @@ window.WIKI_PAGES = [
         "text": "Phân tích - D4 ( HOKAGE ĐỆ TỨ )"
       },
       {
-        "type": "text",
+        "type": "heading",
         "text": "MINATO- HOKAGE"
       },
       {
         "type": "img",
         "src": "images/wiki/d4/img-00.png",
-        "alt": null
+        "alt": "Phân tích - D4 - Ảnh"
       },
       {
-        "type": "text",
+        "type": "heading",
         "text": "KỸ NĂNG"
       },
       {
@@ -19287,7 +18838,7 @@ window.WIKI_PAGES = [
         "text": "Tiêu hao : 125 chakra"
       },
       {
-        "type": "text",
+        "type": "heading",
         "text": "THIÊN PHÚ"
       },
       {
@@ -19315,12 +18866,12 @@ window.WIKI_PAGES = [
         "text": "2. Nếu chống đỡ bản thân > phá kích đối thủ thì cứ 2 hiệp sẽ có 1 hiệp chắc chắn chống đỡ.(chỉ PVP)"
       },
       {
-        "type": "text",
+        "type": "heading",
         "text": "[Phân tích đồng hành] Hokage đệ tứ"
       },
       {
-        "type": "text",
-        "text": "A\\ Giới thiệu chung"
+        "type": "heading",
+        "text": "Giới thiệu chung"
       },
       {
         "type": "text",
@@ -19341,11 +18892,11 @@ window.WIKI_PAGES = [
       {
         "type": "img",
         "src": "images/wiki/d4/img-01.png",
-        "alt": null
+        "alt": "Phân tích - D4 - Ảnh"
       },
       {
-        "type": "text",
-        "text": "B\\ Lối chơi cách build"
+        "type": "heading",
+        "text": "Lối chơi cách build"
       },
       {
         "type": "text",
@@ -19386,12 +18937,12 @@ window.WIKI_PAGES = [
       {
         "type": "img",
         "src": "images/wiki/d4/img-02.png",
-        "alt": null
+        "alt": "Phân tích - D4 - Ảnh"
       },
       {
         "type": "img",
         "src": "images/wiki/d4/img-03.png",
-        "alt": null
+        "alt": "Phân tích - D4 - Ảnh"
       },
       {
         "type": "text",
@@ -19480,7 +19031,7 @@ window.WIKI_PAGES = [
       {
         "type": "img",
         "src": "images/wiki/d4/img-04.png",
-        "alt": null
+        "alt": "Phân tích - D4 - Ảnh"
       }
     ]
   },
@@ -19491,22 +19042,37 @@ window.WIKI_PAGES = [
     "depth": 2,
     "title": "Phân Tích Jin6",
     "url": "https://sites.google.com/view/naruto-infinity/ph%C3%A2n-t%C3%ADch-%C4%91%E1%BB%93ng-h%C3%A0nh/ph%C3%A2n-t%C3%ADch-jin6",
-    "bodyText": "NARUTO WIKI\nTrang chủ\nLộ trình chơi game - Bản dễ hiểu\nNẠP XÈNG ( code )\nMore\nHanzo S ( Buộc phải có nếu chưa vip 9 ) \nQUAY LẠI\nTRANG ĐẦU\nJINCHURIKY LỤC VĨ \nKỸ NĂNG\n\nKỹ năng 1\nHồi chiêu : 3 hiệp \nGây 290% công tuyệt kỹ . Tấn công liên kích 6 lần,mỗi lần gây 18% st, st hiệp sau +35% \nTiêu hao : 120 chakra \n\nKỹ năng 2\nHồi chiêu : 4 hiệp \nGây 290% công tuyệt kỹ . 40% choáng kẻ địch 2 hiệp. \nTiêu hao : 180 chakra\n\nKỹ năng 3 \nHồi chiêu : 5 hiệp \nGây 290% công tuyệt kỹ . Đối thủ mất 60 Chakra mỗi hiệp trong 3 hiệp.Chính Xác bản thân +2000. \n\nKỹ năng 4\nHồi chiêu : 8 hiệp \nHồi phục 100 Chakra , tăng 60% công tk và phòng tk trong 4 hiệp. \nTiêu hao : 0 chakra\nQTE: Phòng hệ phái +20k trong 2 hiệp. \nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 50%\n4.Tài năng + 50% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP + 40%\nChakra+200 \n1. Chakra vào trận + 300. Buff cả team + 1000 bạo kích \n2.Đối thủ khi đánh trúng jin6 sẽ bị đốt đi 3% hp (có TÁC DỤNG với boss) và 50% bị dính 1 trong các hiệu ứng tiêu cực ngẫu nhiên ở hiệp tiếp theo : câm lặng, giảm công tuyệt kỹ 50%, giảm hồi máu 50% duy trì 1 hiệp.\nBuff cả nhóm: đảo ngược hiệu ứng bị rút máu ,mất hp sẽ thành hồi phục hp \n[Phân tích đồng hành]  Jin 6\nA\\ Giới thiệu chung\nLà Đồng hành jinchuriki khá dễ lên . Ăn boss nhanh top1 game với tp2. Rất khuyến cáo ae cày chay lên jin6 để đi boss cho khỏe\nƯu điểm \nCó thiên phú độc nhất cực bá đạo đó là chống Qte Khắc tinh cứng của mọi đồng hành rút máu + Trâu bò \nLv 102 đã có thể lên tp2 . Kết hợp cùng jin1 tạo ra 1 combo ngon bổ rẻ \nKhắc cứng mọi loại main\nNhược điểm\nKhắc được mấy con có đốt máu ra thì PK hơi cá đuối so với các jinchuriki top game như jin7 jin9 mad cs kabu\nĐu liên thì khắc mấy cha chơi main hidan còn được chứ gặp cỡ jin9 mad cs là cook\nB\\ Lối chơi cách build \nLối chơi\nLà Đồng hành nhẫn chỉ số bạo phá tất sát cao . Đầu ra DMG ổn . Nhưng cái nổi bật là thiên phú 2 . Khi nhận dame rút 3% máu tối đa . ( Khá ngon khi dame boss ) Chân ái cho anh em cày chay không có vip 9 . Khi kết hợp với vip 9 thì sẽ là kèo PK cực mạnh khắc tinh cứng của mọi loại tanker dame bé . Đốt máu Vip 9 vip 11 hidan đều tắt điện khi gặp jin6 ==)) \nAshi : Ưu tiên HP phòng TK chống đỡ  \nĐồng hành đi cùng :  Jin1 - Jin6 cặp đôi hoàn hão . Thiên phú 3-4 trùng nhau khá nhiều . \nCách lắp Đá Quý tham khảo\nCơ cấu đá quý\nTank dame - Dame bằng rút máu\nVì là dame bằng rút máu thì làm sao sống sao cho lâu nhất là được\nĐá HP ( phải có )\nĐá Phòng TK ( phải có tương tác với skill4)\nChính xác ( Phải có )\n___\nNếu thuần dame\nBạo kích\nPhá kích\nCông tuyệt kỹ\n____\nNếu đánh kiểu chì chạc rút máu \nDẻo dai\nChống đỡ\nPhá kích / Bạo / phòng HP\n\n\nCách mang trang bị Tham Khảo \nCơ cấu trang bị \nVũ khí :\nKIBA : Cây Chính xác : Dùng khi đối đầu với đối thủ khi có né cao hơn chính xác của bản thân  khoảng 4-5k \nTrang bị lục đạo \nBắt buộc : \n1 Món gama lv 50\n1 Món nhẫn 90\n1 Món Sên 50 \n_____\n2 Món Phụ\n1 Thể Thuật ( lấy hiệu ứng cc ) \n1 ảo lấy hút máu ( phù hợp cho ae có nhiều liên kích )",
+    "bodyText": "Jinchuriki 6 Vĩ\nJINCHURIKI LỤC VĨ\nKỸ NĂNG\nKỹ năng 1\nHồi chiêu : 3 hiệp\nGây 290% công tuyệt kỹ . Tấn công liên kích 6 lần,mỗi lần gây 18% st, st hiệp sau +35%\nTiêu hao : 120 chakra\nKỹ năng 2\nHồi chiêu : 4 hiệp\nGây 290% công tuyệt kỹ . 40% choáng kẻ địch 2 hiệp.\nTiêu hao : 180 chakra\nKỹ năng 3\nHồi chiêu : 5 hiệp\nGây 290% công tuyệt kỹ . Đối thủ mất 60 Chakra mỗi hiệp trong 3 hiệp.Chính Xác bản thân +2000.\nKỹ năng 4\nHồi chiêu : 8 hiệp\nHồi phục 100 Chakra , tăng 60% công tk và phòng tk trong 4 hiệp.\nTiêu hao : 0 chakra\nQTE: Phòng hệ phái +20k trong 2 hiệp.\nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 50%\n4.Tài năng + 50% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP + 40%\nChakra+200\n1. Chakra vào trận + 300. Buff cả team + 1000 bạo kích\n2.Đối thủ khi đánh trúng jin6 sẽ bị đốt đi 3% hp (có TÁC DỤNG với boss) và 50% bị dính 1 trong các hiệu ứng tiêu cực ngẫu nhiên ở hiệp tiếp theo : câm lặng, giảm công tuyệt kỹ 50%, giảm hồi máu 50% duy trì 1 hiệp.\nBuff cả nhóm: đảo ngược hiệu ứng bị rút máu ,mất hp sẽ thành hồi phục hp\n[Phân tích đồng hành] Jin 6\nGiới thiệu chung\nLà Đồng hành jinchuriki khá dễ lên . Ăn boss nhanh top1 game với tp2. Rất khuyến cáo ae cày chay lên jin6 để đi boss cho khỏe\nƯu điểm\nCó thiên phú độc nhất cực bá đạo đó là chống Qte Khắc tinh cứng của mọi đồng hành rút máu + Trâu bò\nLv 102 đã có thể lên tp2 . Kết hợp cùng jin1 tạo ra 1 combo ngon bổ rẻ\nKhắc cứng mọi loại main\nNhược điểm\nKhắc được mấy con có đốt máu ra thì PK hơi cá đuối so với các jinchuriki top game như jin7 jin9 mad cs kabu\nĐu liên thì khắc mấy cha chơi main hidan còn được chứ gặp cỡ jin9 mad cs là cook\nLối chơi cách build\nLối chơi\nLà Đồng hành nhẫn chỉ số bạo phá tất sát cao . Đầu ra DMG ổn . Nhưng cái nổi bật là thiên phú 2 . Khi nhận dame rút 3% máu tối đa . ( Khá ngon khi dame boss ) Chân ái cho anh em cày chay không có vip 9 . Khi kết hợp với vip 9 thì sẽ là kèo PK cực mạnh khắc tinh cứng của mọi loại tanker dame bé . Đốt máu Vip 9 vip 11 hidan đều tắt điện khi gặp jin6 ==))\nAshi : Ưu tiên HP phòng TK chống đỡ\nĐồng hành đi cùng : Jin1 - Jin6 cặp đôi hoàn hão . Thiên phú 3-4 trùng nhau khá nhiều .\nCách lắp Đá Quý tham khảo\nCơ cấu đá quý\nTank dame - Dame bằng rút máu\nVì là dame bằng rút máu thì làm sao sống sao cho lâu nhất là được\nĐá HP ( phải có )\nĐá Phòng TK ( phải có tương tác với skill4)\nChính xác ( Phải có )\nNếu thuần dame\nBạo kích\nPhá kích\nCông tuyệt kỹ\nNếu đánh kiểu chì chạc rút máu\nDẻo dai\nChống đỡ\nPhá kích / Bạo / phòng HP\nCách mang trang bị Tham Khảo\nCơ cấu trang bị\nVũ khí :\nKIBA : Cây Chính xác : Dùng khi đối đầu với đối thủ khi có né cao hơn chính xác của bản thân khoảng 4-5k\nTrang bị lục đạo\nBắt buộc :\n1 Món gama lv 50\n1 Món nhẫn 90\n1 Món Sên 50\n2 Món Phụ\n1 Thể Thuật ( lấy hiệu ứng cc )\n1 ảo lấy hút máu ( phù hợp cho ae có nhiều liên kích )",
     "headings": [
-      "Hanzo S ( Buộc phải có nếu chưa vip 9 )",
-      "JINCHURIKY LỤC VĨ",
+      "JINCHURIKI LỤC VĨ",
       "KỸ NĂNG",
-      "THIÊN PHÚ"
+      "THIÊN PHÚ",
+      "[Phân tích đồng hành] Jin 6",
+      "Giới thiệu chung",
+      "Ưu điểm",
+      "Nhược điểm",
+      "Lối chơi cách build",
+      "Lối chơi",
+      "Cách lắp Đá Quý tham khảo",
+      "Cách mang trang bị Tham Khảo"
     ],
     "tables": [],
     "contentLinks": [
       {
-        "href": "/view/naruto-infinity/chiêu-mộ-đồng-hành/đồng-hành-ss",
-        "text": "QUAY LẠI"
+        "href": "#p40",
+        "text": "Build Đồng hành"
       },
       {
-        "href": "/view/naruto-infinity/chiêu-mộ-đồng-hành",
-        "text": "TRANG ĐẦU"
+        "href": "#p40b",
+        "text": "Tính Build & Ghép cặp Đồng hành"
+      },
+      {
+        "href": "#p32",
+        "text": "SHOP LVL 100 (Thất Kiếm)"
+      },
+      {
+        "href": "#p39",
+        "text": "Phân Tích Đồng Hành"
       }
     ],
     "imgs": [
@@ -19533,19 +19099,19 @@ window.WIKI_PAGES = [
     "blocks": [
       {
         "type": "text",
-        "text": "Hanzo S ( Buộc phải có nếu chưa vip 9 )"
+        "text": "Jinchuriki 6 Vĩ"
       },
       {
-        "type": "text",
-        "text": "JINCHURIKY LỤC VĨ"
+        "type": "heading",
+        "text": "JINCHURIKI LỤC VĨ"
       },
       {
         "type": "img",
         "src": "images/wiki/jin6/img-00.png",
-        "alt": null
+        "alt": "Phân Tích Jin6 - Ảnh"
       },
       {
-        "type": "text",
+        "type": "heading",
         "text": "KỸ NĂNG"
       },
       {
@@ -19613,7 +19179,7 @@ window.WIKI_PAGES = [
         "text": "QTE: Phòng hệ phái +20k trong 2 hiệp."
       },
       {
-        "type": "text",
+        "type": "heading",
         "text": "THIÊN PHÚ"
       },
       {
@@ -19645,19 +19211,19 @@ window.WIKI_PAGES = [
         "text": "Buff cả nhóm: đảo ngược hiệu ứng bị rút máu ,mất hp sẽ thành hồi phục hp"
       },
       {
-        "type": "text",
+        "type": "heading",
         "text": "[Phân tích đồng hành] Jin 6"
       },
       {
-        "type": "text",
-        "text": "A\\ Giới thiệu chung"
+        "type": "heading",
+        "text": "Giới thiệu chung"
       },
       {
         "type": "text",
         "text": "Là Đồng hành jinchuriki khá dễ lên . Ăn boss nhanh top1 game với tp2. Rất khuyến cáo ae cày chay lên jin6 để đi boss cho khỏe"
       },
       {
-        "type": "text",
+        "type": "heading",
         "text": "Ưu điểm"
       },
       {
@@ -19673,7 +19239,7 @@ window.WIKI_PAGES = [
         "text": "Khắc cứng mọi loại main"
       },
       {
-        "type": "text",
+        "type": "heading",
         "text": "Nhược điểm"
       },
       {
@@ -19687,14 +19253,14 @@ window.WIKI_PAGES = [
       {
         "type": "img",
         "src": "images/wiki/jin6/img-01.png",
-        "alt": null
+        "alt": "Phân Tích Jin6 - Ảnh"
       },
       {
-        "type": "text",
-        "text": "B\\ Lối chơi cách build"
+        "type": "heading",
+        "text": "Lối chơi cách build"
       },
       {
-        "type": "text",
+        "type": "heading",
         "text": "Lối chơi"
       },
       {
@@ -19712,15 +19278,15 @@ window.WIKI_PAGES = [
       {
         "type": "img",
         "src": "images/wiki/jin6/img-02.png",
-        "alt": null
+        "alt": "Phân Tích Jin6 - Ảnh"
       },
       {
         "type": "img",
         "src": "images/wiki/jin6/img-03.png",
-        "alt": null
+        "alt": "Phân Tích Jin6 - Ảnh"
       },
       {
-        "type": "text",
+        "type": "heading",
         "text": "Cách lắp Đá Quý tham khảo"
       },
       {
@@ -19749,10 +19315,6 @@ window.WIKI_PAGES = [
       },
       {
         "type": "text",
-        "text": "___"
-      },
-      {
-        "type": "text",
         "text": "Nếu thuần dame"
       },
       {
@@ -19766,10 +19328,6 @@ window.WIKI_PAGES = [
       {
         "type": "text",
         "text": "Công tuyệt kỹ"
-      },
-      {
-        "type": "text",
-        "text": "____"
       },
       {
         "type": "text",
@@ -19788,7 +19346,7 @@ window.WIKI_PAGES = [
         "text": "Phá kích / Bạo / phòng HP"
       },
       {
-        "type": "text",
+        "type": "heading",
         "text": "Cách mang trang bị Tham Khảo"
       },
       {
@@ -19825,10 +19383,6 @@ window.WIKI_PAGES = [
       },
       {
         "type": "text",
-        "text": "_____"
-      },
-      {
-        "type": "text",
         "text": "2 Món Phụ"
       },
       {
@@ -19848,21 +19402,36 @@ window.WIKI_PAGES = [
     "depth": 2,
     "title": "Phân Tích Hidan",
     "url": "https://sites.google.com/view/naruto-infinity/ph%C3%A2n-t%C3%ADch-%C4%91%E1%BB%93ng-h%C3%A0nh/ph%C3%A2n-t%C3%ADch-hidan",
-    "bodyText": "NARUTO WIKI\nTrang chủ\nLộ trình chơi game - Bản dễ hiểu\nNẠP XÈNG ( code )\nMore\nQUAY LẠI\nTRANG ĐẦU\nHidan\nKỸ NĂNG\nKỹ năng 1\nHồi chiêu :3 hiệp\nGây 160% công tuyệt kỹ , tấn công liên kích 6 lần mỗi lần gây 20% st, khiến kẻ địch mất 10% máu( tối đa 100k) 2 hiệp.30% khiến kẻ địch câm lặng 2 hiệp.\nTiêu hao : 15 chakra  \n\nKỹ năng 2\nHồi chiêu :4 hiệp\nPhản lại 100% st nhận phải và hồi 5% HP mỗi hiệp trong 3 hiệp.\nTiêu hao : 25 chakra.  \n\nKỹ năng 3(bị động)\nHồi chiêu :1 hiệp\nKhi chết có tỉ lệ hồi sinh trở lại với 1 HP.\nTỉ lệ : 33% \n\nKỹ năng 4\nHồi chiêu :6 hiệp\nHy sinh 15% HP tối đa của bản thân để khiến kẻ địch mất 30% HP tối đa của chúng.\nTiêu hao : 85 chakra \nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 20%\n4.Tài năng + 25% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP + 12%\nChakra+65 \n1. Hidan không thể chết bởi đòn đánh thường và giảm         50% st từ đòn đánh thường nhận phải. \n2. Hồi 30% HP tối đa mỗi khi hồi sinh.\n    Hồi chiêu kỹ năng 3 ngay lập tức trong 2 hiệp đầu. \n[Phân tích đồng hành]  Hidan\nA\\ Giới thiệu chung\nLà Đồng hành SS có thể chiêu mộ qua quyển chiêu mộ. Là đồng hành được mọi người thường xuyên biến hình nhất\nƯu điểm \nCó thiên phú cực bá đạo đó là hồi sinh và phản dame \nMọi người thường sử dụng biến hình cho main\nDễ sở hữu\nNhược điểm\nCực kì khó chơi khi phải pk với những người chơi lâu năm\nKhá phụ thuộc vào hên xui\nKhông nên sử dụng là đồng hành chỉ nên dùng main biến hình\nSkill hồi sinh không thể hs khi bị dính qte của mad6 jin9 ( qte skill 4 có khả năng one hit đối thủ bỏ qua mọi phòng thủ và skill )\nB\\ Lối chơi cách build \nLối chơi\nLà Đồng hành theo xu hướng máu M địch mạnh ta mạnh địch yếu ta siêu yếu ( có thể là tự bật ngửa luôn )\nAshi : Ưu tiên HP phòng TK chống đỡ \nCách lắp Đá Quý tham khảo\nCơ cấu đá quý\nTank  - Dame bằng rút máu\nVì là dame bằng rút máu thì làm sao sống sao cho lâu nhất là được\nĐá HP ( phải có )\nĐá Phòng TK ( có thể thay đá khác )\nChính xác ( Phải có )\nDẻo dai\nChống đỡ\nBị động ( Phải có )\n\n\nCách mang trang bị Tham Khảo \nCơ cấu trang bị \nVũ khí :\nSHIBUKI : Cây ảo : Dùng khi không có vũ khí vip 11\nTrang bị lục đạo ( khá đa dạng tùy theo cách chơi mỗi người )\nBắt buộc : \n1 món thể lv 90 \nMọi người có thể kẹp thêm tùy sở thích\nThêm 2 món thể lv90 + 1 món ảo lv90 + 1 món hp 120 ( lấy hp cao đỡ bị one shot)\nThêm 1 cóc lv50 + 1 nhẫn lv 90 +1 ảo lv 90 + 1 món hp 120 ( build này sẽ có thêm chút dame)\nTrường hợp chưa 120:\nLắp đại món gì nhiều hp là được =))\nNếu có vip 11 thì thay vũ khí là được lúc đó hidan sẽ trở thành 1 đh có thể win được các đh SSS meta",
+    "bodyText": "Hidan\nKỸ NĂNG\nKỹ năng 1\nHồi chiêu :3 hiệp\nGây 160% công tuyệt kỹ , tấn công liên kích 6 lần mỗi lần gây 20% st, khiến kẻ địch mất 10% máu( tối đa 100k) 2 hiệp.30% khiến kẻ địch câm lặng 2 hiệp.\nTiêu hao : 15 chakra\nKỹ năng 2\nHồi chiêu :4 hiệp\nPhản lại 100% st nhận phải và hồi 5% HP mỗi hiệp trong 3 hiệp.\nTiêu hao : 25 chakra.\nKỹ năng 3(bị động)\nHồi chiêu :1 hiệp\nKhi chết có tỉ lệ hồi sinh trở lại với 1 HP.\nTỉ lệ : 33%\nKỹ năng 4\nHồi chiêu :6 hiệp\nHy sinh 15% HP tối đa của bản thân để khiến kẻ địch mất 30% HP tối đa của chúng.\nTiêu hao : 85 chakra\nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 20%\n4.Tài năng + 25% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP + 12%\nChakra+65\n1. Hidan không thể chết bởi đòn đánh thường và giảm 50% st từ đòn đánh thường nhận phải.\n2. Hồi 30% HP tối đa mỗi khi hồi sinh. Hồi chiêu kỹ năng 3 ngay lập tức trong 2 hiệp đầu.\n[Phân tích đồng hành] Hidan\nGiới thiệu chung\nLà Đồng hành SS có thể chiêu mộ qua quyển chiêu mộ. Là đồng hành được mọi người thường xuyên biến hình nhất\nƯu điểm\nCó thiên phú cực bá đạo đó là hồi sinh và phản dame\nMọi người thường sử dụng biến hình cho main\nDễ sở hữu\nNhược điểm\nCực kì khó chơi khi phải pk với những người chơi lâu năm\nKhá phụ thuộc vào hên xui\nKhông nên sử dụng là đồng hành chỉ nên dùng main biến hình\nSkill hồi sinh không thể hs khi bị dính qte của mad6 jin9 ( qte skill 4 có khả năng one hit đối thủ bỏ qua mọi phòng thủ và skill )\nLối chơi cách build\nLối chơi\nLà Đồng hành theo xu hướng máu M địch mạnh ta mạnh địch yếu ta siêu yếu ( có thể là tự bật ngửa luôn )\nAshi : Ưu tiên HP phòng TK chống đỡ\nCách lắp Đá Quý tham khảo\nCơ cấu đá quý\nTank - Dame bằng rút máu\nVì là dame bằng rút máu thì làm sao sống sao cho lâu nhất là được\nĐá HP ( phải có )\nĐá Phòng TK ( có thể thay đá khác )\nChính xác ( Phải có )\nDẻo dai\nChống đỡ\nBị động ( Phải có )\nCách mang trang bị Tham Khảo\nCơ cấu trang bị\nVũ khí :\nSHIBUKI : Cây ảo : Dùng khi không có vũ khí vip 11\nTrang bị lục đạo ( khá đa dạng tùy theo cách chơi mỗi người )\nBắt buộc :\n1 món thể lv 90\nMọi người có thể kẹp thêm tùy sở thích\nThêm 2 món thể lv90 + 1 món ảo lv90 + 1 món hp 120 ( lấy hp cao đỡ bị one shot)\nThêm 1 cóc lv50 + 1 nhẫn lv 90 +1 ảo lv 90 + 1 món hp 120 ( build này sẽ có thêm chút dame)\nTrường hợp chưa 120:\nLắp đại món gì nhiều hp là được =))\nNếu có vip 11 thì thay vũ khí là được lúc đó hidan sẽ trở thành 1 đh có thể win được các đh SSS meta",
     "headings": [
-      "Hidan",
       "KỸ NĂNG",
-      "THIÊN PHÚ"
+      "THIÊN PHÚ",
+      "[Phân tích đồng hành] Hidan",
+      "Giới thiệu chung",
+      "Ưu điểm",
+      "Nhược điểm",
+      "Lối chơi cách build",
+      "Lối chơi",
+      "Cách lắp Đá Quý tham khảo",
+      "Cách mang trang bị Tham Khảo"
     ],
     "tables": [],
     "contentLinks": [
       {
-        "href": "/view/naruto-infinity/chiêu-mộ-đồng-hành/đồng-hành-ss",
-        "text": "QUAY LẠI"
+        "href": "#p40",
+        "text": "Build Đồng hành"
       },
       {
-        "href": "/view/naruto-infinity/chiêu-mộ-đồng-hành",
-        "text": "TRANG ĐẦU"
+        "href": "#p40b",
+        "text": "Tính Build & Ghép cặp Đồng hành"
+      },
+      {
+        "href": "#p32",
+        "text": "SHOP LVL 100 (Thất Kiếm)"
+      },
+      {
+        "href": "#p39",
+        "text": "Phân Tích Đồng Hành"
       }
     ],
     "imgs": [
@@ -19894,10 +19463,10 @@ window.WIKI_PAGES = [
       {
         "type": "img",
         "src": "images/wiki/hidan/img-00.png",
-        "alt": null
+        "alt": "Phân Tích Hidan - Ảnh"
       },
       {
-        "type": "text",
+        "type": "heading",
         "text": "KỸ NĂNG"
       },
       {
@@ -19965,7 +19534,7 @@ window.WIKI_PAGES = [
         "text": "Tiêu hao : 85 chakra"
       },
       {
-        "type": "text",
+        "type": "heading",
         "text": "THIÊN PHÚ"
       },
       {
@@ -19993,19 +19562,19 @@ window.WIKI_PAGES = [
         "text": "2. Hồi 30% HP tối đa mỗi khi hồi sinh. Hồi chiêu kỹ năng 3 ngay lập tức trong 2 hiệp đầu."
       },
       {
-        "type": "text",
+        "type": "heading",
         "text": "[Phân tích đồng hành] Hidan"
       },
       {
-        "type": "text",
-        "text": "A\\ Giới thiệu chung"
+        "type": "heading",
+        "text": "Giới thiệu chung"
       },
       {
         "type": "text",
         "text": "Là Đồng hành SS có thể chiêu mộ qua quyển chiêu mộ. Là đồng hành được mọi người thường xuyên biến hình nhất"
       },
       {
-        "type": "text",
+        "type": "heading",
         "text": "Ưu điểm"
       },
       {
@@ -20021,7 +19590,7 @@ window.WIKI_PAGES = [
         "text": "Dễ sở hữu"
       },
       {
-        "type": "text",
+        "type": "heading",
         "text": "Nhược điểm"
       },
       {
@@ -20043,14 +19612,14 @@ window.WIKI_PAGES = [
       {
         "type": "img",
         "src": "images/wiki/hidan/img-01.png",
-        "alt": null
+        "alt": "Phân Tích Hidan - Ảnh"
       },
       {
-        "type": "text",
-        "text": "B\\ Lối chơi cách build"
+        "type": "heading",
+        "text": "Lối chơi cách build"
       },
       {
-        "type": "text",
+        "type": "heading",
         "text": "Lối chơi"
       },
       {
@@ -20064,15 +19633,15 @@ window.WIKI_PAGES = [
       {
         "type": "img",
         "src": "images/wiki/hidan/img-02.png",
-        "alt": null
+        "alt": "Phân Tích Hidan - Ảnh"
       },
       {
         "type": "img",
         "src": "images/wiki/hidan/img-03.png",
-        "alt": null
+        "alt": "Phân Tích Hidan - Ảnh"
       },
       {
-        "type": "text",
+        "type": "heading",
         "text": "Cách lắp Đá Quý tham khảo"
       },
       {
@@ -20112,7 +19681,7 @@ window.WIKI_PAGES = [
         "text": "Bị động ( Phải có )"
       },
       {
-        "type": "text",
+        "type": "heading",
         "text": "Cách mang trang bị Tham Khảo"
       },
       {
@@ -20172,21 +19741,36 @@ window.WIKI_PAGES = [
     "depth": 2,
     "title": "Phân Tích Hebi Sasuke",
     "url": "https://sites.google.com/view/naruto-infinity/ph%C3%A2n-t%C3%ADch-%C4%91%E1%BB%93ng-h%C3%A0nh/ph%C3%A2n-t%C3%ADch-hebi-sasuke",
-    "bodyText": "NARUTO WIKI\nTrang chủ\nLộ trình chơi game - Bản dễ hiểu\nNẠP XÈNG ( code )\nMore\nQUAY LẠI\nTRANG ĐẦU\nHebi Sasuke\nKỸ NĂNG\nKỹ năng 1\nHồi chiêu : 3 hiệp\n210% công tuyệt kỹ. tấn công 8 lần mỗi lần gây 15% st, tốc độ +1000 trong 99 hiệp.\nTiêu hao : 35 chakra \n\nKỹ năng 2\nHồi chiêu :4 hiệp\n275% công tuyệt kỹ. 35% câm lặng kẻ địch 2 hiệp, kẻ địch bị đốt 5% HP tối đa mỗi hiệp trong 99 hiệp.\nTiêu hao : 50 chakra \n\nKỹ năng 3 \nHồi chiêu : 5 hiệp\nHồi phục lập tức 30% HP( tối đa 350k) và phản lại 50% st trong 3 hiệp.\nTiêu hao : 90 chakra\nQTE: +2000 dẻo \n\nKỹ năng 4\nHồi chiêu : 6 hiệp\n355% công tk, bỏ qua né tránh của đối thủ, 50% làm choáng 1 hiệp và giảm bạo kích đối thủ 10k trong 5 hiệp.\nTiêu hao : 125 chakra \nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 30%\n4.Tài năng + 35% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP + 15%\nChakra+85 \n1. Giảm st nhận vào đi 15% \n2. Nếu né tránh bản thân > chính xác đối thủ, cứ 2 lượt chắc chắn có 1 lượt né tránh.\n[Phân tích đồng hành]  Hebi SSK\nA\\ Giới thiệu chung\nLà Đồng hành SS có thể chiêu mộ qua quyển chiêu mộ hoặc thiên địa ngọc bài . Là đồng hành khá ngon cho ae newbie trong giai đoạn 90 -> 105\nƯu điểm \nCó bộ skill khá ngon khi có khả năng tự hồi máu và phản dame\nDễ sở hữu và dễ chơi\nCực ngon cho giai đoạn đi boss bang với ae new \nNhược điểm\nDame dồn không cao chỉ phụ thuộc chủ yếu vào dame đốt và phản \nKhá phụ thuộc vào né\nKhông có vip 9 thì khó chơi\nB\\ Lối chơi cách build \nLối chơi\nLà Đồng hành theo xu hướng đánh rỉa máu chờ đốt và phản dame nên cần sống càng lâu càng tốt\nAshi : Ưu tiên HP né \nPet: 3 Vĩ 8 Vĩ 9 Vĩ\nCách lắp Đá Quý tham khảo\nCơ cấu đá quý\nTank  - Dame bằng rút máu\nVì là dame bằng rút máu thì làm sao sống sao cho lâu nhất là được\nĐá HP ( phải có )\nĐá Phòng TK ( có thể thay đá khác )\nChính xác ( Phải có )\nDẻo dai\nChống đỡ\nNé ( Phải có )\n\n\nCách mang trang bị Tham Khảo \nCơ cấu trang bị \nVũ khí :\nSamehada : Dùng khi không có vũ khí vip 9 và vip 11\nTrang bị lục đạo ( khá đa dạng tùy theo cách chơi mỗi người )\nBắt buộc : \n1 món thể lv 90 \nMọi người có thể kẹp thêm tùy sở thích\nThêm 2 món thể lv90 + 1 món ảo lv90 + 1 món hp 120 ( lấy hp cao đỡ bị one shot)\nThêm 1 cóc lv50 + 1 nhẫn lv 90 +1 ảo lv 90 + 1 món hp 120 ( build này sẽ có thêm chút dame)\nTrường hợp chưa 120:\nLắp đại món gì nhiều hp là được =))\nNếu có vip 11 thì thay vũ khí là được lúc đó ssk sẽ trở thành 1 đh có thể win được các đh SSS meta",
+    "bodyText": "Hebi Sasuke\nKỸ NĂNG\nKỹ năng 1\nHồi chiêu : 3 hiệp\n210% công tuyệt kỹ. tấn công 8 lần mỗi lần gây 15% st, tốc độ +1000 trong 99 hiệp.\nTiêu hao : 35 chakra\nKỹ năng 2\nHồi chiêu :4 hiệp\n275% công tuyệt kỹ. 35% câm lặng kẻ địch 2 hiệp, kẻ địch bị đốt 5% HP tối đa mỗi hiệp trong 99 hiệp.\nTiêu hao : 50 chakra\nKỹ năng 3\nHồi chiêu : 5 hiệp\nHồi phục lập tức 30% HP( tối đa 350k) và phản lại 50% st trong 3 hiệp.\nTiêu hao : 90 chakra\nQTE: +2000 dẻo\nKỹ năng 4\nHồi chiêu : 6 hiệp\n355% công tk, bỏ qua né tránh của đối thủ, 50% làm choáng 1 hiệp và giảm bạo kích đối thủ 10k trong 5 hiệp.\nTiêu hao : 125 chakra\nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 30%\n4.Tài năng + 35% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP + 15%\nChakra+85\n1. Giảm st nhận vào đi 15%\n2. Nếu né tránh bản thân > chính xác đối thủ, cứ 2 lượt chắc chắn có 1 lượt né tránh.\n[Phân tích đồng hành] Hebi SSK\nGiới thiệu chung\nLà Đồng hành SS có thể chiêu mộ qua quyển chiêu mộ hoặc thiên địa ngọc bài . Là đồng hành khá ngon cho ae newbie trong giai đoạn 90 -> 105\nƯu điểm\nCó bộ skill khá ngon khi có khả năng tự hồi máu và phản dame\nDễ sở hữu và dễ chơi\nCực ngon cho giai đoạn đi boss bang với ae new\nNhược điểm\nDame dồn không cao chỉ phụ thuộc chủ yếu vào dame đốt và phản\nKhá phụ thuộc vào né\nKhông có vip 9 thì khó chơi\nLối chơi cách build\nLối chơi\nLà Đồng hành theo xu hướng đánh rỉa máu chờ đốt và phản dame nên cần sống càng lâu càng tốt\nAshi : Ưu tiên HP né\nPet: 3 Vĩ 8 Vĩ 9 Vĩ\nCách lắp Đá Quý tham khảo\nCơ cấu đá quý\nTank - Dame bằng rút máu\nVì là dame bằng rút máu thì làm sao sống sao cho lâu nhất là được\nĐá HP ( phải có )\nĐá Phòng TK ( có thể thay đá khác )\nChính xác ( Phải có )\nDẻo dai\nChống đỡ\nNé ( Phải có )\nCách mang trang bị Tham Khảo\nCơ cấu trang bị\nVũ khí :\nSamehada : Dùng khi không có vũ khí vip 9 và vip 11\nTrang bị lục đạo ( khá đa dạng tùy theo cách chơi mỗi người )\nBắt buộc :\n1 món thể lv 90\nMọi người có thể kẹp thêm tùy sở thích\nThêm 2 món thể lv90 + 1 món ảo lv90 + 1 món hp 120 ( lấy hp cao đỡ bị one shot)\nThêm 1 cóc lv50 + 1 nhẫn lv 90 +1 ảo lv 90 + 1 món hp 120 ( build này sẽ có thêm chút dame)\nTrường hợp chưa 120:\nLắp đại món gì nhiều hp là được =))\nNếu có vip 11 thì thay vũ khí là được lúc đó ssk sẽ trở thành 1 đh có thể win được các đh SSS meta",
     "headings": [
-      "Hebi Sasuke",
       "KỸ NĂNG",
-      "THIÊN PHÚ"
+      "THIÊN PHÚ",
+      "[Phân tích đồng hành] Hebi SSK",
+      "Giới thiệu chung",
+      "Ưu điểm",
+      "Nhược điểm",
+      "Lối chơi cách build",
+      "Lối chơi",
+      "Cách lắp Đá Quý tham khảo",
+      "Cách mang trang bị Tham Khảo"
     ],
     "tables": [],
     "contentLinks": [
       {
-        "href": "/view/naruto-infinity/chiêu-mộ-đồng-hành/đồng-hành-ss",
-        "text": "QUAY LẠI"
+        "href": "#p40",
+        "text": "Build Đồng hành"
       },
       {
-        "href": "/view/naruto-infinity/chiêu-mộ-đồng-hành",
-        "text": "TRANG ĐẦU"
+        "href": "#p40b",
+        "text": "Tính Build & Ghép cặp Đồng hành"
+      },
+      {
+        "href": "#p32",
+        "text": "SHOP LVL 100 (Thất Kiếm)"
+      },
+      {
+        "href": "#p39",
+        "text": "Phân Tích Đồng Hành"
       }
     ],
     "imgs": [
@@ -20218,10 +19802,10 @@ window.WIKI_PAGES = [
       {
         "type": "img",
         "src": "images/wiki/hebi-sasuke/img-00.png",
-        "alt": null
+        "alt": "Phân Tích Hebi Sasuke - Ảnh"
       },
       {
-        "type": "text",
+        "type": "heading",
         "text": "KỸ NĂNG"
       },
       {
@@ -20293,7 +19877,7 @@ window.WIKI_PAGES = [
         "text": "Tiêu hao : 125 chakra"
       },
       {
-        "type": "text",
+        "type": "heading",
         "text": "THIÊN PHÚ"
       },
       {
@@ -20321,19 +19905,19 @@ window.WIKI_PAGES = [
         "text": "2. Nếu né tránh bản thân > chính xác đối thủ, cứ 2 lượt chắc chắn có 1 lượt né tránh."
       },
       {
-        "type": "text",
+        "type": "heading",
         "text": "[Phân tích đồng hành] Hebi SSK"
       },
       {
-        "type": "text",
-        "text": "A\\ Giới thiệu chung"
+        "type": "heading",
+        "text": "Giới thiệu chung"
       },
       {
         "type": "text",
         "text": "Là Đồng hành SS có thể chiêu mộ qua quyển chiêu mộ hoặc thiên địa ngọc bài . Là đồng hành khá ngon cho ae newbie trong giai đoạn 90 -> 105"
       },
       {
-        "type": "text",
+        "type": "heading",
         "text": "Ưu điểm"
       },
       {
@@ -20349,7 +19933,7 @@ window.WIKI_PAGES = [
         "text": "Cực ngon cho giai đoạn đi boss bang với ae new"
       },
       {
-        "type": "text",
+        "type": "heading",
         "text": "Nhược điểm"
       },
       {
@@ -20367,14 +19951,14 @@ window.WIKI_PAGES = [
       {
         "type": "img",
         "src": "images/wiki/hebi-sasuke/img-01.png",
-        "alt": null
+        "alt": "Phân Tích Hebi Sasuke - Ảnh"
       },
       {
-        "type": "text",
-        "text": "B\\ Lối chơi cách build"
+        "type": "heading",
+        "text": "Lối chơi cách build"
       },
       {
-        "type": "text",
+        "type": "heading",
         "text": "Lối chơi"
       },
       {
@@ -20392,15 +19976,15 @@ window.WIKI_PAGES = [
       {
         "type": "img",
         "src": "images/wiki/hebi-sasuke/img-02.png",
-        "alt": null
+        "alt": "Phân Tích Hebi Sasuke - Ảnh"
       },
       {
         "type": "img",
         "src": "images/wiki/hebi-sasuke/img-03.png",
-        "alt": null
+        "alt": "Phân Tích Hebi Sasuke - Ảnh"
       },
       {
-        "type": "text",
+        "type": "heading",
         "text": "Cách lắp Đá Quý tham khảo"
       },
       {
@@ -20440,7 +20024,7 @@ window.WIKI_PAGES = [
         "text": "Né ( Phải có )"
       },
       {
-        "type": "text",
+        "type": "heading",
         "text": "Cách mang trang bị Tham Khảo"
       },
       {

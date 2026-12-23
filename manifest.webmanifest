@@ -1,0 +1,18 @@
+{
+  "name": "Naruto Wiki · Cẩm Nang, Nhiệm Vụ & Video",
+  "short_name": "Naruto Wiki",
+  "description": "Cẩm nang tổng hợp hướng dẫn game Naruto: Wiki, Build Đồng hành, Duo Builder, 103 Nhiệm vụ và Thư viện Video.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f1117",
+  "theme_color": "#f97316",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

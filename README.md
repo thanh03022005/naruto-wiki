@@ -1,31 +1,27 @@
-# Hướng dẫn sử dụng trang Cẩm nang Nhiệm vụ & Phần thưởng
+# Naruto Wiki · Cẩm Nang, Nhiệm Vụ & Video
 
-Trang web tĩnh (mở trực tiếp `index.html` không cần cài đặt server).
+Trang web tĩnh (thuần HTML/CSS/JS, không cần build tool). Có thể mở trực tiếp `index.html` hoặc deploy lên Netlify / Cloudflare Pages / GitHub Pages.
 
-## 1. Cấu trúc thư mục
-- `index.html` — Giao diện chính
-- `styles.css` — Giao diện / chủ đề màu (tối & sáng)
-- `quests-data.js` — Toàn bộ **103 nhiệm vụ** và phần thưởng (Giai đoạn 1 & Giai đoạn 2)
-- `guides.js` — Nơi lưu **cách làm** và **video đính kèm** do bạn viết
-- `app.js` — Xử lý tìm kiếm, lọc, trình sửa hướng dẫn, nhúng video, tổng hợp thưởng
-- `videos/` — (Tùy chọn) Thư mục chứa file video `.mp4` / `.webm` nội bộ nếu bạn không upload lên YouTube
+## 1. Các trang chính
+- **`index.html`** — **Wiki tổng hợp** (45 trang chia theo 6 danh mục: *Trang chủ & Bắt đầu*, *Thông tin cơ bản*, *Shop & Đấu trường*, *Chiêu mộ đồng hành*, *Phân tích đồng hành*, *Khác*).
+  - Trang **Build Đồng hành (`p40`)**: bảng tổng quan Trang bị Lục Đạo (Lv 50 / 90 / 100), 4 nhóm build (*Main*, *Full Sát Thương*, *Không có CC*, *Tank Dame có CC*), chip đồng hành bấm nhảy thẳng sang bài phân tích tương ứng.
+  - Các bài **Phân tích đồng hành (`p41`–`p47`)**: bố cục đồng bộ, thẻ kỹ năng 1–4, Ưu/Nhược điểm, nút mở nhanh **Giá nâng bậc** & **Duo Builder**.
+  - Công cụ **Tính Build & Ghép cặp Đồng hành (`p40b` — Duo Builder)**: tính tài nguyên nâng bậc, Huyết kế, gợi ý Đồng hành 2 theo % tương thích Thiên phú, **lưu preset đội hình** (`localStorage`) và **copy link chia sẻ** (`#page-p40b&duo=...`).
+- **`quests.html`** — **Cẩm nang 103 Nhiệm vụ & Phần thưởng** (tìm kiếm, lọc, sửa hướng dẫn, đính kèm video, lịch sử phiên bản).
+- **`videos.html`** — **Thư viện Video** (nhúng YouTube, Vimeo, Google Drive, MP4/WebM trực tiếp).
 
-## 2. Cách viết hướng dẫn & gắn video
-1. Mở `index.html` bằng trình duyệt.
-2. Bấm **Sửa hướng dẫn** trên bất kỳ nhiệm vụ nào để nhập:
-   - **Cách làm**: hỗ trợ định dạng đơn giản (`**in đậm**`, `*in nghiêng*`, `` `code` ``, `1. ` bước đánh số, `- ` gạch đầu dòng, `> ` ghi chú/mẹo, link `[tên](https://...)`).
-   - **Nhãn lưu ý ngắn**: ví dụ `Cần VIP5`, `Mẹo nhanh`, `Quan trọng`.
-   - **Video hướng dẫn** (có thể gắn nhiều video cho 1 nhiệm vụ):
-     - YouTube (`youtube.com/watch?v=...`, `youtu.be/...`, `youtube.com/shorts/...`) → tự động nhúng phát trực tiếp
-     - Vimeo, Google Drive (`drive.google.com/file/d/.../view`) → tự động nhúng xem trước
-     - Link/đường dẫn file video trực tiếp (`.mp4`, `.webm`, `.ogg`, ví dụ `videos/b6.mp4`) → tự động tạo trình phát `<video>`
-     - Link khác (TikTok, Facebook...) → hiện nút mở video đẹp mắt
-3. Mọi chỉnh sửa **tự động lưu trong trình duyệt (`localStorage`)** ngay lập tức.
+## 2. Cấu trúc file chính
+- `wiki.js` / `wiki.css` / `wiki-data.js` — Giao diện, logic và dữ liệu Wiki + Duo Builder
+- `partner-defaults.js` — Chi phí nâng cấp đồng hành mặc định
+- `app.js` / `styles.css` / `quests-data.js` / `guides.js` — Cẩm nang nhiệm vụ & phần thưởng
+- `videos.js` — Thư viện video
+- `sync.js` / `config.js` — Đồng bộ Supabase Free Tier (realtime + lịch sử + upload MP4)
+- `supabase-*.sql` — Schema cơ sở dữ liệu (bao gồm mẫu `supabase-auth-rls.sql` để khóa quyền ghi khi public)
+- `images/` — Toàn bộ ảnh local của Wiki
+- `manifest.webmanifest` / `favicon.svg` — Hỗ trợ cài đặt nhanh trên điện thoại (PWA)
 
-## 3. Cách lưu cố định để gửi cho người khác
-1. Bấm nút **Lưu & Xuất** trên thanh công cụ.
-2. Bấm **Tải file `guides.js`** và chép đè vào file `guides.js` cạnh `index.html`.
-3. Gửi cả thư mục (hoặc upload lên GitHub Pages / Netlify / Cloudflare Pages).
-4. Khi gửi cho người xem, bạn có thể thêm `?readonly=1` vào cuối URL để ẩn nút chỉnh sửa.
-
-> **Lưu ý về vật phẩm trùng mã `#5`**: Trong dữ liệu gốc, mã `#5` xuất hiện cho cả **Lễ Kim** và **Kiếm Kusanagi** — bảng *Tổng hợp phần thưởng* tách riêng theo cặp `(tên, mã)` để không cộng gộp sai.
+## 3. Phím tắt & Mẹo sử dụng
+- **`Ctrl + K`** (hoặc **`/`**) trên trang Wiki để nhảy nhanh vào ô tìm kiếm.
+- **`←` / `→` / `Esc`** để chuyển hoặc đóng ảnh phóng to (Lightbox).
+- Thêm **`?readonly=1`** vào cuối URL để ẩn nút chỉnh sửa khi gửi cho người xem ngoài team.
+- Khi muốn khóa quyền ghi trên Supabase cho public, bật **Supabase Auth**, tạo tài khoản admin rồi chạy file `supabase-auth-rls.sql` trong SQL Editor. Xem hướng dẫn deploy tại [DEPLOY.md](DEPLOY.md).

@@ -1149,3 +1149,286 @@
   .duo-grid { grid-template-columns: minmax(0, 1fr); }
   .duo-row-2 { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* ==================== BUILD ĐỒNG HÀNH GUIDE ==================== */
+.bg-lead {
+  margin: 6px 0 0;
+  color: var(--text-2);
+  font-size: 13.8px;
+  line-height: 1.55;
+}
+.bg-quick-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+}
+.bg-table-wrap {
+  margin: 10px 0 12px;
+  overflow-x: auto;
+}
+.bg-table td,
+.bg-table th {
+  vertical-align: top;
+  line-height: 1.45;
+  padding: 9px 11px;
+}
+.bg-table small {
+  color: var(--text-3);
+  font-size: 11.5px;
+}
+.bg-arch-card .wiki-sec-body {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.bg-tier-box {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 11px 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.bg-tier-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.bg-tier-row .badge {
+  min-width: 46px;
+  justify-content: center;
+  margin-top: 2px;
+}
+.bg-chip-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  flex: 1;
+  min-width: 0;
+}
+.bg-partner-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+.bg-subhead {
+  margin: 6px 0 0;
+  font-size: 13.8px;
+  font-weight: 700;
+  color: var(--text);
+  padding-top: 6px;
+  border-top: 1px dashed var(--border);
+}
+.bg-weapon-list {
+  margin: 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: var(--text-2);
+  font-size: 13.4px;
+  line-height: 1.5;
+}
+.bg-weapon-list strong {
+  color: var(--text);
+}
+.bg-set-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.bg-set-box {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  padding: 11px 13px;
+  font-size: 13px;
+  line-height: 1.5;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.bg-set-box p {
+  margin: 0;
+  color: var(--text-2);
+}
+.bg-set-box small {
+  color: var(--text-3);
+}
+.bg-extra-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.bg-gem-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.bg-gem-box {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 11px 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+.bg-gem-head {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 13px;
+}
+.bg-gem-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 7px;
+}
+.bg-gem-slot {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 8px 9px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.bg-gem-name {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--text);
+}
+.bg-gem-slot small {
+  font-size: 11px;
+  color: var(--text-3);
+  line-height: 1.3;
+}
+
+@media (max-width: 920px) {
+  .bg-set-grid,
+  .bg-gem-pair {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .bg-gem-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* ==================== PARTNER ANALYSIS PAGES (p41-p47) ==================== */
+.an-sec-card .wiki-sec-body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.an-skill-card {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent);
+  border-radius: 9px;
+  padding: 11px 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.an-skill-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 13.8px;
+  color: var(--text);
+}
+.an-skill-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.an-skill-card p {
+  margin: 0;
+  font-size: 13.2px;
+  line-height: 1.5;
+  color: var(--text-2);
+}
+.an-card-pros {
+  border-color: rgba(34, 197, 94, 0.35);
+  background: color-mix(in srgb, rgba(34, 197, 94, 0.06) 100%, var(--surface));
+}
+.an-card-cons {
+  border-color: rgba(245, 158, 11, 0.35);
+  background: color-mix(in srgb, rgba(245, 158, 11, 0.06) 100%, var(--surface));
+}
+.bg-partner-chip.is-link {
+  cursor: pointer;
+  transition: border-color .15s, background-color .15s, color .15s;
+}
+.bg-partner-chip.is-link:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--accent-soft);
+}
+.duo-preset-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+}
+.duo-del-preset {
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text-3);
+  border-radius: 999px;
+  width: 22px;
+  height: 22px;
+  line-height: 1;
+  cursor: pointer;
+  font-size: 14px;
+}
+.duo-del-preset:hover {
+  color: #ef4444;
+  border-color: #ef4444;
+}
+.code-used-lbl {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+.code-used-lbl input[type="checkbox"] {
+  accent-color: #22c55e;
+  width: 15px;
+  height: 15px;
+  cursor: pointer;
+}
+.wiki-code-card.is-used {
+  opacity: 0.62;
+  border-color: rgba(34, 197, 94, 0.4);
+}
+.wiki-code-card.is-used code {
+  text-decoration: line-through;
+}
+.duo-owned-toggle {
+  cursor: pointer;
+  font-family: inherit;
+  transition: transform 0.12s, border-color 0.14s, background-color 0.14s;
+}
+.duo-owned-toggle:hover {
+  transform: translateY(-1px);
+  border-color: var(--accent);
+}
+.duo-owned-toggle.is-owned {
+  border-color: rgba(34, 197, 94, 0.5);
+  background: rgba(34, 197, 94, 0.12);
+}
+
+

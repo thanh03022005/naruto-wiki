@@ -3,12 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f97316" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="manifest" href="manifest.webmanifest" />
   <title>Nhiệm Vụ &amp; Phần Thưởng · Naruto Wiki</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
   <link rel="stylesheet" href="wiki.css" />
+  <link rel="stylesheet" href="chatbot.css" />
 </head>
 <body>
   <!-- TOP HEADER -->
@@ -108,6 +112,10 @@
           <strong id="doneCount">0/0</strong>
         </div>
         <div class="progress-bar"><div class="progress-fill green" id="doneProgressFill"></div></div>
+        <div style="display:flex;gap:6px;margin-top:8px;flex-wrap:wrap">
+          <button type="button" class="btn btn-sm btn-ghost" id="markVisibleDoneBtn" title="Đánh dấu xong các nhiệm vụ đang hiển thị">✓ Xong mục đang lọc</button>
+          <button type="button" class="btn btn-sm btn-ghost" id="resetDoneBtn" title="Xóa toàn bộ dấu hoàn thành cá nhân">↺ Đặt lại</button>
+        </div>
       </div>
 
       <nav class="group-nav" id="groupNav"></nav>
@@ -131,6 +139,9 @@
             <button class="chip" data-filter="video">Có video</button>
             <button class="chip" data-filter="done">Đã đánh dấu xong</button>
             <button class="chip" data-filter="undone">Chưa xong</button>
+            <select id="rewardFilter" aria-label="Lọc theo phần thưởng" style="height:30px;padding:0 10px;border-radius:999px;border:1px solid var(--border);background:var(--bg);color:var(--text);font-size:12.5px;cursor:pointer">
+              <option value="all">🎁 Mọi phần thưởng</option>
+            </select>
           </div>
 
           <div class="view-controls">
@@ -377,6 +388,7 @@
           <button class="tab active" data-sum="all">Toàn bộ (103 nhiệm vụ)</button>
           <button class="tab" data-sum="p1">Giai đoạn 1 · Khởi động</button>
           <button class="tab" data-sum="p2">Giai đoạn 2 · Thăng tiến</button>
+          <button class="tab" data-sum="undone">Còn thiếu (chưa làm)</button>
         </div>
         <p class="field-hint summary-note">
           Lưu ý: Không tính BL110 &amp; BL120 vì phần thưởng ghi <em>(tính theo công thức)</em>. Các vật phẩm trùng mã <code>#5</code> (<strong>Lễ Kim</strong> và <strong>Kiếm Kusanagi</strong>) được tách riêng để không cộng sai.
@@ -498,5 +510,6 @@
   <script src="guides.js"></script>
   <script src="sync.js"></script>
   <script src="app.js"></script>
+  <script src="chatbot.js"></script>
 </body>
 </html>
