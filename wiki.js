@@ -18,8 +18,20 @@
     'phân-tích-đồng-hành/phân-tích-hebi-sasuke': { name: 'HEBI SASUKE', tier: 'SS' },
     'phân-tích-đồng-hành/phân-tích-hidan': { name: 'HIDAN', tier: 'SS' },
     'phân-tích-đồng-hành/phân-tích-jin1': { name: 'JINCHURIKY NHẤT VĨ', tier: 'SSS' },
+    'phân-tích-đồng-hành/phân-tích-jin2': { name: 'JINCHURIKY NHỊ VĨ', tier: 'SSS' },
+    'phân-tích-đồng-hành/phân-tích-jin3': { name: 'JINCHURIKY TAM VĨ', tier: 'SSS' },
+    'phân-tích-đồng-hành/phân-tích-jin4': { name: 'JINCHURIKY TỨ VĨ', tier: 'SSS' },
+    'phân-tích-đồng-hành/phân-tích-jin5': { name: 'JINCHURIKY NGŨ VĨ', tier: 'SSS' },
     'phân-tích-đồng-hành/phân-tích-jin6': { name: 'JINCHURIKY LỤC VĨ', tier: 'SSS' },
+    'phân-tích-đồng-hành/phân-tích-jin7': { name: 'JINCHURIKY THẤT VĨ', tier: 'SSS' },
+    'phân-tích-đồng-hành/phân-tích-jin8': { name: 'JINCHURIKY BÁT VĨ', tier: 'SSS' },
     'phân-tích-đồng-hành/phân-tích-jin9': { name: 'JINCHURIKY CỬU VĨ', tier: 'SSS' },
+    'phân-tích-đồng-hành/phân-tích-jin10': { name: 'JINCHURIKY THẬP VĨ', tier: 'SSS' },
+    'phân-tích-đồng-hành/phân-tích-kabuto': { name: 'KABUTO TIÊN NHÂN HOÀN CHỈNH', tier: 'SSS' },
+    'phân-tích-đồng-hành/phân-tích-uchiha-madara': { name: 'UCHIHA MADARA', tier: 'SSS' },
+    'phân-tích-đồng-hành/phân-tích-otsutsuki-madara': { name: 'ŌTSUTSUKI MADARA', tier: 'SSS' },
+    'phân-tích-đồng-hành/phân-tích-uchiha-obito': { name: 'UCHIHA OBITO', tier: 'SS' },
+    'phân-tích-đồng-hành/phân-tích-obito-cuồng-nộ': { name: 'OBITO CUỒNG NỘ', tier: 'SS' },
     'phân-tích-đồng-hành/phân-tích-d4': { name: 'D4', tier: 'SS' }
   };
   const NON_CHAR_HEADINGS = new Set([
@@ -1521,10 +1533,22 @@
 
     const analysisLinkFor = (label) => {
       const k = String(label || '').toLowerCase();
-      if (/^jin9\b/.test(k)) return 'p42';
       if (/^jin1\b/.test(k)) return 'p43';
-      if (/^d4\b/.test(k)) return 'p44';
+      if (/^jin2\b/.test(k)) return 'p50';
+      if (/^jin3\b/.test(k)) return 'p51';
+      if (/^jin4\b/.test(k)) return 'p52';
+      if (/^jin5\b/.test(k)) return 'p53';
       if (/^jin6\b/.test(k)) return 'p45';
+      if (/^jin7\b/.test(k)) return 'p54';
+      if (/^jin8\b/.test(k)) return 'p55';
+      if (/^jin9\b/.test(k)) return 'p42';
+      if (/^jin10\b/.test(k)) return 'p56';
+      if (/^kabuto\b/.test(k)) return 'p57';
+      if (/madara\s*lục\s*đạo|ōtsutsuki\s*madara/.test(k)) return 'p59';
+      if (/uchiha\s*madara/.test(k)) return 'p58';
+      if (/obito\s*cuồng\s*nộ/.test(k)) return 'p49';
+      if (/uchiha\s*obito|^obito\b/.test(k)) return 'p48';
+      if (/^d4\b/.test(k)) return 'p44';
       if (/^hidan\b/.test(k)) return 'p46';
       if (/^hanzo\b/.test(k)) return 'p41';
       if (/hebi/.test(k)) return 'p47';

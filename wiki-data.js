@@ -15448,34 +15448,34 @@ window.WIKI_PAGES = [
     "bodyText": "NARUTO WIKI\nTrang chủ\nLộ trình chơi game - Bản dễ hiểu\nNẠP XÈNG ( code )\nTHÔNG TIN CƠ BẢN\nMore\nĐỒNG HÀNH SSS\nQUAY LẠI\nTRANG ĐẦU\nJINCHURIKY NHẤT VĨ\nKỸ NĂNG\n\nKỹ năng 1 ( BỊ ĐỘNG )\nHồi chiêu : 4 hiệp\nChặn st và phản lại 50% st nhận vào cho đối thủ(tối đa phản 200k HP), sau đó nhận giảm 30% st trong 2 hiệp và 10k tất sát trong hiệp tiếp theo.\nTỉ lệ:30% \n\nKỹ năng 2\nHồi chiêu :4 hiệp\nGây 300% công tuyệt kỹ , giảm chống đỡ kẻ địch đi 2000,duy trì 3 hiệp. 40% làm choáng kẻ địch 1 hiệp.\nTiêu hao : 90 chakra\n\nKỹ năng 3\nHồi chiêu : 5 hiệp\nGây 290% công tuyệt kỹ. Tấn công liên kích 7 lần,mỗi lần gây 15% st, phòng nhẫn thuật đối thủ -30%, 25% câm lặng kẻ địch 2 hiệp\nTiêu hao : 125 chakra \n\nKỹ năng 4\nHồi chiêu : 6 hiệp\nGây 390% công tuyệt kỹ. Tấn công liên kích 10 lần ,mỗi lần gây 12% st. Hút 8% st gây ra thành HP cho bản thân (tối đa 25k mỗi liên kích). Gây trạng thái độc cho đối thủ ,rút 5% máu (tối đa 100k HP mỗi hiệp) trong 3 hiệp. \nTiêu hao : 180 chakra \nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 50%\n4.Tài năng + 50% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP + 40%\nChakra+200 \n1. Chakra vào trận + 300. Buff cả team + 2000 chống đỡ \n2. Kể từ hiệp thứ 5 giảm sát thương nhận vào đi 1% với mỗi 20 chakra hiện tại ( tối đa giảm  30% ), 4 hiệp đầu tiên chắc chắn chống đỡ. \nJINCHURIKY NHỊ VĨ \nKỸ NĂNG\n\nKỹ năng 1\nHồi chiêu : 3 hiệp\n300% công tuyệt kỹ. Tấn công kẻ thù 5 lần mỗi lần 22% sát thương, tăng chính xác thêm 2000, thời gian hoạt động 3 hiệp\nTiêu hao: 80 chakra  \n\nKỹ năng 2\nhồi chiêu : 4 hiệp\n310% công tuyệt kỹ. Tấn công kẻ thù 5 lần mỗi lần 23% sát thương, gây chảy máu kẻ thù, trừ 5% hp mỗi hiệp ( max 100000), thời gian hoạt động 2 hiệp\nTiêu hao: 90 chakra \n\nKỹ năng 3 \nHồi chiêu : 5 hiệp\n360% công tuyệt kỹ. Tấn công kẻ thù 8 lần mỗi lần 15% sát thương, giảm khả năng né tránh kẻ định đi 2000, thời gian hoạt động 2 hiệp\ntiêu hao : 120 chakra\n\nKỹ năng 4\n400% công tuyệt kỹ. giảm đòn tấn công hệ phái của kẻ thù 50% và thủ hệ phái 30%, thời gian hoạt động 2 hiệp. 35% làm choáng 1 hiệp.\nTiêu hao : 150 chakra \nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 50%\n4.Tài năng + 50% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP + 40%\nChakra+200 \n1. Chakra vào trận + 300. Buff cả team + 2000 chính xác \n2. Buff cả team + 2000 né, + 4000 chống đỡ  \nJINCHURIKY TAM VĨ \nKỸ NĂNG\n\nKỹ năng 1\nHồi chiêu : 3 hiệp\nPhục hồi 25% HP ( tối đa 150000). Tăng công tuyệt kỹ thêm 50%, thời gian hoạt động 3 hiệp\nTiêu hao: 80 chakra \n\nKỹ năng 2\nHồi chiêu : 4 hiệp\n300% công tuyệt kỹ. Tấn công kẻ thù 8 lần mỗi lần 13% sát thương, gây bỏng trừ 7% HP kẻ địch ( tối đa 150000), thời gian hoạt động3 hiệp\nTiêu hao: 90 chakra \n\nKỹ năng 3 \nHồi chiêu : 5 hiệp\n360% công tuyệt kỹ. Tấn công kẻ thù 15 lần mỗi lần 8% sát thương\nTiêu hao : 120 chakra\n\nKỹ năng 4\nHồi chiêu : 5 hiệp\n360% công tuyệt kỹ. Tăng phòng tuyệt kỹ thêm 50%, thời gian hoạt động 3 hiệp\nTiêu hao : 150 chakra \nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 50%\n4.Tài năng + 50% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP + 40%\nChakra+200 \n1. Chakra vào trận + 300. Buff cả team + 2000 dẻo \n2. Buff cả team + 50% def tuyệt kỹ, + 60% def hệ phái \nJINCHURIKY TỨ VĨ \nKỸ NĂNG\n\nKỹ năng 1\nHồi chiêu : 6 hiệp\n360% công tuyệt kỹ. Tấn công kẻ địch 7 lần, mỗi lần gây 15% sát thương. Đốt cháy kẻ địch gây bỏng trừ 6%HP ( tối đa 150000) mỗi lần di chuyển, thời gian hoạt động 2 hiệp\nTiêu hao : 150 chakra \n\nKỹ năng 2\nHồi chiêu :4 hiệp\n290% công tuyệt kỹ. Tấn công kẻ địch 8 lần, mỗi lần gây 13% sát thương. Đốt cháy kẻ địch gây bỏng trừ 6%HP ( tối đa 150000) mỗi lần di chuyển, né trành kẻ địch - 2000, thời gian hoạt động 2 hiệp\nTiêu hao : 110 chakra \n\nKỹ năng 3 \nHồi chiêu : 8 hiệp\n360% công tuyệt kỹ. Đốt cháy kẻ thù, lấy đi 6% HP ( tối đa 150000) mỗi lần di chuyển, trong 2 hiệp có 30% cơ hội làm choáng kẻ địch trong 2 hiệp\nTiêu hao : 80 chakra\nQTE: sát thương nhận vào -25%, duy trì 4 hiệp \n\nKỹ năng 4\nHồi chiêu : 5 hiệp\n360% công tuyệt kỹ, 50% cơ hội làm giảm phòng tuyệt kỹ kẻ địch đi 50%, phản lại 25% sát thương nhận được cho kẻ địch, thời gian hoạt động 2 hiệp\nTiêu hao : 160 chakra \nTHIÊN PHÚ\n1. Nhẫn, thể, ảo + 50%\n2.Tài năng + 50% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP + 40%\nChakra+200 \n3. Chakra vào trận + 300. Buff cả team + 2000 phá kích \n4. Đốt 3% HP tối đa của kẻ địch mỗi hiệp(có tác dụng với boss) và phản lại 20% sát thương đã nhận cho kẻ địch.Buff team +20% công tuyệt kỹ. \nJINCHURIKY NGŨ VĨ \nKỸ NĂNG\n\nKỹ năng 1\nHồi chiêu : 2 hiệp\n250% công tuyệt kỹ. Hấp thụ 50 chakra kẻ địch\nTiêu hao : 100 chakra \n\nKỹ năng 2\nHồi chiêu : 3 hiệp\n290% công tuyệt kỹ. tấn công 8 lần mỗi lần gây 13% st. Hồi phục =20% st gây ra( tối đa 50k mỗi liên kích)\nTiêu hao : 100 chakra \n\nKỹ năng 3 \nHồi chiêu : 6 hiệp\n440% công tuyệt. Tấn công 6 lần mỗi lần gây 17% st, 55% choáng kẻ địch 1 hiệp.\nTiêu hao : 200 chakra \n\nKỹ năng 4\nHồi chiêu : 4 hiệp \n240% công tuyệt. Giảm 3k chính xác, 3k bạo và 75% hồi máu của kẻ địch trong 3 hiệp.\nTiêu hao : 100 chakra  \nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 50%\n4.Tài năng + 50% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP + 40%\nChakra+200 \n1. Chakra vào trận + 300. Buff cả team + 1000 né \n2.+ 50% công hệ phái \n  + 3000 chính xác\nBuff team: Chỉ số bạo kích kẻ địch -50%, hấp thụ chakra + 25 khi tấn công  \nJINCHURIKY LỤC VĨ \nKỸ NĂNG\n\nKỹ năng 1\nHồi chiêu : 3 hiệp \nGây 290% công tuyệt kỹ . Tấn công liên kích 6 lần,mỗi lần gây 18% st, st hiệp sau +35% \nTiêu hao : 120 chakra \n\nKỹ năng 2\nHồi chiêu : 4 hiệp \nGây 290% công tuyệt kỹ . 40% choáng kẻ địch 2 hiệp. \nTiêu hao : 180 chakra\n\nKỹ năng 3 \nHồi chiêu : 5 hiệp \nGây 290% công tuyệt kỹ . Đối thủ mất 60 Chakra mỗi hiệp trong 3 hiệp.Chính Xác bản thân +2000. \n\nKỹ năng 4\nHồi chiêu : 8 hiệp \nHồi phục 100 Chakra , tăng 60% công tk và phòng tk trong 4 hiệp. \nTiêu hao : 0 chakra\nQTE: Phòng hệ phái +20k trong 2 hiệp. \nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 50%\n4.Tài năng + 50% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP + 40%\nChakra+200 \n1. Chakra vào trận + 300. Buff cả team + 1000 bạo kích \n2.Đối thủ khi đánh trúng jin6 sẽ bị đốt đi 3% hp (có TÁC DỤNG với boss) và 50% bị dính 1 trong các hiệu ứng tiêu cực ngẫu nhiên ở hiệp tiếp theo : câm lặng, giảm công tuyệt kỹ 50%, giảm hồi máu 50% duy trì 1 hiệp.\nBuff cả nhóm: đảo ngược hiệu ứng bị rút máu ,mất hp sẽ thành hồi phục hp \nJINCHURIKY THẤT VĨ \nKỸ NĂNG\n\nKỹ năng 1\nHồi chiêu : 4 hiệp \nGây 290% Công Tuyệt Kỹ . 30% choáng kẻ địch 1 hiệp. \nTiêu hao : 110 Chakra  \n\nKỹ năng 2\nHồi chiêu : 6 hiệp \nGây 320% Công Tuyệt Kỹ , tấn công liên kích 8 lần mỗi lần gây 13% sát thương, khiến mục tiêu bị chảy máu mất 5% HP(tối đa 150k) trong 5 hiệp.\nTiêu hao : 180 Chakra \n\nKỹ năng 3 \nHồi chiêu : 5 hiệp \nGây 360% Công Tuyệt Kỹ . 30% choáng kẻ địch 1 hiệp. Hấp thụ 33% Chakra của đối thủ.\nTiêu hao : 160 Chakra\nQTE: Sát thương +5% \n\nKỹ năng 4\nHồi chiêu : 5 hiệp \nGây 330% Công Tuyệt Kỹ , tấn công liên kích 10 lần mỗi lần gây 11% sát thương. 30% choáng kẻ địch 1 hiệp. Công Tuyệt Kỹ +40% trong 2 hiệp.\nTiêu hao : 160 Chakra\nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 50%\n4.Tài năng + 50% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP + 40%\nChakra+200 \n1. Chakra vào trận + 300. Buff cả team + 2000 tất sát \n2.HP và Phòng Tuyệt Kỹ + 20%\nMỗi hiệp có 30% tự loại bỏ 1 hiệu ứng xấu\nTrong pvp :tăng tất sát 50%\nBuff cả nhóm: giảm hồi máu địch 50% \nJINCHURIKY BÁT VĨ \nKỸ NĂNG\n\nKỹ năng 1\nHồi chiêu : 6 hiệp \nGây 360% Công Tuyệt Kỹ . 35% Choáng kẻ địch 2 hiệp.\nTiêu hao : 150 Chakra \n\nKỹ năng 2\nHồi chiêu : 5 hiệp \nGây 360% Công Tuyệt Kỹ. Kẻ địch bị đốt 10% HP (tối đa 200k) trong 2 hiệp. \nTiêu hao : 170 Chakra \n\nKỹ năng 3 \nHồi chiêu : 4 hiệp \nGây 360% Công Tuyệt Kỹ . 25% Câm Lặng kẻ địch 2 hiệp.\nTiêu hao : 170 Chakra\n\nKỹ năng 4\nHồi chiêu : 7 hiệp \nGây 420% Công Tuyệt Kỹ , tấn công liên kích 20 lần mỗi lần gây 6% sát thương. 80% cơ hội giảm 50% Phòng Tuyệt Kỹ kẻ địch đi 50% trong 3 hiệp.\nTiêu hao : 200 Chakra\nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 50%\n4.Tài năng + 50% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP + 40%\nChakra+200 \n1. Chakra vào trận + 300\n   Buff cả team +20% HP \n2.Tăng phòng tuyệt kỹ và chỉ số chống đỡ lên 50%\n25% cơ hội phản lại toàn bộ sát thương\nKẻ địch không thể phục hồi chakra trong 5 hiệp đầu. \nKháng khống chế +50%( kháng choáng ,trói, phong ấn, KHÔNG kháng câm lặng) \nJINCHURIKY CỬU VĨ \nKỸ NĂNG\n\nKỹ năng 1\nHồi chiêu : 4 hiệp\n290% công tuyệt kỹ. 4 đòn tấn công, mỗi đòn gây ra 26% sát thương ( bỏ qua kỹ năng bị động ), 25% cơ hội làm choáng kẻ địch trong 1 hiệp \nTiêu hao : 150 chakra\n\nKỹ năng 2\nHồi chiêu :5 hiệp\n300% công tuyệt kỹ. Tấn công 6 đòn, mỗi đòn gây 17% sát thương ( bỏ qua kỹ năng bị động ), hấp thụ 30% chakra kẻ thù\nTiêu hao : 200 chakra  \n\nKỹ năng 3 \nHồi chiêu : 6 hiệp\n390% công tuyệt kỹ. Tấn công 8 đòn, mỗi đnè gây 13% sát thương ( bỏ qua kỹ năng bị động ), sát thương ở hiệp tiếp theo + 50%. Đốt cháy kẻ địch, lấy đi 8% HP ( tối đa 150000), thời gian hoạt động 3 hiệp\nTiêu hao : 250 chakra  \n\nKỹ năng 4\nHồi chiêu : 7 hiệp\n330% công tuyệt kỹ. Giảm chí mạng kẻ địch -10000, 50% cơ hội giảm công tuyệt kỹ và thủ tuyệt kỹ kẻ địch 50% trong 5 hiệp, 30% cơ hội câm lặng kẻ địch ( không thể sử dụng kỹ năng ) thời gian hoạt động 2 hiệp \nTiêu hao : 300 chakra.\nQTE: 5% kết liễu kẻ địch lập tức \nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 50%\n4.Tài năng + 50% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP +40%\nChakra +200 \n1. Phục hồi 100HP với mỗi chakra hiện tại đang có.\nTrong PVP phản lại sát thương cho đối thủ dựa trên %HP của jin9 sau đòn tấn công đó , phản lại tối đa 100%(HP jin9 càng thấp %st phản lại còn nhiều) \n2.PVP mỗi hiệp có 50% cơ hội hồi ngay 1 kĩ năng đã sử dụng.\nBuff toàn nhóm tất cả chỉ số +30% ( trừ tốc độ ) \nJINCHURIKY THẬP VĨ \nKỸ NĂNG\n\nKỹ năng 1\nHồi chiêu : 3 hiệp\n225% công tuyệt kỹ. Giảm 20% chakra hiện tại của kẻ thù và 30% cơ hội làm choáng kẻ địch\nTiêu hao : 60 chakra \n\nKỹ năng 2\nHồi chiêu :4 hiệp\n295% công tuyệt kỹ. Phòng thể thuật kẻ địch - 20% duy trì 10 hiệp\nTiêu hao : 90 chakra \n\nKỹ năng 3 \nHồi chiêu : 5 hiệp\nPhục hồi 20% HP ( giới hạn 50k HP), sát thương nhận vào - 50%, thời gian tác dụng 4 hiệp\nTiêu hao : 120 chakra\nQTE: chống đỡ +2000 trong 2 hiệp \n\nKỹ năng 4\nHồi chiêu : 6 hiệp\n420% công tuyệt kỹ . Bạo kích + 3000, né tránh + 2000, thời gian hoạt động 3 hiệp\nTiêu hao : 160 chakra\nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 50%\n4.Tài năng + 60% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP + 30%\nChakra+150 \n1. + 100 chakra khởi đầu\nHồi 20 chakra mỗi hiệp và bỏ qua hồi chiêu tất cả các kĩ năng \n2.PVP né tránh mọi đòn tấn công trong 3 hiệp đầu \nKABUTO TIÊN NHÂN HOÀN CHỈNH\nKỸ NĂNG\n\nKỹ năng 1\nHồi chiêu : 4 hiệp\n310% công tuyệt kỹ. Tấn công kẻ thù 10 lần mỗi lần 11% sát thương ( bỏ qua kỹ năng bị động), tăng công tuyệt kỹ thêm 60% duy trì 2 hiệp\nTiêu hao : 110 chakra\nQTE: Đối thủ chảy máu 3% trong 3 hiệp \n\nKỹ năng 2\nHồi chiêu :4 hiệp\n310% công tuyệt kỹ, kích hoạt khả năng một lần hồi sinh sau khi chết với 30% HP duy trì 2 hiệp\nTiêu hao : 120 chakra\nQTE: bạo kích kẻ địch - 3000 trong 3 hiệp \n\nKỹ năng 3 \nHồi chiêu : 6 hiệp\n400% công tuyệt kỹ, 40% cơ hội phong ấn kẻ địch 2 hiệp\nTiêu hao : 160 chakra\nQTE: chính xác kẻ địch - 3000 trong 3 hiệp \n\nKỹ năng 4\nHồi chiêu : 7 hiệp\nPhục hồi ngay lập tức 20% HP, đồng thời mỗi hiệp tiếp hồi 10% HP tối đa, duy trì 3 hiệp\nTiêu hao : 180 chakra\nQTE: phản đòn 30% trong 3 hiệp \nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 50%\n4.Tài năng + 50% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP + 40%\nChakra+200 \n1. Hồi 7% HP tối đa mỗi hiệp(k bị giảm bởi giảm hồi máu)\nNgăn đối thủ dùng cấm thuật trong 3 hiệp đầu \n2.Chakra và HP + 20%\nPhản lại kỹ năng khống chế cho đối thủ (Choáng,trói, phong ấn) \nUCHIHA MADARA\nKỸ NĂNG\n\nKỹ năng 1\nHồi chiêu : 4 hiệp\n320% công tuyệt kỹ, đốt cháy lấy đi 5% HP kẻ địch mỗi hiệp, kéo dài 3 hiệp\nTiêu hao : 110 chakra \n\nKỹ năng 2\nHồi chiêu :4 hiệp\n320% công tuyệt kỹ, tấn công 3 lần mỗi lần 35% sát thương, 50% cơ hội làm choáng kẻ địch trong 1 hiệp\nTiêu hao : 140 chakra \n\nKỹ năng 3 \nHồi chiêu : 5 hiệp\n320% công tuyệt kỹ, bạo kích + 2000, công tuyệt kỹ + 40% trong 2 hiệp\nTiêu hao : 130 chakra\n\nKỹ năng 4\nHồi chiêu : 6 hiệp\n320% công tuyệt kỹ, tấn công kẻ địch 10 lần mỗi lần 11% sát thương,  -2000 dẻo , -30% chakra kẻ địch\nTiêu hao : 150 chakra\nQTE: bạo kích kẻ địch -10000 trong 3 hiệp \nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 50%\n4.Tài năng + 50% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP + 40%\nChakra+200 \n1. Đòn đánh hồi lại HP bằng 20% sát thương gây ra\nKhông thể chết vì đòn đánh thường trong PVP \n2.Công hệ phái tăng 1% với mỗi 5 chakra hiện có ( tối đa 100% ,chỉ trong PVP ) \nBuff toàn đội : 200 chakra \nŌTSUTSUKI MADARA\nKỸ NĂNG\n\nKỹ năng 1\nHồi chiêu : 4 hiệp\n290% công tuyệt kỹ, 20% cơ hội trói kẻ thù trong 1 hiệp. 50% cơ hội đầu độc kẻ thù, gây 10% sát thương HP ( tối đa 75000) mỗi hiệp, thời gian tác dụng 3 hiệp\nTiêu hao : 120 chakra \n\nKỹ năng 2\nHồi chiêu :5 hiệp\n320% công tuyệt kỹ, tấn công 3 lần mỗi lần 35% sát thương, 40% cơ hội làm choáng kẻ địch trong 1 hiệp\nTiêu hao: 140 chakra \n\nKỹ năng 3 \nHồi chiêu : 6 hiệp\n320% công tuyệt kỹ, tấn công kẻ địch 7 lần mỗi lần 15% sát thương\nTiêu hao : 160 chakra\nQTE: dẻo kẻ địch -3000 trong  3 hiệp \n\nKỹ năng 4\nHồi chiêu : 7 hiệp\n390% công tuyệt kỹ, phục hồi 15% HP và 50 chakra mỗi hiệp trong vòng 2 hiệp, st lượt tiếp theo +50%\nTiêu hao : 200 chakra\nQTE: 5% kết liễu kẻ địch ngay lập tức \nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 50%\n4.Tài năng + 50% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP + 40%\nChakra+200 \n1. Mỗi hiệp hấp thụ 20 chakra kẻ thù và 15% né tất cả đòn tấn công.\n2.Công thể thuật +100% ,phòng thể thuật bản thân -50%, đòn đánh thường KHÔNG gây sát thương lên ŌTSUTSUKI MADARA",
     "headings": [
       "ĐỒNG HÀNH SSS",
-      "JINCHURIKY NHẤT VĨ",
+      "JINCHURIKI NHẤT VĨ",
       "KỸ NĂNG",
       "THIÊN PHÚ",
-      "JINCHURIKY NHỊ VĨ",
+      "JINCHURIKI NHỊ VĨ",
       "KỸ NĂNG",
       "THIÊN PHÚ",
-      "JINCHURIKY TAM VĨ",
+      "JINCHURIKI TAM VĨ",
       "KỸ NĂNG",
       "THIÊN PHÚ",
-      "JINCHURIKY TỨ VĨ",
+      "JINCHURIKI TỨ VĨ",
       "KỸ NĂNG",
       "THIÊN PHÚ",
-      "JINCHURIKY NGŨ VĨ",
+      "JINCHURIKI NGŨ VĨ",
       "KỸ NĂNG",
       "THIÊN PHÚ",
-      "JINCHURIKY LỤC VĨ",
+      "JINCHURIKI LỤC VĨ",
       "KỸ NĂNG",
       "THIÊN PHÚ",
-      "JINCHURIKY THẤT VĨ",
+      "JINCHURIKI THẤT VĨ",
       "KỸ NĂNG",
       "THIÊN PHÚ",
-      "JINCHURIKY BÁT VĨ",
+      "JINCHURIKI BÁT VĨ",
       "KỸ NĂNG",
       "THIÊN PHÚ",
-      "JINCHURIKY CỬU VĨ",
+      "JINCHURIKI CỬU VĨ",
       "KỸ NĂNG",
       "THIÊN PHÚ",
-      "JINCHURIKY THẬP VĨ",
+      "JINCHURIKI THẬP VĨ",
       "KỸ NĂNG",
       "THIÊN PHÚ",
       "KABUTO TIÊN NHÂN HOÀN CHỈNH",
@@ -20074,6 +20074,2590 @@ window.WIKI_PAGES = [
       {
         "type": "text",
         "text": "Nếu có vip 11 thì thay vũ khí là được lúc đó ssk sẽ trở thành 1 đh có thể win được các đh SSS meta"
+      }
+    ]
+  },
+  {
+    "id": "p48",
+    "slug": "phân-tích-đồng-hành/phân-tích-uchiha-obito",
+    "category": "analysis",
+    "depth": 2,
+    "title": "Phân Tích Uchiha Obito",
+    "url": "",
+    "bodyText": "KỸ NĂNG\nKỹ năng 1\nHồi chiêu : 3 hiệp\n200% công tuyệt kỹ. Giảm hồi phục kẻ địch đi 50%,kẻ địch dính hiệu ứng rút máu mất 10% HP( tối đa 100k) trong 2 lượt.\nTiêu hao : 40 chakra\nKỹ năng 2\nHồi chiêu :4 hiệp\n275% công tuyệt kỹ. Tấn công liên kích 4 lần mỗi lần gây 30% st, Hút máu bằng 20% st mỗi lần gây ra (tối đa 50k).\nTiêu hao : 55 chakra\nKỹ năng 3\nHồi chiêu : 5 hiệp\nKháng khống chế +2500, giảm 50% st nhận vào và hồi phục 5% HP (tối đa 50k) trong 5 hiệp.\nTiêu hao : 80 chakra\nKỹ năng 4\nHồi chiêu : 6 hiệp\nGây 410% công tk, xóa 50% chakra hiện tại của kẻ địch và 50% làm choáng 1 hiệp.\nTiêu hao : 100 chakra\nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 40%\n4.Tài năng + 45% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP + 20%\nChakra+100\n1. Mỗi hiệp hồi phục 8% HP ( tối đa 30k)\nBuff team:Tỉ lệ cấm thuật hồi sinh và izanagi +10%\n2. Đối thủ không thể hồi phục chakra trong 3 hiệp và giảm 25% st nhận vào.\nGiới thiệu chung\nUchiha Obito (SS) là đồng hành thiên về trụ sân, khóa chakra và bào máu bền bỉ. Toàn bộ bộ kỹ năng xoay quanh hồi phục, giảm sát thương nhận vào, kháng khống chế và cắt hồi phục của đối thủ.\nĐiểm đặc trưng nhất là Thiên phú 2 khóa đối thủ không thể hồi phục chakra trong 3 hiệp đầu đồng thời giảm 25% sát thương nhận vào, rất hợp để đánh dài hơi và làm khó các đội hình phụ thuộc nhiều vào chakra.\nƯu điểm\nKhả năng sinh tồn rất tốt: TP1 hồi 8% HP/hiệp (tối đa 30k), KN2 hút máu 20% mỗi đòn liên kích (4 lần), KN3 giảm 50% ST nhận vào + kháng khống chế +2500 + hồi 5% HP trong 5 hiệp.\nKhắc chế các tướng tốn chakra & hồi máu mạnh: KN1 giảm 50% hồi phục và rút máu 10% HP (2 lượt), KN4 xóa 50% chakra hiện tại và 50% choáng 1 hiệp.\nBuff team +10% tỉ lệ cấm thuật hồi sinh và Izanagi — hữu ích trong PvP.\nLượng chakra tiêu hao thấp (40–100), xoay chiêu rất mượt ở giai đoạn giữa game.\nNhược điểm\nSát thương dồn (burst) không cao bằng các tướng Full DPS, khó one-hit đối thủ nhanh.\nHiệu ứng hồi máu KN1/KN3 có giới hạn trần (30k–50k), về cuối game khi máu tổng rất lớn thì hiệu quả giảm dần.\nLối chơi & Cách build\nLối chơi: Ưu tiên Tank Dame / khóa chakra. Vào trận kích KN3 để lấy giảm 50% ST và kháng CC, xen kẽ KN1/KN2 câu máu và dùng KN4 xóa chakra + choáng đúng nhịp.\nVũ khí: Thất Kiếm ưu tiên VIP 9 (đốt máu kết liễu cho trận dài hơi) hoặc Kabutowari (phá bị động).\nTrang bị Lục Đạo: 1 Gama 50, 1 Nhẫn 90, 1 Ảo 90 (hút máu theo 4 đòn liên kích KN2); 2 món còn lại tùy kèo chọn Thể 90 (hỗ trợ choáng KN4) hoặc món Máu/Phòng TK 120.\nĐá quý: Máu (HP), Dẻo dai, Phòng TK, Chống đỡ (set 10), Chính xác, Phá kích.",
+    "headings": [
+      "KỸ NĂNG",
+      "THIÊN PHÚ",
+      "Giới thiệu chung",
+      "Ưu điểm",
+      "Nhược điểm",
+      "Lối chơi & Cách build"
+    ],
+    "tables": [],
+    "contentLinks": [
+      {
+        "href": "#p40",
+        "text": "Build Đồng hành"
+      },
+      {
+        "href": "#p40b",
+        "text": "Tính Build & Ghép cặp Đồng hành"
+      },
+      {
+        "href": "#p32",
+        "text": "SHOP LVL 100 (Thất Kiếm)"
+      },
+      {
+        "href": "#p39",
+        "text": "Phân Tích Đồng Hành"
+      }
+    ],
+    "imgs": [
+      "images/wiki/dong-hanh-ss/img-00.png"
+    ],
+    "imgsCount": 1,
+    "iframes": [],
+    "expanded": false,
+    "blocks": [
+      {
+        "type": "img",
+        "src": "images/wiki/dong-hanh-ss/img-00.png",
+        "alt": "Phân Tích Uchiha Obito"
+      },
+      {
+        "type": "heading",
+        "text": "KỸ NĂNG"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 1"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 3 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "200% công tuyệt kỹ. Giảm hồi phục kẻ địch đi 50%,kẻ địch dính hiệu ứng rút máu mất 10% HP( tối đa 100k) trong 2 lượt."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 40 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 2"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu :4 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "275% công tuyệt kỹ. Tấn công liên kích 4 lần mỗi lần gây 30% st, Hút máu bằng 20% st mỗi lần gây ra (tối đa 50k)."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 55 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 3"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 5 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Kháng khống chế +2500, giảm 50% st nhận vào và hồi phục 5% HP (tối đa 50k) trong 5 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 80 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 4"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 6 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Gây 410% công tk, xóa 50% chakra hiện tại của kẻ địch và 50% làm choáng 1 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 100 chakra"
+      },
+      {
+        "type": "heading",
+        "text": "THIÊN PHÚ"
+      },
+      {
+        "type": "text",
+        "text": "3. Nhẫn, thể, ảo + 40%"
+      },
+      {
+        "type": "text",
+        "text": "4.Tài năng + 45% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)"
+      },
+      {
+        "type": "text",
+        "text": "HP + 20%"
+      },
+      {
+        "type": "text",
+        "text": "Chakra+100"
+      },
+      {
+        "type": "text",
+        "text": "1. Mỗi hiệp hồi phục 8% HP ( tối đa 30k)"
+      },
+      {
+        "type": "text",
+        "text": "Buff team:Tỉ lệ cấm thuật hồi sinh và izanagi +10%"
+      },
+      {
+        "type": "text",
+        "text": "2. Đối thủ không thể hồi phục chakra trong 3 hiệp và giảm 25% st nhận vào."
+      },
+      {
+        "type": "heading",
+        "text": "Giới thiệu chung"
+      },
+      {
+        "type": "text",
+        "text": "Uchiha Obito (SS) là đồng hành thiên về trụ sân, khóa chakra và bào máu bền bỉ. Toàn bộ bộ kỹ năng xoay quanh hồi phục, giảm sát thương nhận vào, kháng khống chế và cắt hồi phục của đối thủ."
+      },
+      {
+        "type": "text",
+        "text": "Điểm đặc trưng nhất là Thiên phú 2 khóa đối thủ không thể hồi phục chakra trong 3 hiệp đầu đồng thời giảm 25% sát thương nhận vào, rất hợp để đánh dài hơi và làm khó các đội hình phụ thuộc nhiều vào chakra."
+      },
+      {
+        "type": "heading",
+        "text": "Ưu điểm"
+      },
+      {
+        "type": "text",
+        "text": "Khả năng sinh tồn rất tốt: TP1 hồi 8% HP/hiệp (tối đa 30k), KN2 hút máu 20% mỗi đòn liên kích (4 lần), KN3 giảm 50% ST nhận vào + kháng khống chế +2500 + hồi 5% HP trong 5 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "Khắc chế các tướng tốn chakra & hồi máu mạnh: KN1 giảm 50% hồi phục và rút máu 10% HP (2 lượt), KN4 xóa 50% chakra hiện tại và 50% choáng 1 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "Buff team +10% tỉ lệ cấm thuật hồi sinh và Izanagi — hữu ích trong PvP."
+      },
+      {
+        "type": "text",
+        "text": "Lượng chakra tiêu hao thấp (40–100), xoay chiêu rất mượt ở giai đoạn giữa game."
+      },
+      {
+        "type": "heading",
+        "text": "Nhược điểm"
+      },
+      {
+        "type": "text",
+        "text": "Sát thương dồn (burst) không cao bằng các tướng Full DPS, khó one-hit đối thủ nhanh."
+      },
+      {
+        "type": "text",
+        "text": "Hiệu ứng hồi máu KN1/KN3 có giới hạn trần (30k–50k), về cuối game khi máu tổng rất lớn thì hiệu quả giảm dần."
+      },
+      {
+        "type": "heading",
+        "text": "Lối chơi & Cách build"
+      },
+      {
+        "type": "text",
+        "text": "Lối chơi: Ưu tiên Tank Dame / khóa chakra. Vào trận kích KN3 để lấy giảm 50% ST và kháng CC, xen kẽ KN1/KN2 câu máu và dùng KN4 xóa chakra + choáng đúng nhịp."
+      },
+      {
+        "type": "text",
+        "text": "Vũ khí: Thất Kiếm ưu tiên VIP 9 (đốt máu kết liễu cho trận dài hơi) hoặc Kabutowari (phá bị động)."
+      },
+      {
+        "type": "text",
+        "text": "Trang bị Lục Đạo: 1 Gama 50, 1 Nhẫn 90, 1 Ảo 90 (hút máu theo 4 đòn liên kích KN2); 2 món còn lại tùy kèo chọn Thể 90 (hỗ trợ choáng KN4) hoặc món Máu/Phòng TK 120."
+      },
+      {
+        "type": "text",
+        "text": "Đá quý: Máu (HP), Dẻo dai, Phòng TK, Chống đỡ (set 10), Chính xác, Phá kích."
+      }
+    ]
+  },
+  {
+    "id": "p49",
+    "slug": "phân-tích-đồng-hành/phân-tích-obito-cuồng-nộ",
+    "category": "analysis",
+    "depth": 2,
+    "title": "Phân Tích Obito Cuồng Nộ",
+    "url": "",
+    "bodyText": "Hệ: Nhẫn thuật · Hạng: SS (tối đa SS+30)\nChỉ số cơ bản: Chakra 55 · Sinh lực 31.991 · Thể thuật 924 · Nhẫn thuật 1.188 · Ảo thuật 630 · Kỹ năng 1.188 · Bạo kích 3.000 · Né đòn 1.000 · Phá kích 3.000 · Chống đỡ 1.000\nKỸ NĂNG\nKỹ năng 1 — Mộc Độn: Gieo Mầm\nHồi chiêu : 3 lượt\n155% ST Kỹ năng. Đặt 1 Mầm Mộc lên mục tiêu (tối đa 10 mầm): mỗi mầm làm kẻ địch gây ít sát thương hơn 5% (giảm dần hiệu quả) và chịu thêm 4% sát thương.\nTiêu hao : 35 Chakra\nKỹ năng 2 — Mộc Độn: Thụ Thích\nHồi chiêu : 4 lượt\n185% ST Kỹ năng, chuỗi 3 đòn, mỗi đòn 33% sát thương. Đặt 1 Mầm Mộc lên mục tiêu (tối đa 10 mầm). QTE: Sát thương +5%.\nTiêu hao : 50 Chakra\nKỹ năng 3 — Mộc Độn: Thụ Căn Phược\nHồi chiêu : 5 lượt\n190% ST Kỹ năng, 30% choáng 1 lượt, giảm 1.500 Né của kẻ địch trong 3 lượt. Đặt 1 Mầm Mộc lên mục tiêu (tối đa 10 mầm). QTE: Sát thương +10%.\nTiêu hao : 90 Chakra\nKỹ năng 4 — Kamui: Thụ Giới Hấp Diệt\nHồi chiêu : 6 lượt\n220% ST Kỹ năng, chuỗi 4 đòn, mỗi đòn 25% sát thương. Nuốt kẻ địch vào Kamui và kích nổ mọi Mầm Mộc trên nó (+25% mỗi mầm, +5% mỗi lượt tuổi của mầm cũ nhất). QTE: Sát thương +10%.\nTiêu hao : 125 Chakra\nTHIÊN PHÚ\n1. Cường hóa (SS+): Thể Thuật +30%, Nhẫn Thuật +30%, Ảo Thuật +30%\n2. Cuồng Nộ (SS+): Thiên phú +45%, Máu +20%, Chakra +100\n3. Điên Loạn: Một lần mỗi trận, khi HP ≤ 50% vào trạng thái Điên Loạn (hết trận): ST kỹ năng +35%, các chỉ số phụ +30%, giảm hồi chiêu KN4 −2 lượt, KN1–KN3 −1 lượt, Mầm Mộc yếu hóa địch gấp đôi; đổi lại không nhận hồi máu, PT kỹ năng −25%, mất 3% HP tối đa/lượt.\n4. Rễ Ký Sinh: Mỗi Mầm Mộc tăng 4% ST kỹ năng. Khi Kamui kích nổ mầm: hoàn 8 Chakra/mầm, giảm 2 lượt hồi chiêu KN1–KN3. PvP: địch mang Mầm Mộc giảm 50% hồi máu.\nGiới thiệu chung\nObito Cuồng Nộ (SS, hệ Nhẫn thuật) là đồng hành cơ chế tích tầng \"Mầm Mộc\" cực kỳ độc đáo, có thể đặt tối đa 10 mầm lên mục tiêu rồi kích nổ bằng KN4 (Kamui: Thụ Giới Hấp Diệt).\nKhi HP tụt xuống ≤ 50%, TP3 kích hoạt trạng thái Điên Loạn (1 lần mỗi trận): tăng mạnh sát thương kỹ năng +35%, chỉ số phụ +30%, giảm hồi chiêu toàn bộ kỹ năng và làm yếu địch từ Mầm Mộc gấp đôi.\nƯu điểm\nSát thương theo thời gian và kích nổ cực lớn: mỗi Mầm Mộc +4% ST kỹ năng (TP4); KN4 kích nổ mọi mầm (+25%/mầm +5%/lượt tuổi mầm cũ nhất), đồng thời hoàn 8 chakra/mầm và giảm 2 lượt hồi chiêu KN1–KN3.\nTrạng thái Điên Loạn (TP3) bùng nổ sức mạnh ở nửa sau trận đấu, giảm CD KN4 −2 lượt và KN1–KN3 −1 lượt.\nPvP: địch mang Mầm Mộc bị giảm 50% hồi máu — cực kỳ khó chịu với đội hình hồi phục/Tank.\nCó khống chế và trừ né trên KN3 (30% choáng 1 lượt, giảm 1.500 né 3 lượt), chi phí chakra KN2–KN4 rất hợp lý.\nNhược điểm\nKhi vào Điên Loạn không thể nhận hồi máu, PT kỹ năng −25% và tự mất 3% HP tối đa mỗi lượt — rất dễ bị sốc ngược nếu thiếu HP/Dẻo dai.\nCần thời gian tích Mầm Mộc trước khi kích nổ KN4 để đạt sát thương tối đa.\nLối chơi & Cách build\nLối chơi: Tích mầm nhanh bằng KN2/KN3 rồi xả KN4 Kamui để kích nổ + hoàn chakra + giảm hồi chiêu xoay vòng combo. Không cần ép HP quá mỏng để tránh bị sốc chết ngay sau khi bật Điên Loạn.\nVũ khí: Nuibari (bỏ qua thủ, hợp hệ Nhẫn thuật), Hiramekarei (dame ổn định lâu dài) hoặc Kabutowari (phá bị động).\nTrang bị Lục Đạo: 1 Gama 50, 1 Nhẫn 90, 1 Sên (Katsuyu) 50; 2 món phụ chọn Thể 90 (lấy thêm CC cho KN3) và Ảo 90 (hút máu trước khi vào Điên Loạn) hoặc món Máu 120.\nĐá quý: Công TK (hoặc Máu HP nếu muốn bền hơn khi bật Điên Loạn), Dẻo dai, Chính xác, Phá kích, Bạo kích, Tốc đánh / Phòng TK.",
+    "headings": [
+      "KỸ NĂNG",
+      "THIÊN PHÚ",
+      "Giới thiệu chung",
+      "Ưu điểm",
+      "Nhược điểm",
+      "Lối chơi & Cách build"
+    ],
+    "tables": [],
+    "contentLinks": [
+      {
+        "href": "#p40",
+        "text": "Build Đồng hành"
+      },
+      {
+        "href": "#p40b",
+        "text": "Tính Build & Ghép cặp Đồng hành"
+      },
+      {
+        "href": "#p32",
+        "text": "SHOP LVL 100 (Thất Kiếm)"
+      },
+      {
+        "href": "#p39",
+        "text": "Phân Tích Đồng Hành"
+      }
+    ],
+    "imgs": [
+      "images/wiki/dong-hanh-ss/obito-cuong-no.jpg"
+    ],
+    "imgsCount": 1,
+    "iframes": [],
+    "expanded": false,
+    "blocks": [
+      {
+        "type": "img",
+        "src": "images/wiki/dong-hanh-ss/obito-cuong-no.jpg",
+        "alt": "Phân Tích Obito Cuồng Nộ"
+      },
+      {
+        "type": "text",
+        "text": "Hệ: Nhẫn thuật · Hạng: SS (tối đa SS+30)"
+      },
+      {
+        "type": "text",
+        "text": "Chỉ số cơ bản: Chakra 55 · Sinh lực 31.991 · Thể thuật 924 · Nhẫn thuật 1.188 · Ảo thuật 630 · Kỹ năng 1.188 · Bạo kích 3.000 · Né đòn 1.000 · Phá kích 3.000 · Chống đỡ 1.000"
+      },
+      {
+        "type": "heading",
+        "text": "KỸ NĂNG"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 1 — Mộc Độn: Gieo Mầm"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 3 lượt"
+      },
+      {
+        "type": "text",
+        "text": "155% ST Kỹ năng. Đặt 1 Mầm Mộc lên mục tiêu (tối đa 10 mầm): mỗi mầm làm kẻ địch gây ít sát thương hơn 5% (giảm dần hiệu quả) và chịu thêm 4% sát thương."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 35 Chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 2 — Mộc Độn: Thụ Thích"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 4 lượt"
+      },
+      {
+        "type": "text",
+        "text": "185% ST Kỹ năng, chuỗi 3 đòn, mỗi đòn 33% sát thương. Đặt 1 Mầm Mộc lên mục tiêu (tối đa 10 mầm). QTE: Sát thương +5%."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 50 Chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 3 — Mộc Độn: Thụ Căn Phược"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 5 lượt"
+      },
+      {
+        "type": "text",
+        "text": "190% ST Kỹ năng, 30% choáng 1 lượt, giảm 1.500 Né của kẻ địch trong 3 lượt. Đặt 1 Mầm Mộc lên mục tiêu (tối đa 10 mầm). QTE: Sát thương +10%."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 90 Chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 4 — Kamui: Thụ Giới Hấp Diệt"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 6 lượt"
+      },
+      {
+        "type": "text",
+        "text": "220% ST Kỹ năng, chuỗi 4 đòn, mỗi đòn 25% sát thương. Nuốt kẻ địch vào Kamui và kích nổ mọi Mầm Mộc trên nó (+25% mỗi mầm, +5% mỗi lượt tuổi của mầm cũ nhất). QTE: Sát thương +10%."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 125 Chakra"
+      },
+      {
+        "type": "heading",
+        "text": "THIÊN PHÚ"
+      },
+      {
+        "type": "text",
+        "text": "1. Cường hóa (SS+): Thể Thuật +30%, Nhẫn Thuật +30%, Ảo Thuật +30%"
+      },
+      {
+        "type": "text",
+        "text": "2. Cuồng Nộ (SS+): Thiên phú +45%, Máu +20%, Chakra +100"
+      },
+      {
+        "type": "text",
+        "text": "3. Điên Loạn: Một lần mỗi trận, khi HP ≤ 50% vào trạng thái Điên Loạn (hết trận): ST kỹ năng +35%, các chỉ số phụ +30%, giảm hồi chiêu KN4 −2 lượt, KN1–KN3 −1 lượt, Mầm Mộc yếu hóa địch gấp đôi; đổi lại không nhận hồi máu, PT kỹ năng −25%, mất 3% HP tối đa/lượt."
+      },
+      {
+        "type": "text",
+        "text": "4. Rễ Ký Sinh: Mỗi Mầm Mộc tăng 4% ST kỹ năng. Khi Kamui kích nổ mầm: hoàn 8 Chakra/mầm, giảm 2 lượt hồi chiêu KN1–KN3. PvP: địch mang Mầm Mộc giảm 50% hồi máu."
+      },
+      {
+        "type": "heading",
+        "text": "Giới thiệu chung"
+      },
+      {
+        "type": "text",
+        "text": "Obito Cuồng Nộ (SS, hệ Nhẫn thuật) là đồng hành cơ chế tích tầng \"Mầm Mộc\" cực kỳ độc đáo, có thể đặt tối đa 10 mầm lên mục tiêu rồi kích nổ bằng KN4 (Kamui: Thụ Giới Hấp Diệt)."
+      },
+      {
+        "type": "text",
+        "text": "Khi HP tụt xuống ≤ 50%, TP3 kích hoạt trạng thái Điên Loạn (1 lần mỗi trận): tăng mạnh sát thương kỹ năng +35%, chỉ số phụ +30%, giảm hồi chiêu toàn bộ kỹ năng và làm yếu địch từ Mầm Mộc gấp đôi."
+      },
+      {
+        "type": "heading",
+        "text": "Ưu điểm"
+      },
+      {
+        "type": "text",
+        "text": "Sát thương theo thời gian và kích nổ cực lớn: mỗi Mầm Mộc +4% ST kỹ năng (TP4); KN4 kích nổ mọi mầm (+25%/mầm +5%/lượt tuổi mầm cũ nhất), đồng thời hoàn 8 chakra/mầm và giảm 2 lượt hồi chiêu KN1–KN3."
+      },
+      {
+        "type": "text",
+        "text": "Trạng thái Điên Loạn (TP3) bùng nổ sức mạnh ở nửa sau trận đấu, giảm CD KN4 −2 lượt và KN1–KN3 −1 lượt."
+      },
+      {
+        "type": "text",
+        "text": "PvP: địch mang Mầm Mộc bị giảm 50% hồi máu — cực kỳ khó chịu với đội hình hồi phục/Tank."
+      },
+      {
+        "type": "text",
+        "text": "Có khống chế và trừ né trên KN3 (30% choáng 1 lượt, giảm 1.500 né 3 lượt), chi phí chakra KN2–KN4 rất hợp lý."
+      },
+      {
+        "type": "heading",
+        "text": "Nhược điểm"
+      },
+      {
+        "type": "text",
+        "text": "Khi vào Điên Loạn không thể nhận hồi máu, PT kỹ năng −25% và tự mất 3% HP tối đa mỗi lượt — rất dễ bị sốc ngược nếu thiếu HP/Dẻo dai."
+      },
+      {
+        "type": "text",
+        "text": "Cần thời gian tích Mầm Mộc trước khi kích nổ KN4 để đạt sát thương tối đa."
+      },
+      {
+        "type": "heading",
+        "text": "Lối chơi & Cách build"
+      },
+      {
+        "type": "text",
+        "text": "Lối chơi: Tích mầm nhanh bằng KN2/KN3 rồi xả KN4 Kamui để kích nổ + hoàn chakra + giảm hồi chiêu xoay vòng combo. Không cần ép HP quá mỏng để tránh bị sốc chết ngay sau khi bật Điên Loạn."
+      },
+      {
+        "type": "text",
+        "text": "Vũ khí: Nuibari (bỏ qua thủ, hợp hệ Nhẫn thuật), Hiramekarei (dame ổn định lâu dài) hoặc Kabutowari (phá bị động)."
+      },
+      {
+        "type": "text",
+        "text": "Trang bị Lục Đạo: 1 Gama 50, 1 Nhẫn 90, 1 Sên (Katsuyu) 50; 2 món phụ chọn Thể 90 (lấy thêm CC cho KN3) và Ảo 90 (hút máu trước khi vào Điên Loạn) hoặc món Máu 120."
+      },
+      {
+        "type": "text",
+        "text": "Đá quý: Công TK (hoặc Máu HP nếu muốn bền hơn khi bật Điên Loạn), Dẻo dai, Chính xác, Phá kích, Bạo kích, Tốc đánh / Phòng TK."
+      }
+    ]
+  },
+  {
+    "id": "p50",
+    "slug": "phân-tích-đồng-hành/phân-tích-jin2",
+    "category": "analysis",
+    "depth": 2,
+    "title": "Phân Tích Jin2",
+    "url": "",
+    "bodyText": "KỸ NĂNG\nKỹ năng 1\nHồi chiêu : 3 hiệp\n300% công tuyệt kỹ. Tấn công kẻ thù 5 lần mỗi lần 22% sát thương, tăng chính xác thêm 2000, thời gian hoạt động 3 hiệp\nTiêu hao: 80 chakra\nKỹ năng 2\nhồi chiêu : 4 hiệp\n310% công tuyệt kỹ. Tấn công kẻ thù 5 lần mỗi lần 23% sát thương, gây chảy máu kẻ thù, trừ 5% hp mỗi hiệp ( max 100000), thời gian hoạt động 2 hiệp\nTiêu hao: 90 chakra\nKỹ năng 3\nHồi chiêu : 5 hiệp\n360% công tuyệt kỹ. Tấn công kẻ thù 8 lần mỗi lần 15% sát thương, giảm khả năng né tránh kẻ định đi 2000, thời gian hoạt động 2 hiệp\ntiêu hao : 120 chakra\nKỹ năng 4\n400% công tuyệt kỹ. giảm đòn tấn công hệ phái của kẻ thù 50% và thủ hệ phái 30%, thời gian hoạt động 2 hiệp. 35% làm choáng 1 hiệp.\nTiêu hao : 150 chakra\nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 50%\n4.Tài năng + 50% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP + 40%\nChakra+200\n1. Chakra vào trận + 300. Buff cả team + 2000 chính xác\n2. Buff cả team + 2000 né, + 4000 chống đỡ\nGiới thiệu chung\nJinchuriki Nhị Vĩ (Jin2 — SSS) là mẫu đồng hành hỗ trợ đội hình + cấu rỉa/giảm chỉ số đối thủ. Bộ Thiên phú tập trung buff chính xác (+2000), né (+2000) và chống đỡ (+4000) cho cả team kèm +300 chakra vào trận.\nBộ kỹ năng có đầy đủ công cụ đối đầu kèo né cao: tăng chính xác +2000 (KN1), chảy máu 5% HP (KN2), giảm né địch −2000 (KN3) và giảm 50% công hệ phái / 30% thủ hệ phái + 35% choáng (KN4).\nƯu điểm\nBuff đội hình toàn diện: +2000 chính xác, +2000 né, +4000 chống đỡ và +300 chakra đầu trận (TP1–TP2).\nTrị tốt các kèo né tránh nhờ vừa buff chính xác bản thân/team vừa giảm né đối thủ.\nKN4 giảm 50% công hệ phái & 30% thủ hệ phái kèm 35% choáng 1 hiệp, hệ số cao (400% công TK).\nNhược điểm\nÍt khả năng tự hồi phục hay miễn thương cá nhân so với các SSS hàng đầu như Jin9, Jin8 hay Kabuto.\nChỉ có 1 kỹ năng choáng duy nhất (KN4, 35%) nên không mạnh về chuỗi khống chế liên tục.\nLối chơi & Cách build\nLối chơi: Hợp vai trò phụ/hỗ trợ mở kèo hoặc đi cùng đồng hành cần chính xác/chống đỡ. Mở KN1/KN3 kiểm soát chính xác–né rồi tung KN4 làm mềm đối thủ.\nVũ khí: Thất Kiếm Thể 9x (ưu tiên CC), Hiramekarei (dame ổn định) hoặc Kiba (nếu đối đầu kèo né rất cao).\nTrang bị Lục Đạo: 1 Gama 50, 1 Nhẫn 90, 1 Thể 90; 2 món phụ chọn 1 Ảo 90 (tận dụng chuỗi 5–8 hit của KN1–KN3) và 1 món Máu/Phòng TK 120.\nĐá quý: Máu (HP), Dẻo dai, Phòng TK, Chính xác, Phá kích, Bạo kích hoặc Chống đỡ.",
+    "headings": [
+      "KỸ NĂNG",
+      "THIÊN PHÚ",
+      "Giới thiệu chung",
+      "Ưu điểm",
+      "Nhược điểm",
+      "Lối chơi & Cách build"
+    ],
+    "tables": [],
+    "contentLinks": [
+      {
+        "href": "#p40",
+        "text": "Build Đồng hành"
+      },
+      {
+        "href": "#p40b",
+        "text": "Tính Build & Ghép cặp Đồng hành"
+      },
+      {
+        "href": "#p32",
+        "text": "SHOP LVL 100 (Thất Kiếm)"
+      },
+      {
+        "href": "#p39",
+        "text": "Phân Tích Đồng Hành"
+      }
+    ],
+    "imgs": [
+      "images/wiki/dong-hanh-sss/img-01.png"
+    ],
+    "imgsCount": 1,
+    "iframes": [],
+    "expanded": false,
+    "blocks": [
+      {
+        "type": "img",
+        "src": "images/wiki/dong-hanh-sss/img-01.png",
+        "alt": "Phân Tích Jin2"
+      },
+      {
+        "type": "heading",
+        "text": "KỸ NĂNG"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 1"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 3 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "300% công tuyệt kỹ. Tấn công kẻ thù 5 lần mỗi lần 22% sát thương, tăng chính xác thêm 2000, thời gian hoạt động 3 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao: 80 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 2"
+      },
+      {
+        "type": "text",
+        "text": "hồi chiêu : 4 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "310% công tuyệt kỹ. Tấn công kẻ thù 5 lần mỗi lần 23% sát thương, gây chảy máu kẻ thù, trừ 5% hp mỗi hiệp ( max 100000), thời gian hoạt động 2 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao: 90 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 3"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 5 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "360% công tuyệt kỹ. Tấn công kẻ thù 8 lần mỗi lần 15% sát thương, giảm khả năng né tránh kẻ định đi 2000, thời gian hoạt động 2 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "tiêu hao : 120 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 4"
+      },
+      {
+        "type": "text",
+        "text": "400% công tuyệt kỹ. giảm đòn tấn công hệ phái của kẻ thù 50% và thủ hệ phái 30%, thời gian hoạt động 2 hiệp. 35% làm choáng 1 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 150 chakra"
+      },
+      {
+        "type": "heading",
+        "text": "THIÊN PHÚ"
+      },
+      {
+        "type": "text",
+        "text": "3. Nhẫn, thể, ảo + 50%"
+      },
+      {
+        "type": "text",
+        "text": "4.Tài năng + 50% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)"
+      },
+      {
+        "type": "text",
+        "text": "HP + 40%"
+      },
+      {
+        "type": "text",
+        "text": "Chakra+200"
+      },
+      {
+        "type": "text",
+        "text": "1. Chakra vào trận + 300. Buff cả team + 2000 chính xác"
+      },
+      {
+        "type": "text",
+        "text": "2. Buff cả team + 2000 né, + 4000 chống đỡ"
+      },
+      {
+        "type": "heading",
+        "text": "Giới thiệu chung"
+      },
+      {
+        "type": "text",
+        "text": "Jinchuriki Nhị Vĩ (Jin2 — SSS) là mẫu đồng hành hỗ trợ đội hình + cấu rỉa/giảm chỉ số đối thủ. Bộ Thiên phú tập trung buff chính xác (+2000), né (+2000) và chống đỡ (+4000) cho cả team kèm +300 chakra vào trận."
+      },
+      {
+        "type": "text",
+        "text": "Bộ kỹ năng có đầy đủ công cụ đối đầu kèo né cao: tăng chính xác +2000 (KN1), chảy máu 5% HP (KN2), giảm né địch −2000 (KN3) và giảm 50% công hệ phái / 30% thủ hệ phái + 35% choáng (KN4)."
+      },
+      {
+        "type": "heading",
+        "text": "Ưu điểm"
+      },
+      {
+        "type": "text",
+        "text": "Buff đội hình toàn diện: +2000 chính xác, +2000 né, +4000 chống đỡ và +300 chakra đầu trận (TP1–TP2)."
+      },
+      {
+        "type": "text",
+        "text": "Trị tốt các kèo né tránh nhờ vừa buff chính xác bản thân/team vừa giảm né đối thủ."
+      },
+      {
+        "type": "text",
+        "text": "KN4 giảm 50% công hệ phái & 30% thủ hệ phái kèm 35% choáng 1 hiệp, hệ số cao (400% công TK)."
+      },
+      {
+        "type": "heading",
+        "text": "Nhược điểm"
+      },
+      {
+        "type": "text",
+        "text": "Ít khả năng tự hồi phục hay miễn thương cá nhân so với các SSS hàng đầu như Jin9, Jin8 hay Kabuto."
+      },
+      {
+        "type": "text",
+        "text": "Chỉ có 1 kỹ năng choáng duy nhất (KN4, 35%) nên không mạnh về chuỗi khống chế liên tục."
+      },
+      {
+        "type": "heading",
+        "text": "Lối chơi & Cách build"
+      },
+      {
+        "type": "text",
+        "text": "Lối chơi: Hợp vai trò phụ/hỗ trợ mở kèo hoặc đi cùng đồng hành cần chính xác/chống đỡ. Mở KN1/KN3 kiểm soát chính xác–né rồi tung KN4 làm mềm đối thủ."
+      },
+      {
+        "type": "text",
+        "text": "Vũ khí: Thất Kiếm Thể 9x (ưu tiên CC), Hiramekarei (dame ổn định) hoặc Kiba (nếu đối đầu kèo né rất cao)."
+      },
+      {
+        "type": "text",
+        "text": "Trang bị Lục Đạo: 1 Gama 50, 1 Nhẫn 90, 1 Thể 90; 2 món phụ chọn 1 Ảo 90 (tận dụng chuỗi 5–8 hit của KN1–KN3) và 1 món Máu/Phòng TK 120."
+      },
+      {
+        "type": "text",
+        "text": "Đá quý: Máu (HP), Dẻo dai, Phòng TK, Chính xác, Phá kích, Bạo kích hoặc Chống đỡ."
+      }
+    ]
+  },
+  {
+    "id": "p51",
+    "slug": "phân-tích-đồng-hành/phân-tích-jin3",
+    "category": "analysis",
+    "depth": 2,
+    "title": "Phân Tích Jin3",
+    "url": "",
+    "bodyText": "KỸ NĂNG\nKỹ năng 1\nHồi chiêu : 3 hiệp\nPhục hồi 25% HP ( tối đa 150000). Tăng công tuyệt kỹ thêm 50%, thời gian hoạt động 3 hiệp\nTiêu hao: 80 chakra\nKỹ năng 2\nHồi chiêu : 4 hiệp\n300% công tuyệt kỹ. Tấn công kẻ thù 8 lần mỗi lần 13% sát thương, gây bỏng trừ 7% HP kẻ địch ( tối đa 150000), thời gian hoạt động3 hiệp\nTiêu hao: 90 chakra\nKỹ năng 3\nHồi chiêu : 5 hiệp\n360% công tuyệt kỹ. Tấn công kẻ thù 15 lần mỗi lần 8% sát thương\nTiêu hao : 120 chakra\nKỹ năng 4\nHồi chiêu : 5 hiệp\n360% công tuyệt kỹ. Tăng phòng tuyệt kỹ thêm 50%, thời gian hoạt động 3 hiệp\nTiêu hao : 150 chakra\nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 50%\n4.Tài năng + 50% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP + 40%\nChakra+200\n1. Chakra vào trận + 300. Buff cả team + 2000 dẻo\n2. Buff cả team + 50% def tuyệt kỹ, + 60% def hệ phái\nGiới thiệu chung\nJinchuriki Tam Vĩ (Jin3 — SSS) là \"pháo đài phòng thủ\" đúng nghĩa trong nhóm SSS: không có kỹ năng khống chế (CC), đổi lại là khả năng buff thủ cực dày cho cả đội hình (+2000 dẻo, +50% def tuyệt kỹ, +60% def hệ phái).\nBản thân Jin3 có hồi 25% HP + tăng 50% công TK (KN1), bỏng 7% HP (KN2), 15 hit liên kích (KN3) và tự tăng 50% phòng TK (KN4).\nƯu điểm\nBuff phòng thủ đội hình thuộc top đầu game: +2000 dẻo dai, +50% phòng tuyệt kỹ, +60% phòng hệ phái (TP1–TP2).\nRất trâu khi đánh kéo dài nhờ tự hồi 25% HP (tối đa 150k) và tự buff +50% phòng TK.\nKN3 đánh 15 lần liên kích tương tác tốt với đồ Ảo 90 (hút máu theo liên kích).\nNhược điểm\nKhông có bất kỳ kỹ năng choáng/trói/câm lặng nào nên không tự khóa được đối thủ.\nDễ thua về áp lực nếu thiếu sát thương kết liễu trước các tướng hồi máu hoặc phản dame mạnh.\nLối chơi & Cách build\nLối chơi: Full Tank theo hướng đánh dài hơi — đã được xếp sẵn trong nhóm \"Đồng hành không có CC\" ở trang Build Đồng hành.\nVũ khí: Kabutowari (Cây Phá Kích — tương tác dame cực tốt với Jin3) hoặc VIP 9 (dame đốt cho trận dài hơi).\nTrang bị Lục Đạo (khuyên dùng): 1 Gama 50, 3 Nhẫn 90, 1 Ảo 90 (tận dụng 15 hit của KN3).\nĐá quý (Full Tank): Máu (HP), Dẻo dai, Chính xác, Phòng TK, Phá kích, Chống đỡ (nên dùng set Chống đỡ 10).",
+    "headings": [
+      "KỸ NĂNG",
+      "THIÊN PHÚ",
+      "Giới thiệu chung",
+      "Ưu điểm",
+      "Nhược điểm",
+      "Lối chơi & Cách build"
+    ],
+    "tables": [],
+    "contentLinks": [
+      {
+        "href": "#p40",
+        "text": "Build Đồng hành"
+      },
+      {
+        "href": "#p40b",
+        "text": "Tính Build & Ghép cặp Đồng hành"
+      },
+      {
+        "href": "#p32",
+        "text": "SHOP LVL 100 (Thất Kiếm)"
+      },
+      {
+        "href": "#p39",
+        "text": "Phân Tích Đồng Hành"
+      }
+    ],
+    "imgs": [
+      "images/wiki/dong-hanh-sss/img-02.png"
+    ],
+    "imgsCount": 1,
+    "iframes": [],
+    "expanded": false,
+    "blocks": [
+      {
+        "type": "img",
+        "src": "images/wiki/dong-hanh-sss/img-02.png",
+        "alt": "Phân Tích Jin3"
+      },
+      {
+        "type": "heading",
+        "text": "KỸ NĂNG"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 1"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 3 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Phục hồi 25% HP ( tối đa 150000). Tăng công tuyệt kỹ thêm 50%, thời gian hoạt động 3 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao: 80 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 2"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 4 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "300% công tuyệt kỹ. Tấn công kẻ thù 8 lần mỗi lần 13% sát thương, gây bỏng trừ 7% HP kẻ địch ( tối đa 150000), thời gian hoạt động3 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao: 90 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 3"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 5 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "360% công tuyệt kỹ. Tấn công kẻ thù 15 lần mỗi lần 8% sát thương"
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 120 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 4"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 5 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "360% công tuyệt kỹ. Tăng phòng tuyệt kỹ thêm 50%, thời gian hoạt động 3 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 150 chakra"
+      },
+      {
+        "type": "heading",
+        "text": "THIÊN PHÚ"
+      },
+      {
+        "type": "text",
+        "text": "3. Nhẫn, thể, ảo + 50%"
+      },
+      {
+        "type": "text",
+        "text": "4.Tài năng + 50% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)"
+      },
+      {
+        "type": "text",
+        "text": "HP + 40%"
+      },
+      {
+        "type": "text",
+        "text": "Chakra+200"
+      },
+      {
+        "type": "text",
+        "text": "1. Chakra vào trận + 300. Buff cả team + 2000 dẻo"
+      },
+      {
+        "type": "text",
+        "text": "2. Buff cả team + 50% def tuyệt kỹ, + 60% def hệ phái"
+      },
+      {
+        "type": "heading",
+        "text": "Giới thiệu chung"
+      },
+      {
+        "type": "text",
+        "text": "Jinchuriki Tam Vĩ (Jin3 — SSS) là \"pháo đài phòng thủ\" đúng nghĩa trong nhóm SSS: không có kỹ năng khống chế (CC), đổi lại là khả năng buff thủ cực dày cho cả đội hình (+2000 dẻo, +50% def tuyệt kỹ, +60% def hệ phái)."
+      },
+      {
+        "type": "text",
+        "text": "Bản thân Jin3 có hồi 25% HP + tăng 50% công TK (KN1), bỏng 7% HP (KN2), 15 hit liên kích (KN3) và tự tăng 50% phòng TK (KN4)."
+      },
+      {
+        "type": "heading",
+        "text": "Ưu điểm"
+      },
+      {
+        "type": "text",
+        "text": "Buff phòng thủ đội hình thuộc top đầu game: +2000 dẻo dai, +50% phòng tuyệt kỹ, +60% phòng hệ phái (TP1–TP2)."
+      },
+      {
+        "type": "text",
+        "text": "Rất trâu khi đánh kéo dài nhờ tự hồi 25% HP (tối đa 150k) và tự buff +50% phòng TK."
+      },
+      {
+        "type": "text",
+        "text": "KN3 đánh 15 lần liên kích tương tác tốt với đồ Ảo 90 (hút máu theo liên kích)."
+      },
+      {
+        "type": "heading",
+        "text": "Nhược điểm"
+      },
+      {
+        "type": "text",
+        "text": "Không có bất kỳ kỹ năng choáng/trói/câm lặng nào nên không tự khóa được đối thủ."
+      },
+      {
+        "type": "text",
+        "text": "Dễ thua về áp lực nếu thiếu sát thương kết liễu trước các tướng hồi máu hoặc phản dame mạnh."
+      },
+      {
+        "type": "heading",
+        "text": "Lối chơi & Cách build"
+      },
+      {
+        "type": "text",
+        "text": "Lối chơi: Full Tank theo hướng đánh dài hơi — đã được xếp sẵn trong nhóm \"Đồng hành không có CC\" ở trang Build Đồng hành."
+      },
+      {
+        "type": "text",
+        "text": "Vũ khí: Kabutowari (Cây Phá Kích — tương tác dame cực tốt với Jin3) hoặc VIP 9 (dame đốt cho trận dài hơi)."
+      },
+      {
+        "type": "text",
+        "text": "Trang bị Lục Đạo (khuyên dùng): 1 Gama 50, 3 Nhẫn 90, 1 Ảo 90 (tận dụng 15 hit của KN3)."
+      },
+      {
+        "type": "text",
+        "text": "Đá quý (Full Tank): Máu (HP), Dẻo dai, Chính xác, Phòng TK, Phá kích, Chống đỡ (nên dùng set Chống đỡ 10)."
+      }
+    ]
+  },
+  {
+    "id": "p52",
+    "slug": "phân-tích-đồng-hành/phân-tích-jin4",
+    "category": "analysis",
+    "depth": 2,
+    "title": "Phân Tích Jin4",
+    "url": "",
+    "bodyText": "KỸ NĂNG\nKỹ năng 1\nHồi chiêu : 6 hiệp\n360% công tuyệt kỹ. Tấn công kẻ địch 7 lần, mỗi lần gây 15% sát thương. Đốt cháy kẻ địch gây bỏng trừ 6%HP ( tối đa 150000) mỗi lần di chuyển, thời gian hoạt động 2 hiệp\nTiêu hao : 150 chakra\nKỹ năng 2\nHồi chiêu :4 hiệp\n290% công tuyệt kỹ. Tấn công kẻ địch 8 lần, mỗi lần gây 13% sát thương. Đốt cháy kẻ địch gây bỏng trừ 6%HP ( tối đa 150000) mỗi lần di chuyển, né trành kẻ địch - 2000, thời gian hoạt động 2 hiệp\nTiêu hao : 110 chakra\nKỹ năng 3\nHồi chiêu : 8 hiệp\n360% công tuyệt kỹ. Đốt cháy kẻ thù, lấy đi 6% HP ( tối đa 150000) mỗi lần di chuyển, trong 2 hiệp có 30% cơ hội làm choáng kẻ địch trong 2 hiệp\nTiêu hao : 80 chakra\nQTE: sát thương nhận vào -25%, duy trì 4 hiệp\nKỹ năng 4\nHồi chiêu : 5 hiệp\n360% công tuyệt kỹ, 50% cơ hội làm giảm phòng tuyệt kỹ kẻ địch đi 50%, phản lại 25% sát thương nhận được cho kẻ địch, thời gian hoạt động 2 hiệp\nTiêu hao : 160 chakra\nTHIÊN PHÚ\n1. Nhẫn, thể, ảo + 50%\n2.Tài năng + 50% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP + 40%\nChakra+200\n3. Chakra vào trận + 300. Buff cả team + 2000 phá kích\n4. Đốt 3% HP tối đa của kẻ địch mỗi hiệp(có tác dụng với boss) và phản lại 20% sát thương đã nhận cho kẻ địch.Buff team +20% công tuyệt kỹ.\nGiới thiệu chung\nJinchuriki Tứ Vĩ (Jin4 — SSS) là chuyên gia đốt máu + phản sát thương cực khó chịu, đồng thời buff +2000 phá kích và +20% công tuyệt kỹ cho cả đội hình (rất hợp đi cùng Jin9).\nThiên phú 4 đốt 3% HP tối đa mỗi hiệp (CÓ TÁC DỤNG VỚI BOSS!) và phản lại 20% sát thương nhận vào; cộng thêm KN4 phản thêm 25% sát thương và giảm 50% phòng TK kẻ địch.\nƯu điểm\nĐốt máu boss & PvP cực mạnh: TP4 đốt 3% HP tối đa/hiệp (ăn được boss), KN1–KN3 đều gây bỏng 6% HP (tối đa 150k) mỗi lần di chuyển.\nPhản sát thương kép: TP4 phản 20% + KN4 phản 25% trong 2 hiệp — càng trâu càng làm đối thủ tự đau.\nBuff đội hình rất ngon: +2000 phá kích và +20% công TK.\nKN3 có QTE giảm 25% sát thương nhận vào trong 4 hiệp giúp trụ sân rất tốt.\nNhược điểm\nTỉ lệ khống chế thấp (chỉ có 30% choáng ở KN3 với hồi chiêu dài 8 hiệp).\nKỹ năng khá tốn chakra (80–160), hồi chiêu KN1/KN3 dài (6–8 hiệp).\nLối chơi & Cách build\nLối chơi: Full Tank đốt máu + phản dame. Dùng tốt cả PvP lẫn đánh boss. Là mảnh ghép buff công TK (+20%) cực đẹp cho Jin9.\nVũ khí: Kabutowari (Cây Phá Kích — tương tác cực tốt với Jin4) hoặc VIP 9 (đốt máu chồng thêm).\nTrang bị Lục Đạo (khuyên dùng): 1 Gama 50, 3 Nhẫn 90, 1 Ảo 90 (tận dụng 7–8 hit của KN1/KN2).\nĐá quý (Full Tank): Máu (HP), Dẻo dai, Chính xác, Phòng TK, Phá kích, Chống đỡ (set 10).",
+    "headings": [
+      "KỸ NĂNG",
+      "THIÊN PHÚ",
+      "Giới thiệu chung",
+      "Ưu điểm",
+      "Nhược điểm",
+      "Lối chơi & Cách build"
+    ],
+    "tables": [],
+    "contentLinks": [
+      {
+        "href": "#p40",
+        "text": "Build Đồng hành"
+      },
+      {
+        "href": "#p40b",
+        "text": "Tính Build & Ghép cặp Đồng hành"
+      },
+      {
+        "href": "#p32",
+        "text": "SHOP LVL 100 (Thất Kiếm)"
+      },
+      {
+        "href": "#p39",
+        "text": "Phân Tích Đồng Hành"
+      }
+    ],
+    "imgs": [
+      "images/wiki/dong-hanh-sss/img-03.png"
+    ],
+    "imgsCount": 1,
+    "iframes": [],
+    "expanded": false,
+    "blocks": [
+      {
+        "type": "img",
+        "src": "images/wiki/dong-hanh-sss/img-03.png",
+        "alt": "Phân Tích Jin4"
+      },
+      {
+        "type": "heading",
+        "text": "KỸ NĂNG"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 1"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 6 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "360% công tuyệt kỹ. Tấn công kẻ địch 7 lần, mỗi lần gây 15% sát thương. Đốt cháy kẻ địch gây bỏng trừ 6%HP ( tối đa 150000) mỗi lần di chuyển, thời gian hoạt động 2 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 150 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 2"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu :4 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "290% công tuyệt kỹ. Tấn công kẻ địch 8 lần, mỗi lần gây 13% sát thương. Đốt cháy kẻ địch gây bỏng trừ 6%HP ( tối đa 150000) mỗi lần di chuyển, né trành kẻ địch - 2000, thời gian hoạt động 2 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 110 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 3"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 8 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "360% công tuyệt kỹ. Đốt cháy kẻ thù, lấy đi 6% HP ( tối đa 150000) mỗi lần di chuyển, trong 2 hiệp có 30% cơ hội làm choáng kẻ địch trong 2 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 80 chakra"
+      },
+      {
+        "type": "text",
+        "text": "QTE: sát thương nhận vào -25%, duy trì 4 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 4"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 5 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "360% công tuyệt kỹ, 50% cơ hội làm giảm phòng tuyệt kỹ kẻ địch đi 50%, phản lại 25% sát thương nhận được cho kẻ địch, thời gian hoạt động 2 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 160 chakra"
+      },
+      {
+        "type": "heading",
+        "text": "THIÊN PHÚ"
+      },
+      {
+        "type": "text",
+        "text": "1. Nhẫn, thể, ảo + 50%"
+      },
+      {
+        "type": "text",
+        "text": "2.Tài năng + 50% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)"
+      },
+      {
+        "type": "text",
+        "text": "HP + 40%"
+      },
+      {
+        "type": "text",
+        "text": "Chakra+200"
+      },
+      {
+        "type": "text",
+        "text": "3. Chakra vào trận + 300. Buff cả team + 2000 phá kích"
+      },
+      {
+        "type": "text",
+        "text": "4. Đốt 3% HP tối đa của kẻ địch mỗi hiệp(có tác dụng với boss) và phản lại 20% sát thương đã nhận cho kẻ địch.Buff team +20% công tuyệt kỹ."
+      },
+      {
+        "type": "heading",
+        "text": "Giới thiệu chung"
+      },
+      {
+        "type": "text",
+        "text": "Jinchuriki Tứ Vĩ (Jin4 — SSS) là chuyên gia đốt máu + phản sát thương cực khó chịu, đồng thời buff +2000 phá kích và +20% công tuyệt kỹ cho cả đội hình (rất hợp đi cùng Jin9)."
+      },
+      {
+        "type": "text",
+        "text": "Thiên phú 4 đốt 3% HP tối đa mỗi hiệp (CÓ TÁC DỤNG VỚI BOSS!) và phản lại 20% sát thương nhận vào; cộng thêm KN4 phản thêm 25% sát thương và giảm 50% phòng TK kẻ địch."
+      },
+      {
+        "type": "heading",
+        "text": "Ưu điểm"
+      },
+      {
+        "type": "text",
+        "text": "Đốt máu boss & PvP cực mạnh: TP4 đốt 3% HP tối đa/hiệp (ăn được boss), KN1–KN3 đều gây bỏng 6% HP (tối đa 150k) mỗi lần di chuyển."
+      },
+      {
+        "type": "text",
+        "text": "Phản sát thương kép: TP4 phản 20% + KN4 phản 25% trong 2 hiệp — càng trâu càng làm đối thủ tự đau."
+      },
+      {
+        "type": "text",
+        "text": "Buff đội hình rất ngon: +2000 phá kích và +20% công TK."
+      },
+      {
+        "type": "text",
+        "text": "KN3 có QTE giảm 25% sát thương nhận vào trong 4 hiệp giúp trụ sân rất tốt."
+      },
+      {
+        "type": "heading",
+        "text": "Nhược điểm"
+      },
+      {
+        "type": "text",
+        "text": "Tỉ lệ khống chế thấp (chỉ có 30% choáng ở KN3 với hồi chiêu dài 8 hiệp)."
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng khá tốn chakra (80–160), hồi chiêu KN1/KN3 dài (6–8 hiệp)."
+      },
+      {
+        "type": "heading",
+        "text": "Lối chơi & Cách build"
+      },
+      {
+        "type": "text",
+        "text": "Lối chơi: Full Tank đốt máu + phản dame. Dùng tốt cả PvP lẫn đánh boss. Là mảnh ghép buff công TK (+20%) cực đẹp cho Jin9."
+      },
+      {
+        "type": "text",
+        "text": "Vũ khí: Kabutowari (Cây Phá Kích — tương tác cực tốt với Jin4) hoặc VIP 9 (đốt máu chồng thêm)."
+      },
+      {
+        "type": "text",
+        "text": "Trang bị Lục Đạo (khuyên dùng): 1 Gama 50, 3 Nhẫn 90, 1 Ảo 90 (tận dụng 7–8 hit của KN1/KN2)."
+      },
+      {
+        "type": "text",
+        "text": "Đá quý (Full Tank): Máu (HP), Dẻo dai, Chính xác, Phòng TK, Phá kích, Chống đỡ (set 10)."
+      }
+    ]
+  },
+  {
+    "id": "p53",
+    "slug": "phân-tích-đồng-hành/phân-tích-jin5",
+    "category": "analysis",
+    "depth": 2,
+    "title": "Phân Tích Jin5",
+    "url": "",
+    "bodyText": "KỸ NĂNG\nKỹ năng 1\nHồi chiêu : 2 hiệp\n250% công tuyệt kỹ. Hấp thụ 50 chakra kẻ địch\nTiêu hao : 100 chakra\nKỹ năng 2\nHồi chiêu : 3 hiệp\n290% công tuyệt kỹ. tấn công 8 lần mỗi lần gây 13% st. Hồi phục =20% st gây ra( tối đa 50k mỗi liên kích)\nTiêu hao : 100 chakra\nKỹ năng 3\nHồi chiêu : 6 hiệp\n440% công tuyệt. Tấn công 6 lần mỗi lần gây 17% st, 55% choáng kẻ địch 1 hiệp.\nTiêu hao : 200 chakra\nKỹ năng 4\nHồi chiêu : 4 hiệp\n240% công tuyệt. Giảm 3k chính xác, 3k bạo và 75% hồi máu của kẻ địch trong 3 hiệp.\nTiêu hao : 100 chakra\nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 50%\n4.Tài năng + 50% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP + 40%\nChakra+200\n1. Chakra vào trận + 300. Buff cả team + 1000 né\n2.+ 50% công hệ phái\n+ 3000 chính xác\nBuff team: Chỉ số bạo kích kẻ địch -50%, hấp thụ chakra + 25 khi tấn công\nGiới thiệu chung\nJinchuriki Ngũ Vĩ (Jin5 — SSS) là tướng Tank Dame / khắc chế đội hình bạo kích và hồi máu cực kỳ hiệu quả. TP2 giảm tới 50% chí mạng đối thủ cho cả team và tự tăng +50% công hệ phái, +3000 chính xác, hút +25 chakra mỗi đòn.\nKN3 có tới 55% tỉ lệ choáng (cao nhất trong nhóm kỹ năng cơ bản của các Jin SSS), kết hợp KN4 giảm 3k chính xác, 3k bạo và 75% hồi máu kẻ địch trong 3 hiệp.\nƯu điểm\nKhắc chế cứng team full bạo/full hồi phục: TP2 giảm 50% bạo kích địch, KN4 giảm thêm 3k bạo, 3k chính xác và 75% hồi máu.\nTự nuôi chakra rất tốt (KN1 hấp thụ 50 chakra mỗi 2 hiệp + TP2 hút 25 chakra/đòn).\nChoáng uy tín: KN3 hệ số 440% công TK kèm 55% choáng 1 hiệp.\nKN2 hồi máu = 20% ST gây ra (tối đa 50k × 8 hit), hồi chiêu ngắn (3 hiệp).\nNhược điểm\nSát thương dồn đơn lẻ không bùng nổ bằng Jin7 hay Jin9.\nKN3 hồi chiêu 6 hiệp và tốn 200 chakra nên cần xoay kỹ năng hợp lý.\nLối chơi & Cách build\nLối chơi: Tank Dame có CC — đứng trụ, khóa chakra/bạo kích và cắt hồi phục của đối thủ trước khi tung KN3.\nVũ khí: Thất Kiếm theo nhu cầu (Thể 9x để tăng tỉ lệ choáng KN3, Samehada hoặc VIP 9).\nTrang bị Lục Đạo: 1 Gama 50, 1 Nhẫn 90, 1 Thể 90; 2 món phụ chọn 1 Ảo 90 (hút máu 8 hit KN2) và 1 Phòng TK / Máu 120.\nĐá quý (Tank Dame): Máu (HP), Dẻo dai, Chính xác, Phòng TK, Phá kích (hoặc Phòng HP), Chống đỡ (set 10).",
+    "headings": [
+      "KỸ NĂNG",
+      "THIÊN PHÚ",
+      "Giới thiệu chung",
+      "Ưu điểm",
+      "Nhược điểm",
+      "Lối chơi & Cách build"
+    ],
+    "tables": [],
+    "contentLinks": [
+      {
+        "href": "#p40",
+        "text": "Build Đồng hành"
+      },
+      {
+        "href": "#p40b",
+        "text": "Tính Build & Ghép cặp Đồng hành"
+      },
+      {
+        "href": "#p32",
+        "text": "SHOP LVL 100 (Thất Kiếm)"
+      },
+      {
+        "href": "#p39",
+        "text": "Phân Tích Đồng Hành"
+      }
+    ],
+    "imgs": [
+      "images/wiki/dong-hanh-sss/img-04.png"
+    ],
+    "imgsCount": 1,
+    "iframes": [],
+    "expanded": false,
+    "blocks": [
+      {
+        "type": "img",
+        "src": "images/wiki/dong-hanh-sss/img-04.png",
+        "alt": "Phân Tích Jin5"
+      },
+      {
+        "type": "heading",
+        "text": "KỸ NĂNG"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 1"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 2 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "250% công tuyệt kỹ. Hấp thụ 50 chakra kẻ địch"
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 100 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 2"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 3 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "290% công tuyệt kỹ. tấn công 8 lần mỗi lần gây 13% st. Hồi phục =20% st gây ra( tối đa 50k mỗi liên kích)"
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 100 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 3"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 6 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "440% công tuyệt. Tấn công 6 lần mỗi lần gây 17% st, 55% choáng kẻ địch 1 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 200 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 4"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 4 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "240% công tuyệt. Giảm 3k chính xác, 3k bạo và 75% hồi máu của kẻ địch trong 3 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 100 chakra"
+      },
+      {
+        "type": "heading",
+        "text": "THIÊN PHÚ"
+      },
+      {
+        "type": "text",
+        "text": "3. Nhẫn, thể, ảo + 50%"
+      },
+      {
+        "type": "text",
+        "text": "4.Tài năng + 50% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)"
+      },
+      {
+        "type": "text",
+        "text": "HP + 40%"
+      },
+      {
+        "type": "text",
+        "text": "Chakra+200"
+      },
+      {
+        "type": "text",
+        "text": "1. Chakra vào trận + 300. Buff cả team + 1000 né"
+      },
+      {
+        "type": "text",
+        "text": "2.+ 50% công hệ phái"
+      },
+      {
+        "type": "text",
+        "text": "+ 3000 chính xác"
+      },
+      {
+        "type": "text",
+        "text": "Buff team: Chỉ số bạo kích kẻ địch -50%, hấp thụ chakra + 25 khi tấn công"
+      },
+      {
+        "type": "heading",
+        "text": "Giới thiệu chung"
+      },
+      {
+        "type": "text",
+        "text": "Jinchuriki Ngũ Vĩ (Jin5 — SSS) là tướng Tank Dame / khắc chế đội hình bạo kích và hồi máu cực kỳ hiệu quả. TP2 giảm tới 50% chí mạng đối thủ cho cả team và tự tăng +50% công hệ phái, +3000 chính xác, hút +25 chakra mỗi đòn."
+      },
+      {
+        "type": "text",
+        "text": "KN3 có tới 55% tỉ lệ choáng (cao nhất trong nhóm kỹ năng cơ bản của các Jin SSS), kết hợp KN4 giảm 3k chính xác, 3k bạo và 75% hồi máu kẻ địch trong 3 hiệp."
+      },
+      {
+        "type": "heading",
+        "text": "Ưu điểm"
+      },
+      {
+        "type": "text",
+        "text": "Khắc chế cứng team full bạo/full hồi phục: TP2 giảm 50% bạo kích địch, KN4 giảm thêm 3k bạo, 3k chính xác và 75% hồi máu."
+      },
+      {
+        "type": "text",
+        "text": "Tự nuôi chakra rất tốt (KN1 hấp thụ 50 chakra mỗi 2 hiệp + TP2 hút 25 chakra/đòn)."
+      },
+      {
+        "type": "text",
+        "text": "Choáng uy tín: KN3 hệ số 440% công TK kèm 55% choáng 1 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "KN2 hồi máu = 20% ST gây ra (tối đa 50k × 8 hit), hồi chiêu ngắn (3 hiệp)."
+      },
+      {
+        "type": "heading",
+        "text": "Nhược điểm"
+      },
+      {
+        "type": "text",
+        "text": "Sát thương dồn đơn lẻ không bùng nổ bằng Jin7 hay Jin9."
+      },
+      {
+        "type": "text",
+        "text": "KN3 hồi chiêu 6 hiệp và tốn 200 chakra nên cần xoay kỹ năng hợp lý."
+      },
+      {
+        "type": "heading",
+        "text": "Lối chơi & Cách build"
+      },
+      {
+        "type": "text",
+        "text": "Lối chơi: Tank Dame có CC — đứng trụ, khóa chakra/bạo kích và cắt hồi phục của đối thủ trước khi tung KN3."
+      },
+      {
+        "type": "text",
+        "text": "Vũ khí: Thất Kiếm theo nhu cầu (Thể 9x để tăng tỉ lệ choáng KN3, Samehada hoặc VIP 9)."
+      },
+      {
+        "type": "text",
+        "text": "Trang bị Lục Đạo: 1 Gama 50, 1 Nhẫn 90, 1 Thể 90; 2 món phụ chọn 1 Ảo 90 (hút máu 8 hit KN2) và 1 Phòng TK / Máu 120."
+      },
+      {
+        "type": "text",
+        "text": "Đá quý (Tank Dame): Máu (HP), Dẻo dai, Chính xác, Phòng TK, Phá kích (hoặc Phòng HP), Chống đỡ (set 10)."
+      }
+    ]
+  },
+  {
+    "id": "p54",
+    "slug": "phân-tích-đồng-hành/phân-tích-jin7",
+    "category": "analysis",
+    "depth": 2,
+    "title": "Phân Tích Jin7",
+    "url": "",
+    "bodyText": "KỸ NĂNG\nKỹ năng 1\nHồi chiêu : 4 hiệp\nGây 290% Công Tuyệt Kỹ . 30% choáng kẻ địch 1 hiệp.\nTiêu hao : 110 Chakra\nKỹ năng 2\nHồi chiêu : 6 hiệp\nGây 320% Công Tuyệt Kỹ , tấn công liên kích 8 lần mỗi lần gây 13% sát thương, khiến mục tiêu bị chảy máu mất 5% HP(tối đa 150k) trong 5 hiệp.\nTiêu hao : 180 Chakra\nKỹ năng 3\nHồi chiêu : 5 hiệp\nGây 360% Công Tuyệt Kỹ . 30% choáng kẻ địch 1 hiệp. Hấp thụ 33% Chakra của đối thủ.\nTiêu hao : 160 Chakra\nQTE: Sát thương +5%\nKỹ năng 4\nHồi chiêu : 5 hiệp\nGây 330% Công Tuyệt Kỹ , tấn công liên kích 10 lần mỗi lần gây 11% sát thương. 30% choáng kẻ địch 1 hiệp. Công Tuyệt Kỹ +40% trong 2 hiệp.\nTiêu hao : 160 Chakra\nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 50%\n4.Tài năng + 50% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP + 40%\nChakra+200\n1. Chakra vào trận + 300. Buff cả team + 2000 tất sát\n2.HP và Phòng Tuyệt Kỹ + 20%\nMỗi hiệp có 30% tự loại bỏ 1 hiệu ứng xấu\nTrong pvp :tăng tất sát 50%\nBuff cả nhóm: giảm hồi máu địch 50%\nGiới thiệu chung\nJinchuriki Thất Vĩ (Jin7 — SSS) là sát thủ dồn sát thương & choáng liên hoàn hàng đầu: có tới 3/4 kỹ năng gây 30% choáng (KN1, KN3, KN4), cộng thêm TP1 buff +2000 tất sát cho cả đội và TP2 tăng +50% tất sát trong PvP.\nKhả năng tự giải 1 hiệu ứng xấu (30% mỗi hiệp) cùng buff team giảm 50% hồi máu địch giúp Jin7 cực kỳ đáng sợ trong các kèo PvP nhịp nhanh.\nƯu điểm\nChuỗi choáng dày đặc: KN1, KN3, KN4 đều có 30% choáng 1 hiệp, dễ khóa chặt đối thủ khi đi cùng đồ Thể 9x.\nTất sát vượt trội trong PvP: TP1 +2000 tất sát cho cả team, TP2 +50% tất sát trong PvP.\nKN3 hút 33% chakra đối thủ, KN4 đánh 10 liên kích và tự tăng +40% công TK trong 2 hiệp.\nCó 30% tự giải debuff mỗi hiệp và buff cả nhóm giảm 50% hồi máu địch.\nNhược điểm\nLối chơi All-in khá mỏng nếu không out tốc hoặc không kết liễu được đối thủ trong chuỗi CC.\nKhá ngán kèo phản dame như Jin9 (từng được ví dụ trực tiếp trong bài Phân tích Jin9).\nLối chơi & Cách build\nLối chơi: Full Sát Thương / Sốc dame — đã được xếp vào nhóm đầu bảng Full DPS ở trang Build Đồng hành.\nVũ khí: Nuibari (one-hit), Hiramekarei (ổn định), Shibuki (ưu tiên đánh trước nếu thua tốc) hoặc Kiba (chính xác).\nTrang bị Lục Đạo: 1 Gama 50, 1 Nhẫn 90, 1 Sên (Katsuyu) 50; 2 món phụ chọn 1 Thể 90 (kích choáng cho 3 skill) và 1 Ảo 90 (hút máu 8–10 hit KN2/KN4) hoặc Máu 120.\nĐá quý (All-in): Công TK, Công HP, Tốc đánh, Chính xác, Phá kích, Bạo kích.",
+    "headings": [
+      "KỸ NĂNG",
+      "THIÊN PHÚ",
+      "Giới thiệu chung",
+      "Ưu điểm",
+      "Nhược điểm",
+      "Lối chơi & Cách build"
+    ],
+    "tables": [],
+    "contentLinks": [
+      {
+        "href": "#p40",
+        "text": "Build Đồng hành"
+      },
+      {
+        "href": "#p40b",
+        "text": "Tính Build & Ghép cặp Đồng hành"
+      },
+      {
+        "href": "#p32",
+        "text": "SHOP LVL 100 (Thất Kiếm)"
+      },
+      {
+        "href": "#p39",
+        "text": "Phân Tích Đồng Hành"
+      }
+    ],
+    "imgs": [
+      "images/wiki/dong-hanh-sss/img-06.png"
+    ],
+    "imgsCount": 1,
+    "iframes": [],
+    "expanded": false,
+    "blocks": [
+      {
+        "type": "img",
+        "src": "images/wiki/dong-hanh-sss/img-06.png",
+        "alt": "Phân Tích Jin7"
+      },
+      {
+        "type": "heading",
+        "text": "KỸ NĂNG"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 1"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 4 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Gây 290% Công Tuyệt Kỹ . 30% choáng kẻ địch 1 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 110 Chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 2"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 6 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Gây 320% Công Tuyệt Kỹ , tấn công liên kích 8 lần mỗi lần gây 13% sát thương, khiến mục tiêu bị chảy máu mất 5% HP(tối đa 150k) trong 5 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 180 Chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 3"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 5 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Gây 360% Công Tuyệt Kỹ . 30% choáng kẻ địch 1 hiệp. Hấp thụ 33% Chakra của đối thủ."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 160 Chakra"
+      },
+      {
+        "type": "text",
+        "text": "QTE: Sát thương +5%"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 4"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 5 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Gây 330% Công Tuyệt Kỹ , tấn công liên kích 10 lần mỗi lần gây 11% sát thương. 30% choáng kẻ địch 1 hiệp. Công Tuyệt Kỹ +40% trong 2 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 160 Chakra"
+      },
+      {
+        "type": "heading",
+        "text": "THIÊN PHÚ"
+      },
+      {
+        "type": "text",
+        "text": "3. Nhẫn, thể, ảo + 50%"
+      },
+      {
+        "type": "text",
+        "text": "4.Tài năng + 50% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)"
+      },
+      {
+        "type": "text",
+        "text": "HP + 40%"
+      },
+      {
+        "type": "text",
+        "text": "Chakra+200"
+      },
+      {
+        "type": "text",
+        "text": "1. Chakra vào trận + 300. Buff cả team + 2000 tất sát"
+      },
+      {
+        "type": "text",
+        "text": "2.HP và Phòng Tuyệt Kỹ + 20%"
+      },
+      {
+        "type": "text",
+        "text": "Mỗi hiệp có 30% tự loại bỏ 1 hiệu ứng xấu"
+      },
+      {
+        "type": "text",
+        "text": "Trong pvp :tăng tất sát 50%"
+      },
+      {
+        "type": "text",
+        "text": "Buff cả nhóm: giảm hồi máu địch 50%"
+      },
+      {
+        "type": "heading",
+        "text": "Giới thiệu chung"
+      },
+      {
+        "type": "text",
+        "text": "Jinchuriki Thất Vĩ (Jin7 — SSS) là sát thủ dồn sát thương & choáng liên hoàn hàng đầu: có tới 3/4 kỹ năng gây 30% choáng (KN1, KN3, KN4), cộng thêm TP1 buff +2000 tất sát cho cả đội và TP2 tăng +50% tất sát trong PvP."
+      },
+      {
+        "type": "text",
+        "text": "Khả năng tự giải 1 hiệu ứng xấu (30% mỗi hiệp) cùng buff team giảm 50% hồi máu địch giúp Jin7 cực kỳ đáng sợ trong các kèo PvP nhịp nhanh."
+      },
+      {
+        "type": "heading",
+        "text": "Ưu điểm"
+      },
+      {
+        "type": "text",
+        "text": "Chuỗi choáng dày đặc: KN1, KN3, KN4 đều có 30% choáng 1 hiệp, dễ khóa chặt đối thủ khi đi cùng đồ Thể 9x."
+      },
+      {
+        "type": "text",
+        "text": "Tất sát vượt trội trong PvP: TP1 +2000 tất sát cho cả team, TP2 +50% tất sát trong PvP."
+      },
+      {
+        "type": "text",
+        "text": "KN3 hút 33% chakra đối thủ, KN4 đánh 10 liên kích và tự tăng +40% công TK trong 2 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "Có 30% tự giải debuff mỗi hiệp và buff cả nhóm giảm 50% hồi máu địch."
+      },
+      {
+        "type": "heading",
+        "text": "Nhược điểm"
+      },
+      {
+        "type": "text",
+        "text": "Lối chơi All-in khá mỏng nếu không out tốc hoặc không kết liễu được đối thủ trong chuỗi CC."
+      },
+      {
+        "type": "text",
+        "text": "Khá ngán kèo phản dame như Jin9 (từng được ví dụ trực tiếp trong bài Phân tích Jin9)."
+      },
+      {
+        "type": "heading",
+        "text": "Lối chơi & Cách build"
+      },
+      {
+        "type": "text",
+        "text": "Lối chơi: Full Sát Thương / Sốc dame — đã được xếp vào nhóm đầu bảng Full DPS ở trang Build Đồng hành."
+      },
+      {
+        "type": "text",
+        "text": "Vũ khí: Nuibari (one-hit), Hiramekarei (ổn định), Shibuki (ưu tiên đánh trước nếu thua tốc) hoặc Kiba (chính xác)."
+      },
+      {
+        "type": "text",
+        "text": "Trang bị Lục Đạo: 1 Gama 50, 1 Nhẫn 90, 1 Sên (Katsuyu) 50; 2 món phụ chọn 1 Thể 90 (kích choáng cho 3 skill) và 1 Ảo 90 (hút máu 8–10 hit KN2/KN4) hoặc Máu 120."
+      },
+      {
+        "type": "text",
+        "text": "Đá quý (All-in): Công TK, Công HP, Tốc đánh, Chính xác, Phá kích, Bạo kích."
+      }
+    ]
+  },
+  {
+    "id": "p55",
+    "slug": "phân-tích-đồng-hành/phân-tích-jin8",
+    "category": "analysis",
+    "depth": 2,
+    "title": "Phân Tích Jin8",
+    "url": "",
+    "bodyText": "KỸ NĂNG\nKỹ năng 1\nHồi chiêu : 6 hiệp\nGây 360% Công Tuyệt Kỹ . 35% Choáng kẻ địch 2 hiệp.\nTiêu hao : 150 Chakra\nKỹ năng 2\nHồi chiêu : 5 hiệp\nGây 360% Công Tuyệt Kỹ. Kẻ địch bị đốt 10% HP (tối đa 200k) trong 2 hiệp.\nTiêu hao : 170 Chakra\nKỹ năng 3\nHồi chiêu : 4 hiệp\nGây 360% Công Tuyệt Kỹ . 25% Câm Lặng kẻ địch 2 hiệp.\nTiêu hao : 170 Chakra\nKỹ năng 4\nHồi chiêu : 7 hiệp\nGây 420% Công Tuyệt Kỹ , tấn công liên kích 20 lần mỗi lần gây 6% sát thương. 80% cơ hội giảm 50% Phòng Tuyệt Kỹ kẻ địch đi 50% trong 3 hiệp.\nTiêu hao : 200 Chakra\nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 50%\n4.Tài năng + 50% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP + 40%\nChakra+200\n1. Chakra vào trận + 300 Buff cả team +20% HP\n2.Tăng phòng tuyệt kỹ và chỉ số chống đỡ lên 50%\n25% cơ hội phản lại toàn bộ sát thương\nKẻ địch không thể phục hồi chakra trong 5 hiệp đầu.\nKháng khống chế +50%( kháng choáng ,trói, phong ấn, KHÔNG kháng câm lặng)\nGiới thiệu chung\nJinchuriki Bát Vĩ (Jin8 — SSS) là một trong những Tank Dame toàn diện và dễ ghép đội nhất game: buff cả team +20% HP (cực hợp ghép với Jin9), tự tăng +50% phòng TK và +50% chống đỡ.\nĐiểm cực kỳ khó chịu của Jin8 là TP2 chặn đối thủ hồi chakra trong 5 hiệp đầu, có 25% phản lại TOÀN BỘ sát thương và kháng khống chế +50% (choáng, trói, phong ấn).\nƯu điểm\nChống chịu hàng đầu: TP2 +50% phòng TK, +50% chống đỡ, +50% kháng CC (không kháng câm lặng) và 25% phản toàn bộ sát thương.\nKhóa tài nguyên đối thủ: kẻ địch không thể phục hồi chakra trong 5 hiệp đầu.\nBuff team +20% HP cực ngon — mảnh ghép kinh điển cùng Jin9.\nKN4 hệ số 420% công TK, liên kích 20 đòn, 80% cơ hội giảm 50% phòng TK địch trong 3 hiệp; KN1 choáng 2 hiệp, KN3 câm lặng 2 hiệp.\nNhược điểm\nKhông kháng câm lặng (điểm yếu được ghi rõ ở TP2).\nToàn bộ kỹ năng đều khá tốn chakra (150–200) và hồi chiêu trung bình–dài (4–7 hiệp).\nLối chơi & Cách build\nLối chơi: Đa dụng — có thể build Full Dame hoặc Tank Dame có CC đều rất mạnh (đặc biệt khi đi cùng Jin9 vừa tận dụng buff +20% HP vừa tối ưu chi phí lên TP).\nVũ khí: Thất Kiếm theo nhu cầu (Thể 9x, Samehada, VIP 9, Chính xác) hoặc Nuibari/Hiramekarei nếu chơi Full Dame.\nTrang bị Lục Đạo (Tank Dame Set 1): Thất Kiếm / 1 Thể / 1 Phòng TK 120 / 1 Ảo 9x (cực hợp 20 hit KN4) / 1 Gama 50 / 1 Nhẫn 90. Hoặc Set 2 thuần tank: Thất Kiếm / 3 Thể / 1 Nhẫn / 1 Gama (lấy 54k máu).\nĐá quý: Máu (HP), Dẻo dai, Chính xác, Phòng TK, Phá kích (hoặc Phòng HP), Chống đỡ (set 10).",
+    "headings": [
+      "KỸ NĂNG",
+      "THIÊN PHÚ",
+      "Giới thiệu chung",
+      "Ưu điểm",
+      "Nhược điểm",
+      "Lối chơi & Cách build"
+    ],
+    "tables": [],
+    "contentLinks": [
+      {
+        "href": "#p40",
+        "text": "Build Đồng hành"
+      },
+      {
+        "href": "#p40b",
+        "text": "Tính Build & Ghép cặp Đồng hành"
+      },
+      {
+        "href": "#p32",
+        "text": "SHOP LVL 100 (Thất Kiếm)"
+      },
+      {
+        "href": "#p39",
+        "text": "Phân Tích Đồng Hành"
+      }
+    ],
+    "imgs": [
+      "images/wiki/dong-hanh-sss/img-07.png"
+    ],
+    "imgsCount": 1,
+    "iframes": [],
+    "expanded": false,
+    "blocks": [
+      {
+        "type": "img",
+        "src": "images/wiki/dong-hanh-sss/img-07.png",
+        "alt": "Phân Tích Jin8"
+      },
+      {
+        "type": "heading",
+        "text": "KỸ NĂNG"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 1"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 6 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Gây 360% Công Tuyệt Kỹ . 35% Choáng kẻ địch 2 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 150 Chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 2"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 5 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Gây 360% Công Tuyệt Kỹ. Kẻ địch bị đốt 10% HP (tối đa 200k) trong 2 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 170 Chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 3"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 4 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Gây 360% Công Tuyệt Kỹ . 25% Câm Lặng kẻ địch 2 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 170 Chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 4"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 7 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Gây 420% Công Tuyệt Kỹ , tấn công liên kích 20 lần mỗi lần gây 6% sát thương. 80% cơ hội giảm 50% Phòng Tuyệt Kỹ kẻ địch đi 50% trong 3 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 200 Chakra"
+      },
+      {
+        "type": "heading",
+        "text": "THIÊN PHÚ"
+      },
+      {
+        "type": "text",
+        "text": "3. Nhẫn, thể, ảo + 50%"
+      },
+      {
+        "type": "text",
+        "text": "4.Tài năng + 50% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)"
+      },
+      {
+        "type": "text",
+        "text": "HP + 40%"
+      },
+      {
+        "type": "text",
+        "text": "Chakra+200"
+      },
+      {
+        "type": "text",
+        "text": "1. Chakra vào trận + 300 Buff cả team +20% HP"
+      },
+      {
+        "type": "text",
+        "text": "2.Tăng phòng tuyệt kỹ và chỉ số chống đỡ lên 50%"
+      },
+      {
+        "type": "text",
+        "text": "25% cơ hội phản lại toàn bộ sát thương"
+      },
+      {
+        "type": "text",
+        "text": "Kẻ địch không thể phục hồi chakra trong 5 hiệp đầu."
+      },
+      {
+        "type": "text",
+        "text": "Kháng khống chế +50%( kháng choáng ,trói, phong ấn, KHÔNG kháng câm lặng)"
+      },
+      {
+        "type": "heading",
+        "text": "Giới thiệu chung"
+      },
+      {
+        "type": "text",
+        "text": "Jinchuriki Bát Vĩ (Jin8 — SSS) là một trong những Tank Dame toàn diện và dễ ghép đội nhất game: buff cả team +20% HP (cực hợp ghép với Jin9), tự tăng +50% phòng TK và +50% chống đỡ."
+      },
+      {
+        "type": "text",
+        "text": "Điểm cực kỳ khó chịu của Jin8 là TP2 chặn đối thủ hồi chakra trong 5 hiệp đầu, có 25% phản lại TOÀN BỘ sát thương và kháng khống chế +50% (choáng, trói, phong ấn)."
+      },
+      {
+        "type": "heading",
+        "text": "Ưu điểm"
+      },
+      {
+        "type": "text",
+        "text": "Chống chịu hàng đầu: TP2 +50% phòng TK, +50% chống đỡ, +50% kháng CC (không kháng câm lặng) và 25% phản toàn bộ sát thương."
+      },
+      {
+        "type": "text",
+        "text": "Khóa tài nguyên đối thủ: kẻ địch không thể phục hồi chakra trong 5 hiệp đầu."
+      },
+      {
+        "type": "text",
+        "text": "Buff team +20% HP cực ngon — mảnh ghép kinh điển cùng Jin9."
+      },
+      {
+        "type": "text",
+        "text": "KN4 hệ số 420% công TK, liên kích 20 đòn, 80% cơ hội giảm 50% phòng TK địch trong 3 hiệp; KN1 choáng 2 hiệp, KN3 câm lặng 2 hiệp."
+      },
+      {
+        "type": "heading",
+        "text": "Nhược điểm"
+      },
+      {
+        "type": "text",
+        "text": "Không kháng câm lặng (điểm yếu được ghi rõ ở TP2)."
+      },
+      {
+        "type": "text",
+        "text": "Toàn bộ kỹ năng đều khá tốn chakra (150–200) và hồi chiêu trung bình–dài (4–7 hiệp)."
+      },
+      {
+        "type": "heading",
+        "text": "Lối chơi & Cách build"
+      },
+      {
+        "type": "text",
+        "text": "Lối chơi: Đa dụng — có thể build Full Dame hoặc Tank Dame có CC đều rất mạnh (đặc biệt khi đi cùng Jin9 vừa tận dụng buff +20% HP vừa tối ưu chi phí lên TP)."
+      },
+      {
+        "type": "text",
+        "text": "Vũ khí: Thất Kiếm theo nhu cầu (Thể 9x, Samehada, VIP 9, Chính xác) hoặc Nuibari/Hiramekarei nếu chơi Full Dame."
+      },
+      {
+        "type": "text",
+        "text": "Trang bị Lục Đạo (Tank Dame Set 1): Thất Kiếm / 1 Thể / 1 Phòng TK 120 / 1 Ảo 9x (cực hợp 20 hit KN4) / 1 Gama 50 / 1 Nhẫn 90. Hoặc Set 2 thuần tank: Thất Kiếm / 3 Thể / 1 Nhẫn / 1 Gama (lấy 54k máu)."
+      },
+      {
+        "type": "text",
+        "text": "Đá quý: Máu (HP), Dẻo dai, Chính xác, Phòng TK, Phá kích (hoặc Phòng HP), Chống đỡ (set 10)."
+      }
+    ]
+  },
+  {
+    "id": "p56",
+    "slug": "phân-tích-đồng-hành/phân-tích-jin10",
+    "category": "analysis",
+    "depth": 2,
+    "title": "Phân Tích Jin10",
+    "url": "",
+    "bodyText": "KỸ NĂNG\nKỹ năng 1\nHồi chiêu : 3 hiệp\n225% công tuyệt kỹ. Giảm 20% chakra hiện tại của kẻ thù và 30% cơ hội làm choáng kẻ địch\nTiêu hao : 60 chakra\nKỹ năng 2\nHồi chiêu :4 hiệp\n295% công tuyệt kỹ. Phòng thể thuật kẻ địch - 20% duy trì 10 hiệp\nTiêu hao : 90 chakra\nKỹ năng 3\nHồi chiêu : 5 hiệp\nPhục hồi 20% HP ( giới hạn 50k HP), sát thương nhận vào - 50%, thời gian tác dụng 4 hiệp\nTiêu hao : 120 chakra\nQTE: chống đỡ +2000 trong 2 hiệp\nKỹ năng 4\nHồi chiêu : 6 hiệp\n420% công tuyệt kỹ . Bạo kích + 3000, né tránh + 2000, thời gian hoạt động 3 hiệp\nTiêu hao : 160 chakra\nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 50%\n4.Tài năng + 60% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP + 30%\nChakra+150\n1. + 100 chakra khởi đầu\nHồi 20 chakra mỗi hiệp và bỏ qua hồi chiêu tất cả các kĩ năng\n2.PVP né tránh mọi đòn tấn công trong 3 hiệp đầu\nGiới thiệu chung\nJinchuriki Thập Vĩ (Jin10 — SSS) sở hữu bộ Thiên phú độc nhất vô nhị trong toàn bộ game: TP1 bỏ qua hồi chiêu tất cả kỹ năng + hồi 20 chakra/hiệp, TP2 né tránh mọi đòn tấn công trong 3 hiệp đầu PvP.\nChỉ số Tài năng (TP4) cộng tới +60% (cao hơn mức +50% của đa số SSS khác), đổi lại HP +30% và Chakra +150.\nƯu điểm\nBất khả xâm phạm 3 hiệp đầu PvP nhờ TP2 né mọi đòn tấn công.\nTP1 bỏ qua hồi chiêu tất cả các kỹ năng + hồi 20 chakra/hiệp → xoay chiêu linh hoạt tối đa theo lượng chakra đang có.\nTP4 +60% Tài năng (công & phòng TK cao hơn hẳn mặt bằng chung SSS).\nKN3 vừa hồi 20% HP vừa giảm 50% ST nhận vào (4 hiệp), KN4 420% công TK kèm +3000 bạo và +2000 né.\nNhược điểm\nHP nền (+30%) và Chakra nền (+150) thấp hơn chuẩn chung (+40% / +200) của các SSS khác.\nÍt kỹ năng liên kích (dồn 1 hit) và không có đốt/chảy máu mạnh.\nLối chơi & Cách build\nLối chơi: Tận dụng 3 hiệp né miễn phí đầu trận để buff KN3/KN4 hoặc spam KN1 (giảm 20% chakra + 30% choáng) và KN2 (giảm 20% phòng thể thuật 10 hiệp).\nVũ khí: Thất Kiếm linh hoạt theo kèo (Thể 9x, VIP 9, Nuibari hoặc Kiba).\nTrang bị Lục Đạo: 1 Gama 50, 1 Nhẫn 90, 1 Thể 90; 2 món phụ chọn Sên 50 (nếu chơi bạo kích với KN4) hoặc món Máu/Phòng TK 120.\nĐá quý: Công TK / HP, Dẻo dai, Chính xác, Phá kích, Bạo kích, Phòng TK (hoặc Tốc đánh).",
+    "headings": [
+      "KỸ NĂNG",
+      "THIÊN PHÚ",
+      "Giới thiệu chung",
+      "Ưu điểm",
+      "Nhược điểm",
+      "Lối chơi & Cách build"
+    ],
+    "tables": [],
+    "contentLinks": [
+      {
+        "href": "#p40",
+        "text": "Build Đồng hành"
+      },
+      {
+        "href": "#p40b",
+        "text": "Tính Build & Ghép cặp Đồng hành"
+      },
+      {
+        "href": "#p32",
+        "text": "SHOP LVL 100 (Thất Kiếm)"
+      },
+      {
+        "href": "#p39",
+        "text": "Phân Tích Đồng Hành"
+      }
+    ],
+    "imgs": [
+      "images/wiki/dong-hanh-sss/img-09.png"
+    ],
+    "imgsCount": 1,
+    "iframes": [],
+    "expanded": false,
+    "blocks": [
+      {
+        "type": "img",
+        "src": "images/wiki/dong-hanh-sss/img-09.png",
+        "alt": "Phân Tích Jin10"
+      },
+      {
+        "type": "heading",
+        "text": "KỸ NĂNG"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 1"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 3 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "225% công tuyệt kỹ. Giảm 20% chakra hiện tại của kẻ thù và 30% cơ hội làm choáng kẻ địch"
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 60 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 2"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu :4 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "295% công tuyệt kỹ. Phòng thể thuật kẻ địch - 20% duy trì 10 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 90 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 3"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 5 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Phục hồi 20% HP ( giới hạn 50k HP), sát thương nhận vào - 50%, thời gian tác dụng 4 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 120 chakra"
+      },
+      {
+        "type": "text",
+        "text": "QTE: chống đỡ +2000 trong 2 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 4"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 6 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "420% công tuyệt kỹ . Bạo kích + 3000, né tránh + 2000, thời gian hoạt động 3 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 160 chakra"
+      },
+      {
+        "type": "heading",
+        "text": "THIÊN PHÚ"
+      },
+      {
+        "type": "text",
+        "text": "3. Nhẫn, thể, ảo + 50%"
+      },
+      {
+        "type": "text",
+        "text": "4.Tài năng + 60% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)"
+      },
+      {
+        "type": "text",
+        "text": "HP + 30%"
+      },
+      {
+        "type": "text",
+        "text": "Chakra+150"
+      },
+      {
+        "type": "text",
+        "text": "1. + 100 chakra khởi đầu"
+      },
+      {
+        "type": "text",
+        "text": "Hồi 20 chakra mỗi hiệp và bỏ qua hồi chiêu tất cả các kĩ năng"
+      },
+      {
+        "type": "text",
+        "text": "2.PVP né tránh mọi đòn tấn công trong 3 hiệp đầu"
+      },
+      {
+        "type": "heading",
+        "text": "Giới thiệu chung"
+      },
+      {
+        "type": "text",
+        "text": "Jinchuriki Thập Vĩ (Jin10 — SSS) sở hữu bộ Thiên phú độc nhất vô nhị trong toàn bộ game: TP1 bỏ qua hồi chiêu tất cả kỹ năng + hồi 20 chakra/hiệp, TP2 né tránh mọi đòn tấn công trong 3 hiệp đầu PvP."
+      },
+      {
+        "type": "text",
+        "text": "Chỉ số Tài năng (TP4) cộng tới +60% (cao hơn mức +50% của đa số SSS khác), đổi lại HP +30% và Chakra +150."
+      },
+      {
+        "type": "heading",
+        "text": "Ưu điểm"
+      },
+      {
+        "type": "text",
+        "text": "Bất khả xâm phạm 3 hiệp đầu PvP nhờ TP2 né mọi đòn tấn công."
+      },
+      {
+        "type": "text",
+        "text": "TP1 bỏ qua hồi chiêu tất cả các kỹ năng + hồi 20 chakra/hiệp → xoay chiêu linh hoạt tối đa theo lượng chakra đang có."
+      },
+      {
+        "type": "text",
+        "text": "TP4 +60% Tài năng (công & phòng TK cao hơn hẳn mặt bằng chung SSS)."
+      },
+      {
+        "type": "text",
+        "text": "KN3 vừa hồi 20% HP vừa giảm 50% ST nhận vào (4 hiệp), KN4 420% công TK kèm +3000 bạo và +2000 né."
+      },
+      {
+        "type": "heading",
+        "text": "Nhược điểm"
+      },
+      {
+        "type": "text",
+        "text": "HP nền (+30%) và Chakra nền (+150) thấp hơn chuẩn chung (+40% / +200) của các SSS khác."
+      },
+      {
+        "type": "text",
+        "text": "Ít kỹ năng liên kích (dồn 1 hit) và không có đốt/chảy máu mạnh."
+      },
+      {
+        "type": "heading",
+        "text": "Lối chơi & Cách build"
+      },
+      {
+        "type": "text",
+        "text": "Lối chơi: Tận dụng 3 hiệp né miễn phí đầu trận để buff KN3/KN4 hoặc spam KN1 (giảm 20% chakra + 30% choáng) và KN2 (giảm 20% phòng thể thuật 10 hiệp)."
+      },
+      {
+        "type": "text",
+        "text": "Vũ khí: Thất Kiếm linh hoạt theo kèo (Thể 9x, VIP 9, Nuibari hoặc Kiba)."
+      },
+      {
+        "type": "text",
+        "text": "Trang bị Lục Đạo: 1 Gama 50, 1 Nhẫn 90, 1 Thể 90; 2 món phụ chọn Sên 50 (nếu chơi bạo kích với KN4) hoặc món Máu/Phòng TK 120."
+      },
+      {
+        "type": "text",
+        "text": "Đá quý: Công TK / HP, Dẻo dai, Chính xác, Phá kích, Bạo kích, Phòng TK (hoặc Tốc đánh)."
+      }
+    ]
+  },
+  {
+    "id": "p57",
+    "slug": "phân-tích-đồng-hành/phân-tích-kabuto",
+    "category": "analysis",
+    "depth": 2,
+    "title": "Phân Tích Kabuto Tiên Nhân",
+    "url": "",
+    "bodyText": "KỸ NĂNG\nKỹ năng 1\nHồi chiêu : 4 hiệp\n310% công tuyệt kỹ. Tấn công kẻ thù 10 lần mỗi lần 11% sát thương ( bỏ qua kỹ năng bị động), tăng công tuyệt kỹ thêm 60% duy trì 2 hiệp\nTiêu hao : 110 chakra\nQTE: Đối thủ chảy máu 3% trong 3 hiệp\nKỹ năng 2\nHồi chiêu :4 hiệp\n310% công tuyệt kỹ, kích hoạt khả năng một lần hồi sinh sau khi chết với 30% HP duy trì 2 hiệp\nTiêu hao : 120 chakra\nQTE: bạo kích kẻ địch - 3000 trong 3 hiệp\nKỹ năng 3\nHồi chiêu : 6 hiệp\n400% công tuyệt kỹ, 40% cơ hội phong ấn kẻ địch 2 hiệp\nTiêu hao : 160 chakra\nQTE: chính xác kẻ địch - 3000 trong 3 hiệp\nKỹ năng 4\nHồi chiêu : 7 hiệp\nPhục hồi ngay lập tức 20% HP, đồng thời mỗi hiệp tiếp hồi 10% HP tối đa, duy trì 3 hiệp\nTiêu hao : 180 chakra\nQTE: phản đòn 30% trong 3 hiệp\nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 50%\n4.Tài năng + 50% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP + 40%\nChakra+200\n1. Hồi 7% HP tối đa mỗi hiệp(k bị giảm bởi giảm hồi máu)\nNgăn đối thủ dùng cấm thuật trong 3 hiệp đầu\n2.Chakra và HP + 20%\nPhản lại kỹ năng khống chế cho đối thủ (Choáng,trói, phong ấn)\nGiới thiệu chung\nKabuto Tiên Nhân Hoàn Chỉnh (SSS) là con quái vật sinh tồn và phản khống chế: hồi 7% HP tối đa mỗi hiệp (KHÔNG bị giảm bởi hiệu ứng giảm hồi máu!), ngăn đối thủ dùng cấm thuật 3 hiệp đầu và phản lại CC (choáng, trói, phong ấn).\nKết hợp với KN2 hồi sinh 1 lần với 30% HP và KN4 hồi ngay 20% HP + 10%/hiệp (3 hiệp), Kabuto cực kỳ khó bị hạ gục.\nƯu điểm\nHồi phục bất chấp giảm hồi máu (TP1: 7% HP tối đa/hiệp) + KN4 hồi lớn + KN2 hồi sinh 30% HP.\nPhản lại khống chế (choáng, trói, phong ấn) và chặn đối thủ dùng cấm thuật 3 hiệp đầu.\nKN1 đánh 10 liên kích (bỏ qua bị động!) kèm +60% công TK 2 hiệp — sát thương không hề yếu.\nKN3 400% công TK, 40% phong ấn 2 hiệp kèm QTE giảm 3000 chính xác đối thủ.\nNhược điểm\nPhải đầu tư chi phí nâng bậc cao (giá nâng bậc riêng/tốn kém hơn SSS thường như đề cập trong bài Jin9).\nKN4 hồi chiêu 7 hiệp và tốn 180 chakra, cần quản lý chakra cẩn thận.\nLối chơi & Cách build\nLối chơi: Chơi được cả 2 hướng Full Dame hoặc Tank Dame có CC (đã được liệt kê ở cả hai nhóm trên trang Build Đồng hành).\nVũ khí: Thất Kiếm theo nhu cầu (Thể 9x, Samehada, VIP 9, Chính xác) hoặc Hiramekarei / Kabutowari nếu lên Full Dame.\nTrang bị Lục Đạo (Tank Dame Set 1): Thất Kiếm / 1 Thể / 1 Phòng TK 120 / 1 Ảo 9x (tận dụng 10 hit bỏ qua bị động của KN1) / 1 Gama 50 / 1 Nhẫn 90.\nĐá quý: Máu (HP), Dẻo dai, Chính xác, Phòng TK, Phá kích (hoặc Bạo kích nếu đánh dame), Chống đỡ (set 10).",
+    "headings": [
+      "KỸ NĂNG",
+      "THIÊN PHÚ",
+      "Giới thiệu chung",
+      "Ưu điểm",
+      "Nhược điểm",
+      "Lối chơi & Cách build"
+    ],
+    "tables": [],
+    "contentLinks": [
+      {
+        "href": "#p40",
+        "text": "Build Đồng hành"
+      },
+      {
+        "href": "#p40b",
+        "text": "Tính Build & Ghép cặp Đồng hành"
+      },
+      {
+        "href": "#p32",
+        "text": "SHOP LVL 100 (Thất Kiếm)"
+      },
+      {
+        "href": "#p39",
+        "text": "Phân Tích Đồng Hành"
+      }
+    ],
+    "imgs": [
+      "images/wiki/dong-hanh-sss/img-10.png"
+    ],
+    "imgsCount": 1,
+    "iframes": [],
+    "expanded": false,
+    "blocks": [
+      {
+        "type": "img",
+        "src": "images/wiki/dong-hanh-sss/img-10.png",
+        "alt": "Phân Tích Kabuto Tiên Nhân"
+      },
+      {
+        "type": "heading",
+        "text": "KỸ NĂNG"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 1"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 4 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "310% công tuyệt kỹ. Tấn công kẻ thù 10 lần mỗi lần 11% sát thương ( bỏ qua kỹ năng bị động), tăng công tuyệt kỹ thêm 60% duy trì 2 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 110 chakra"
+      },
+      {
+        "type": "text",
+        "text": "QTE: Đối thủ chảy máu 3% trong 3 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 2"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu :4 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "310% công tuyệt kỹ, kích hoạt khả năng một lần hồi sinh sau khi chết với 30% HP duy trì 2 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 120 chakra"
+      },
+      {
+        "type": "text",
+        "text": "QTE: bạo kích kẻ địch - 3000 trong 3 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 3"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 6 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "400% công tuyệt kỹ, 40% cơ hội phong ấn kẻ địch 2 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 160 chakra"
+      },
+      {
+        "type": "text",
+        "text": "QTE: chính xác kẻ địch - 3000 trong 3 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 4"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 7 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Phục hồi ngay lập tức 20% HP, đồng thời mỗi hiệp tiếp hồi 10% HP tối đa, duy trì 3 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 180 chakra"
+      },
+      {
+        "type": "text",
+        "text": "QTE: phản đòn 30% trong 3 hiệp"
+      },
+      {
+        "type": "heading",
+        "text": "THIÊN PHÚ"
+      },
+      {
+        "type": "text",
+        "text": "3. Nhẫn, thể, ảo + 50%"
+      },
+      {
+        "type": "text",
+        "text": "4.Tài năng + 50% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)"
+      },
+      {
+        "type": "text",
+        "text": "HP + 40%"
+      },
+      {
+        "type": "text",
+        "text": "Chakra+200"
+      },
+      {
+        "type": "text",
+        "text": "1. Hồi 7% HP tối đa mỗi hiệp(k bị giảm bởi giảm hồi máu)"
+      },
+      {
+        "type": "text",
+        "text": "Ngăn đối thủ dùng cấm thuật trong 3 hiệp đầu"
+      },
+      {
+        "type": "text",
+        "text": "2.Chakra và HP + 20%"
+      },
+      {
+        "type": "text",
+        "text": "Phản lại kỹ năng khống chế cho đối thủ (Choáng,trói, phong ấn)"
+      },
+      {
+        "type": "heading",
+        "text": "Giới thiệu chung"
+      },
+      {
+        "type": "text",
+        "text": "Kabuto Tiên Nhân Hoàn Chỉnh (SSS) là con quái vật sinh tồn và phản khống chế: hồi 7% HP tối đa mỗi hiệp (KHÔNG bị giảm bởi hiệu ứng giảm hồi máu!), ngăn đối thủ dùng cấm thuật 3 hiệp đầu và phản lại CC (choáng, trói, phong ấn)."
+      },
+      {
+        "type": "text",
+        "text": "Kết hợp với KN2 hồi sinh 1 lần với 30% HP và KN4 hồi ngay 20% HP + 10%/hiệp (3 hiệp), Kabuto cực kỳ khó bị hạ gục."
+      },
+      {
+        "type": "heading",
+        "text": "Ưu điểm"
+      },
+      {
+        "type": "text",
+        "text": "Hồi phục bất chấp giảm hồi máu (TP1: 7% HP tối đa/hiệp) + KN4 hồi lớn + KN2 hồi sinh 30% HP."
+      },
+      {
+        "type": "text",
+        "text": "Phản lại khống chế (choáng, trói, phong ấn) và chặn đối thủ dùng cấm thuật 3 hiệp đầu."
+      },
+      {
+        "type": "text",
+        "text": "KN1 đánh 10 liên kích (bỏ qua bị động!) kèm +60% công TK 2 hiệp — sát thương không hề yếu."
+      },
+      {
+        "type": "text",
+        "text": "KN3 400% công TK, 40% phong ấn 2 hiệp kèm QTE giảm 3000 chính xác đối thủ."
+      },
+      {
+        "type": "heading",
+        "text": "Nhược điểm"
+      },
+      {
+        "type": "text",
+        "text": "Phải đầu tư chi phí nâng bậc cao (giá nâng bậc riêng/tốn kém hơn SSS thường như đề cập trong bài Jin9)."
+      },
+      {
+        "type": "text",
+        "text": "KN4 hồi chiêu 7 hiệp và tốn 180 chakra, cần quản lý chakra cẩn thận."
+      },
+      {
+        "type": "heading",
+        "text": "Lối chơi & Cách build"
+      },
+      {
+        "type": "text",
+        "text": "Lối chơi: Chơi được cả 2 hướng Full Dame hoặc Tank Dame có CC (đã được liệt kê ở cả hai nhóm trên trang Build Đồng hành)."
+      },
+      {
+        "type": "text",
+        "text": "Vũ khí: Thất Kiếm theo nhu cầu (Thể 9x, Samehada, VIP 9, Chính xác) hoặc Hiramekarei / Kabutowari nếu lên Full Dame."
+      },
+      {
+        "type": "text",
+        "text": "Trang bị Lục Đạo (Tank Dame Set 1): Thất Kiếm / 1 Thể / 1 Phòng TK 120 / 1 Ảo 9x (tận dụng 10 hit bỏ qua bị động của KN1) / 1 Gama 50 / 1 Nhẫn 90."
+      },
+      {
+        "type": "text",
+        "text": "Đá quý: Máu (HP), Dẻo dai, Chính xác, Phòng TK, Phá kích (hoặc Bạo kích nếu đánh dame), Chống đỡ (set 10)."
+      }
+    ]
+  },
+  {
+    "id": "p58",
+    "slug": "phân-tích-đồng-hành/phân-tích-uchiha-madara",
+    "category": "analysis",
+    "depth": 2,
+    "title": "Phân Tích Uchiha Madara",
+    "url": "",
+    "bodyText": "KỸ NĂNG\nKỹ năng 1\nHồi chiêu : 4 hiệp\n320% công tuyệt kỹ, đốt cháy lấy đi 5% HP kẻ địch mỗi hiệp, kéo dài 3 hiệp\nTiêu hao : 110 chakra\nKỹ năng 2\nHồi chiêu :4 hiệp\n320% công tuyệt kỹ, tấn công 3 lần mỗi lần 35% sát thương, 50% cơ hội làm choáng kẻ địch trong 1 hiệp\nTiêu hao : 140 chakra\nKỹ năng 3\nHồi chiêu : 5 hiệp\n320% công tuyệt kỹ, bạo kích + 2000, công tuyệt kỹ + 40% trong 2 hiệp\nTiêu hao : 130 chakra\nKỹ năng 4\nHồi chiêu : 6 hiệp\n320% công tuyệt kỹ, tấn công kẻ địch 10 lần mỗi lần 11% sát thương, -2000 dẻo , -30% chakra kẻ địch\nTiêu hao : 150 chakra\nQTE: bạo kích kẻ địch -10000 trong 3 hiệp\nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 50%\n4.Tài năng + 50% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP + 40%\nChakra+200\n1. Đòn đánh hồi lại HP bằng 20% sát thương gây ra\nKhông thể chết vì đòn đánh thường trong PVP\n2.Công hệ phái tăng 1% với mỗi 5 chakra hiện có ( tối đa 100% ,chỉ trong PVP )\nBuff toàn đội : 200 chakra\nGiới thiệu chung\nUchiha Madara (SSS) là tướng sát thương PvP cực mạnh nhờ khả năng chuyển hóa chakra thành sát thương (TP2: mỗi 5 chakra hiện có +1% công hệ phái, tối đa +100% trong PvP) và buff toàn đội +200 chakra.\nNgoài ra, TP1 cho phép hồi 20% sát thương gây ra và không thể chết vì đòn đánh thường trong PvP.\nƯu điểm\nSát thương PvP tăng theo lượng chakra (tối đa +100% công hệ phái khi đủ 500 chakra) + buff +200 chakra cho cả đội.\nSống dai trước sát thương thường: hồi máu 20% ST gây ra và miễn tử trước đòn đánh thường trong PvP.\nKN2 có 50% choáng 1 hiệp, KN3 buff +2000 bạo & +40% công TK, KN4 đánh 10 hit trừ 2000 dẻo, trừ 30% chakra kèm QTE giảm 10000 bạo kích địch.\nNhược điểm\nPhụ thuộc lượng chakra hiện tại để tối đa hóa TP2 — dễ bị khắc chế bởi các tướng xóa/khóa chakra như Jin8 hay Uchiha Obito.\nVẫn có thể bị hạ bởi kỹ năng hoặc sát thương đốt/rút máu.\nLối chơi & Cách build\nLối chơi: Tích chakra cao để tối đa TP2, dùng KN3 lấy buff rồi xả KN4 (10 hit + QTE −10k bạo) hoặc KN2 (50% choáng).\nVũ khí: Hiramekarei (dame ổn định), Nuibari (one-hit) hoặc Thất Kiếm Thể 9x / Kabutowari tùy kèo.\nTrang bị Lục Đạo: 1 Gama 50, 1 Nhẫn 90, 1 Sên 50 (hoặc Ảo 90 tận dụng 10 hit KN4), 1 Thể 90 (hỗ trợ 50% choáng KN2) và 1 món Máu 120.\nĐá quý: Công TK / HP, Dẻo dai, Tốc đánh (hoặc Phòng TK), Chính xác, Phá kích, Bạo kích.",
+    "headings": [
+      "KỸ NĂNG",
+      "THIÊN PHÚ",
+      "Giới thiệu chung",
+      "Ưu điểm",
+      "Nhược điểm",
+      "Lối chơi & Cách build"
+    ],
+    "tables": [],
+    "contentLinks": [
+      {
+        "href": "#p40",
+        "text": "Build Đồng hành"
+      },
+      {
+        "href": "#p40b",
+        "text": "Tính Build & Ghép cặp Đồng hành"
+      },
+      {
+        "href": "#p32",
+        "text": "SHOP LVL 100 (Thất Kiếm)"
+      },
+      {
+        "href": "#p39",
+        "text": "Phân Tích Đồng Hành"
+      }
+    ],
+    "imgs": [
+      "images/wiki/dong-hanh-sss/img-11.png"
+    ],
+    "imgsCount": 1,
+    "iframes": [],
+    "expanded": false,
+    "blocks": [
+      {
+        "type": "img",
+        "src": "images/wiki/dong-hanh-sss/img-11.png",
+        "alt": "Phân Tích Uchiha Madara"
+      },
+      {
+        "type": "heading",
+        "text": "KỸ NĂNG"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 1"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 4 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "320% công tuyệt kỹ, đốt cháy lấy đi 5% HP kẻ địch mỗi hiệp, kéo dài 3 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 110 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 2"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu :4 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "320% công tuyệt kỹ, tấn công 3 lần mỗi lần 35% sát thương, 50% cơ hội làm choáng kẻ địch trong 1 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 140 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 3"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 5 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "320% công tuyệt kỹ, bạo kích + 2000, công tuyệt kỹ + 40% trong 2 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 130 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 4"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 6 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "320% công tuyệt kỹ, tấn công kẻ địch 10 lần mỗi lần 11% sát thương, -2000 dẻo , -30% chakra kẻ địch"
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 150 chakra"
+      },
+      {
+        "type": "text",
+        "text": "QTE: bạo kích kẻ địch -10000 trong 3 hiệp"
+      },
+      {
+        "type": "heading",
+        "text": "THIÊN PHÚ"
+      },
+      {
+        "type": "text",
+        "text": "3. Nhẫn, thể, ảo + 50%"
+      },
+      {
+        "type": "text",
+        "text": "4.Tài năng + 50% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)"
+      },
+      {
+        "type": "text",
+        "text": "HP + 40%"
+      },
+      {
+        "type": "text",
+        "text": "Chakra+200"
+      },
+      {
+        "type": "text",
+        "text": "1. Đòn đánh hồi lại HP bằng 20% sát thương gây ra"
+      },
+      {
+        "type": "text",
+        "text": "Không thể chết vì đòn đánh thường trong PVP"
+      },
+      {
+        "type": "text",
+        "text": "2.Công hệ phái tăng 1% với mỗi 5 chakra hiện có ( tối đa 100% ,chỉ trong PVP )"
+      },
+      {
+        "type": "text",
+        "text": "Buff toàn đội : 200 chakra"
+      },
+      {
+        "type": "heading",
+        "text": "Giới thiệu chung"
+      },
+      {
+        "type": "text",
+        "text": "Uchiha Madara (SSS) là tướng sát thương PvP cực mạnh nhờ khả năng chuyển hóa chakra thành sát thương (TP2: mỗi 5 chakra hiện có +1% công hệ phái, tối đa +100% trong PvP) và buff toàn đội +200 chakra."
+      },
+      {
+        "type": "text",
+        "text": "Ngoài ra, TP1 cho phép hồi 20% sát thương gây ra và không thể chết vì đòn đánh thường trong PvP."
+      },
+      {
+        "type": "heading",
+        "text": "Ưu điểm"
+      },
+      {
+        "type": "text",
+        "text": "Sát thương PvP tăng theo lượng chakra (tối đa +100% công hệ phái khi đủ 500 chakra) + buff +200 chakra cho cả đội."
+      },
+      {
+        "type": "text",
+        "text": "Sống dai trước sát thương thường: hồi máu 20% ST gây ra và miễn tử trước đòn đánh thường trong PvP."
+      },
+      {
+        "type": "text",
+        "text": "KN2 có 50% choáng 1 hiệp, KN3 buff +2000 bạo & +40% công TK, KN4 đánh 10 hit trừ 2000 dẻo, trừ 30% chakra kèm QTE giảm 10000 bạo kích địch."
+      },
+      {
+        "type": "heading",
+        "text": "Nhược điểm"
+      },
+      {
+        "type": "text",
+        "text": "Phụ thuộc lượng chakra hiện tại để tối đa hóa TP2 — dễ bị khắc chế bởi các tướng xóa/khóa chakra như Jin8 hay Uchiha Obito."
+      },
+      {
+        "type": "text",
+        "text": "Vẫn có thể bị hạ bởi kỹ năng hoặc sát thương đốt/rút máu."
+      },
+      {
+        "type": "heading",
+        "text": "Lối chơi & Cách build"
+      },
+      {
+        "type": "text",
+        "text": "Lối chơi: Tích chakra cao để tối đa TP2, dùng KN3 lấy buff rồi xả KN4 (10 hit + QTE −10k bạo) hoặc KN2 (50% choáng)."
+      },
+      {
+        "type": "text",
+        "text": "Vũ khí: Hiramekarei (dame ổn định), Nuibari (one-hit) hoặc Thất Kiếm Thể 9x / Kabutowari tùy kèo."
+      },
+      {
+        "type": "text",
+        "text": "Trang bị Lục Đạo: 1 Gama 50, 1 Nhẫn 90, 1 Sên 50 (hoặc Ảo 90 tận dụng 10 hit KN4), 1 Thể 90 (hỗ trợ 50% choáng KN2) và 1 món Máu 120."
+      },
+      {
+        "type": "text",
+        "text": "Đá quý: Công TK / HP, Dẻo dai, Tốc đánh (hoặc Phòng TK), Chính xác, Phá kích, Bạo kích."
+      }
+    ]
+  },
+  {
+    "id": "p59",
+    "slug": "phân-tích-đồng-hành/phân-tích-otsutsuki-madara",
+    "category": "analysis",
+    "depth": 2,
+    "title": "Phân Tích Ōtsutsuki Madara",
+    "url": "",
+    "bodyText": "KỸ NĂNG\nKỹ năng 1\nHồi chiêu : 4 hiệp\n290% công tuyệt kỹ, 20% cơ hội trói kẻ thù trong 1 hiệp. 50% cơ hội đầu độc kẻ thù, gây 10% sát thương HP ( tối đa 75000) mỗi hiệp, thời gian tác dụng 3 hiệp\nTiêu hao : 120 chakra\nKỹ năng 2\nHồi chiêu :5 hiệp\n320% công tuyệt kỹ, tấn công 3 lần mỗi lần 35% sát thương, 40% cơ hội làm choáng kẻ địch trong 1 hiệp\nTiêu hao: 140 chakra\nKỹ năng 3\nHồi chiêu : 6 hiệp\n320% công tuyệt kỹ, tấn công kẻ địch 7 lần mỗi lần 15% sát thương\nTiêu hao : 160 chakra\nQTE: dẻo kẻ địch -3000 trong 3 hiệp\nKỹ năng 4\nHồi chiêu : 7 hiệp\n390% công tuyệt kỹ, phục hồi 15% HP và 50 chakra mỗi hiệp trong vòng 2 hiệp, st lượt tiếp theo +50%\nTiêu hao : 200 chakra\nQTE: 5% kết liễu kẻ địch ngay lập tức\nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 50%\n4.Tài năng + 50% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP + 40%\nChakra+200\n1. Mỗi hiệp hấp thụ 20 chakra kẻ thù và 15% né tất cả đòn tấn công.\n2.Công thể thuật +100% ,phòng thể thuật bản thân -50%, đòn đánh thường KHÔNG gây sát thương lên ŌTSUTSUKI MADARA\nGiới thiệu chung\nŌtsutsuki Madara (Madara Lục Đạo — SSS) là tướng Tank Dame / Thể thuật cực bá đạo: TP2 tăng +100% công thể thuật và MIỄN TOÀN BỘ sát thương từ đòn đánh thường, kết hợp TP1 hút 20 chakra/hiệp và +15% né mọi đòn tấn công.\nĐặc biệt, KN4 có QTE 5% kết liễu kẻ địch ngay lập tức (giống Jin9) kèm hồi 15% HP + 50 chakra/hiệp và +50% sát thương lượt sau.\nƯu điểm\nMiễn 100% sát thương đòn đánh thường + +15% né tất cả đòn tấn công + +100% công thể thuật.\nKhả năng xoay vòng chakra & hồi phục tốt (TP1 hút 20 chakra/hiệp, KN4 hồi 15% HP + 50 chakra/hiệp trong 2 hiệp).\nĐa dạng hiệu ứng: KN1 trói 20% + độc 10% HP (tối đa 75k/hiệp), KN2 choáng 40% (3 hit), KN3 7 hit + QTE giảm 3000 dẻo, KN4 QTE 5% kết liễu ngay lập tức.\nNhược điểm\nTP2 tự trừ 50% phòng thể thuật của bản thân → rất nhạy cảm với kỹ năng thể thuật sát thương lớn.\nHồi chiêu KN4 dài (7 hiệp) và tốn 200 chakra.\nLối chơi & Cách build\nLối chơi: Tank Dame có CC — đã được xếp sẵn trong nhóm \"Tank Dame có kỹ năng choáng (CC)\" ở trang Build Đồng hành.\nVũ khí: Kabutowari (Cây Phá Kích — tương tác dame rất tốt với Madara Lục Đạo theo ghi chú trên trang Build Đồng hành) hoặc Thất Kiếm Thể 9x / VIP 9.\nTrang bị Lục Đạo: 1 Gama 50, 1 Nhẫn 90, 1 Thể 90; 2 món phụ chọn 1 Ảo 90 (hút máu 7 hit KN3) và 1 Phòng TK / Máu 120.\nĐá quý: Máu (HP), Dẻo dai, Chính xác, Phòng TK (cân nhắc Phòng hệ phái nếu gặp kèo thể thuật mạnh), Phá kích, Chống đỡ (set 10).",
+    "headings": [
+      "KỸ NĂNG",
+      "THIÊN PHÚ",
+      "Giới thiệu chung",
+      "Ưu điểm",
+      "Nhược điểm",
+      "Lối chơi & Cách build"
+    ],
+    "tables": [],
+    "contentLinks": [
+      {
+        "href": "#p40",
+        "text": "Build Đồng hành"
+      },
+      {
+        "href": "#p40b",
+        "text": "Tính Build & Ghép cặp Đồng hành"
+      },
+      {
+        "href": "#p32",
+        "text": "SHOP LVL 100 (Thất Kiếm)"
+      },
+      {
+        "href": "#p39",
+        "text": "Phân Tích Đồng Hành"
+      }
+    ],
+    "imgs": [
+      "images/wiki/dong-hanh-sss/img-12.png"
+    ],
+    "imgsCount": 1,
+    "iframes": [],
+    "expanded": false,
+    "blocks": [
+      {
+        "type": "img",
+        "src": "images/wiki/dong-hanh-sss/img-12.png",
+        "alt": "Phân Tích Ōtsutsuki Madara"
+      },
+      {
+        "type": "heading",
+        "text": "KỸ NĂNG"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 1"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 4 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "290% công tuyệt kỹ, 20% cơ hội trói kẻ thù trong 1 hiệp. 50% cơ hội đầu độc kẻ thù, gây 10% sát thương HP ( tối đa 75000) mỗi hiệp, thời gian tác dụng 3 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 120 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 2"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu :5 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "320% công tuyệt kỹ, tấn công 3 lần mỗi lần 35% sát thương, 40% cơ hội làm choáng kẻ địch trong 1 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao: 140 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 3"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 6 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "320% công tuyệt kỹ, tấn công kẻ địch 7 lần mỗi lần 15% sát thương"
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 160 chakra"
+      },
+      {
+        "type": "text",
+        "text": "QTE: dẻo kẻ địch -3000 trong 3 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 4"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 7 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "390% công tuyệt kỹ, phục hồi 15% HP và 50 chakra mỗi hiệp trong vòng 2 hiệp, st lượt tiếp theo +50%"
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 200 chakra"
+      },
+      {
+        "type": "text",
+        "text": "QTE: 5% kết liễu kẻ địch ngay lập tức"
+      },
+      {
+        "type": "heading",
+        "text": "THIÊN PHÚ"
+      },
+      {
+        "type": "text",
+        "text": "3. Nhẫn, thể, ảo + 50%"
+      },
+      {
+        "type": "text",
+        "text": "4.Tài năng + 50% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)"
+      },
+      {
+        "type": "text",
+        "text": "HP + 40%"
+      },
+      {
+        "type": "text",
+        "text": "Chakra+200"
+      },
+      {
+        "type": "text",
+        "text": "1. Mỗi hiệp hấp thụ 20 chakra kẻ thù và 15% né tất cả đòn tấn công."
+      },
+      {
+        "type": "text",
+        "text": "2.Công thể thuật +100% ,phòng thể thuật bản thân -50%, đòn đánh thường KHÔNG gây sát thương lên ŌTSUTSUKI MADARA"
+      },
+      {
+        "type": "heading",
+        "text": "Giới thiệu chung"
+      },
+      {
+        "type": "text",
+        "text": "Ōtsutsuki Madara (Madara Lục Đạo — SSS) là tướng Tank Dame / Thể thuật cực bá đạo: TP2 tăng +100% công thể thuật và MIỄN TOÀN BỘ sát thương từ đòn đánh thường, kết hợp TP1 hút 20 chakra/hiệp và +15% né mọi đòn tấn công."
+      },
+      {
+        "type": "text",
+        "text": "Đặc biệt, KN4 có QTE 5% kết liễu kẻ địch ngay lập tức (giống Jin9) kèm hồi 15% HP + 50 chakra/hiệp và +50% sát thương lượt sau."
+      },
+      {
+        "type": "heading",
+        "text": "Ưu điểm"
+      },
+      {
+        "type": "text",
+        "text": "Miễn 100% sát thương đòn đánh thường + +15% né tất cả đòn tấn công + +100% công thể thuật."
+      },
+      {
+        "type": "text",
+        "text": "Khả năng xoay vòng chakra & hồi phục tốt (TP1 hút 20 chakra/hiệp, KN4 hồi 15% HP + 50 chakra/hiệp trong 2 hiệp)."
+      },
+      {
+        "type": "text",
+        "text": "Đa dạng hiệu ứng: KN1 trói 20% + độc 10% HP (tối đa 75k/hiệp), KN2 choáng 40% (3 hit), KN3 7 hit + QTE giảm 3000 dẻo, KN4 QTE 5% kết liễu ngay lập tức."
+      },
+      {
+        "type": "heading",
+        "text": "Nhược điểm"
+      },
+      {
+        "type": "text",
+        "text": "TP2 tự trừ 50% phòng thể thuật của bản thân → rất nhạy cảm với kỹ năng thể thuật sát thương lớn."
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu KN4 dài (7 hiệp) và tốn 200 chakra."
+      },
+      {
+        "type": "heading",
+        "text": "Lối chơi & Cách build"
+      },
+      {
+        "type": "text",
+        "text": "Lối chơi: Tank Dame có CC — đã được xếp sẵn trong nhóm \"Tank Dame có kỹ năng choáng (CC)\" ở trang Build Đồng hành."
+      },
+      {
+        "type": "text",
+        "text": "Vũ khí: Kabutowari (Cây Phá Kích — tương tác dame rất tốt với Madara Lục Đạo theo ghi chú trên trang Build Đồng hành) hoặc Thất Kiếm Thể 9x / VIP 9."
+      },
+      {
+        "type": "text",
+        "text": "Trang bị Lục Đạo: 1 Gama 50, 1 Nhẫn 90, 1 Thể 90; 2 món phụ chọn 1 Ảo 90 (hút máu 7 hit KN3) và 1 Phòng TK / Máu 120."
+      },
+      {
+        "type": "text",
+        "text": "Đá quý: Máu (HP), Dẻo dai, Chính xác, Phòng TK (cân nhắc Phòng hệ phái nếu gặp kèo thể thuật mạnh), Phá kích, Chống đỡ (set 10)."
       }
     ]
   }
