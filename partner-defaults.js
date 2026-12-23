@@ -1,19 +1,19 @@
 // Dữ liệu Thiên phú (đồng hành kích hoạt & Huyết kế) trích xuất trực tiếp từ Sách nhẫn giả (beta.naruto-konoha.online)
 // Chỉ bao gồm các đồng hành SS / SSP / SSS đã ra mắt (37 đồng hành; 2 SSS chưa ra mắt là Naruto Lục Đạo & Sasuke Mangekyou Sharingan).
 window.PARTNER_GAME_TO_WIKI = {
-  "FUU JINCHURIKI THẤT VĨ": "JINCHURIKY THẤT VĨ",
+  "FUU JINCHURIKI THẤT VĨ": "JINCHURIKI THẤT VĨ",
   "KABUTO TIÊN NHÂN": "KABUTO TIÊN NHÂN HOÀN CHỈNH",
-  "KILLER BEE JINCHURIKI BÁT VĨ": "JINCHURIKY BÁT VĨ",
+  "KILLER BEE JINCHURIKI BÁT VĨ": "JINCHURIKI BÁT VĨ",
   "MADARA LỤC ĐẠO": "ŌTSUTSUKI MADARA",
   "MADARA": "UCHIHA MADARA",
-  "NARUTO JINCHURIKI CỬU VĨ": "JINCHURIKY CỬU VĨ",
-  "GAARA JINCHURIKI NHẤT VĨ": "JINCHURIKY NHẤT VĨ",
-  "HAN JINCHURIKI NGŨ VĨ": "JINCHURIKY NGŨ VĨ",
-  "ROSHI JINCHURIKI TỨ VĨ": "JINCHURIKY TỨ VĨ",
-  "UTAKATA JINCHURIKI LỤC VĨ": "JINCHURIKY LỤC VĨ",
-  "YAGURA JINCHURIKI TAM VĨ": "JINCHURIKY TAM VĨ",
-  "YUGITO JINCHURIKI NHỊ VĨ": "JINCHURIKY NHỊ VĨ",
-  "OBITO THẬP VĨ": "JINCHURIKY THẬP VĨ",
+  "NARUTO JINCHURIKI CỬU VĨ": "JINCHURIKI CỬU VĨ",
+  "GAARA JINCHURIKI NHẤT VĨ": "JINCHURIKI NHẤT VĨ",
+  "HAN JINCHURIKI NGŨ VĨ": "JINCHURIKI NGŨ VĨ",
+  "ROSHI JINCHURIKI TỨ VĨ": "JINCHURIKI TỨ VĨ",
+  "UTAKATA JINCHURIKI LỤC VĨ": "JINCHURIKI LỤC VĨ",
+  "YAGURA JINCHURIKI TAM VĨ": "JINCHURIKI TAM VĨ",
+  "YUGITO JINCHURIKI NHỊ VĨ": "JINCHURIKI NHỊ VĨ",
+  "OBITO THẬP VĨ": "JINCHURIKI THẬP VĨ",
   "ITACHI": "UCHIHA ITACHI",
   "HOKAGE TSUNADE": "TSUNADE- HOKAGE",
   "KAZEKAGE GAARA": "GAARA- KAZEKAGE",
@@ -31,13 +31,13 @@ window.PARTNER_GAME_TO_WIKI = {
 };
 
 window.DEFAULT_PARTNER_BONDS = {
-  "bonds:SSS:JINCHURIKY THẤT VĨ": {
-    "costKey": "bonds:SSS:JINCHURIKY THẤT VĨ",
+  "bonds:SSS:JINCHURIKI THẤT VĨ": {
+    "costKey": "bonds:SSS:JINCHURIKI THẤT VĨ",
     "kind": "bonds",
     "tier": "SSS",
     "gameRank": "SSS",
     "gameName": "Fuu Jinchuriki Thất Vĩ",
-    "characterName": "JINCHURIKY THẤT VĨ",
+    "characterName": "JINCHURIKI THẤT VĨ",
     "tiers": [
       {
         "num": 1,
@@ -313,13 +313,13 @@ window.DEFAULT_PARTNER_BONDS = {
     ],
     "updatedBy": "Sách nhẫn giả (beta.naruto-konoha.online)"
   },
-  "bonds:SSS:JINCHURIKY BÁT VĨ": {
-    "costKey": "bonds:SSS:JINCHURIKY BÁT VĨ",
+  "bonds:SSS:JINCHURIKI BÁT VĨ": {
+    "costKey": "bonds:SSS:JINCHURIKI BÁT VĨ",
     "kind": "bonds",
     "tier": "SSS",
     "gameRank": "SSS",
     "gameName": "Killer Bee Jinchuriki Bát Vĩ",
-    "characterName": "JINCHURIKY BÁT VĨ",
+    "characterName": "JINCHURIKI BÁT VĨ",
     "tiers": [
       {
         "num": 1,
@@ -739,13 +739,13 @@ window.DEFAULT_PARTNER_BONDS = {
     ],
     "updatedBy": "Sách nhẫn giả (beta.naruto-konoha.online)"
   },
-  "bonds:SSS:JINCHURIKY CỬU VĨ": {
-    "costKey": "bonds:SSS:JINCHURIKY CỬU VĨ",
+  "bonds:SSS:JINCHURIKI CỬU VĨ": {
+    "costKey": "bonds:SSS:JINCHURIKI CỬU VĨ",
     "kind": "bonds",
     "tier": "SSS",
     "gameRank": "SSS",
     "gameName": "Naruto Jinchuriki Cửu Vĩ",
-    "characterName": "JINCHURIKY CỬU VĨ",
+    "characterName": "JINCHURIKI CỬU VĨ",
     "tiers": [
       {
         "num": 1,
@@ -4017,13 +4017,13 @@ window.DEFAULT_PARTNER_BONDS = {
     ],
     "updatedBy": "Sách nhẫn giả (beta.naruto-konoha.online)"
   },
-  "bonds:SSS:JINCHURIKY THẬP VĨ": {
-    "costKey": "bonds:SSS:JINCHURIKY THẬP VĨ",
+  "bonds:SSS:JINCHURIKI THẬP VĨ": {
+    "costKey": "bonds:SSS:JINCHURIKI THẬP VĨ",
     "kind": "bonds",
     "tier": "SSS",
     "gameRank": "SSS",
     "gameName": "Obito Thập Vĩ",
-    "characterName": "JINCHURIKY THẬP VĨ",
+    "characterName": "JINCHURIKI THẬP VĨ",
     "tiers": [
       {
         "num": 1,
@@ -4187,13 +4187,13 @@ window.DEFAULT_PARTNER_BONDS = {
     ],
     "updatedBy": "Sách nhẫn giả (beta.naruto-konoha.online)"
   },
-  "bonds:SSS:JINCHURIKY NHẤT VĨ": {
-    "costKey": "bonds:SSS:JINCHURIKY NHẤT VĨ",
+  "bonds:SSS:JINCHURIKI NHẤT VĨ": {
+    "costKey": "bonds:SSS:JINCHURIKI NHẤT VĨ",
     "kind": "bonds",
     "tier": "SSS",
     "gameRank": "SSS",
     "gameName": "Gaara Jinchuriki Nhất Vĩ",
-    "characterName": "JINCHURIKY NHẤT VĨ",
+    "characterName": "JINCHURIKI NHẤT VĨ",
     "tiers": [
       {
         "num": 1,
@@ -4342,13 +4342,13 @@ window.DEFAULT_PARTNER_BONDS = {
     ],
     "updatedBy": "Sách nhẫn giả (beta.naruto-konoha.online)"
   },
-  "bonds:SSS:JINCHURIKY NGŨ VĨ": {
-    "costKey": "bonds:SSS:JINCHURIKY NGŨ VĨ",
+  "bonds:SSS:JINCHURIKI NGŨ VĨ": {
+    "costKey": "bonds:SSS:JINCHURIKI NGŨ VĨ",
     "kind": "bonds",
     "tier": "SSS",
     "gameRank": "SSS",
     "gameName": "Han Jinchuriki Ngũ Vĩ",
-    "characterName": "JINCHURIKY NGŨ VĨ",
+    "characterName": "JINCHURIKI NGŨ VĨ",
     "tiers": [
       {
         "num": 1,
@@ -4499,13 +4499,13 @@ window.DEFAULT_PARTNER_BONDS = {
     ],
     "updatedBy": "Sách nhẫn giả (beta.naruto-konoha.online)"
   },
-  "bonds:SSS:JINCHURIKY TỨ VĨ": {
-    "costKey": "bonds:SSS:JINCHURIKY TỨ VĨ",
+  "bonds:SSS:JINCHURIKI TỨ VĨ": {
+    "costKey": "bonds:SSS:JINCHURIKI TỨ VĨ",
     "kind": "bonds",
     "tier": "SSS",
     "gameRank": "SSS",
     "gameName": "Roshi Jinchuriki Tứ Vĩ",
-    "characterName": "JINCHURIKY TỨ VĨ",
+    "characterName": "JINCHURIKI TỨ VĨ",
     "tiers": [
       {
         "num": 1,
@@ -4653,13 +4653,13 @@ window.DEFAULT_PARTNER_BONDS = {
     ],
     "updatedBy": "Sách nhẫn giả (beta.naruto-konoha.online)"
   },
-  "bonds:SSS:JINCHURIKY LỤC VĨ": {
-    "costKey": "bonds:SSS:JINCHURIKY LỤC VĨ",
+  "bonds:SSS:JINCHURIKI LỤC VĨ": {
+    "costKey": "bonds:SSS:JINCHURIKI LỤC VĨ",
     "kind": "bonds",
     "tier": "SSS",
     "gameRank": "SSS",
     "gameName": "Utakata Jinchuriki Lục Vĩ",
-    "characterName": "JINCHURIKY LỤC VĨ",
+    "characterName": "JINCHURIKI LỤC VĨ",
     "tiers": [
       {
         "num": 1,
@@ -4807,13 +4807,13 @@ window.DEFAULT_PARTNER_BONDS = {
     ],
     "updatedBy": "Sách nhẫn giả (beta.naruto-konoha.online)"
   },
-  "bonds:SSS:JINCHURIKY TAM VĨ": {
-    "costKey": "bonds:SSS:JINCHURIKY TAM VĨ",
+  "bonds:SSS:JINCHURIKI TAM VĨ": {
+    "costKey": "bonds:SSS:JINCHURIKI TAM VĨ",
     "kind": "bonds",
     "tier": "SSS",
     "gameRank": "SSS",
     "gameName": "Yagura Jinchuriki Tam Vĩ",
-    "characterName": "JINCHURIKY TAM VĨ",
+    "characterName": "JINCHURIKI TAM VĨ",
     "tiers": [
       {
         "num": 1,
@@ -4960,13 +4960,13 @@ window.DEFAULT_PARTNER_BONDS = {
     ],
     "updatedBy": "Sách nhẫn giả (beta.naruto-konoha.online)"
   },
-  "bonds:SSS:JINCHURIKY NHỊ VĨ": {
-    "costKey": "bonds:SSS:JINCHURIKY NHỊ VĨ",
+  "bonds:SSS:JINCHURIKI NHỊ VĨ": {
+    "costKey": "bonds:SSS:JINCHURIKI NHỊ VĨ",
     "kind": "bonds",
     "tier": "SSS",
     "gameRank": "SSS",
     "gameName": "Yugito Jinchuriki Nhị Vĩ",
-    "characterName": "JINCHURIKY NHỊ VĨ",
+    "characterName": "JINCHURIKI NHỊ VĨ",
     "tiers": [
       {
         "num": 1,
@@ -13370,11 +13370,11 @@ window.DEFAULT_PARTNER_COSTS = {
     ],
     "updatedBy": "Test thực tế in-game (Uchiha Obito SSP)"
   },
-  "char:SSS:JINCHURIKY CỬU VĨ": {
-    "costKey": "char:SSS:JINCHURIKY CỬU VĨ",
+  "char:SSS:JINCHURIKI CỬU VĨ": {
+    "costKey": "char:SSS:JINCHURIKI CỬU VĨ",
     "kind": "char",
     "tier": "SSS",
-    "characterName": "JINCHURIKY CỬU VĨ",
+    "characterName": "JINCHURIKI CỬU VĨ",
     "tiers": [
       {
         "label": "SSS+1",
@@ -14219,11 +14219,11 @@ window.DEFAULT_PARTNER_COSTS = {
     ],
     "updatedBy": "Test thực tế in-game (Naruto Jinchuriki Cửu Vĩ SSS)"
   },
-  "char:SSS:JINCHURIKY THẬP VĨ": {
-    "costKey": "char:SSS:JINCHURIKY THẬP VĨ",
+  "char:SSS:JINCHURIKI THẬP VĨ": {
+    "costKey": "char:SSS:JINCHURIKI THẬP VĨ",
     "kind": "char",
     "tier": "SSS",
-    "characterName": "JINCHURIKY THẬP VĨ",
+    "characterName": "JINCHURIKI THẬP VĨ",
     "tiers": [
       {
         "label": "SSS+1",

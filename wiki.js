@@ -17,16 +17,16 @@
     'phân-tích-đồng-hành/phân-tích-hanzo-s': { name: 'HANZO', tier: 'S' },
     'phân-tích-đồng-hành/phân-tích-hebi-sasuke': { name: 'HEBI SASUKE', tier: 'SS' },
     'phân-tích-đồng-hành/phân-tích-hidan': { name: 'HIDAN', tier: 'SS' },
-    'phân-tích-đồng-hành/phân-tích-jin1': { name: 'JINCHURIKY NHẤT VĨ', tier: 'SSS' },
-    'phân-tích-đồng-hành/phân-tích-jin2': { name: 'JINCHURIKY NHỊ VĨ', tier: 'SSS' },
-    'phân-tích-đồng-hành/phân-tích-jin3': { name: 'JINCHURIKY TAM VĨ', tier: 'SSS' },
-    'phân-tích-đồng-hành/phân-tích-jin4': { name: 'JINCHURIKY TỨ VĨ', tier: 'SSS' },
-    'phân-tích-đồng-hành/phân-tích-jin5': { name: 'JINCHURIKY NGŨ VĨ', tier: 'SSS' },
-    'phân-tích-đồng-hành/phân-tích-jin6': { name: 'JINCHURIKY LỤC VĨ', tier: 'SSS' },
-    'phân-tích-đồng-hành/phân-tích-jin7': { name: 'JINCHURIKY THẤT VĨ', tier: 'SSS' },
-    'phân-tích-đồng-hành/phân-tích-jin8': { name: 'JINCHURIKY BÁT VĨ', tier: 'SSS' },
-    'phân-tích-đồng-hành/phân-tích-jin9': { name: 'JINCHURIKY CỬU VĨ', tier: 'SSS' },
-    'phân-tích-đồng-hành/phân-tích-jin10': { name: 'JINCHURIKY THẬP VĨ', tier: 'SSS' },
+    'phân-tích-đồng-hành/phân-tích-jin1': { name: 'JINCHURIKI NHẤT VĨ', tier: 'SSS' },
+    'phân-tích-đồng-hành/phân-tích-jin2': { name: 'JINCHURIKI NHỊ VĨ', tier: 'SSS' },
+    'phân-tích-đồng-hành/phân-tích-jin3': { name: 'JINCHURIKI TAM VĨ', tier: 'SSS' },
+    'phân-tích-đồng-hành/phân-tích-jin4': { name: 'JINCHURIKI TỨ VĨ', tier: 'SSS' },
+    'phân-tích-đồng-hành/phân-tích-jin5': { name: 'JINCHURIKI NGŨ VĨ', tier: 'SSS' },
+    'phân-tích-đồng-hành/phân-tích-jin6': { name: 'JINCHURIKI LỤC VĨ', tier: 'SSS' },
+    'phân-tích-đồng-hành/phân-tích-jin7': { name: 'JINCHURIKI THẤT VĨ', tier: 'SSS' },
+    'phân-tích-đồng-hành/phân-tích-jin8': { name: 'JINCHURIKI BÁT VĨ', tier: 'SSS' },
+    'phân-tích-đồng-hành/phân-tích-jin9': { name: 'JINCHURIKI CỬU VĨ', tier: 'SSS' },
+    'phân-tích-đồng-hành/phân-tích-jin10': { name: 'JINCHURIKI THẬP VĨ', tier: 'SSS' },
     'phân-tích-đồng-hành/phân-tích-kabuto': { name: 'KABUTO TIÊN NHÂN HOÀN CHỈNH', tier: 'SSS' },
     'phân-tích-đồng-hành/phân-tích-uchiha-madara': { name: 'UCHIHA MADARA', tier: 'SSS' },
     'phân-tích-đồng-hành/phân-tích-otsutsuki-madara': { name: 'ŌTSUTSUKI MADARA', tier: 'SSS' },
@@ -141,7 +141,7 @@
       }
       if (up.includes('THẬP VĨ')) {
         return {
-          profileKey: 'char:SSS:JINCHURIKY THẬP VĨ',
+          profileKey: 'char:SSS:JINCHURIKI THẬP VĨ',
           label: 'Hạng SSS · Obito Thập Vĩ',
           special: true,
           materials: ['Danh vọng', 'Điểm chiêu mộ', 'Cuộn (SSS)', 'Tinh túy vĩ thú'],
@@ -150,7 +150,7 @@
       }
       if (up.includes('CỬU VĨ')) {
         return {
-          profileKey: 'char:SSS:JINCHURIKY CỬU VĨ',
+          profileKey: 'char:SSS:JINCHURIKI CỬU VĨ',
           label: 'Hạng SSS · Naruto Cửu Vĩ',
           special: true,
           materials: ['Danh vọng', 'Điểm chiêu mộ', 'Cuộn (SSS)', 'Tinh túy vĩ thú', 'Thẻ chiêu mộ đồng đội S ngẫu nhiên'],
