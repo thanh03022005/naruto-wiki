@@ -1,5 +1,5 @@
 /**
- * Dữ liệu toàn bộ 103 nhiệm vụ và phần thưởng (Giai đoạn 1 & Giai đoạn 2).
+ * Dữ liệu toàn bộ 119 nhiệm vụ và phần thưởng (Giai đoạn 1, 2 & 3).
  * Không cần sửa file này khi viết hướng dẫn — hãy dùng nút "Sửa hướng dẫn" trên trang web
  * rồi tải về `guides.js`, hoặc chỉnh trực tiếp file `guides.js`.
  */
@@ -15,6 +15,12 @@ window.QUEST_PHASES = [
     name: 'Giai đoạn 2 · Thăng tiến',
     shortName: 'GĐ 2 · Thăng tiến',
     description: '5 chương thăng tiến tích lũy điểm thưởng và mảnh Thẻ chiêu mộ [Obito Cuồng Nộ].'
+  },
+  {
+    id: 'p3',
+    name: 'Giai đoạn 3 · Hồi kết',
+    shortName: 'GĐ 3 · Hồi kết',
+    description: '15 nhiệm vụ Hồi kết và mốc tổng kết H.M thưởng Khế ước Bát Vĩ, Khế ước Cửu Vĩ & Thức tỉnh Susanoo Indra.'
   }
 ];
 
@@ -30,7 +36,8 @@ window.QUEST_GROUPS = [
   { id: 'P2', phaseId: 'p2', title: 'Chương 2. Bí Truyền', shortTitle: 'Ch.2 Bí Truyền', schedule: 'Giai đoạn 2' },
   { id: 'P3', phaseId: 'p2', title: 'Chương 3. Giác Ngộ', shortTitle: 'Ch.3 Giác Ngộ', schedule: 'Giai đoạn 2' },
   { id: 'P4', phaseId: 'p2', title: 'Chương 4. Tinh túy', shortTitle: 'Ch.4 Tinh túy', schedule: 'Giai đoạn 2' },
-  { id: 'P5', phaseId: 'p2', title: 'Chương 5. Truy dấu Obito', shortTitle: 'Ch.5 Truy dấu Obito', schedule: 'Giai đoạn 2' }
+  { id: 'P5', phaseId: 'p2', title: 'Chương 5. Truy dấu Obito', shortTitle: 'Ch.5 Truy dấu Obito', schedule: 'Giai đoạn 2' },
+  { id: 'H', phaseId: 'p3', title: 'Hồi kết', shortTitle: 'H. Hồi kết', schedule: 'Giai đoạn 3' }
 ];
 
 // Helper tạo object phần thưởng gọn nhẹ
@@ -679,5 +686,115 @@ window.QUESTS = [
     desc: 'Hoàn thành 5 việc của chương, xong cả Giai đoạn 2.',
     counter: '5 việc của chương',
     rewards: [r('Kinh nghiệm', 1, 250000000), r('Tinh túy lục đạo', 250701, 2000), r('Tinh túy vĩ thú', 250702, 2000), r('Quyển Bí Truyền', 900301, 5), r('Tinh Thể Giác Ngộ', 900302, 50), r('Cuộn (SS)', 250504, 50), r('Thẻ chiêu mộ [Obito Cuồng Nộ]', 90911, 3), r('Ramen: 200 tinh thần', 260033, 2)]
+  },
+
+  // ==================== GIAI ĐOẠN 3 · HỒI KẾT ====================
+  {
+    id: 'H.1', groupId: 'H', phaseId: 'p3', title: 'Trận cuối', edited: false,
+    desc: 'Đánh 20 trận Đấu trường.',
+    counter: 'arena.finish ×20 (từ lúc Hồi kết mở)',
+    rewards: [r('Kinh nghiệm', 1, 300000000), r('Tinh túy lục đạo', 250701, 2000), r('Tinh túy vĩ thú', 250702, 2000), r('Điểm kỹ năng', 4, 40000), r('Cuộn (SS)', 250504, 20), r('Bạc', 2, 80000000), r('Danh vọng', 6, 8000000), r('Lễ Kim', 5, 200)]
+  },
+  {
+    id: 'H.2', groupId: 'H', phaseId: 'p3', title: 'Ashikase', edited: false,
+    desc: 'Đeo Ashikase 3 lần.',
+    counter: 'ashikase.equip ×3 (từ lúc Hồi kết mở)',
+    rewards: [r('Kinh nghiệm', 1, 300000000), r('Tinh túy lục đạo', 250701, 2000), r('Tinh túy vĩ thú', 250702, 2000), r('Điểm kỹ năng', 4, 40000), r('Cuộn (SS)', 250504, 20), r('Bạc', 2, 80000000), r('Danh vọng', 6, 8000000), r('Lễ Kim', 5, 200)]
+  },
+  {
+    id: 'H.3', groupId: 'H', phaseId: 'p3', title: 'Rèn binh khí', edited: false,
+    desc: 'Cường hóa trang bị 40 lần.',
+    counter: 'equipment.enhance ×40 (từ lúc Hồi kết mở)',
+    rewards: [r('Kinh nghiệm', 1, 300000000), r('Tinh túy lục đạo', 250701, 2000), r('Tinh túy vĩ thú', 250702, 2000), r('Điểm kỹ năng', 4, 40000), r('Cuộn (SS)', 250504, 20), r('Bạc', 2, 80000000), r('Danh vọng', 6, 8000000), r('Lễ Kim', 5, 200)]
+  },
+  {
+    id: 'H.4', groupId: 'H', phaseId: 'p3', title: 'Đội hình', edited: false,
+    desc: 'Nâng bậc đồng hành 40 lần.',
+    counter: 'partners.upgrade ×40 (từ lúc Hồi kết mở)',
+    rewards: [r('Kinh nghiệm', 1, 300000000), r('Tinh túy lục đạo', 250701, 2000), r('Tinh túy vĩ thú', 250702, 2000), r('Điểm kỹ năng', 4, 40000), r('Cuộn (SS)', 250504, 20), r('Bạc', 2, 80000000), r('Danh vọng', 6, 8000000), r('Lễ Kim', 5, 200)]
+  },
+  {
+    id: 'H.5', groupId: 'H', phaseId: 'p3', title: 'Đỉnh tháp', edited: false,
+    desc: 'Thắng 30 tầng Tháp.',
+    counter: 'tower.finish ×30 (từ lúc Hồi kết mở)',
+    rewards: [r('Kinh nghiệm', 1, 300000000), r('Tinh túy lục đạo', 250701, 2000), r('Tinh túy vĩ thú', 250702, 2000), r('Điểm kỹ năng', 4, 40000), r('Cuộn (SS)', 250504, 20), r('Bạc', 2, 80000000), r('Danh vọng', 6, 8000000), r('Lễ Kim', 5, 200)]
+  },
+  {
+    id: 'H.6', groupId: 'H', phaseId: 'p3', title: 'Bản đồ thế giới', edited: false,
+    desc: 'Thắng 25 lần ải Bản đồ thế giới.',
+    counter: 'dungeons.finish ×25 (từ lúc Hồi kết mở)',
+    rewards: [r('Kinh nghiệm', 1, 300000000), r('Tinh túy lục đạo', 250701, 2000), r('Tinh túy vĩ thú', 250702, 2000), r('Điểm kỹ năng', 4, 40000), r('Cuộn (SS)', 250504, 20), r('Bạc', 2, 80000000), r('Danh vọng', 6, 8000000), r('Lễ Kim', 5, 200)]
+  },
+  {
+    id: 'H.7', groupId: 'H', phaseId: 'p3', title: 'Cốt truyện', edited: false,
+    desc: 'Thắng 50 mục Phó bản cốt truyện.',
+    counter: 'story-dungeons.sections.finish ×50 (từ lúc Hồi kết mở)',
+    rewards: [r('Kinh nghiệm', 1, 300000000), r('Tinh túy lục đạo', 250701, 2000), r('Tinh túy vĩ thú', 250702, 2000), r('Điểm kỹ năng', 4, 40000), r('Cuộn (SS)', 250504, 20), r('Bạc', 2, 80000000), r('Danh vọng', 6, 8000000), r('Lễ Kim', 5, 200)]
+  },
+  {
+    id: 'H.8', groupId: 'H', phaseId: 'p3', title: 'Chiến dịch', edited: false,
+    desc: 'Thắng 25 lượt Chiến dịch.',
+    counter: 'campaigns.run.finish ×25 (từ lúc Hồi kết mở)',
+    rewards: [r('Kinh nghiệm', 1, 300000000), r('Tinh túy lục đạo', 250701, 2000), r('Tinh túy vĩ thú', 250702, 2000), r('Điểm kỹ năng', 4, 40000), r('Cuộn (SS)', 250504, 20), r('Bạc', 2, 80000000), r('Danh vọng', 6, 8000000), r('Lễ Kim', 5, 200)]
+  },
+  {
+    id: 'H.9', groupId: 'H', phaseId: 'p3', title: 'Tinh anh', edited: false,
+    desc: 'Thắng 25 chương Tinh anh.',
+    counter: 'elite.finish ×25 (từ lúc Hồi kết mở)',
+    rewards: [r('Kinh nghiệm', 1, 300000000), r('Tinh túy lục đạo', 250701, 2000), r('Tinh túy vĩ thú', 250702, 2000), r('Điểm kỹ năng', 4, 40000), r('Cuộn (SS)', 250504, 20), r('Bạc', 2, 80000000), r('Danh vọng', 6, 8000000), r('Lễ Kim', 5, 200)]
+  },
+  {
+    id: 'H.10', groupId: 'H', phaseId: 'p3', title: 'Săn Akatsuki', edited: false,
+    desc: 'Đánh boss Akatsuki 12 lần.',
+    counter: 'events.fight ×12 (từ lúc Hồi kết mở)',
+    rewards: [r('Kinh nghiệm', 1, 300000000), r('Tinh túy lục đạo', 250701, 2000), r('Tinh túy vĩ thú', 250702, 2000), r('Điểm kỹ năng', 4, 40000), r('Cuộn (SS)', 250504, 20), r('Bạc', 2, 80000000), r('Danh vọng', 6, 8000000), r('Lễ Kim', 5, 200)]
+  },
+  {
+    id: 'H.11', groupId: 'H', phaseId: 'p3', title: 'Nhẫn giới đại chiến', edited: false,
+    desc: 'Đánh 15 trận cứ điểm Chiến nhẫn giới.',
+    counter: 'ninja-war.strongholds.challenge ×15 (từ lúc Hồi kết mở)',
+    rewards: [r('Kinh nghiệm', 1, 300000000), r('Tinh túy lục đạo', 250701, 2000), r('Tinh túy vĩ thú', 250702, 2000), r('Điểm kỹ năng', 4, 40000), r('Cuộn (SS)', 250504, 20), r('Bạc', 2, 80000000), r('Danh vọng', 6, 8000000), r('Lễ Kim', 5, 200)]
+  },
+  {
+    id: 'H.12', groupId: 'H', phaseId: 'p3', title: 'Đường thủy', edited: false,
+    desc: 'Đưa hoặc cướp thuyền 6 lần.',
+    counter: 'escort.start/escort.rob ×6 (từ lúc Hồi kết mở)',
+    rewards: [r('Kinh nghiệm', 1, 300000000), r('Tinh túy lục đạo', 250701, 2000), r('Tinh túy vĩ thú', 250702, 2000), r('Điểm kỹ năng', 4, 40000), r('Cuộn (SS)', 250504, 20), r('Bạc', 2, 80000000), r('Danh vọng', 6, 8000000), r('Lễ Kim', 5, 200)]
+  },
+  {
+    id: 'H.13', groupId: 'H', phaseId: 'p3', title: 'Bát môn', edited: false,
+    desc: 'Luyện Bát môn 40 lần.',
+    counter: 'bamen.train ×40 (từ lúc Hồi kết mở)',
+    rewards: [r('Kinh nghiệm', 1, 300000000), r('Tinh túy lục đạo', 250701, 2000), r('Tinh túy vĩ thú', 250702, 2000), r('Điểm kỹ năng', 4, 40000), r('Cuộn (SS)', 250504, 20), r('Bạc', 2, 80000000), r('Danh vọng', 6, 8000000), r('Lễ Kim', 5, 200)]
+  },
+  {
+    id: 'H.14', groupId: 'H', phaseId: 'p3', title: 'Con đường Hokage', edited: false,
+    desc: 'Nhận 10 việc Con đường Hokage.',
+    counter: 'hokage-road.tasks.claim ×10 (từ lúc Hồi kết mở)',
+    rewards: [r('Kinh nghiệm', 1, 300000000), r('Tinh túy lục đạo', 250701, 2000), r('Tinh túy vĩ thú', 250702, 2000), r('Điểm kỹ năng', 4, 40000), r('Cuộn (SS)', 250504, 20), r('Bạc', 2, 80000000), r('Danh vọng', 6, 8000000), r('Lễ Kim', 5, 200)]
+  },
+  {
+    id: 'H.15', groupId: 'H', phaseId: 'p3', title: 'Khảm ngọc', edited: false,
+    desc: 'Khảm đá quý 25 lần.',
+    counter: 'gems.inlay ×25 (từ lúc Hồi kết mở)',
+    rewards: [r('Kinh nghiệm', 1, 300000000), r('Tinh túy lục đạo', 250701, 2000), r('Tinh túy vĩ thú', 250702, 2000), r('Điểm kỹ năng', 4, 40000), r('Cuộn (SS)', 250504, 20), r('Bạc', 2, 80000000), r('Danh vọng', 6, 8000000), r('Lễ Kim', 5, 200)]
+  },
+  {
+    id: 'H.M', groupId: 'H', phaseId: 'p3', title: 'Hồi kết', edited: false, milestone: true,
+    desc: 'Hoàn thành 15 việc của Hồi kết.',
+    counter: '15 việc của chương',
+    rewards: [
+      r('Kinh nghiệm', 1, 4600000000),
+      r('Tinh túy lục đạo', 250701, 20000),
+      r('Tinh túy vĩ thú', 250702, 20000),
+      r('Điểm kỹ năng', 4, 400000),
+      r('Cuộn (SS)', 250504, 200),
+      r('Bạc', 2, 800000000),
+      r('Danh vọng', 6, 80000000),
+      r('Lễ Kim', 5, 2000),
+      r('Khế ước Bát Vĩ', 295047, 1),
+      r('Khế ước Cửu Vĩ', 295048, 1),
+      r('Thức tỉnh Susanoo Indra', 900105, 1)
+    ]
   }
 ];

@@ -7,7 +7,7 @@ Trang web tĩnh (thuần HTML/CSS/JS, không cần build tool). Có thể mở t
   - Trang **Build Đồng hành (`p40`)**: bảng tổng quan Trang bị Lục Đạo (Lv 50 / 90 / 100), 4 nhóm build (*Main*, *Full Sát Thương*, *Không có CC*, *Tank Dame có CC*), chip đồng hành bấm nhảy thẳng sang bài phân tích tương ứng.
   - Các bài **Phân tích đồng hành (`p41`–`p47`)**: bố cục đồng bộ, thẻ kỹ năng 1–4, Ưu/Nhược điểm, nút mở nhanh **Giá nâng bậc** & **Duo Builder**.
   - Công cụ **Tính Build & Ghép cặp Đồng hành (`p40b` — Duo Builder)**: tính tài nguyên nâng bậc, Huyết kế, gợi ý Đồng hành 2 theo % tương thích Thiên phú, **lưu preset đội hình** (`localStorage`) và **copy link chia sẻ** (`#page-p40b&duo=...`).
-- **`quests.html`** — **Cẩm nang 103 Nhiệm vụ & Phần thưởng** (tìm kiếm, lọc, sửa hướng dẫn, đính kèm video, lịch sử phiên bản).
+- **`quests.html`** — **Cẩm nang 119 Nhiệm vụ & Phần thưởng** (Giai đoạn 1, 2 & 3; tìm kiếm, lọc theo phần thưởng, checklist, sửa hướng dẫn, đính kèm video, lịch sử phiên bản).
 - **`videos.html`** — **Thư viện Video** (nhúng YouTube, Vimeo, Google Drive, MP4/WebM trực tiếp).
 
 ## 2. Cấu trúc file chính

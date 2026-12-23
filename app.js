@@ -730,6 +730,8 @@
     document.getElementById('countAll').textContent = total;
     document.getElementById('countP1').textContent = QUESTS.filter(q => q.phaseId === 'p1').length;
     document.getElementById('countP2').textContent = QUESTS.filter(q => q.phaseId === 'p2').length;
+    const countP3El = document.getElementById('countP3');
+    if (countP3El) countP3El.textContent = QUESTS.filter(q => q.phaseId === 'p3').length;
 
     const dismissed = localStorage.getItem(LS_BANNER_KEY) === '1';
     const banner = document.getElementById('introBanner');
