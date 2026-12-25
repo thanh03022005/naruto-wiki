@@ -3,6 +3,7 @@
 
   const GOLD_EVENTS = [
     { name: 'Điểm Đấu trường', windows: [[0, 0, 23, 55]], timeText: '00:00 – 23:55', reward: 'Danh vọng (tối đa 36.000/ngày + 3.000 khi hạ hết bảng)' },
+    { name: 'Đại chiến Bang hội (Lv.35+)', windows: [[0, 15, 0, 45]], timeText: '00:15 – 00:45', reward: 'Hộp quà (Bạc, Bí thuật, Danh vọng) + BXH tuần' },
     { name: 'Đại Chiến Làng Lá', windows: [[1, 0, 1, 30], [14, 0, 14, 30], [17, 0, 17, 30]], timeText: '01:00 · 14:00 · 17:00', reward: 'Konoha vs Akatsuki (bảng Lv.30–49 & Lv.50+)' },
     { name: 'Boss Akatsuki (Konan / Pain)', windows: [[6, 0, 6, 30]], timeText: '06:00', reward: 'EXP + Danh vọng theo sát thương gây ra' },
     { name: 'Boss Akatsuki (Itachi / Kisame)', windows: [[8, 0, 8, 30], [21, 0, 21, 30]], timeText: '08:00 · 21:00', reward: 'EXP + Danh vọng theo sát thương gây ra' },
@@ -12,7 +13,7 @@
     { name: 'Uchiha Phản Tộc', windows: [[12, 0, 12, 30], [18, 30, 19, 0]], timeText: '12:00–12:30 · 18:30–19:00', reward: 'Thưởng sự kiện theo đợt' },
     { name: 'Thuyền kho báu (x3)', windows: [[15, 0, 16, 0], [21, 0, 22, 0]], timeText: '15:00–16:00 · 21:00–22:00', reward: 'Bạc & Danh vọng x3 (Vàng đi route 4, Tím đi route 5)' },
     { name: 'Boss Akatsuki (Kakuzu / Hidan)', windows: [[18, 0, 18, 30]], timeText: '18:00', reward: 'EXP + Danh vọng theo sát thương gây ra' },
-    { name: 'Boss Bang hội', windows: [[19, 0, 20, 30]], timeText: '19:00–20:30', reward: 'EXP, Danh vọng & Quà bang' },
+    { name: 'Boss Bang hội (Lv.30+)', windows: [[19, 0, 20, 30]], timeText: '19:00–20:30', reward: 'Dấu ấn hiến tế, Bạc, Bí thuật, DV (cần ở bang ≥ 48h)' },
     { name: 'Nhẫn Giới Đại Chiến (x8)', windows: [[20, 0, 22, 0]], timeText: '20:00–22:00', reward: 'Quà chiếm Nhẫn giới x8 (tối đa 4 tiếng/lần)' },
     { name: 'Boss Akatsuki (Zetsu / Tobi)', windows: [[23, 0, 23, 30]], timeText: '23:00', reward: 'EXP + Danh vọng theo sát thương gây ra' }
   ];
@@ -173,7 +174,8 @@
       label: 'Tiền tệ & Hợp thành',
       currency: 'Quy tắc chung',
       items: [
-        ['Hợp thành (Trang bị, Đá quý, Nguyên liệu, Thần khí)', '5 món cùng phẩm chất → 1 món bậc cao hơn', 'Tỷ lệ cơ bản 80% · Đạt VIP 4 lên 100%'],
+        ['Hợp thành (Trang bị, Đá quý, Thần khí)', '5 món cùng phẩm chất → 1 món bậc cao hơn (80% / VIP 4: 100%)', 'Thất bại chỉ mất 4 món phụ; đồ khảm đá không ghép được; hoàn lại Bạc cường hóa'],
+        ['Chế tạo Thần khí (Lv.50 & Lv.80)', 'Kéo công thức từ Túi đồ vào tab Thần khí', 'Giữ nguyên cấp cường hóa chuyển sang Thần khí'],
         ['Lệnh 5 cấp (Trắng → Xanh lá → Dương → Tím → Vàng)', 'Tỷ lệ ghép 3:1', '3 Trắng = 1 Xanh lá ... 3 Tím = 1 Vàng'],
         ['Tinh túy Lục Đạo ↔ Tinh túy Vĩ Thú', '2 TTLĐ = 1 TTVT', 'Hoặc 100 Quyển chiêu mộ ĐH / 1 Tsukuyomi = 1 TTLĐ'],
         ['Đổi Thiên Địa Ngọc Bài', 'Farm Hoang mạc Lục Đạo + Nhiệm vụ', 'Ưu tiên Cuộn SS (20) hoặc Thẻ S đặc biệt (100)'],
@@ -444,15 +446,17 @@
                 <ul>
                   <li><strong>Đấu trường:</strong> Giới hạn nhận <strong>36.000 Danh vọng/ngày</strong>. Hạ hết 6 đối thủ được thưởng thêm <strong>3.000 Danh vọng</strong>; Hạng 1 ngày nhận <code>120.000 DV + 3,6 tr EXP + 1 Huy hiệu Vĩ Thú + 1 Rương Vàng</code>. Máu giữ qua trận (<code>&gt;80%</code> tính đầy, thua còn <code>20%</code>).</li>
                   <li><strong>Liên trảm Đấu trường:</strong> Mốc chuỗi hạ gục <code>3 / 5 / 10 / 15 / 20 / 30 / 50 / 99</code> thưởng EXP (360k → 12,96 tr), Cuộn (B) và 1–30 Điểm Đấu trường (mốc 99 nhận danh hiệu).</li>
-                  <li><strong>Nông trại (Xã hội):</strong> Có thanh <strong>300/300 Sức sống</strong> dùng sản xuất Lễ Kim &amp; Bạc hằng ngày, rất quan trọng cho dân cày chay.</li>
+                  <li><strong>Nông trại (Lv.13, Xã hội):</strong> <strong>300/300 Sức sống</strong>, tối đa <strong>12 ô đất</strong>. Cây chín sau <code>08:00:00</code> (quá 24h sẽ thối), thu 5 quả = <code>2.500 Bạc + 2 Linh thú quả</code>; <strong>Cây kinh nghiệm</strong> cho <code>24.000 EXP</code>.</li>
+                  <li><strong>Bang hội (Lv.28):</strong> Phí lập <code>1.000.000 Bạc</code>. <strong>Boss Bang hội</strong> (Lv.30, 19:00–20:30) cần ở bang <strong>đủ 48 giờ</strong> mới nhận thưởng; <strong>Đại chiến Bang hội</strong> (Lv.35) mở 00:15–00:45.</li>
                 </ul>
               </div>
               <div class="tl-mistake-card">
-                <h4>🐱 Mèo May Mắn &amp; Kế Hoạch Phát Triển</h4>
+                <h4>🐱 Mèo May Mắn, Kho Báu &amp; Vượt Ải</h4>
                 <ul>
-                  <li><strong>Mèo may mắn:</strong> Số lượt quay tăng theo cấp VIP (2 → 200 lượt), là nguồn thu Bạc số lượng lớn để cường hóa &amp; mua gói biến hình.</li>
-                  <li><strong>Kế hoạch phát triển:</strong> Gồm 2 gói đầu tư <strong>1.888 NB</strong> và <strong>5.888 NB</strong>, hoàn trả <strong>250%–300%</strong> giá trị theo các mốc cấp từ <strong>Lv.30 đến Lv.65</strong>.</li>
-                  <li><strong>Đại Hải Trình (5 đảo):</strong> <em>Đảo Rùa, Đảo Ruru, Căn cứ, Đảo Lốc, Đảo Quặng</em> (mặc định 3 lượt săn/ngày, 4 lượt cướp/ngày, 3 lượt giúp bạn/ngày; giờ vàng x3 từ 15h–16h &amp; 21h–22h).</li>
+                  <li><strong>Mèo may mắn &amp; Kế hoạch phát triển:</strong> Mèo quay 2 → 200 lượt theo VIP; 2 gói đầu tư <strong>1.888 NB</strong> &amp; <strong>5.888 NB</strong> hoàn <strong>250%–300%</strong> từ Lv.30–65.</li>
+                  <li><strong>Đại Hải Trình / Săn kho báu (Lv.41):</strong> 5 đảo (<em>Đảo Rùa, Đảo Ruru, Căn cứ, Đảo Lốc, Đảo Quặng</em>). Bị cướp tối đa <strong>2 lần/chuyến</strong> (mất <strong>20%</strong> thưởng/lần); bạn hộ tống nhận <strong>10% DV</strong> nếu thuyền không bị cướp.</li>
+                  <li><strong>Hành trình Nhẫn giả (Lv.25, 500 sao):</strong> 8 mốc rương sao (<code>30 / 60 / 100 / 150 / 210 / 280 / 380 / 500</code>) nhận Bạc &amp; Lễ Kim, reset 0:00.</li>
+                  <li><strong>Đua Top Vượt Ải (45 sao/chương):</strong> Top 10 vượt 5★ toàn chương nhận ngẫu nhiên đồ <strong>SSS Tân Thủ</strong> (Trang phục / Đai lưng / Dây chuyền Tân Thủ); mốc 20 sao Chương 1 nhận <code>10.000 Bạc + Đai lưng Tân Thủ</code>.</li>
                 </ul>
               </div>
             </div>
@@ -502,6 +506,36 @@
                   ${gems.map(g => `<tr><td>${g[0]}</td><td><strong>${esc(g[1])}</strong></td><td>${esc(g[2])}</td></tr>`).join('')}
                 </tbody>
               </table>
+            </div>
+          </div>
+        </section>`;
+    }
+
+    if (slug === 'thông-tin-cơ-bản/item-cơ-bản-tác-vụ-cơ-bản-của-game') {
+      return `
+        <section class="wiki-sec-card" id="addon-training-synthesis">
+          <div class="wiki-sec-card-head">
+            <h3><span class="wiki-sec-num">⚒️</span><span>Bồi Dưỡng, Truyền Thừa, Chất Lượng Trang Bị &amp; Hợp Thành</span></h3>
+          </div>
+          <div class="wiki-sec-body">
+            <div class="tl-mistakes-grid">
+              <div class="tl-mistake-card is-tip">
+                <h4>💪 Bồi Dưỡng &amp; Truyền Thừa Đồng Hành</h4>
+                <ul>
+                  <li><strong>Bồi dưỡng:</strong> Tăng 4 dòng chỉ số gốc, giới hạn tối đa = <code>5 × Cấp nhân vật chính</code> (Lv.120 tối đa <code>600</code>). Tốn <strong>Phong Ấn Câu Ngọc</strong> hoặc <strong>5 LK / 5 NB</strong> mỗi lần.</li>
+                  <li><strong>Truyền thừa (từ Lv.50, đồng hành B+):</strong> <strong>Huyết kế của 2 đồng hành đổi chỗ cho nhau</strong>; tài nguyên nâng bậc hoàn qua Hộp thư, Bát Môn hoàn về kho.</li>
+                  <li><strong>Truyền thừa thường (2.000.000 Bạc):</strong> Chuyển <strong>80%</strong> điểm Bồi dưỡng &amp; Bát Môn.</li>
+                  <li><strong>Truyền thừa hoàn mỹ (2.000 LK/NB + VIP 9):</strong> Chuyển <strong>100%</strong> điểm Bồi dưỡng &amp; Bát Môn.</li>
+                </ul>
+              </div>
+              <div class="tl-mistake-card">
+                <h4>✨ Chất Lượng Trang Bị &amp; Hợp Thành / Thần Khí</h4>
+                <ul>
+                  <li><strong>Chất lượng (Cường hóa → Chất lượng):</strong> Cộng % toàn bộ thuộc tính trang bị: <code>B +5%</code> · <code>A +8%</code> · <code>S +12%</code> · <code>SS +15%</code> · <code>SSS +20%</code>.</li>
+                  <li><strong>Hợp thành Trang bị:</strong> Ghép 5 món cùng màu (<code>80%</code> thường, <strong>VIP 4 đạt 100%</strong>). Cấp cường hóa về 0 nhưng <strong>hoàn lại Bạc đã cường hóa</strong>; thất bại chỉ mất 4 món phụ; đồ đã khảm đá không ghép được.</li>
+                  <li><strong>Chế tạo Thần khí:</strong> Dùng công thức trong Túi đồ cho trang bị vàng <strong>cấp 50 &amp; 80</strong>, <strong>giữ nguyên cấp cường hóa</strong> chuyển sang Thần khí.</li>
+                </ul>
+              </div>
             </div>
           </div>
         </section>`;
@@ -620,8 +654,12 @@
       return 'Da quy tan cong choang phong thu nhan thuat vat ly sinh luc deo dai chinh xac pha kich chakra cap 12';
     }
     if (slug === 'thông-tin-cơ-bản/how-to-cày') {
-      return 'Dau truong 36000 danh vong lien tram nong trai 300 suc song meo may man ke hoach phat trien 1888 5888 nb Thap That Lac 100 tang Dai Hai Trinh Dao Rua';
+      return 'Dau truong 36000 danh vong lien tram nong trai 300 suc song 12 o dat meo may man ke hoach phat trien 1888 5888 nb Thap That Lac 100 tang Dai Hai Trinh Dao Rua Bang hoi 48h Hanh trinh Nhan gia 500 sao SSS Tan Thu';
     }
+    if (slug === 'thông-tin-cơ-bản/item-cơ-bản-tác-vụ-cơ-bản-của-game') {
+      return 'Boi duong Phong An Cau Ngoc Truyen thua 2000000 Bac hoan my VIP 9 Chat luong trang bi B 5% A 8% S 12% SS 15% SSS 20% Hop thanh Than khi cap 50 80';
+    }
+
     return '';
   }
 
