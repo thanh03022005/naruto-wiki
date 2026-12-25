@@ -20286,7 +20286,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "text",
-        "text": "1. Mỗi hiệp hồi phục 8% HP ( tối đa 30k)"
+        "text": "1. Mỗi hiệp hồi phục 8% HP (tối đa 30k); Công kỹ năng tăng thêm đúng bằng chỉ số Né đòn (10.000 Né → +10.000 Công kỹ năng)."
       },
       {
         "type": "text",
@@ -23477,7 +23477,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "text",
-        "text": "1. Công tuyệt kỹ, phòng tuyệt kỹ và chakra +15%"
+        "text": "1. Công tuyệt kỹ, phòng tuyệt kỹ và chakra +15%; phản 15% sát thương nhận vào lên đối thủ."
       },
       {
         "type": "text",
@@ -23630,7 +23630,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "text",
-        "text": "285% công tuyệt kỹ. 50% choáng kẻ địch 1 lượt, giảm 1000 né tránh của kẻ địch 5 lượt."
+        "text": "Thủy Long Đạn: 285% công tuyệt kỹ. 50% choáng kẻ địch 1 lượt, giảm 1.500 Chính xác của mục tiêu trong 2 lượt."
       },
       {
         "type": "text",
@@ -23686,7 +23686,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "text",
-        "text": "2. Lỗi"
+        "text": "2. Liên Bạo Vô Hạn: Mỗi lần hồi sinh (dù bằng chiêu 4 hay cấm thuật Hồi sinh): hồi 80% Sinh lực và 80% Chakra, kèm Bạo kích +8.000, Tất sát +4.000 trong 2 lượt."
       },
       {
         "type": "heading",
@@ -23863,19 +23863,19 @@ window.WIKI_PAGES = [
       },
       {
         "type": "text",
-        "text": "3. Nhẫn, thể, ảo + 30%"
+        "text": "3. Nhẫn, thể, ảo + 40%"
       },
       {
         "type": "text",
-        "text": "4.Tài năng + 35% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)"
+        "text": "4. Tài năng + 45% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)"
       },
       {
         "type": "text",
-        "text": "HP + 15%"
+        "text": "HP + 20%"
       },
       {
         "type": "text",
-        "text": "Chakra+85"
+        "text": "Chakra+100"
       },
       {
         "type": "text",
