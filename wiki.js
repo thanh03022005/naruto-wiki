@@ -2513,7 +2513,7 @@
         title: 'Mở nhóm Akatsuki SS & Tối ưu Đá quý / Bát môn',
         badge: 'Early–Mid',
         badgeCls: 'badge-guided',
-        summary: 'Bắt đầu chiêu mộ đồng hành SS giá rẻ (nhóm Akatsuki không tốn Tinh túy lục đạo).',
+        summary: 'Bắt đầu chiêu mộ đồng hành SS (nhóm Akatsuki dùng 50 Tinh túy lục đạo/bậc, tổng 23.250 TTLĐ lên +30).',
         tasks: [
           'Ưu tiên nhóm Akatsuki SS (Hidan, Deidara, Tobi, Zetsu, Sasori) để dễ lên bậc.',
           'Hoàn thiện Bát môn chính (Chính xác + Né tránh cho Hanzo đánh boss).',
@@ -2762,8 +2762,8 @@
       { id: 'onoki', name: 'Onoki (Tsuchikage)', tier: 'SS', pid: 'p67', note: 'Đa dụng, dùng tốt Full DPS lẫn Tank CC', syn: 'Đồ Thể 9x', ctr: 'End-game SSS', ranks: { all: 'A', pvp: 'A', boss: 'B', early: 'S' } },
       { id: 'narss', name: 'Naruto Cửu Vĩ', tier: 'SS', pid: 'p60', note: 'DPS liên kích mạnh, hợp đồ Ảo 90', syn: 'Đồ Ảo 90', ctr: 'Phản dame', ranks: { all: 'A', pvp: 'A', boss: 'A', early: 'S' } },
       { id: 'hebi', name: 'Hebi Sasuke', tier: 'SS', pid: 'p47', note: 'SS Lục Đạo 50, dễ nâng hơn SS thường', syn: 'Đồ 9x', ctr: 'End-game SSS', ranks: { all: 'A', pvp: 'A', boss: 'B', early: 'S+' } },
-      { id: 'hidan', name: 'Hidan', tier: 'SS', pid: 'p46', note: 'Akatsuki rẻ, không tốn TTLĐ nhiều như SS thường', syn: 'Akatsuki', ctr: 'End-game SSS', ranks: { all: 'A', pvp: 'B', boss: 'A', early: 'S+' } },
-      { id: 'akats', name: 'Deidara / Tobi / Zetsu / Sasori', tier: 'SS', pid: 'p73', note: 'Nhóm Akatsuki rẻ, hợp build Full Tank', syn: 'Kabutowari, VIP 9', ctr: 'Không có CC', ranks: { all: 'A', pvp: 'B', boss: 'B', early: 'S' } },
+      { id: 'hidan', name: 'Hidan', tier: 'SS', pid: 'p46', note: 'Akatsuki tốn 50 TTLĐ/bậc (nhẹ hơn Kage SS 100 TTLĐ/bậc)', syn: 'Akatsuki', ctr: 'End-game SSS', ranks: { all: 'A', pvp: 'B', boss: 'A', early: 'S+' } },
+      { id: 'akats', name: 'Deidara / Tobi / Zetsu / Sasori', tier: 'SS', pid: 'p73', note: 'Nhóm Akatsuki (50 TTLĐ/bậc), hợp build Full Tank', syn: 'Kabutowari, VIP 9', ctr: 'Không có CC', ranks: { all: 'A', pvp: 'B', boss: 'B', early: 'S' } },
       { id: 'd3', name: 'Hiruzen (D3) / Raikage / Kazekage', tier: 'SS', pid: 'p65', note: 'Nhóm SS Full Sát Thương giữa game', syn: 'Nuibari / Sên 50', ctr: 'Máu mỏng', ranks: { all: 'A', pvp: 'A', boss: 'B', early: 'S' } }
     ];
 
@@ -3079,7 +3079,7 @@
             <span class="char-filter-label">Nhóm:</span>
             <button type="button" class="chip ${state.charFilter.group === 'all' ? 'active' : ''}" data-cfgroup="all">Tất cả</button>
             <button type="button" class="chip ${state.charFilter.group === 'normal' ? 'active' : ''}" data-cfgroup="normal">${pageTier === 'SS' ? 'Thường (Lục đạo)' : 'Thường (Vĩ thú)'}</button>
-            ${pageTier === 'SS' ? `<button type="button" class="chip ${state.charFilter.group === 'akatsuki' ? 'active' : ''}" data-cfgroup="akatsuki">Akatsuki (Dễ kích)</button>` : ''}
+            ${pageTier === 'SS' ? `<button type="button" class="chip ${state.charFilter.group === 'akatsuki' ? 'active' : ''}" data-cfgroup="akatsuki">Akatsuki (50 TTLĐ/bậc)</button>` : ''}
             <button type="button" class="chip ${state.charFilter.group === 'special' ? 'active' : ''}" data-cfgroup="special">${pageTier === 'SS' ? 'Vĩ thú (Đặc biệt)' : 'Kabuto (Lục đạo + Vĩ thú)'}</button>
           </div>` : ''}
         ${pageTier !== 'A' ? `
@@ -3344,7 +3344,7 @@
     const up = String(charName || '').trim().toUpperCase();
     if (t === 'A') return { score: 5, label: 'Rất dễ kích', cls: 'badge-guided' };
     if (t === 'S') return { score: 4, label: 'Dễ kích (Cuộn S)', cls: 'badge-guided' };
-    if (t === 'SS' && AKATSUKI_SS.has(up)) return { score: 4, label: 'Dễ kích (không tốn Tinh túy)', cls: 'badge-guided' };
+    if (t === 'SS' && AKATSUKI_SS.has(up)) return { score: 3, label: 'Trung bình (50 Tinh túy Lục đạo/bậc)', cls: 'badge-edited' };
     if (t === 'SS' && (up.includes('CỬU VĨ') || up.includes('VĨ'))) return { score: 2, label: 'Khó (Tinh túy vĩ thú)', cls: 'badge-note' };
     if (t === 'SS') return { score: 3, label: 'Trung bình (Tinh túy Lục đạo)', cls: 'badge-edited' };
     if (t === 'SSS' && up.includes('KABUTO')) return { score: 1, label: 'Rất khó (Lục đạo + Vĩ thú)', cls: 'badge-video' };
