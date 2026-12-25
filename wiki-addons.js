@@ -913,6 +913,8 @@
     let curItem = null;
     let mode = '';
     let imgBuf = [];
+    const buildGuides = [];
+    let curGuide = null;
     const lbImages = (page.imgs || []).map((im, i) => ({
       src: safeUrl(typeof im === 'string' ? im : im.src),
       alt: (typeof im === 'object' && im.alt) ? im.alt : `${page.title} — ảnh ${i + 1}`
@@ -943,6 +945,23 @@
       if (!line || /^-+$/.test(line)) continue;
       const low = line.toLowerCase();
       if (low === 'naruto wiki' || low === 'trang chủ' || low === 'more' || low === page.title.toLowerCase()) continue;
+
+      if (/^(Cách tự build Thất Kiếm|Chỉ Số 7 kiếm)/i.test(line)) {
+        curItem = null;
+        mode = /^Cách tự build/i.test(line) ? 'buildGuide' : '';
+        continue;
+      }
+
+      if (mode === 'buildGuide') {
+        const gm = line.match(/^Cây\s*(\d+)\s*[:(]/i);
+        if (gm) {
+          curGuide = { idx: Number(gm[1]) - 1, lines: [] };
+          buildGuides.push(curGuide);
+        } else if (curGuide) {
+          curGuide.lines.push(line);
+        }
+        continue;
+      }
 
       if (/^(ĐỒ\s+.+|THẤT KIẾM SƯƠNG MÙ)/i.test(line) || (line.startsWith('SHOP ĐẤU TRƯỜNG') && !curSet)) {
         if (line.startsWith('SHOP ĐẤU TRƯỜNG')) continue;
@@ -1016,6 +1035,8 @@
           it.slotHint = it.name;
           it.name = officialList[idx];
         }
+        const bg = buildGuides.find(g => g.idx === idx);
+        if (bg && bg.lines.length) it.buildNotes = bg.lines;
       });
       if (s.craftPool.length > s.items.length) {
         s.extraCraftImgs = s.craftPool.slice(s.items.length);
@@ -1092,6 +1113,11 @@
                       <div class="ashop-mats">
                         ${it.materials.map(m => `<span class="ashop-mat-chip">${esc(m)}</span>`).join('')}
                       </div>
+                    </div>` : ''}
+                  ${it.buildNotes?.length ? `
+                    <div class="w-callout" style="margin:0;font-size:12.5px;line-height:1.5">
+                      <strong>💡 Gợi ý dùng:</strong><br/>
+                      ${it.buildNotes.map(n => esc(n)).join('<br/>')}
                     </div>` : ''}
                 </article>`;
             }).join('')}
