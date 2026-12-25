@@ -912,14 +912,22 @@
     let curSet = null;
     let curItem = null;
     let mode = '';
+    let imgBuf = [];
     const lbImages = (page.imgs || []).map((im, i) => ({
       src: safeUrl(typeof im === 'string' ? im : im.src),
       alt: (typeof im === 'object' && im.alt) ? im.alt : `${page.title} — ảnh ${i + 1}`
     })).filter(x => x.src);
     const srcToLb = new Map(lbImages.map((im, i) => [im.src, i]));
 
+    const flushImgBufToPrevItem = () => {
+      if (!imgBuf.length) return;
+      if (curItem) curItem.craftImgs.push(...imgBuf);
+      else if (curSet) curSet.extraCraftImgs.push(...imgBuf);
+      imgBuf = [];
+    };
+
     const ensureSet = (title) => {
-      const s = { id: `aset-${sets.length + 1}`, title: title || page.title, items: [] };
+      const s = { id: `aset-${sets.length + 1}`, title: title || page.title, items: [], extraCraftImgs: [] };
       sets.push(s);
       curSet = s;
       return s;
@@ -929,9 +937,7 @@
       if (!b) continue;
       if (b.type === 'img') {
         const src = safeUrl(b.src);
-        if (src && curItem) {
-          curItem.imgs.push({ src, lbIdx: srcToLb.has(src) ? srcToLb.get(src) : 0 });
-        }
+        if (src) imgBuf.push({ src, lbIdx: srcToLb.has(src) ? srcToLb.get(src) : 0 });
         continue;
       }
       const line = String(b.text || '').replace(/\u00a0/g, ' ').trim();
@@ -941,6 +947,7 @@
 
       if (/^(ĐỒ\s+.+|THẤT KIẾM SƯƠNG MÙ)/i.test(line) || (line.startsWith('SHOP ĐẤU TRƯỜNG') && !curSet)) {
         if (line.startsWith('SHOP ĐẤU TRƯỜNG')) continue;
+        flushImgBufToPrevItem();
         ensureSet(line);
         curItem = null;
         mode = '';
@@ -950,7 +957,14 @@
       const tm = line.match(/^Tên\s*:\s*(.+)$/i);
       if (tm) {
         if (!curSet) ensureSet(page.title);
-        curItem = { name: tm[1].trim(), price: '', stats: [], materials: [], imgs: [] };
+        // The last image right before "Tên:" is this item's Arena Shop icon; earlier buffered images belong to previous item's crafted product(s)
+        const shopImg = imgBuf.length ? imgBuf.pop() : null;
+        if (imgBuf.length) {
+          if (curItem) curItem.craftImgs.push(...imgBuf);
+          else curSet.extraCraftImgs.push(...imgBuf);
+        }
+        imgBuf = [];
+        curItem = { name: tm[1].trim(), price: '', stats: [], materials: [], shopImg, craftImgs: [] };
         curSet.items.push(curItem);
         mode = '';
         continue;
@@ -976,6 +990,22 @@
 
       if (mode === 'stats') curItem.stats.push(line);
       else if (mode === 'materials') curItem.materials.push(line.replace(/-+$/, '').trim());
+    }
+    flushImgBufToPrevItem();
+
+    // Special 1-to-1 pairing for Lv.100 (where all 7 crafted product images sit at the end of the last item)
+    for (const s of sets) {
+      const last = s.items[s.items.length - 1];
+      if (s.items.length > 1 && last && last.craftImgs.length === s.items.length && s.items.slice(0, -1).every(it => !it.craftImgs.length)) {
+        const allCraft = last.craftImgs.splice(0, s.items.length);
+        s.items.forEach((it, idx) => it.craftImgs.push(allCraft[idx]));
+      }
+      // If an item has >1 craftImgs (because original page grouped 2-3 crafted tooltips together), keep 1 on the card and show any extras cleanly in set gallery
+      for (const it of s.items) {
+        if (it.craftImgs.length > 1) {
+          s.extraCraftImgs.push(...it.craftImgs.splice(1));
+        }
+      }
     }
 
     return { sets: sets.filter(s => s.items.length > 0), lbImages };
@@ -1013,19 +1043,30 @@
           </div>
           <div class="ashop-grid">
             ${filteredItems.map(it => {
-              const thumb = it.imgs[0];
+              const craft = it.craftImgs[0] || null;
               return `
                 <article class="ashop-card">
                   <div class="ashop-head">
-                    ${thumb ? `<img class="ashop-thumb" src="${esc(thumb.src)}" alt="${esc(it.name)}" data-lbidx="${thumb.lbIdx}" loading="lazy" title="Bấm để phóng to" />` : ''}
                     <div class="ashop-title-wrap">
                       <h4>${esc(it.name)}</h4>
                       <div class="ashop-meta">
                         ${it.price ? `<span class="badge badge-edited">💰 ${esc(it.price)}</span>` : ''}
-                        ${it.imgs.length > 1 ? `<button type="button" class="btn btn-sm btn-ghost" data-lbidx="${it.imgs[1].lbIdx}">🖼 Xem thêm ảnh</button>` : ''}
                       </div>
                     </div>
                   </div>
+                  ${(it.shopImg || craft) ? `
+                    <div class="ashop-imgs-pair">
+                      ${it.shopImg ? `
+                        <div class="ashop-img-box" data-lbidx="${it.shopImg.lbIdx}" title="Bấm để phóng to">
+                          <span>🛒 Đồ trong Đấu trường</span>
+                          <img src="${esc(it.shopImg.src)}" alt="${esc(it.name)} (Đấu trường)" loading="lazy" />
+                        </div>` : ''}
+                      ${craft ? `
+                        <div class="ashop-img-box" data-lbidx="${craft.lbIdx}" title="Bấm để phóng to">
+                          <span>🔨 Sản phẩm sau khi ghép</span>
+                          <img src="${esc(craft.src)}" alt="${esc(it.name)} (Sau khi ghép)" loading="lazy" />
+                        </div>` : ''}
+                    </div>` : ''}
                   ${it.stats.length ? `
                     <div class="ashop-stats">
                       ${it.stats.map(st => `<div>• ${esc(st)}</div>`).join('')}
@@ -1039,7 +1080,18 @@
                     </div>` : ''}
                 </article>`;
             }).join('')}
-          </div>`;
+          </div>
+          ${(!qNorm && s.extraCraftImgs.length) ? `
+            <div class="ashop-set-gallery">
+              <div class="ashop-set-gallery-title">🔨 Ảnh sản phẩm sau khi ghép thêm của ${esc(s.title.split('(')[0].trim())} (${s.extraCraftImgs.length})</div>
+              <div class="ashop-set-gallery-row">
+                ${s.extraCraftImgs.map((im, idx) => `
+                  <div class="ashop-img-box" data-lbidx="${im.lbIdx}" title="Bấm để phóng to">
+                    <span>Sản phẩm #${idx + 1}</span>
+                    <img src="${esc(im.src)}" alt="Sản phẩm sau khi ghép" loading="lazy" />
+                  </div>`).join('')}
+              </div>
+            </div>` : ''}`;
       }).join('');
 
       art.innerHTML = `
