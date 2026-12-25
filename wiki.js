@@ -246,9 +246,26 @@
     charFilter: { q: '', group: 'all', traits: new Set() },
     duoBuilder: {
       a: { tier: 'SS', name: 'OBITO CUỒNG NỘ', fromLv: 0, toLv: 25, curKk: 0, tps: new Set([1, 2, 3, 4]) },
-      b: { tier: 'SS', name: 'TOBI', fromLv: 0, toLv: 20, curKk: 0, tps: new Set([1, 2, 3, 4]) }
+      b: { tier: 'SS', name: 'TOBI', fromLv: 0, toLv: 20, curKk: 0, tps: new Set([1, 2, 3, 4]) },
+      includeHelperCosts: false
     }
   };
+
+  const DUO_OWNED_KEY = 'naruto_wiki_duo_owned_v1';
+  function loadDuoOwnedInv() {
+    try {
+      const raw = JSON.parse(localStorage.getItem(DUO_OWNED_KEY) || '{}');
+      return {
+        lv: Math.max(0, Number(raw.lv) || 0),
+        biThuat: Math.max(0, Number(raw.biThuat) || 0),
+        exp: Math.max(0, Number(raw.exp) || 0),
+        res: (raw.res && typeof raw.res === 'object') ? raw.res : {}
+      };
+    } catch { return { lv: 0, biThuat: 0, exp: 0, res: {} }; }
+  }
+  function saveDuoOwnedInv(inv) {
+    try { localStorage.setItem(DUO_OWNED_KEY, JSON.stringify(inv)); } catch {}
+  }
 
   const pageHashMatch = rawHash.match(/^#page-(.+)$/);
   if (pageHashMatch && PAGES.some(p => p.id === pageHashMatch[1])) {
@@ -1056,6 +1073,64 @@
       .slice(0, limit);
   }
 
+  function computeHelperCompanionsCost(combinedActivators, sumA, sumB, allChars) {
+    let ownedSet = new Set();
+    try { ownedSet = new Set(JSON.parse(localStorage.getItem('naruto_owned_partners_v1') || '[]')); } catch {}
+    const helpers = new Map();
+    const resolveTier = (reqStr, normName) => {
+      if (/SSS/i.test(reqStr)) return 'SSS';
+      if (/SS/i.test(reqStr)) return 'SS';
+      if (/\bS\+/i.test(reqStr) || /^S\+/i.test(reqStr)) return 'S';
+      if (/\bA\+/i.test(reqStr) || /^A\+/i.test(reqStr)) return 'A';
+      const found = allChars.find(c => normalizePartnerName(c.name) === normName);
+      return found ? found.tier : 'SS';
+    };
+    const addHelper = (rawName, reqStr, sourceLabel) => {
+      const normName = normalizePartnerName(rawName);
+      if (!normName || normName === sumA.selfNorm || normName === sumB.selfNorm) return;
+      const step = parseReqStep(reqStr);
+      if (!step) return;
+      const tier = resolveTier(reqStr, normName);
+      const found = allChars.find(c => normalizePartnerName(c.name) === normName);
+      const displayName = found ? found.name : String(rawName).trim().toUpperCase();
+      const cur = helpers.get(normName);
+      if (!cur || step > cur.step) {
+        helpers.set(normName, { normName, displayName, tier, step, reqStr, sourceLabel });
+      }
+    };
+
+    for (const a of combinedActivators.values()) {
+      if (a.maxStep > 0) addHelper(a.displayName, a.maxReq, 'Kích TP');
+    }
+    for (const sum of [sumA, sumB]) {
+      const notes = new Set();
+      if (sum.rule?.note) notes.add(sum.rule.note);
+      for (let i = sum.fromLv; i < sum.toLv; i++) {
+        if (sum.tiers[i]?.note) notes.add(sum.tiers[i].note);
+      }
+      for (const note of notes) {
+        const re = /([^(,;+]+?)\s*\(\s*(SSS|SSP|SS|S|A)\s*\+?\s*(\d+)\s*\)/gi;
+        let m;
+        while ((m = re.exec(note)) !== null) {
+          const cleanName = m[1].trim().replace(/^(?:cần|yêu cầu|đk)\s+/i, '').trim();
+          addHelper(cleanName, `${m[2].toUpperCase()}+${m[3]}`, `ĐK nâng ${sum.char.name}`);
+        }
+      }
+    }
+
+    const items = [];
+    let totalUpgrade = [];
+    for (const h of helpers.values()) {
+      const isOwned = ownedSet.has(h.normName);
+      const eff = getEffectivePartnerCost(h.tier, h.displayName);
+      const tiers = eff?.data?.tiers || [];
+      const totals = (!isOwned && tiers.length) ? computeRangeTotals(tiers, 0, Math.min(h.step, tiers.length)) : [];
+      if (totals.length) totalUpgrade = mergeResourceTotals(totalUpgrade, totals);
+      items.push({ ...h, isOwned, totals, hasPriceData: tiers.length > 0 });
+    }
+    return { items, totalUpgrade };
+  }
+
   function renderDuoBuilderPage(art, page, prev, next, cat, catHubPage) {
     const allChars = getAllPartnerTalentsIndex();
     const db = state.duoBuilder;
@@ -1096,6 +1171,11 @@
         combinedActivators.set(k, { ...v, forA: null, forB: v.maxReq || 'Có mặt', maxStep: v.maxStep, maxReq: v.maxReq });
       }
     }
+    const helperCost = computeHelperCompanionsCost(combinedActivators, sumA, sumB, allChars);
+    const grandTotalUpgrade = db.includeHelperCosts
+      ? mergeResourceTotals(totalUpgrade, helperCost.totalUpgrade)
+      : totalUpgrade;
+    const ownedInv = loadDuoOwnedInv();
 
     const renderSlotCard = (slotKey, label, sum) => {
       const tiersFilter = ['A', 'S', 'SS', 'SSS'];
@@ -1347,6 +1427,28 @@
               ${totalUpgrade.length
                 ? `<div class="pc-totals-grid">${totalUpgrade.map(t => `<span class="reward-chip cat-currency"><span class="reward-name">${esc(t.name)}</span><span class="reward-qty">× ${fmtNum(t.qty)}</span></span>`).join('')}</div>`
                 : `<div class="field-hint">Chưa có bảng giá số lượng cho 2 đồng hành này. Bấm <b>Bảng giá &amp; TP →</b> ở từng thẻ để nhập bảng giá dùng chung hoặc riêng.</div>`}
+              ${helperCost.items.length ? `
+                <div style="margin-top:10px;padding-top:8px;border-top:1px dashed var(--border)">
+                  <label style="display:flex;align-items:center;gap:8px;cursor:pointer;font-size:13px;font-weight:600">
+                    <input type="checkbox" id="duoIncludeHelpersCb" ${db.includeHelperCosts ? 'checked' : ''} />
+                    <span>Cộng gộp chi phí nâng đồng hành kích TP &amp; đồng hành phụ (${helperCost.items.filter(i => !i.isOwned).length}/${helperCost.items.length} chưa có)</span>
+                  </label>
+                  ${db.includeHelperCosts ? `
+                    <div class="field-hint" style="margin-top:6px;line-height:1.6">
+                      ${helperCost.items.map(h => `• <b>${esc(h.displayName)}</b> (${esc(h.reqStr)} · ${esc(h.sourceLabel)}): ${
+                        h.isOwned
+                          ? '<span style="color:var(--accent-green,#4ade80)">✅ Đã sở hữu (bỏ qua)</span>'
+                          : (h.totals.length
+                              ? h.totals.map(t => `${esc(t.name)} × ${fmtNum(t.qty)}`).join(', ')
+                              : '<span style="color:var(--text-3)">Chưa có bảng giá cho hạng này</span>')
+                      }`).join('<br/>')}
+                    </div>
+                    ${grandTotalUpgrade.length ? `
+                      <div class="duo-subbox-title" style="margin-top:8px"><span>🧮 Tổng gộp tất cả (ĐH 1 + ĐH 2 + Đồng hành phụ)</span></div>
+                      <div class="pc-totals-grid">${grandTotalUpgrade.map(t => `<span class="reward-chip cat-currency"><span class="reward-name">${esc(t.name)}</span><span class="reward-qty">× ${fmtNum(t.qty)}</span></span>`).join('')}</div>
+                    ` : ''}
+                  ` : ''}
+                </div>` : ''}
             </div>
             <div class="duo-subbox">
               <div class="duo-subbox-title">
@@ -1390,6 +1492,52 @@
                   }).join('');
                 })()}
               </div>
+            </div>
+            <div class="duo-subbox">
+              <div class="duo-subbox-title">
+                <span>🎒 Tài nguyên &amp; Lv hiện có → Tự tính còn thiếu</span>
+                <button type="button" class="btn btn-sm btn-ghost" id="duoOwnedResetBtn">🔄 Xóa số đã nhập</button>
+              </div>
+              <div class="duo-row-lv" style="grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:8px;margin-top:6px">
+                <label class="duo-field">Cấp nhân vật hiện có
+                  <input type="number" class="duo-owned-inp" data-okey="lv" min="0" value="${ownedInv.lv || ''}" placeholder="VD: 105" />
+                </label>
+                ${grandTotalUpgrade.map(t => `
+                  <label class="duo-field">${esc(t.name)}
+                    <input type="number" class="duo-owned-res" data-rname="${esc(t.name)}" min="0" value="${Number(ownedInv.res?.[t.name]) || ''}" placeholder="Cần ${fmtNum(t.qty)}" />
+                  </label>`).join('')}
+                ${totalKkBiThuat > 0 ? `
+                  <label class="duo-field">Bí thuật hiện có
+                    <input type="number" class="duo-owned-inp" data-okey="biThuat" min="0" value="${ownedInv.biThuat || ''}" placeholder="Cần ${fmtNum(totalKkBiThuat)}" />
+                  </label>` : ''}
+                ${totalKkExp > 0 ? `
+                  <label class="duo-field">EXP hiện có
+                    <input type="number" class="duo-owned-inp" data-okey="exp" min="0" value="${ownedInv.exp || ''}" placeholder="Cần ${fmtNum(totalKkExp)}" />
+                  </label>` : ''}
+              </div>
+              ${(() => {
+                const deficits = [];
+                if (maxNeedLv > 0 && ownedInv.lv < maxNeedLv) {
+                  deficits.push({ name: `Cấp nhân vật (cần ≥ ${maxNeedLv})`, qty: maxNeedLv - ownedInv.lv, unit: 'cấp' });
+                }
+                for (const t of grandTotalUpgrade) {
+                  const have = Number(ownedInv.res?.[t.name]) || 0;
+                  if (t.qty > have) deficits.push({ name: t.name, qty: t.qty - have, unit: '' });
+                }
+                if (totalKkBiThuat > ownedInv.biThuat) {
+                  deficits.push({ name: 'Bí thuật', qty: totalKkBiThuat - ownedInv.biThuat, unit: '' });
+                }
+                if (totalKkExp > ownedInv.exp) {
+                  deficits.push({ name: 'EXP', qty: totalKkExp - ownedInv.exp, unit: '' });
+                }
+                if (!grandTotalUpgrade.length && !totalKkBiThuat && !totalKkExp && !maxNeedLv) return '';
+                return `<div style="margin-top:10px;padding-top:8px;border-top:1px dashed var(--border)">
+                  <div class="duo-subbox-title" style="margin-bottom:6px"><span>📉 Còn thiếu để hoàn thành mục tiêu</span></div>
+                  ${deficits.length
+                    ? `<div class="pc-totals-grid">${deficits.map(d => `<span class="reward-chip cat-material"><span class="reward-name">Thiếu ${esc(d.name)}</span><span class="reward-qty">${d.unit ? `${fmtNum(d.qty)} ${d.unit}` : `× ${fmtNum(d.qty)}`}</span></span>`).join('')}</div>`
+                    : `<span class="badge badge-guided">✅ Đã đủ toàn bộ cấp độ &amp; tài nguyên!</span>`}
+                </div>`;
+              })()}
             </div>
           </div>
 
@@ -1520,6 +1668,36 @@
         renderArticle();
       });
     });
+    const incHelpersCb = art.querySelector('#duoIncludeHelpersCb');
+    if (incHelpersCb) {
+      incHelpersCb.addEventListener('change', () => {
+        state.duoBuilder.includeHelperCosts = !!incHelpersCb.checked;
+        renderArticle();
+      });
+    }
+    art.querySelectorAll('.duo-owned-inp').forEach(inp => {
+      inp.addEventListener('change', () => {
+        const inv = loadDuoOwnedInv();
+        inv[inp.dataset.okey] = Math.max(0, Number(inp.value) || 0);
+        saveDuoOwnedInv(inv);
+        renderArticle();
+      });
+    });
+    art.querySelectorAll('.duo-owned-res').forEach(inp => {
+      inp.addEventListener('change', () => {
+        const inv = loadDuoOwnedInv();
+        inv.res[inp.dataset.rname] = Math.max(0, Number(inp.value) || 0);
+        saveDuoOwnedInv(inv);
+        renderArticle();
+      });
+    });
+    const resetOwnedBtn = art.querySelector('#duoOwnedResetBtn');
+    if (resetOwnedBtn) {
+      resetOwnedBtn.addEventListener('click', () => {
+        saveDuoOwnedInv({ lv: 0, biThuat: 0, exp: 0, res: {} });
+        renderArticle();
+      });
+    }
     art.querySelectorAll('[data-jump]').forEach(btn => btn.addEventListener('click', () => selectPage(btn.dataset.jump)));
     art.querySelectorAll('.duo-open-modal').forEach(btn => {
       btn.addEventListener('click', () => openPartnerModal(btn.dataset.mtier, btn.dataset.mname, 'view'));
@@ -3757,26 +3935,62 @@
           </div>
           ${(() => {
             const wikiTalents = pm.charName ? getCharTalentsFromWiki(pm.tier, pm.charName) : [];
+            const bonds = pm.charName ? getCharTalentBonds(pm.tier, pm.charName) : [];
+            const selfNorm = normalizePartnerName(pm.charName);
             const talentUnlocks = tiers
               .map((t, idx) => ({ num: Number(t.unlockTalent) || 0, tierIdx: idx + 1, label: t.label || `Bậc ${idx + 1}`, reqLevel: Number(t.reqLevel) || 0 }))
               .filter(x => x.num > 0);
-            if (!talentUnlocks.length && !wikiTalents.length) return '';
+            if (!talentUnlocks.length && !wikiTalents.length && !bonds.length) return '';
 
-            const allNums = new Set([...wikiTalents.map(w => w.num), ...talentUnlocks.map(u => u.num)]);
+            const allNums = new Set([
+              ...wikiTalents.map(w => w.num),
+              ...talentUnlocks.map(u => u.num),
+              ...bonds.map(b => Number(b.num)).filter(Boolean)
+            ]);
             const rows = [...allNums].sort((a, b) => a - b).map(num => {
-              const desc = wikiTalents.find(w => w.num === num)?.text || '';
-              const unlock = talentUnlocks.find(u => u.num === num);
+              const bond = bonds.find(b => Number(b.num) === num);
+              const desc = (bond?.effects && bond.effects.length)
+                ? bond.effects.join(' · ')
+                : (wikiTalents.find(w => w.num === num)?.text || '');
+              let unlock = talentUnlocks.find(u => u.num === num);
+              if (!unlock && bond) {
+                const reqs = Array.isArray(bond.partnerReqs) && bond.partnerReqs.length
+                  ? bond.partnerReqs
+                  : (bond.partners || []).map(p => ({ name: p, req: '' }));
+                let selfStep = 0;
+                for (const r of reqs) {
+                  if (normalizePartnerName(r.name) === selfNorm) {
+                    const st = parseReqStep(r.req);
+                    if (st > selfStep) selfStep = st;
+                  }
+                }
+                if (selfStep > 0 && selfStep <= tiers.length) {
+                  unlock = {
+                    num,
+                    tierIdx: selfStep,
+                    label: tiers[selfStep - 1]?.label || `${pm.tier}+${selfStep}`,
+                    reqLevel: Number(tiers[selfStep - 1]?.reqLevel) || 0
+                  };
+                }
+              }
+              const hk = bond?.huyetKe ? computeKekkeiCost(bond.huyetKe, 0) : null;
+              const tTitle = bond?.name ? `TP ${num}: ${bond.name}` : `Thiên phú ${num}`;
+
               if (!unlock) {
                 return `
                   <div class="pc-tier-card">
                     <div class="pc-tier-head">
-                      <strong>✨ Thiên phú ${num}</strong>
-                      <span class="field-hint">Chưa gắn bậc kích hoạt trong bảng giá</span>
+                      <div style="display:flex;align-items:center;flex-wrap:wrap;gap:6px">
+                        <strong>✨ ${esc(tTitle)}</strong>
+                        ${bond ? `<span class="badge badge-guided">Không cần nâng bậc bản thân</span>` : `<span class="field-hint">Chưa gắn bậc kích hoạt trong bảng giá</span>`}
+                        ${hk ? `<span class="badge badge-milestone">Huyết kế ≥ ${bond.huyetKe}${hk.reqCharLv ? ` (Lv ≥ ${hk.reqCharLv})` : ''}</span>` : ''}
+                      </div>
                     </div>
                     ${desc ? `<div class="field-hint">${esc(desc)}</div>` : ''}
+                    ${hk ? `<div class="field-hint">Huyết kế 0 → ${bond.huyetKe}: cần <b>${fmtNum(hk.biThuat)}</b> Bí thuật · <b>${fmtNum(hk.exp)}</b> EXP</div>` : ''}
                   </div>`;
               }
-              let maxLv = unlock.reqLevel;
+              let maxLv = Math.max(unlock.reqLevel, hk?.reqCharLv || 0);
               for (let i = fromLv; i < unlock.tierIdx; i++) {
                 const lv = Number(tiers[i]?.reqLevel) || 0;
                 if (lv > maxLv) maxLv = lv;
@@ -3786,13 +4000,15 @@
                 <div class="pc-tier-card">
                   <div class="pc-tier-head">
                     <div style="display:flex;align-items:center;flex-wrap:wrap;gap:6px">
-                      <strong>✨ Thiên phú ${num}</strong>
+                      <strong>✨ ${esc(tTitle)}</strong>
                       <span class="badge badge-edited">Mở ở ${esc(unlock.label)}</span>
                       ${maxLv > 0 ? `<span class="badge badge-milestone">Cần cấp ≥ ${maxLv}</span>` : ''}
+                      ${hk ? `<span class="badge badge-milestone">Huyết kế ≥ ${bond.huyetKe}</span>` : ''}
                     </div>
                     <button type="button" class="btn btn-sm btn-ghost pm-jump-tier" data-jumptier="${unlock.tierIdx}">Tính lên mốc này</button>
                   </div>
                   ${desc ? `<div style="font-size:12.5px;color:var(--text-2)">${esc(desc)}</div>` : ''}
+                  ${hk ? `<div class="field-hint">Huyết kế 0 → ${bond.huyetKe}: cần <b>${fmtNum(hk.biThuat)}</b> Bí thuật · <b>${fmtNum(hk.exp)}</b> EXP</div>` : ''}
                   <div class="pc-totals-grid">
                     ${unlock.tierIdx <= fromLv
                       ? `<span class="badge badge-guided">Đã đủ bậc từ ${esc(fromLv === 0 ? 'Bậc 0' : tiers[fromLv - 1]?.label || `Bậc ${fromLv}`)}</span>`
