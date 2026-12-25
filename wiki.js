@@ -708,7 +708,7 @@
       <div class="wiki-hero-grid">
         <a class="wiki-hero-card primary" href="quests.html${qsSuffix}">
           <strong>📜 Cẩm nang Nhiệm vụ</strong>
-          <span>103 mốc GĐ 1 &amp; 2 · Checklist, phần thưởng còn thiếu &amp; upload MP4</span>
+          <span>119 mốc GĐ 1, 2 &amp; 3 · Checklist, phần thưởng còn thiếu &amp; upload MP4</span>
         </a>
         <a class="wiki-hero-card" href="videos.html${qsSuffix}">
           <strong>🎬 Thư viện Video</strong>
@@ -724,6 +724,21 @@
         </button>` : ''}
       </div>
       ${recentPages.length ? renderDirectoryCards(recentPages, '🕘 Vừa xem gần đây') : ''}
+      <section class="wiki-sec-card" style="margin:16px 0">
+        <div class="wiki-sec-card-head">
+          <h3><span>🆕 Lịch sử cập nhật gần đây</span></h3>
+        </div>
+        <div class="wiki-sec-body">
+          <ul class="w-list" style="margin:0;line-height:1.6">
+            <li><strong>2026-12-25:</strong> Thêm <strong>Gợi ý trang bị nhanh</strong> (Thất Kiếm / Lục Đạo / Đá quý) ngay trong Duo Builder &amp; mục Lịch sử cập nhật.</li>
+            <li><strong>2026-12-25:</strong> Thêm trang <strong>Lộ Trình Theo Mốc Level (p10b)</strong> có tick tiến độ &amp; nâng cấp <strong>Tier List (p40c)</strong> 3 chế độ (PvP / Đánh Boss / Early–Mid) + tag phối hợp/khắc chế + tự chỉnh hạng local.</li>
+            <li><strong>2026-12-25:</strong> Tối ưu <strong>538 ảnh sang WebP (-85.8% dung lượng)</strong>, thêm đủ <strong>21 bài phân tích SS còn thiếu</strong> (tổng Wiki 80 trang).</li>
+            <li><strong>2026-12-24:</strong> Cập nhật Thiên phú &amp; điều kiện kích của Hashirama, Obito, Minato, Tobirama, Hiruzen theo bản vá game.</li>
+            <li><strong>2026-12-23:</strong> Thêm <strong>Giai đoạn 3 · Hồi kết</strong> (H.1–H.15 &amp; H.M, tổng 119 nhiệm vụ), cập nhật bảng giá Akatsuki SS &amp; 12 bài phân tích Obito + toàn bộ SSS.</li>
+            <li><strong>2026-12-23:</strong> Thêm Chatbot tra cứu chéo + tính KK/chi phí, Duo Builder (preset, so sánh ngang, Budget Planner), checklist &amp; lọc phần thưởng, PWA &amp; Service Worker.</li>
+          </ul>
+        </div>
+      </section>
       ${mainCats.map(cat => {
         const sub = getCategoryPages(cat.id).filter(p => !HUB_SLUGS.has(p.slug));
         return renderDirectoryCards(sub.slice(0, 6), `${CAT_ICONS[cat.id] || '📄'} ${esc(cat.title)} (${sub.length})`);
@@ -1097,6 +1112,50 @@
               ? `<div class="pc-totals-grid">${sum.upgradeTotals.length ? sum.upgradeTotals.map(t => `<span class="reward-chip cat-currency"><span class="reward-name">${esc(t.name)}</span><span class="reward-qty">× ${fmtNum(t.qty)}</span></span>`).join('') : '<span class="field-hint">Chưa có số lượng trong khoảng bậc này.</span>'}</div>`
               : `<div class="field-hint">Chưa nhập bảng giá số lượng cho <b>${esc(sum.rule.label)}</b>. Nguyên liệu bắt buộc: ${sum.rule.materials.map(m => `<b>${esc(m)}</b>`).join(', ')}.</div>`}
           </div>
+
+          ${(() => {
+            const nm = String(sum.char.name || '').toUpperCase();
+            let rec = {
+              role: 'Tank Dame có CC',
+              weapon: 'Thất Kiếm Thể 9x / Samehada / VIP 9 / Kiba',
+              set: '1 Gama 50 · 1 Nhẫn 90 · 1 Thể 90 · 1 Ảo 9x · 1 Phòng TK 120 (hoặc 3 Thể lấy 54k máu)',
+              gems: 'Máu (HP) · Dẻo dai · Chính xác · Phòng TK · Phá kích (hoặc Phòng HP) · Chống đỡ (set 10)'
+            };
+            if (/HANZO/.test(nm)) {
+              rec = {
+                role: 'Chuyên ăn Boss',
+                weapon: 'Bất kỳ (tối ưu sống lâu, ưu tiên Né)',
+                set: '1 Manda 50 (rút 2% HP boss) + đồ 6x/8x/9x/110 trâu nhất',
+                gems: 'Đá Né · Chính xác · Thủ rác (Pet: 9/7/3 Vĩ · Bát môn: CX + Né)'
+              };
+            } else if (/TAM VĨ|TỨ VĨ|ZETSU|DEIDARA|TOBI|SASORI|TSUNADE|OBITO$/.test(nm) && !/CUỒNG NỘ/.test(nm)) {
+              rec = {
+                role: 'Không có CC (Full Tank)',
+                weapon: 'Kabutowari (Phá kích) hoặc VIP 9 (đốt dài hơi)',
+                set: '1 Gama 50 · 3 Nhẫn 90 · 1 Ảo 90',
+                gems: 'Máu (HP) · Dẻo dai · Chính xác · Phòng TK · Phá kích · Chống đỡ (set 10)'
+              };
+            } else if (/THẤT VĨ|CỬU VĨ|HIRUZEN|RAIKAGE|KAZEKAGE|OBITO CUỒNG NỘ|HEBI/.test(nm)) {
+              rec = {
+                role: 'Full Sát Thương / DPS',
+                weapon: 'Nuibari / Hiramekarei / Kabutowari / Shibuki / Kiba',
+                set: '1 Gama 50 · 1 Nhẫn 90 · 1 Sên 50 · 1 Thể 90 · 1 Ảo 90 (hoặc Máu 120)',
+                gems: 'All-in: Công TK · Công HP · Tốc · CX · Phá · Bạo (hoặc thay Công = HP + Dẻo)'
+              };
+            }
+            return `
+              <div class="duo-subbox">
+                <div class="duo-subbox-title">
+                  <span>🎒 Gợi ý trang bị nhanh</span>
+                  <span class="badge badge-note">${esc(rec.role)}</span>
+                </div>
+                <div class="field-hint" style="line-height:1.55">
+                  <div><strong>Vũ khí:</strong> ${esc(rec.weapon)}</div>
+                  <div><strong>Lục Đạo:</strong> ${esc(rec.set)}</div>
+                  <div><strong>Đá quý:</strong> ${esc(rec.gems)}</div>
+                </div>
+              </div>`;
+          })()}
 
           <div class="duo-subbox">
             <div class="duo-subbox-title">
