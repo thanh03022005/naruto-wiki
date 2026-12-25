@@ -155,6 +155,20 @@
       ]
     },
     {
+      id: 'danhvong',
+      label: 'Danh vọng (7 tab)',
+      currency: 'Danh vọng / Ngọc Bảo / Tinh túy vĩ thú',
+      items: [
+        ['Set Lục Đạo Lv.50', '100 Ngọc Bảo / món', 'Tab Lục đạo 50 (Gama / Manda / Katsuyu)'],
+        ['Set Lục Đạo Lv.90', '400 – 500 Tinh túy vĩ thú / món', 'Tab Lục đạo 90 (Nhẫn / Thể / Ảo)'],
+        ['Thất Kiếm Sương Mù (Lv.100)', '1.000 Tinh túy vĩ thú / thanh', 'Tab Thất kiếm 100'],
+        ['Trang bị Lv.60', '25.000 – 35.000 Danh vọng / món', 'Tab LV. 60'],
+        ['Trang bị Lv.80', '100.000 – 200.000 Danh vọng / món', 'Tab LV. 80'],
+        ['Trang bị Lv.100', '450.000 – 550.000 Danh vọng / món', 'Tab LV. 100'],
+        ['Trang bị Lv.120', '1.800.000 – 2.200.000 Danh vọng / món', 'Tab LV. 120']
+      ]
+    },
+    {
       id: 'synthesis',
       label: 'Tiền tệ & Hợp thành',
       currency: 'Quy tắc chung',
@@ -327,17 +341,75 @@
     }
 
     if (slug === 'thông-tin-cơ-bản/kenkei') {
+      const kenkeiNodes = [
+        ['Hồn Kiên Cường', '0/99', 'Huyết kế cấp 1', 'Máu +1.100 / cấp', 'Tất cả trận'],
+        ['Mộc Linh', '0/9', 'Hồn Kiên Cường ≥ 9', 'HP +7% (cấp 1)', 'Chỉ PvP'],
+        ['Lực Tinh Thần', '0/9', 'Hồn Kiên Cường ≥ 9', 'Hồi phục HP +7% (hút máu, hồi sinh)', 'Chỉ PvP'],
+        ['Hỏa Nộ', '0/9', 'Hồn Kiên Cường ≥ 9', 'Tỷ lệ kích hoạt bị động +4%', 'Chỉ PvP'],
+        ['Mê Cung Kim Cương', '0/9', 'Hồn Kiên Cường ≥ 9', 'Sát thương kỹ năng -4%', 'Chỉ PvP'],
+        ['Tinh Túy Đồng Thuật', '0/9', 'Hồn Kiên Cường ≥ 9', 'Hồi +7 Chakra / vòng', 'Tất cả trận'],
+        ['Luân Hồi Mới', '0/9', 'Hồn Kiên Cường ≥ 9', '10% cơ hội giảm hồi chiêu 1 lượt (tối đa 3 lần/trận)', 'Tất cả trận'],
+        ['Bão Lực', '0/9', 'Hồn Kiên Cường ≥ 9', 'Chính xác khống chế & Kháng khống chế +5%', 'Tất cả trận'],
+        ['Kamui Tĩnh Lặng', '0/9', 'Hồn Kiên Cường ≥ 9', 'Chính xác & Kháng Câm lặng +5%', 'Tất cả trận']
+      ];
       return `
         <section class="wiki-sec-card" id="addon-kenkei-struct">
           <div class="wiki-sec-card-head">
             <h3><span class="wiki-sec-num">🧬</span><span>Cấu Trúc 9 Nút Huyết Kế (Tối đa Lv.179)</span></h3>
           </div>
           <div class="wiki-sec-body">
-            <ul class="w-list">
-              <li>Tăng cấp bằng <strong>Bí thuật + EXP</strong>, tối đa <strong>Lv.179</strong> (nhận 179 điểm Huyết Kế, có chức năng Tẩy/Reset để phân bổ lại).</li>
-              <li>Gồm <strong>9 nút Huyết Kế</strong>: nút trung tâm <strong>Hồn Kiên Cường</strong> (tối đa <code>0/99</code>) và 8 nhánh phụ (tối đa <code>0/9</code> mỗi nhánh): <em>Mộc Linh, Lực Tinh Thần, Hỏa Nộ, Tinh Túy Đồng Thuật, Luân Hồi Mới, Bão Lực, Kamui Tĩnh Lặn</em>...</li>
-              <li>Xem bảng chi phí Bí thuật &amp; EXP từng cấp 1–179 ở mục bên dưới hoặc tính tự động trong <button type="button" class="wiki-inline-partner" data-jump="p40b">Duo Builder</button>.</li>
-            </ul>
+            <div class="w-callout">Tăng cấp bằng <strong>Bí thuật + EXP</strong>, tối đa <strong>Lv.179</strong> (179 điểm, có nút <strong>Đặt lại</strong>). Nâng <em>Hồn Kiên Cường</em> lên cấp 9 để mở 8 nhánh phụ bên ngoài. Tính chi phí nhanh trong <button type="button" class="wiki-inline-partner" data-jump="p40b">Duo Builder</button>.</div>
+            <div class="bg-table-wrap">
+              <table class="summary-table bg-table">
+                <thead><tr><th>Nút Huyết Kế</th><th>Giới hạn</th><th>Điều kiện mở</th><th>Hiệu ứng (mốc cấp 1)</th><th>Phạm vi</th></tr></thead>
+                <tbody>
+                  ${kenkeiNodes.map(n => `
+                    <tr>
+                      <td><strong>${esc(n[0])}</strong></td>
+                      <td><code>${esc(n[1])}</code></td>
+                      <td>${esc(n[2])}</td>
+                      <td>${esc(n[3])}</td>
+                      <td><span class="badge ${n[4] === 'Chỉ PvP' ? 'badge-edited' : 'badge-guided'}">${esc(n[4])}</span></td>
+                    </tr>`).join('')}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>`;
+    }
+
+    if (slug === 'nạp-xèng-code') {
+      const vipRows = [
+        ['VIP 1', '10', '60%', '+5%', '2', '3', '4', '6', '20', '0', 'Làm mới Đấu trường, Thẻ VIP, Tăng tốc quét'],
+        ['VIP 2', '500', '70%', '+8%', '4', '3', '5', '7', '40', '0', 'Quà VIP 2 tặng Thẻ chiêu mộ Jiraiya'],
+        ['VIP 3', '1.000', '80%', '+12%', '6', '4', '5', '8', '60', '2', 'Cường hóa 100%, Tự đánh Tháp Thất Lạc, Reset Tinh anh x2'],
+        ['VIP 4', '2.000', '90%', '+15%', '8', '4', '6', '9', '80', '3', 'Hợp thành 100%, Săn kho báu tức thì, Nung chảy nhanh'],
+        ['VIP 5', '5.000', '90%', '+20%', '15', '4', '6', '10', '100', '4', 'Bạo kích cường hóa (nhảy +2 cấp), +1 Uy tín Đấu trường'],
+        ['VIP 6', '10.000', '90%', '+25%', '30', '5', '7', '11', '120', '5', 'Xem kết quả trận đấu, Ghép đá quý nhanh, Reset Tinh anh x3'],
+        ['VIP 7', '20.000', '90%', '+30%', '50', '5', '7', '12', '140', '6', 'Reset chiến dịch phó bản x1'],
+        ['VIP 8', '50.000', '90%', '+35%', '80', '5', '8', '13', '160', '7', 'Nhận đủ thưởng Tìm mã Kate dù nhập sai'],
+        ['VIP 9', '100.000', '90%', '+40%', '100', '6', '8', '14', '180', '8', 'Chuyển Giao Hoàn Hảo (hoàn trả 100% chi phí nâng ĐH)'],
+        ['VIP 10', '200.000', '90%', '+45%', '120', '6', '8', '15', '200', '8', 'Mở khóa tối đa đa số giới hạn cơ bản'],
+        ['VIP 11', '500.000', '90%', '+50%', '150', '6', '8', '16', '220', '8', 'Reset chiến dịch x3 · EXP nhiệm vụ +11%'],
+        ['VIP 12', '1.000.000', '90%', '+55%', '200', '6', '8', '17', '240', '10', 'Mức tối đa mọi chỉ số & đặc quyền VIP']
+      ];
+      return `
+        <section class="wiki-sec-card" id="addon-vip-perks">
+          <div class="wiki-sec-card-head">
+            <h3><span class="wiki-sec-num">👑</span><span>Bảng Quyền Lợi &amp; Mốc Điểm VIP 1–12 (1 Ngọc Bảo = 1 điểm VIP)</span></h3>
+          </div>
+          <div class="wiki-sec-body">
+            <div class="w-callout"><strong>Mốc VIP đáng giá:</strong> <strong>VIP 3</strong> (Cường hóa 100%, Tự đánh Tháp), <strong>VIP 4</strong> (Hợp thành 100%, Săn kho báu tức thì), <strong>VIP 6</strong> (Ghép ngọc nhanh), <strong>VIP 9</strong> (Chuyển Giao Hoàn Hảo 100% chi phí nâng đồng đội).</div>
+            <div class="bg-table-wrap">
+              <table class="summary-table bg-table">
+                <thead>
+                  <tr><th>Cấp</th><th>Điểm NB</th><th>QTE Auto</th><th>EXP Quái</th><th>Mèo</th><th>Thuyền</th><th>Cướp</th><th>Kết ấn</th><th>Kim Vũ</th><th>Reset Tháp</th><th>Đặc quyền nổi bật</th></tr>
+                </thead>
+                <tbody>
+                  ${vipRows.map(r => `<tr><td><strong>${esc(r[0])}</strong></td><td>${esc(r[1])}</td><td>${esc(r[2])}</td><td>${esc(r[3])}</td><td>${esc(r[4])}</td><td>${esc(r[5])}</td><td>${esc(r[6])}</td><td>${esc(r[7])}</td><td>${esc(r[8])}</td><td>${esc(r[9])}</td><td>${esc(r[10])}</td></tr>`).join('')}
+                </tbody>
+              </table>
+            </div>
           </div>
         </section>`;
     }
@@ -370,17 +442,66 @@
               <div class="tl-mistake-card is-tip">
                 <h4>⚔️ Đấu trường &amp; Nông trại</h4>
                 <ul>
-                  <li><strong>Đấu trường:</strong> Giới hạn nhận <strong>36.000 Danh vọng/ngày</strong>. Hạ hết toàn bộ danh sách đối thủ được thưởng thêm <strong>3.000 Danh vọng</strong>; Top 10 nhận thêm <em>Huy hiệu Vĩ Thú + Rương Vàng</em>.</li>
+                  <li><strong>Đấu trường:</strong> Giới hạn nhận <strong>36.000 Danh vọng/ngày</strong>. Hạ hết 6 đối thủ được thưởng thêm <strong>3.000 Danh vọng</strong>; Hạng 1 ngày nhận <code>120.000 DV + 3,6 tr EXP + 1 Huy hiệu Vĩ Thú + 1 Rương Vàng</code>. Máu giữ qua trận (<code>&gt;80%</code> tính đầy, thua còn <code>20%</code>).</li>
+                  <li><strong>Liên trảm Đấu trường:</strong> Mốc chuỗi hạ gục <code>3 / 5 / 10 / 15 / 20 / 30 / 50 / 99</code> thưởng EXP (360k → 12,96 tr), Cuộn (B) và 1–30 Điểm Đấu trường (mốc 99 nhận danh hiệu).</li>
                   <li><strong>Nông trại (Xã hội):</strong> Có thanh <strong>300/300 Sức sống</strong> dùng sản xuất Lễ Kim &amp; Bạc hằng ngày, rất quan trọng cho dân cày chay.</li>
                 </ul>
               </div>
               <div class="tl-mistake-card">
                 <h4>🐱 Mèo May Mắn &amp; Kế Hoạch Phát Triển</h4>
                 <ul>
-                  <li><strong>Mèo may mắn:</strong> Số lượt quay tăng theo cấp VIP, là nguồn thu Bạc số lượng lớn để cường hóa &amp; mua gói biến hình.</li>
+                  <li><strong>Mèo may mắn:</strong> Số lượt quay tăng theo cấp VIP (2 → 200 lượt), là nguồn thu Bạc số lượng lớn để cường hóa &amp; mua gói biến hình.</li>
                   <li><strong>Kế hoạch phát triển:</strong> Gồm 2 gói đầu tư <strong>1.888 NB</strong> và <strong>5.888 NB</strong>, hoàn trả <strong>250%–300%</strong> giá trị theo các mốc cấp từ <strong>Lv.30 đến Lv.65</strong>.</li>
+                  <li><strong>Đại Hải Trình (5 đảo):</strong> <em>Đảo Rùa, Đảo Ruru, Căn cứ, Đảo Lốc, Đảo Quặng</em> (mặc định 3 lượt săn/ngày, 4 lượt cướp/ngày, 3 lượt giúp bạn/ngày; giờ vàng x3 từ 15h–16h &amp; 21h–22h).</li>
                 </ul>
               </div>
+            </div>
+            <div style="margin-top:12px">
+              <div style="font-weight:700;font-size:13.5px;margin-bottom:6px">🗼 Tháp Thất Lạc (100 Tầng) — Cơ chế Cầu máu &amp; 5 Cụm Rương Thưởng</div>
+              <div class="w-callout" style="margin-bottom:8px"><strong>Cơ chế Cầu máu:</strong> Máu khởi đầu = <code>50% + Thưởng Đồng đội</code> (C: <code>+2%</code>, B: <code>+5%</code>, A: <code>+10%</code>, S: <code>+25%</code>). Thất bại trừ <code>20% HP</code>; VIP 3+ mở Tự đánh và Reset Tháp.</div>
+              <div class="bg-table-wrap">
+                <table class="summary-table bg-table">
+                  <thead><tr><th>Cụm tầng</th><th>Mốc rương</th><th>Phần thưởng nổi bật</th></tr></thead>
+                  <tbody>
+                    <tr><td><strong>Tầng 1–20</strong></td><td>5, 10, 15, 20</td><td>Trái Thú, Hồn Linh Thú C, Đan Dược Thú Đặc Biệt</td></tr>
+                    <tr><td><strong>Tầng 21–40</strong></td><td>25, 30, 35, 40</td><td>Trái Thú, Hồn Linh Thú B, Đan Dược Thú Đặc Biệt</td></tr>
+                    <tr><td><strong>Tầng 41–60</strong></td><td>45, 50, 55, 60</td><td>Trái Thú, Hồn Linh Thú A, Đan Dược Thú Đặc Biệt</td></tr>
+                    <tr><td><strong>Tầng 61–80</strong></td><td>65, 70, 75, 80</td><td>Trái Thú, Hồn Linh Thú S, Đan Dược Thú Đặc Biệt</td></tr>
+                    <tr><td><strong>Tầng 81–100</strong></td><td>85, 90, 95, 100</td><td>Mảnh Lục Đạo, Mảnh Vĩ Thú, Mặt nạ biến hình, Mắt Mặt Trăng, Mặt dây chuyền vũ trụ</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </section>`;
+    }
+
+    if (slug === 'thông-tin-cơ-bản/đá-quý') {
+      const gems = [
+        ['1', 'Đá quý Tấn công', 'Tăng Công hệ phái (Thể / Nhẫn / Ảo)'],
+        ['2', 'Đá quý Choáng', 'Tăng chỉ số Choáng / Bạo kích (tùy vị trí ngọc)'],
+        ['3', 'Đá quý Phòng thủ Nhẫn thuật', 'Tăng Phòng thủ Nhẫn thuật / Kỹ năng'],
+        ['4', 'Đá quý Phòng thủ Vật lý', 'Tăng Phòng thủ Thể thuật / Vật lý'],
+        ['5', 'Đá quý Sinh lực', 'Tăng Máu tối đa (HP) — ưu tiên cho Tank'],
+        ['6', 'Đá quý Dẻo dai', 'Giảm tỷ lệ dính Bạo kích của đối thủ'],
+        ['7', 'Đá quý Chính xác', 'Tăng độ chính xác đòn đánh & kỹ năng (ưu tiên DPS / Hanzo)'],
+        ['8', 'Đá Phá kích', 'Xuyên Chống đỡ của mục tiêu'],
+        ['9', 'Đá quý Chakra', 'Tăng lượng Chakra khởi đầu / tối đa']
+      ];
+      return `
+        <section class="wiki-sec-card" id="addon-gems-list">
+          <div class="wiki-sec-card-head">
+            <h3><span class="wiki-sec-num">💎</span><span>9 Loại Đá Quý Trong Game (Cấp 1 – Cấp 12)</span></h3>
+          </div>
+          <div class="wiki-sec-body">
+            <div class="w-callout"><strong>Hợp thành Đá quý:</strong> 5 viên cùng cấp ghép lên 1 viên cấp cao hơn (VIP 1–3 tỷ lệ 80%, <strong>VIP 4+ đạt 100%</strong>; VIP 6+ mở <strong>Ghép ngọc nhanh</strong>).</div>
+            <div class="bg-table-wrap">
+              <table class="summary-table bg-table">
+                <thead><tr><th>STT</th><th>Tên Đá Quý</th><th>Công dụng chính</th></tr></thead>
+                <tbody>
+                  ${gems.map(g => `<tr><td>${g[0]}</td><td><strong>${esc(g[1])}</strong></td><td>${esc(g[2])}</td></tr>`).join('')}
+                </tbody>
+              </table>
             </div>
           </div>
         </section>`;
@@ -489,8 +610,17 @@
     if (slug === 'thông-tin-cơ-bản/8-môn') {
       return 'Bat mon 8 cong Khai Mo Thuong Mon Sinh Menh Dau Kho Gioi Han Canh Mon Ky Tich Tu 1000 nang luong exp';
     }
+    if (slug === 'thông-tin-cơ-bản/kenkei') {
+      return 'Hon Kien Cuong Moc Linh Luc Tinh Than Hoa No Me Cung Kim Cuong Tinh Tuy Dong Thuat Luan Hoi Moi Bao Luc Kamui Tinh Lang Lv.179';
+    }
+    if (slug === 'nạp-xèng-code') {
+      return 'VIP 1 VIP 2 VIP 3 VIP 4 VIP 5 VIP 6 VIP 7 VIP 8 VIP 9 VIP 10 VIP 11 VIP 12 Hop thanh 100% Chuyen giao hoan hao Meo chieu tai';
+    }
+    if (slug === 'thông-tin-cơ-bản/đá-quý') {
+      return 'Da quy tan cong choang phong thu nhan thuat vat ly sinh luc deo dai chinh xac pha kich chakra cap 12';
+    }
     if (slug === 'thông-tin-cơ-bản/how-to-cày') {
-      return 'Dau truong 36000 danh vong nong trai 300 suc song meo may man ke hoach phat trien 1888 5888 nb';
+      return 'Dau truong 36000 danh vong lien tram nong trai 300 suc song meo may man ke hoach phat trien 1888 5888 nb Thap That Lac 100 tang Dai Hai Trinh Dao Rua';
     }
     return '';
   }
