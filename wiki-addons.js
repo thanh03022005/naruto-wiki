@@ -990,9 +990,32 @@
     flushImgBufToSetPool();
 
     // Distribute crafted product images 1-to-1 in order beside each item in the set
-    for (const s of sets) {
+    // and apply official Vietnamese in-game item names
+    const OFFICIAL_SHOP_NAMES = {
+      'shop/đấu-trường-đồ-lục-đạo/shop-lvl-50-đồ-lục-đạo': [
+        ['Manda: Kiếm', 'Manda: Giáp', 'Manda: Đai Lưng', 'Manda: Mặt Dây Chuyền', 'Manda: Băng Đeo', 'Manda: Bùa'],
+        ['Cóc: Lưỡi Kiếm', 'Cóc: Giáp', 'Cóc: Đai Lưng', 'Cóc: Mặt Dây Chuyền', 'Cóc: Băng Đeo', 'Cóc: Bùa'],
+        ['Katsuyu: Găng Tay', 'Katsuyu: Trang phục', 'Katsuyu: Đai lưng', 'Katsuyu: Mặt dây chuyền', 'Katsuyu: Băng trán', 'Katsuyu: Bùa hộ mệnh']
+      ],
+      'shop/đấu-trường-đồ-lục-đạo/shop-lvl-90-đồ-lục-đạo': [
+        ['Lời nguyền - Kiếm Thất Tinh', 'Giáp Lời nguyền', 'Đai Lưng Lời nguyền', 'Dây Chuyền Lời nguyền', 'Băng Trán Lời nguyền', 'Bùa Lời nguyền'],
+        ['Tăng Cường - Quạt Chuối', 'Giáp Tăng cường', 'Đai Lưng Tăng cường', 'Dây Chuyền Tăng cường', 'Băng Trán Tăng cường', 'Bùa Tăng cường'],
+        ['Phong Ấn - Hồ Lô Son', 'Giáp Phong Ấn', 'Đai Lưng Phong Ấn', 'Dây Chuyền Phong Ấn', 'Băng Đeo Phong Ấn', 'Bùa Phong Ấn']
+      ],
+      'shop/đấu-trường-đồ-lục-đạo/shop-lvl-100-thất-kiếm': [
+        ['Kubikiribocho', 'Nuibari', 'Shibuki', 'Kiba', 'Kabutowari', 'Hiramekarei', 'Samehada']
+      ]
+    };
+    const nameSets = OFFICIAL_SHOP_NAMES[page.slug] || [];
+    for (let sIdx = 0; sIdx < sets.length; sIdx++) {
+      const s = sets[sIdx];
+      const officialList = nameSets[sIdx] || [];
       s.items.forEach((it, idx) => {
         if (s.craftPool[idx]) it.craftImgs.push(s.craftPool[idx]);
+        if (officialList[idx]) {
+          it.slotHint = it.name;
+          it.name = officialList[idx];
+        }
       });
       if (s.craftPool.length > s.items.length) {
         s.extraCraftImgs = s.craftPool.slice(s.items.length);
@@ -1042,6 +1065,7 @@
                       <h4>${esc(it.name)}</h4>
                       <div class="ashop-meta">
                         ${it.price ? `<span class="badge badge-edited">💰 ${esc(it.price)}</span>` : ''}
+                        ${it.slotHint && it.slotHint.toLowerCase() !== it.name.toLowerCase() ? `<span class="badge badge-note">${esc(it.slotHint)}</span>` : ''}
                       </div>
                     </div>
                   </div>
