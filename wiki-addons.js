@@ -919,15 +919,14 @@
     })).filter(x => x.src);
     const srcToLb = new Map(lbImages.map((im, i) => [im.src, i]));
 
-    const flushImgBufToPrevItem = () => {
+    const flushImgBufToSetPool = () => {
       if (!imgBuf.length) return;
-      if (curItem) curItem.craftImgs.push(...imgBuf);
-      else if (curSet) curSet.extraCraftImgs.push(...imgBuf);
+      if (curSet) curSet.craftPool.push(...imgBuf);
       imgBuf = [];
     };
 
     const ensureSet = (title) => {
-      const s = { id: `aset-${sets.length + 1}`, title: title || page.title, items: [], extraCraftImgs: [] };
+      const s = { id: `aset-${sets.length + 1}`, title: title || page.title, items: [], craftPool: [], extraCraftImgs: [] };
       sets.push(s);
       curSet = s;
       return s;
@@ -947,7 +946,7 @@
 
       if (/^(ĐỒ\s+.+|THẤT KIẾM SƯƠNG MÙ)/i.test(line) || (line.startsWith('SHOP ĐẤU TRƯỜNG') && !curSet)) {
         if (line.startsWith('SHOP ĐẤU TRƯỜNG')) continue;
-        flushImgBufToPrevItem();
+        flushImgBufToSetPool();
         ensureSet(line);
         curItem = null;
         mode = '';
@@ -957,12 +956,9 @@
       const tm = line.match(/^Tên\s*:\s*(.+)$/i);
       if (tm) {
         if (!curSet) ensureSet(page.title);
-        // The last image right before "Tên:" is this item's Arena Shop icon; earlier buffered images belong to previous item's crafted product(s)
+        // The last image right before "Tên:" is this item's Arena Shop icon; earlier buffered images are crafted product tooltips in order
         const shopImg = imgBuf.length ? imgBuf.pop() : null;
-        if (imgBuf.length) {
-          if (curItem) curItem.craftImgs.push(...imgBuf);
-          else curSet.extraCraftImgs.push(...imgBuf);
-        }
+        if (imgBuf.length) curSet.craftPool.push(...imgBuf);
         imgBuf = [];
         curItem = { name: tm[1].trim(), price: '', stats: [], materials: [], shopImg, craftImgs: [] };
         curSet.items.push(curItem);
@@ -991,20 +987,15 @@
       if (mode === 'stats') curItem.stats.push(line);
       else if (mode === 'materials') curItem.materials.push(line.replace(/-+$/, '').trim());
     }
-    flushImgBufToPrevItem();
+    flushImgBufToSetPool();
 
-    // Special 1-to-1 pairing for Lv.100 (where all 7 crafted product images sit at the end of the last item)
+    // Distribute crafted product images 1-to-1 in order beside each item in the set
     for (const s of sets) {
-      const last = s.items[s.items.length - 1];
-      if (s.items.length > 1 && last && last.craftImgs.length === s.items.length && s.items.slice(0, -1).every(it => !it.craftImgs.length)) {
-        const allCraft = last.craftImgs.splice(0, s.items.length);
-        s.items.forEach((it, idx) => it.craftImgs.push(allCraft[idx]));
-      }
-      // If an item has >1 craftImgs (because original page grouped 2-3 crafted tooltips together), keep 1 on the card and show any extras cleanly in set gallery
-      for (const it of s.items) {
-        if (it.craftImgs.length > 1) {
-          s.extraCraftImgs.push(...it.craftImgs.splice(1));
-        }
+      s.items.forEach((it, idx) => {
+        if (s.craftPool[idx]) it.craftImgs.push(s.craftPool[idx]);
+      });
+      if (s.craftPool.length > s.items.length) {
+        s.extraCraftImgs = s.craftPool.slice(s.items.length);
       }
     }
 
