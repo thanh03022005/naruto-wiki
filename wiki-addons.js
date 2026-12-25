@@ -583,6 +583,26 @@
                 </table>
               </div>
             </div>
+            <div style="margin-top:14px">
+              <div style="font-weight:700;font-size:13.5px;margin-bottom:6px">🎭 Biến Thân (69 Dạng · 8 Nhóm) &amp; Shop 42 Thẻ Biến Thân</div>
+              <div class="w-callout" style="margin-bottom:8px">
+                <strong>Cơ chế:</strong> Chỉ cộng chỉ số cho <strong>nhân vật chính</strong>, có ô tick <em>Biến thân không đổi skill</em>. Nâng cấp bằng <strong>Điểm biến thân</strong>. Đạt đủ số lần biến thân (<code>Akatsuki</code> 100 lần, <code>Nhất Vĩ</code> 50 lần) hoặc bấm <em>Tiến hóa</em> (<code>1 NB</code>) sẽ mở <strong>vĩnh viễn không giới hạn thời gian</strong>.
+              </div>
+              <div class="bg-table-wrap">
+                <table class="summary-table bg-table">
+                  <thead><tr><th>Giá (Mặt nạ biến thân)</th><th>Thẻ biến thân tương ứng (42 thẻ)</th></tr></thead>
+                  <tbody>
+                    <tr><td><strong>10 Mặt nạ</strong></td><td>Jiraiya, Tsunade, Orochimaru, Itachi Uchiha, Kisame, Deidara, Sasori, Kakuzu, Hidan, Zetsu, Tobi, Konan</td></tr>
+                    <tr><td><strong>15 – 20 Mặt nạ</strong></td><td>Hanzo (15) · Naruto Tiên Nhân, Sasuke Nguyền Rủa (20)</td></tr>
+                    <tr><td><strong>50 – 60 Mặt nạ</strong></td><td>Shukaku Nhất Vĩ (50) · Naruto Chakra Cửu Vĩ, Sasuke Kẻ Phản Bội, Minato Namikaze (60)</td></tr>
+                    <tr><td><strong>80 – 85 Mặt nạ</strong></td><td>Ngũ Kage: Mei, Gaara, Raikage A, Onoki, Hokage Tsunade (80) · Bà Chiyo, Hiruzen, Kinkaku &amp; Ginkaku (85)</td></tr>
+                    <tr><td><strong>100 Mặt nạ</strong></td><td>Tobirama Senju, Hashirama Senju, Obito Thập Vĩ</td></tr>
+                    <tr><td><strong>150 Mặt nạ</strong></td><td>9 Jinchuriki Nhất Vĩ → Cửu Vĩ (Gaara, Yugito, Yagura, Roshi, Han, Utakata, Fuu, Killer Bee, Naruto)</td></tr>
+                    <tr><td><strong>200 – 250 Mặt nạ</strong></td><td>Kabuto Tiên Nhân Thuật, Madara (200) · Madara Tiên Nhân Thuật (250)</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
           </div>
         </section>`;
     }
@@ -591,13 +611,60 @@
       return `
         <section class="wiki-sec-card" id="addon-pet-rules">
           <div class="wiki-sec-card-head">
-            <h3><span class="wiki-sec-num">🐾</span><span>Quy Tắc Quan Trọng Về Thông Linh Thú (Mở Cấp 50)</span></h3>
+            <h3><span class="wiki-sec-num">🐾</span><span>Quy Tắc Thông Linh Thú (Cấp 50) &amp; Chi Tiết Pet Susanoo</span></h3>
           </div>
           <div class="wiki-sec-body">
             <ul class="w-list">
               <li><strong>Hạ cấp Thông linh thú:</strong> Có thể hạ cấp thú để <strong>thu hồi lại một phần Linh thú quả</strong> đã nuôi.</li>
               <li><strong>Cẩn thận khi Tẩy luyện:</strong> Tẩy luyện sao có thể ra <strong>ít sao hơn</strong> hiện tại, nên kiểm tra kỹ kết quả trước khi bấm <strong>Lưu</strong>.</li>
             </ul>
+            <div class="tl-mistakes-grid" style="margin-top:10px">
+              <div class="tl-mistake-card is-tip">
+                <h4>⚡ Susanoo Indra (4★ · Lv.1)</h4>
+                <ul>
+                  <li><strong>Chỉ số:</strong> Máu <code>+10.625</code> · Công hệ <code>+5.100</code> · Công KN <code>+6.800</code> · Phòng KN <code>+1.700</code> · Chakra <code>+85</code>.</li>
+                  <li><strong>Kỹ năng 1 (Cấp 4):</strong> +<code>3.400</code> Công kỹ năng.</li>
+                  <li><strong>Kỹ năng 2 (Cấp 4):</strong> +<code>1.700</code> Chính xác.</li>
+                  <li><strong>Kỹ năng 3 (Cấp 4):</strong> +<code>10%</code> Kháng Câm lặng.</li>
+                  <li><strong>Kỹ năng 4 (Susanoo: Tụ Lực):</strong> Cứ mỗi lần thi triển kỹ năng tích 1 tầng; đến <strong>đòn thứ 3 tăng +30% sát thương</strong>.</li>
+                </ul>
+              </div>
+              <div class="tl-mistake-card">
+                <h4>🛡️ Susanoo Itachi (2★ · Lv.1)</h4>
+                <ul>
+                  <li><strong>Chỉ số:</strong> Máu <code>+12.100</code> · Phòng hệ <code>+2.200</code> · Phòng KN <code>+6.600</code> · Dẻo dai <code>+633</code> · Chakra <code>+41</code>.</li>
+                  <li><strong>Kỹ năng 1 (Cấp 2):</strong> +<code>2.200</code> Phòng kỹ năng.</li>
+                  <li><strong>Kỹ năng 2 (Cấp 2):</strong> +<code>550</code> Dẻo dai.</li>
+                  <li><strong>Kỹ năng 3 (Kiếm Totsuka):</strong> Kỹ năng tấn công (kể cả bị động) có <strong>11%</strong> gây choáng 1 lượt.</li>
+                  <li><strong>Kỹ năng 4 (Yata — Phản Kích):</strong> Lần đầu máu xuống dưới <strong>50%</strong> mà còn sống, đòn kế tiếp <strong>chắc chắn trúng &amp; gây choáng 1 lượt</strong> (1 lần/trận).</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>`;
+    }
+
+    if (slug === 'chiêu-mộ-đồng-hành/shop-chiêu-mộ') {
+      const recruitTabs = [
+        { id: 'hocvien', label: 'Học viên (17)' },
+        { id: 'akatsuki', label: 'Akatsuki (10)' },
+        { id: 'kage', label: 'Kage (19)' },
+        { id: 'jinchuuriki', label: 'Jinchuuriki (12)' }
+      ];
+      return `
+        <section class="wiki-sec-card" id="addon-shop-chieu-mo">
+          <div class="wiki-sec-card-head">
+            <h3><span class="wiki-sec-num">🎴</span><span>Chiêu Mộ (3 Mức Lật Thẻ) &amp; Shop Chiêu Mộ (4 Tab · 58 Vật Phẩm)</span></h3>
+          </div>
+          <div class="wiki-sec-body">
+            <div class="w-callout" style="margin-bottom:10px">
+              <strong>3 Mức Lật Thẻ Chiêu Mộ (mỗi mức <code>1 lượt miễn phí/ngày</code>):</strong> <strong>10 NB/LK</strong> (Thẻ ĐH B) · <strong>100 NB/LK</strong> (100% Thẻ ĐH A) · <strong>500 NB</strong> (100% Thẻ ĐH S/SS). Sách hạng B/A/S mở ở <strong>Cấp 30 / 40 / 50</strong>. Trong Sách Nhẫn Giả (71 tướng) đã hiện 2 tướng <em>(Sắp ra mắt)</em>: <strong>Naruto Lục Đạo</strong> &amp; <strong>Sasuke Mangekyou Sharingan</strong>.
+            </div>
+            <div class="char-filter-chips" id="recruitTabChips" style="margin-bottom:10px">
+              ${recruitTabs.map((t, i) => `<button type="button" class="chip ${i === 0 ? 'active' : ''}" data-rtab="${esc(t.id)}">${esc(t.label)}</button>`).join('')}
+            </div>
+            <input type="search" class="char-filter-input" id="recruitSearchInput" placeholder="Lọc nhanh tên đồng hành hoặc loại tiền tệ (VD: Tsukuyomi, Minato, Hanzo, 250)..." style="margin-bottom:10px" autocomplete="off" />
+            <div id="recruitTabBody"></div>
           </div>
         </section>`;
     }
@@ -689,6 +756,85 @@
       drawShopTab();
     }
 
+    if (slug === 'chiêu-mộ-đồng-hành/shop-chiêu-mộ') {
+      const RECRUIT_DATA = {
+        hocvien: {
+          currency: 'Điểm chiêu mộ',
+          items: [
+            ['Sasuke, Sakura, Naruto, Shikamaru, Hyuga Hinata, Rock Lee', '40 Điểm chiêu mộ', 'Nhóm Học viên C–B'],
+            ['Aburame Shino', '100 Điểm chiêu mộ', 'Hạng A'],
+            ['Guy, Gaara, Kakashi', '120 Điểm chiêu mộ', 'Hạng A'],
+            ['Yamato, Darui, Kimimaro', '250 Điểm chiêu mộ', 'Hạng A cao'],
+            ['Tsunade, Jiraiya, Orochimaru', '600 Điểm chiêu mộ', 'Tam Nhẫn S'],
+            ['Hanzo', '750 Điểm chiêu mộ', 'Hạng S ăn Boss']
+          ]
+        },
+        akatsuki: {
+          currency: 'Tsukuyomi',
+          items: [
+            ['Itachi, Kisame, Deidara, Sasori, Kakuzu, Hidan, Zetsu, Tobi, Konan, Pain', '20 Tsukuyomi / thẻ', 'Đủ 10 thành viên Akatsuki (SS)']
+          ]
+        },
+        kage: {
+          currency: 'TTLĐ / Tsukuyomi / Thiên địa ngọc bài / TTVT',
+          items: [
+            ['Thẻ chiêu mộ [Obito Niên Thiếu]', '150 Tinh túy lục đạo', 'Hạng SS'],
+            ['Chứng nhận Mizukage / Kazekage / Raikage / Tsuchikage', '200 Tinh túy lục đạo', 'Đổi Kage SS'],
+            ['Chứng nhận Hokage', '250 Tinh túy lục đạo', 'Đổi Hokage Tsunade SS'],
+            ['Thẻ chiêu mộ [Bà Chiyo]', '25 Tsukuyomi', 'Hạng S'],
+            ['Thẻ chiêu mộ [Kinkaku và Ginkaku]', '50 Tsukuyomi', 'Hạng SS'],
+            ['Thẻ [Naruto Tiên Nhân] / [Sasuke Nguyền Ấn] / [Gaara Quái Thú]', '100 Thiên địa ngọc bài', 'Hạng S đặc biệt'],
+            ['[Naruto với chakra Cửu Vĩ] / [Sasuke Tiên nhân]', '250 Thiên địa ngọc bài', 'Hạng SS đặc biệt'],
+            ['[Tobirama Senju] / [Uchiha Obito] / [Minato Namikaze] / [Sarutobi Hiruzen]', '250 Tinh túy vĩ thú', 'Nhóm SSP'],
+            ['Thẻ chiêu mộ [Hashirama Senju]', '300 Tinh túy vĩ thú', 'Nhóm SSP'],
+            ['Thẻ chiêu mộ [Obito Thập Vĩ]', '400 Tinh túy vĩ thú', 'Nhóm SSP']
+          ]
+        },
+        jinchuuriki: {
+          currency: 'Tsukuyomi',
+          items: [
+            ['Gaara (Nhất Vĩ) → Fuu (Thất Vĩ) (7 thẻ)', '150 Tsukuyomi / thẻ', 'Jinchuriki 1–7 Vĩ (SSS)'],
+            ['Killer Bee Jinchuriki Bát Vĩ', '200 Tsukuyomi', 'Jin8 (SSS)'],
+            ['Naruto Jinchuriki Cửu Vĩ / Kabuto Tiên Nhân / Madara', '250 Tsukuyomi / thẻ', 'Top SSS'],
+            ['Madara Lục Đạo', '300 Tsukuyomi', 'SSS tối thượng']
+          ]
+        }
+      };
+      let rTab = 'hocvien';
+      let rQ = '';
+      const drawRecruitTab = () => {
+        const data = RECRUIT_DATA[rTab] || RECRUIT_DATA.hocvien;
+        const box = art.querySelector('#recruitTabBody');
+        if (!box) return;
+        const rows = data.items.filter(it => !rQ.trim() || matchesQueryWithAliases(h.norm(it.join(' ')), rQ));
+        box.innerHTML = `
+          <div class="field-hint" style="margin-bottom:8px">Đơn vị đổi: <strong>${esc(data.currency)}</strong> · ${rows.length}/${data.items.length} mục</div>
+          <div class="bg-table-wrap">
+            <table class="summary-table bg-table">
+              <thead><tr><th>Thẻ đồng hành / Chứng nhận</th><th>Giá đổi</th><th>Nhóm / Ghi chú</th></tr></thead>
+              <tbody>
+                ${rows.length
+                  ? rows.map(r => `<tr><td><strong>${esc(r[0])}</strong></td><td><span style="color:var(--gold,#facc15);font-weight:600">${esc(r[1])}</span></td><td>${esc(r[2])}</td></tr>`).join('')
+                  : '<tr><td colspan="3" style="text-align:center;color:var(--text-3)">Không có mục khớp từ khóa.</td></tr>'}
+              </tbody>
+            </table>
+          </div>`;
+        alignNumericTableCells(box);
+      };
+      art.querySelector('#recruitTabChips')?.addEventListener('click', e => {
+        const btn = e.target.closest('[data-rtab]');
+        if (!btn) return;
+        rTab = btn.dataset.rtab;
+        art.querySelectorAll('#recruitTabChips .chip').forEach(c => c.classList.toggle('active', c === btn));
+        drawRecruitTab();
+      });
+      art.querySelector('#recruitSearchInput')?.addEventListener('input', e => {
+        rQ = e.target.value;
+        drawRecruitTab();
+      });
+      drawRecruitTab();
+    }
+
     alignNumericTableCells(art);
   }
 
@@ -718,10 +864,13 @@
       return 'Dau truong 36000 danh vong lien tram nong trai 300 suc song 12 o dat meo may man ke hoach phat trien 1888 5888 nb Thap That Lac 100 tang Dai Hai Trinh Dao Rua Bang hoi 48h Hanh trinh Nhan gia 500 sao SSS Tan Thu Bi canh Luc Dao Mua chung Bang hoa Dau lien may chu Dai chien Nhan gia 9 khu vuc 20 lenh';
     }
     if (slug === 'thông-tin-cơ-bản/item-cơ-bản-tác-vụ-cơ-bản-của-game') {
-      return 'Boi duong Phong An Cau Ngoc Truyen thua 2000000 Bac hoan my VIP 9 Chat luong trang bi B 5% A 8% S 12% SS 15% SSS 20% Hop thanh Than khi cap 50 80 Moc mo tinh nang Lv.6 Lv.70 Hop thu 30 ngay';
+      return 'Boi duong Phong An Cau Ngoc Truyen thua 2000000 Bac hoan my VIP 9 Chat luong trang bi B 5% A 8% S 12% SS 15% SSS 20% Hop thanh Than khi cap 50 80 Moc mo tinh nang Lv.6 Lv.70 Hop thu 30 ngay Bien than 69 dang 42 the mat na bien than';
     }
     if (slug === 'thông-tin-cơ-bản/pet-linh-thú') {
-      return 'Thong linh thu cap 50 ha cap tra lai linh thu qua tay luyen sao';
+      return 'Thong linh thu cap 50 ha cap tra lai linh thu qua tay luyen sao Susanoo Indra Susanoo Itachi Kiem Totsuka Yata Phan Kich Tu Luc';
+    }
+    if (slug === 'chiêu-mộ-đồng-hành/shop-chiêu-mộ') {
+      return 'Shop chieu mo Hoc vien Akatsuki Kage Jinchuuriki Tsukuyomi Diem chieu mo 10NB 100NB 500NB Naruto Luc Dao Sasuke Mangekyou Sharingan';
     }
 
     return '';
