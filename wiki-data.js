@@ -88,27 +88,27 @@ window.WIKI_PAGES = [
     "contentLinks": [],
     "imgs": [
       {
-        "src": "images/wiki/donate/img-00.png",
+        "src": "images/wiki/donate/img-00.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/donate/img-01.png",
+        "src": "images/wiki/donate/img-01.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/donate/img-02.png",
+        "src": "images/wiki/donate/img-02.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/donate/img-03.png",
+        "src": "images/wiki/donate/img-03.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/donate/img-04.png",
+        "src": "images/wiki/donate/img-04.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/donate/img-05.png",
+        "src": "images/wiki/donate/img-05.webp",
         "alt": null
       }
     ],
@@ -126,7 +126,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/donate/img-00.png",
+        "src": "images/wiki/donate/img-00.webp",
         "alt": null
       },
       {
@@ -143,12 +143,12 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/donate/img-01.png",
+        "src": "images/wiki/donate/img-01.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/donate/img-02.png",
+        "src": "images/wiki/donate/img-02.webp",
         "alt": null
       },
       {
@@ -169,7 +169,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/donate/img-03.png",
+        "src": "images/wiki/donate/img-03.webp",
         "alt": null
       },
       {
@@ -210,12 +210,12 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/donate/img-04.png",
+        "src": "images/wiki/donate/img-04.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/donate/img-05.png",
+        "src": "images/wiki/donate/img-05.webp",
         "alt": null
       }
     ]
@@ -327,11 +327,11 @@ window.WIKI_PAGES = [
     ],
     "imgs": [
       {
-        "src": "images/konoha-trang-chu.png",
+        "src": "images/konoha-trang-chu.webp",
         "alt": "Trang chủ Naruto Đại Chiến (beta.naruto-konoha.online)"
       },
       {
-        "src": "images/konoha-chon-may-chu.png",
+        "src": "images/konoha-chon-may-chu.webp",
         "alt": "Danh sách chọn máy chủ (S1–S4)"
       }
     ],
@@ -353,7 +353,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/konoha-trang-chu.png",
+        "src": "images/konoha-trang-chu.webp",
         "alt": "Trang chủ Naruto Đại Chiến (beta.naruto-konoha.online)"
       },
       {
@@ -362,7 +362,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/konoha-chon-may-chu.png",
+        "src": "images/konoha-chon-may-chu.webp",
         "alt": "Danh sách chọn máy chủ (S1–S4)"
       },
       {
@@ -405,19 +405,19 @@ window.WIKI_PAGES = [
     ],
     "imgs": [
       {
-        "src": "images/konoha-trang-chu.png",
+        "src": "images/konoha-trang-chu.webp",
         "alt": "Trang chủ — bấm nút CHƠI NGAY hoặc Đăng nhập"
       },
       {
-        "src": "images/konoha-dang-ky.png",
+        "src": "images/konoha-dang-ky.webp",
         "alt": "Popup ĐĂNG KÝ (Tài khoản, Email, Mật khẩu, Nhập lại mật khẩu, Turnstile)"
       },
       {
-        "src": "images/konoha-chon-may-chu.png",
+        "src": "images/konoha-chon-may-chu.webp",
         "alt": "Popup CHỌN MÁY CHỦ (S1–S4)"
       },
       {
-        "src": "images/konoha-dang-nhap.png",
+        "src": "images/konoha-dang-nhap.webp",
         "alt": "Popup ĐĂNG NHẬP"
       }
     ],
@@ -439,7 +439,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/konoha-trang-chu.png",
+        "src": "images/konoha-trang-chu.webp",
         "alt": "Trang chủ — bấm nút CHƠI NGAY hoặc Đăng nhập"
       },
       {
@@ -472,7 +472,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/konoha-dang-ky.png",
+        "src": "images/konoha-dang-ky.webp",
         "alt": "Popup ĐĂNG KÝ"
       },
       {
@@ -481,7 +481,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/konoha-chon-may-chu.png",
+        "src": "images/konoha-chon-may-chu.webp",
         "alt": "Popup CHỌN MÁY CHỦ (S1–S4)"
       },
       {
@@ -498,7 +498,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/konoha-dang-nhap.png",
+        "src": "images/konoha-dang-nhap.webp",
         "alt": "Popup ĐĂNG NHẬP"
       },
       {
@@ -534,11 +534,11 @@ window.WIKI_PAGES = [
     ],
     "imgs": [
       {
-        "src": "images/konoha-dang-nhap.png",
+        "src": "images/konoha-dang-nhap.webp",
         "alt": "Popup ĐĂNG NHẬP hiện chưa có nút Quên mật khẩu"
       },
       {
-        "src": "images/konoha-hoi-dap-quen-mk.png",
+        "src": "images/konoha-hoi-dap-quen-mk.webp",
         "alt": "Mục HỎI ĐÁP trên trang chủ hướng dẫn nhắn Discord kèm tài khoản & email"
       }
     ],
@@ -560,7 +560,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/konoha-dang-nhap.png",
+        "src": "images/konoha-dang-nhap.webp",
         "alt": "Popup ĐĂNG NHẬP hiện chưa có nút Quên mật khẩu"
       },
       {
@@ -585,7 +585,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/konoha-hoi-dap-quen-mk.png",
+        "src": "images/konoha-hoi-dap-quen-mk.webp",
         "alt": "Mục HỎI ĐÁP hướng dẫn nhắn Discord kèm tài khoản & email"
       },
       {
@@ -618,7 +618,7 @@ window.WIKI_PAGES = [
     ],
     "imgs": [
       {
-        "src": "images/wiki/cheat-auto-click/img-00.png",
+        "src": "images/wiki/cheat-auto-click/img-00.webp",
         "alt": null
       }
     ],
@@ -646,7 +646,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/cheat-auto-click/img-00.png",
+        "src": "images/wiki/cheat-auto-click/img-00.webp",
         "alt": null
       },
       {
@@ -803,175 +803,175 @@ window.WIKI_PAGES = [
     ],
     "imgs": [
       {
-        "src": "images/wiki/lo-trinh/img-00.png",
+        "src": "images/wiki/lo-trinh/img-00.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/lo-trinh/img-01.png",
+        "src": "images/wiki/lo-trinh/img-01.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/lo-trinh/img-02.png",
+        "src": "images/wiki/lo-trinh/img-02.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/lo-trinh/img-03.png",
+        "src": "images/wiki/lo-trinh/img-03.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/lo-trinh/img-04.png",
+        "src": "images/wiki/lo-trinh/img-04.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/lo-trinh/img-05.png",
+        "src": "images/wiki/lo-trinh/img-05.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/lo-trinh/img-06.png",
+        "src": "images/wiki/lo-trinh/img-06.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/lo-trinh/img-07.png",
+        "src": "images/wiki/lo-trinh/img-07.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/lo-trinh/img-08.png",
+        "src": "images/wiki/lo-trinh/img-08.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/lo-trinh/img-09.png",
+        "src": "images/wiki/lo-trinh/img-09.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/lo-trinh/img-10.png",
+        "src": "images/wiki/lo-trinh/img-10.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/lo-trinh/img-11.png",
+        "src": "images/wiki/lo-trinh/img-11.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/lo-trinh/img-12.png",
+        "src": "images/wiki/lo-trinh/img-12.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/lo-trinh/img-13.png",
+        "src": "images/wiki/lo-trinh/img-13.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/lo-trinh/img-14.png",
+        "src": "images/wiki/lo-trinh/img-14.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/lo-trinh/img-15.png",
+        "src": "images/wiki/lo-trinh/img-15.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/lo-trinh/img-16.png",
+        "src": "images/wiki/lo-trinh/img-16.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/lo-trinh/img-17.png",
+        "src": "images/wiki/lo-trinh/img-17.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/lo-trinh/img-18.png",
+        "src": "images/wiki/lo-trinh/img-18.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/lo-trinh/img-19.png",
+        "src": "images/wiki/lo-trinh/img-19.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/lo-trinh/img-20.png",
+        "src": "images/wiki/lo-trinh/img-20.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/lo-trinh/img-21.png",
+        "src": "images/wiki/lo-trinh/img-21.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/lo-trinh/img-22.png",
+        "src": "images/wiki/lo-trinh/img-22.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/lo-trinh/img-23.png",
+        "src": "images/wiki/lo-trinh/img-23.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/lo-trinh/img-24.png",
+        "src": "images/wiki/lo-trinh/img-24.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/lo-trinh/img-25.png",
+        "src": "images/wiki/lo-trinh/img-25.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/lo-trinh/img-26.png",
+        "src": "images/wiki/lo-trinh/img-26.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/lo-trinh/img-27.png",
+        "src": "images/wiki/lo-trinh/img-27.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/lo-trinh/img-28.png",
+        "src": "images/wiki/lo-trinh/img-28.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/lo-trinh/img-29.png",
+        "src": "images/wiki/lo-trinh/img-29.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/lo-trinh/img-30.png",
+        "src": "images/wiki/lo-trinh/img-30.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/lo-trinh/img-31.png",
+        "src": "images/wiki/lo-trinh/img-31.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/lo-trinh/img-32.png",
+        "src": "images/wiki/lo-trinh/img-32.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/lo-trinh/img-33.png",
+        "src": "images/wiki/lo-trinh/img-33.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/lo-trinh/img-34.png",
+        "src": "images/wiki/lo-trinh/img-34.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/lo-trinh/img-35.png",
+        "src": "images/wiki/lo-trinh/img-35.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/lo-trinh/img-36.png",
+        "src": "images/wiki/lo-trinh/img-36.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/lo-trinh/img-37.png",
+        "src": "images/wiki/lo-trinh/img-37.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/lo-trinh/img-38.png",
+        "src": "images/wiki/lo-trinh/img-38.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/lo-trinh/img-39.png",
+        "src": "images/wiki/lo-trinh/img-39.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/lo-trinh/img-40.png",
+        "src": "images/wiki/lo-trinh/img-40.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/lo-trinh/img-41.png",
+        "src": "images/wiki/lo-trinh/img-41.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/lo-trinh/img-42.png",
+        "src": "images/wiki/lo-trinh/img-42.webp",
         "alt": null
       }
     ],
@@ -1089,7 +1089,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/lo-trinh/img-00.png",
+        "src": "images/wiki/lo-trinh/img-00.webp",
         "alt": null
       },
       {
@@ -1166,7 +1166,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/lo-trinh/img-01.png",
+        "src": "images/wiki/lo-trinh/img-01.webp",
         "alt": null
       },
       {
@@ -1179,7 +1179,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/lo-trinh/img-02.png",
+        "src": "images/wiki/lo-trinh/img-02.webp",
         "alt": null
       },
       {
@@ -1200,7 +1200,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/lo-trinh/img-03.png",
+        "src": "images/wiki/lo-trinh/img-03.webp",
         "alt": null
       },
       {
@@ -1229,7 +1229,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/lo-trinh/img-04.png",
+        "src": "images/wiki/lo-trinh/img-04.webp",
         "alt": null
       },
       {
@@ -1270,17 +1270,17 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/lo-trinh/img-05.png",
+        "src": "images/wiki/lo-trinh/img-05.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/lo-trinh/img-06.png",
+        "src": "images/wiki/lo-trinh/img-06.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/lo-trinh/img-07.png",
+        "src": "images/wiki/lo-trinh/img-07.webp",
         "alt": null
       },
       {
@@ -1290,7 +1290,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/lo-trinh/img-08.png",
+        "src": "images/wiki/lo-trinh/img-08.webp",
         "alt": null
       },
       {
@@ -1323,7 +1323,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/lo-trinh/img-09.png",
+        "src": "images/wiki/lo-trinh/img-09.webp",
         "alt": null
       },
       {
@@ -1364,7 +1364,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/lo-trinh/img-10.png",
+        "src": "images/wiki/lo-trinh/img-10.webp",
         "alt": null
       },
       {
@@ -1419,7 +1419,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/lo-trinh/img-11.png",
+        "src": "images/wiki/lo-trinh/img-11.webp",
         "alt": null
       },
       {
@@ -1460,37 +1460,37 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/lo-trinh/img-12.png",
+        "src": "images/wiki/lo-trinh/img-12.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/lo-trinh/img-13.png",
+        "src": "images/wiki/lo-trinh/img-13.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/lo-trinh/img-14.png",
+        "src": "images/wiki/lo-trinh/img-14.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/lo-trinh/img-15.png",
+        "src": "images/wiki/lo-trinh/img-15.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/lo-trinh/img-16.png",
+        "src": "images/wiki/lo-trinh/img-16.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/lo-trinh/img-17.png",
+        "src": "images/wiki/lo-trinh/img-17.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/lo-trinh/img-18.png",
+        "src": "images/wiki/lo-trinh/img-18.webp",
         "alt": null
       },
       {
@@ -1527,7 +1527,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/lo-trinh/img-19.png",
+        "src": "images/wiki/lo-trinh/img-19.webp",
         "alt": null
       },
       {
@@ -1584,7 +1584,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/lo-trinh/img-20.png",
+        "src": "images/wiki/lo-trinh/img-20.webp",
         "alt": null
       },
       {
@@ -1597,7 +1597,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/lo-trinh/img-21.png",
+        "src": "images/wiki/lo-trinh/img-21.webp",
         "alt": null
       },
       {
@@ -1631,7 +1631,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/lo-trinh/img-22.png",
+        "src": "images/wiki/lo-trinh/img-22.webp",
         "alt": null
       },
       {
@@ -1708,12 +1708,12 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/lo-trinh/img-23.png",
+        "src": "images/wiki/lo-trinh/img-23.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/lo-trinh/img-24.png",
+        "src": "images/wiki/lo-trinh/img-24.webp",
         "alt": null
       },
       {
@@ -1775,7 +1775,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/lo-trinh/img-25.png",
+        "src": "images/wiki/lo-trinh/img-25.webp",
         "alt": null
       },
       {
@@ -1784,7 +1784,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/lo-trinh/img-26.png",
+        "src": "images/wiki/lo-trinh/img-26.webp",
         "alt": null
       },
       {
@@ -1961,7 +1961,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/lo-trinh/img-27.png",
+        "src": "images/wiki/lo-trinh/img-27.webp",
         "alt": null
       },
       {
@@ -2054,7 +2054,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/lo-trinh/img-28.png",
+        "src": "images/wiki/lo-trinh/img-28.webp",
         "alt": null
       },
       {
@@ -2091,7 +2091,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/lo-trinh/img-29.png",
+        "src": "images/wiki/lo-trinh/img-29.webp",
         "alt": null
       },
       {
@@ -2124,12 +2124,12 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/lo-trinh/img-30.png",
+        "src": "images/wiki/lo-trinh/img-30.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/lo-trinh/img-31.png",
+        "src": "images/wiki/lo-trinh/img-31.webp",
         "alt": null
       },
       {
@@ -2170,12 +2170,12 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/lo-trinh/img-32.png",
+        "src": "images/wiki/lo-trinh/img-32.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/lo-trinh/img-33.png",
+        "src": "images/wiki/lo-trinh/img-33.webp",
         "alt": null
       },
       {
@@ -2208,12 +2208,12 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/lo-trinh/img-34.png",
+        "src": "images/wiki/lo-trinh/img-34.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/lo-trinh/img-35.png",
+        "src": "images/wiki/lo-trinh/img-35.webp",
         "alt": null
       },
       {
@@ -2250,7 +2250,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/lo-trinh/img-36.png",
+        "src": "images/wiki/lo-trinh/img-36.webp",
         "alt": null
       },
       {
@@ -2283,7 +2283,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/lo-trinh/img-37.png",
+        "src": "images/wiki/lo-trinh/img-37.webp",
         "alt": null
       },
       {
@@ -2308,7 +2308,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/lo-trinh/img-38.png",
+        "src": "images/wiki/lo-trinh/img-38.webp",
         "alt": null
       },
       {
@@ -2333,7 +2333,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/lo-trinh/img-39.png",
+        "src": "images/wiki/lo-trinh/img-39.webp",
         "alt": null
       },
       {
@@ -2402,7 +2402,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/lo-trinh/img-40.png",
+        "src": "images/wiki/lo-trinh/img-40.webp",
         "alt": null
       },
       {
@@ -2411,7 +2411,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/lo-trinh/img-41.png",
+        "src": "images/wiki/lo-trinh/img-41.webp",
         "alt": null
       },
       {
@@ -2420,7 +2420,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/lo-trinh/img-42.png",
+        "src": "images/wiki/lo-trinh/img-42.webp",
         "alt": null
       },
       {
@@ -2429,7 +2429,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/lo-trinh/img-42.png",
+        "src": "images/wiki/lo-trinh/img-42.webp",
         "alt": null
       },
       {
@@ -2466,99 +2466,99 @@ window.WIKI_PAGES = [
     "contentLinks": [],
     "imgs": [
       {
-        "src": "images/wiki/tips/img-00.png",
+        "src": "images/wiki/tips/img-00.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/tips/img-01.png",
+        "src": "images/wiki/tips/img-01.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/tips/img-02.png",
+        "src": "images/wiki/tips/img-02.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/tips/img-03.png",
+        "src": "images/wiki/tips/img-03.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/tips/img-04.png",
+        "src": "images/wiki/tips/img-04.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/tips/img-05.png",
+        "src": "images/wiki/tips/img-05.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/tips/img-06.png",
+        "src": "images/wiki/tips/img-06.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/tips/img-07.png",
+        "src": "images/wiki/tips/img-07.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/tips/img-08.png",
+        "src": "images/wiki/tips/img-08.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/tips/img-09.png",
+        "src": "images/wiki/tips/img-09.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/tips/img-10.png",
+        "src": "images/wiki/tips/img-10.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/tips/img-11.png",
+        "src": "images/wiki/tips/img-11.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/tips/img-12.png",
+        "src": "images/wiki/tips/img-12.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/tips/img-13.png",
+        "src": "images/wiki/tips/img-13.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/tips/img-14.png",
+        "src": "images/wiki/tips/img-14.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/tips/img-15.png",
+        "src": "images/wiki/tips/img-15.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/tips/img-16.png",
+        "src": "images/wiki/tips/img-16.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/tips/img-17.png",
+        "src": "images/wiki/tips/img-17.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/tips/img-18.png",
+        "src": "images/wiki/tips/img-18.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/tips/img-19.png",
+        "src": "images/wiki/tips/img-19.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/tips/img-20.png",
+        "src": "images/wiki/tips/img-20.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/tips/img-21.png",
+        "src": "images/wiki/tips/img-21.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/tips/img-22.png",
+        "src": "images/wiki/tips/img-22.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/tips/img-23.png",
+        "src": "images/wiki/tips/img-23.webp",
         "alt": null
       }
     ],
@@ -2634,7 +2634,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/tips/img-00.png",
+        "src": "images/wiki/tips/img-00.webp",
         "alt": null
       },
       {
@@ -2647,7 +2647,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/tips/img-01.png",
+        "src": "images/wiki/tips/img-01.webp",
         "alt": null
       },
       {
@@ -2657,12 +2657,12 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/tips/img-02.png",
+        "src": "images/wiki/tips/img-02.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/tips/img-03.png",
+        "src": "images/wiki/tips/img-03.webp",
         "alt": null
       },
       {
@@ -2695,17 +2695,17 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/tips/img-04.png",
+        "src": "images/wiki/tips/img-04.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/tips/img-05.png",
+        "src": "images/wiki/tips/img-05.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/tips/img-06.png",
+        "src": "images/wiki/tips/img-06.webp",
         "alt": null
       },
       {
@@ -2715,7 +2715,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/tips/img-07.png",
+        "src": "images/wiki/tips/img-07.webp",
         "alt": null
       },
       {
@@ -2724,7 +2724,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/tips/img-08.png",
+        "src": "images/wiki/tips/img-08.webp",
         "alt": null
       },
       {
@@ -2741,12 +2741,12 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/tips/img-09.png",
+        "src": "images/wiki/tips/img-09.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/tips/img-10.png",
+        "src": "images/wiki/tips/img-10.webp",
         "alt": null
       },
       {
@@ -2772,7 +2772,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/tips/img-11.png",
+        "src": "images/wiki/tips/img-11.webp",
         "alt": null
       },
       {
@@ -2789,12 +2789,12 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/tips/img-12.png",
+        "src": "images/wiki/tips/img-12.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/tips/img-13.png",
+        "src": "images/wiki/tips/img-13.webp",
         "alt": null
       },
       {
@@ -2811,12 +2811,12 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/tips/img-14.png",
+        "src": "images/wiki/tips/img-14.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/tips/img-15.png",
+        "src": "images/wiki/tips/img-15.webp",
         "alt": null
       },
       {
@@ -2833,12 +2833,12 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/tips/img-16.png",
+        "src": "images/wiki/tips/img-16.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/tips/img-17.png",
+        "src": "images/wiki/tips/img-17.webp",
         "alt": null
       },
       {
@@ -2855,12 +2855,12 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/tips/img-18.png",
+        "src": "images/wiki/tips/img-18.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/tips/img-19.png",
+        "src": "images/wiki/tips/img-19.webp",
         "alt": null
       },
       {
@@ -2881,12 +2881,12 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/tips/img-20.png",
+        "src": "images/wiki/tips/img-20.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/tips/img-21.png",
+        "src": "images/wiki/tips/img-21.webp",
         "alt": null
       },
       {
@@ -2899,12 +2899,12 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/tips/img-22.png",
+        "src": "images/wiki/tips/img-22.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/tips/img-23.png",
+        "src": "images/wiki/tips/img-23.webp",
         "alt": null
       }
     ]
@@ -2934,259 +2934,259 @@ window.WIKI_PAGES = [
     "contentLinks": [],
     "imgs": [
       {
-        "src": "images/wiki/how-to-cay/img-00.png",
+        "src": "images/wiki/how-to-cay/img-00.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-01.png",
+        "src": "images/wiki/how-to-cay/img-01.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-02.png",
+        "src": "images/wiki/how-to-cay/img-02.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-03.png",
+        "src": "images/wiki/how-to-cay/img-03.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-04.png",
+        "src": "images/wiki/how-to-cay/img-04.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-05.png",
+        "src": "images/wiki/how-to-cay/img-05.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-06.png",
+        "src": "images/wiki/how-to-cay/img-06.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-07.png",
+        "src": "images/wiki/how-to-cay/img-07.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-08.png",
+        "src": "images/wiki/how-to-cay/img-08.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-09.png",
+        "src": "images/wiki/how-to-cay/img-09.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-10.png",
+        "src": "images/wiki/how-to-cay/img-10.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-11.png",
+        "src": "images/wiki/how-to-cay/img-11.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-12.png",
+        "src": "images/wiki/how-to-cay/img-12.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-13.png",
+        "src": "images/wiki/how-to-cay/img-13.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-14.png",
+        "src": "images/wiki/how-to-cay/img-14.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-15.png",
+        "src": "images/wiki/how-to-cay/img-15.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-16.png",
+        "src": "images/wiki/how-to-cay/img-16.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-17.png",
+        "src": "images/wiki/how-to-cay/img-17.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-18.png",
+        "src": "images/wiki/how-to-cay/img-18.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-19.png",
+        "src": "images/wiki/how-to-cay/img-19.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-20.png",
+        "src": "images/wiki/how-to-cay/img-20.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-21.png",
+        "src": "images/wiki/how-to-cay/img-21.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-22.png",
+        "src": "images/wiki/how-to-cay/img-22.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-23.png",
+        "src": "images/wiki/how-to-cay/img-23.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-24.png",
+        "src": "images/wiki/how-to-cay/img-24.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-25.png",
+        "src": "images/wiki/how-to-cay/img-25.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-26.png",
+        "src": "images/wiki/how-to-cay/img-26.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-27.png",
+        "src": "images/wiki/how-to-cay/img-27.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-28.png",
+        "src": "images/wiki/how-to-cay/img-28.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-29.png",
+        "src": "images/wiki/how-to-cay/img-29.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-30.png",
+        "src": "images/wiki/how-to-cay/img-30.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-31.png",
+        "src": "images/wiki/how-to-cay/img-31.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-32.png",
+        "src": "images/wiki/how-to-cay/img-32.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-33.png",
+        "src": "images/wiki/how-to-cay/img-33.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-34.png",
+        "src": "images/wiki/how-to-cay/img-34.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-35.png",
+        "src": "images/wiki/how-to-cay/img-35.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-36.png",
+        "src": "images/wiki/how-to-cay/img-36.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-37.png",
+        "src": "images/wiki/how-to-cay/img-37.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-38.png",
+        "src": "images/wiki/how-to-cay/img-38.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-39.png",
+        "src": "images/wiki/how-to-cay/img-39.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-40.png",
+        "src": "images/wiki/how-to-cay/img-40.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-41.png",
+        "src": "images/wiki/how-to-cay/img-41.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-42.png",
+        "src": "images/wiki/how-to-cay/img-42.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-43.png",
+        "src": "images/wiki/how-to-cay/img-43.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-44.png",
+        "src": "images/wiki/how-to-cay/img-44.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-45.png",
+        "src": "images/wiki/how-to-cay/img-45.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-46.png",
+        "src": "images/wiki/how-to-cay/img-46.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-47.png",
+        "src": "images/wiki/how-to-cay/img-47.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-48.png",
+        "src": "images/wiki/how-to-cay/img-48.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-49.png",
+        "src": "images/wiki/how-to-cay/img-49.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-50.png",
+        "src": "images/wiki/how-to-cay/img-50.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-51.png",
+        "src": "images/wiki/how-to-cay/img-51.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-52.png",
+        "src": "images/wiki/how-to-cay/img-52.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-53.png",
+        "src": "images/wiki/how-to-cay/img-53.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-54.png",
+        "src": "images/wiki/how-to-cay/img-54.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-55.png",
+        "src": "images/wiki/how-to-cay/img-55.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-56.png",
+        "src": "images/wiki/how-to-cay/img-56.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-57.png",
+        "src": "images/wiki/how-to-cay/img-57.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-58.png",
+        "src": "images/wiki/how-to-cay/img-58.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-59.png",
+        "src": "images/wiki/how-to-cay/img-59.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-60.png",
+        "src": "images/wiki/how-to-cay/img-60.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-61.png",
+        "src": "images/wiki/how-to-cay/img-61.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-62.png",
+        "src": "images/wiki/how-to-cay/img-62.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/how-to-cay/img-63.png",
+        "src": "images/wiki/how-to-cay/img-63.webp",
         "alt": null
       }
     ],
@@ -3231,17 +3231,17 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-00.png",
+        "src": "images/wiki/how-to-cay/img-00.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-01.png",
+        "src": "images/wiki/how-to-cay/img-01.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-02.png",
+        "src": "images/wiki/how-to-cay/img-02.webp",
         "alt": null
       },
       {
@@ -3254,12 +3254,12 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-03.png",
+        "src": "images/wiki/how-to-cay/img-03.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-04.png",
+        "src": "images/wiki/how-to-cay/img-04.webp",
         "alt": null
       },
       {
@@ -3272,7 +3272,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-05.png",
+        "src": "images/wiki/how-to-cay/img-05.webp",
         "alt": null
       },
       {
@@ -3285,7 +3285,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-06.png",
+        "src": "images/wiki/how-to-cay/img-06.webp",
         "alt": null
       },
       {
@@ -3302,7 +3302,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-07.png",
+        "src": "images/wiki/how-to-cay/img-07.webp",
         "alt": null
       },
       {
@@ -3319,7 +3319,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-08.png",
+        "src": "images/wiki/how-to-cay/img-08.webp",
         "alt": null
       },
       {
@@ -3336,7 +3336,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-09.png",
+        "src": "images/wiki/how-to-cay/img-09.webp",
         "alt": null
       },
       {
@@ -3353,7 +3353,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-10.png",
+        "src": "images/wiki/how-to-cay/img-10.webp",
         "alt": null
       },
       {
@@ -3382,7 +3382,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-11.png",
+        "src": "images/wiki/how-to-cay/img-11.webp",
         "alt": null
       },
       {
@@ -3391,7 +3391,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-12.png",
+        "src": "images/wiki/how-to-cay/img-12.webp",
         "alt": null
       },
       {
@@ -3400,7 +3400,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-13.png",
+        "src": "images/wiki/how-to-cay/img-13.webp",
         "alt": null
       },
       {
@@ -3409,7 +3409,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-14.png",
+        "src": "images/wiki/how-to-cay/img-14.webp",
         "alt": null
       },
       {
@@ -3426,12 +3426,12 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-15.png",
+        "src": "images/wiki/how-to-cay/img-15.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-16.png",
+        "src": "images/wiki/how-to-cay/img-16.webp",
         "alt": null
       },
       {
@@ -3444,7 +3444,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-17.png",
+        "src": "images/wiki/how-to-cay/img-17.webp",
         "alt": null
       },
       {
@@ -3453,7 +3453,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-18.png",
+        "src": "images/wiki/how-to-cay/img-18.webp",
         "alt": null
       },
       {
@@ -3462,7 +3462,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-19.png",
+        "src": "images/wiki/how-to-cay/img-19.webp",
         "alt": null
       },
       {
@@ -3475,7 +3475,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-20.png",
+        "src": "images/wiki/how-to-cay/img-20.webp",
         "alt": null
       },
       {
@@ -3484,7 +3484,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-21.png",
+        "src": "images/wiki/how-to-cay/img-21.webp",
         "alt": null
       },
       {
@@ -3493,7 +3493,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-22.png",
+        "src": "images/wiki/how-to-cay/img-22.webp",
         "alt": null
       },
       {
@@ -3522,12 +3522,12 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-23.png",
+        "src": "images/wiki/how-to-cay/img-23.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-24.png",
+        "src": "images/wiki/how-to-cay/img-24.webp",
         "alt": null
       },
       {
@@ -3544,7 +3544,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-25.png",
+        "src": "images/wiki/how-to-cay/img-25.webp",
         "alt": null
       },
       {
@@ -3561,12 +3561,12 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-26.png",
+        "src": "images/wiki/how-to-cay/img-26.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-27.png",
+        "src": "images/wiki/how-to-cay/img-27.webp",
         "alt": null
       },
       {
@@ -3587,12 +3587,12 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-28.png",
+        "src": "images/wiki/how-to-cay/img-28.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-29.png",
+        "src": "images/wiki/how-to-cay/img-29.webp",
         "alt": null
       },
       {
@@ -3613,7 +3613,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-30.png",
+        "src": "images/wiki/how-to-cay/img-30.webp",
         "alt": null
       },
       {
@@ -3623,7 +3623,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-31.png",
+        "src": "images/wiki/how-to-cay/img-31.webp",
         "alt": null
       },
       {
@@ -3644,12 +3644,12 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-32.png",
+        "src": "images/wiki/how-to-cay/img-32.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-33.png",
+        "src": "images/wiki/how-to-cay/img-33.webp",
         "alt": null
       },
       {
@@ -3714,17 +3714,17 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-34.png",
+        "src": "images/wiki/how-to-cay/img-34.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-35.png",
+        "src": "images/wiki/how-to-cay/img-35.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-36.png",
+        "src": "images/wiki/how-to-cay/img-36.webp",
         "alt": null
       },
       {
@@ -3750,7 +3750,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-37.png",
+        "src": "images/wiki/how-to-cay/img-37.webp",
         "alt": null
       },
       {
@@ -3771,7 +3771,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-38.png",
+        "src": "images/wiki/how-to-cay/img-38.webp",
         "alt": null
       },
       {
@@ -3796,12 +3796,12 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-39.png",
+        "src": "images/wiki/how-to-cay/img-39.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-40.png",
+        "src": "images/wiki/how-to-cay/img-40.webp",
         "alt": null
       },
       {
@@ -3822,22 +3822,22 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-41.png",
+        "src": "images/wiki/how-to-cay/img-41.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-42.png",
+        "src": "images/wiki/how-to-cay/img-42.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-43.png",
+        "src": "images/wiki/how-to-cay/img-43.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-44.png",
+        "src": "images/wiki/how-to-cay/img-44.webp",
         "alt": null
       },
       {
@@ -3858,12 +3858,12 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-45.png",
+        "src": "images/wiki/how-to-cay/img-45.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-46.png",
+        "src": "images/wiki/how-to-cay/img-46.webp",
         "alt": null
       },
       {
@@ -3881,7 +3881,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-47.png",
+        "src": "images/wiki/how-to-cay/img-47.webp",
         "alt": null
       },
       {
@@ -3895,7 +3895,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-48.png",
+        "src": "images/wiki/how-to-cay/img-48.webp",
         "alt": null
       },
       {
@@ -3908,7 +3908,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-49.png",
+        "src": "images/wiki/how-to-cay/img-49.webp",
         "alt": null
       },
       {
@@ -3922,12 +3922,12 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-50.png",
+        "src": "images/wiki/how-to-cay/img-50.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-51.png",
+        "src": "images/wiki/how-to-cay/img-51.webp",
         "alt": null
       },
       {
@@ -3944,12 +3944,12 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-52.png",
+        "src": "images/wiki/how-to-cay/img-52.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-53.png",
+        "src": "images/wiki/how-to-cay/img-53.webp",
         "alt": null
       },
       {
@@ -3958,7 +3958,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-54.png",
+        "src": "images/wiki/how-to-cay/img-54.webp",
         "alt": null
       },
       {
@@ -3972,7 +3972,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-55.png",
+        "src": "images/wiki/how-to-cay/img-55.webp",
         "alt": null
       },
       {
@@ -3981,7 +3981,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-56.png",
+        "src": "images/wiki/how-to-cay/img-56.webp",
         "alt": null
       },
       {
@@ -4014,7 +4014,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-57.png",
+        "src": "images/wiki/how-to-cay/img-57.webp",
         "alt": null
       },
       {
@@ -4035,17 +4035,17 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-58.png",
+        "src": "images/wiki/how-to-cay/img-58.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-59.png",
+        "src": "images/wiki/how-to-cay/img-59.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-60.png",
+        "src": "images/wiki/how-to-cay/img-60.webp",
         "alt": null
       },
       {
@@ -4074,22 +4074,22 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-61.png",
+        "src": "images/wiki/how-to-cay/img-61.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-62.png",
+        "src": "images/wiki/how-to-cay/img-62.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-63.png",
+        "src": "images/wiki/how-to-cay/img-63.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/how-to-cay/img-63.png",
+        "src": "images/wiki/how-to-cay/img-63.webp",
         "alt": null
       },
       {
@@ -4157,55 +4157,55 @@ window.WIKI_PAGES = [
     "contentLinks": [],
     "imgs": [
       {
-        "src": "images/wiki/pet/img-00.png",
+        "src": "images/wiki/pet/img-00.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/pet/img-01.png",
+        "src": "images/wiki/pet/img-01.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/pet/img-02.png",
+        "src": "images/wiki/pet/img-02.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/pet/img-03.png",
+        "src": "images/wiki/pet/img-03.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/pet/img-04.png",
+        "src": "images/wiki/pet/img-04.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/pet/img-05.png",
+        "src": "images/wiki/pet/img-05.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/pet/img-06.png",
+        "src": "images/wiki/pet/img-06.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/pet/img-07.png",
+        "src": "images/wiki/pet/img-07.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/pet/img-08.png",
+        "src": "images/wiki/pet/img-08.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/pet/img-09.png",
+        "src": "images/wiki/pet/img-09.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/pet/img-10.png",
+        "src": "images/wiki/pet/img-10.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/pet/img-11.png",
+        "src": "images/wiki/pet/img-11.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/pet/img-12.png",
+        "src": "images/wiki/pet/img-12.webp",
         "alt": null
       }
     ],
@@ -4323,7 +4323,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/pet/img-00.png",
+        "src": "images/wiki/pet/img-00.webp",
         "alt": null
       },
       {
@@ -4360,12 +4360,12 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/pet/img-01.png",
+        "src": "images/wiki/pet/img-01.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/pet/img-02.png",
+        "src": "images/wiki/pet/img-02.webp",
         "alt": null
       },
       {
@@ -4374,7 +4374,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/pet/img-03.png",
+        "src": "images/wiki/pet/img-03.webp",
         "alt": null
       },
       {
@@ -4387,47 +4387,47 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/pet/img-04.png",
+        "src": "images/wiki/pet/img-04.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/pet/img-05.png",
+        "src": "images/wiki/pet/img-05.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/pet/img-06.png",
+        "src": "images/wiki/pet/img-06.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/pet/img-07.png",
+        "src": "images/wiki/pet/img-07.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/pet/img-08.png",
+        "src": "images/wiki/pet/img-08.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/pet/img-09.png",
+        "src": "images/wiki/pet/img-09.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/pet/img-10.png",
+        "src": "images/wiki/pet/img-10.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/pet/img-11.png",
+        "src": "images/wiki/pet/img-11.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/pet/img-12.png",
+        "src": "images/wiki/pet/img-12.webp",
         "alt": null
       }
     ]
@@ -4448,43 +4448,43 @@ window.WIKI_PAGES = [
     "contentLinks": [],
     "imgs": [
       {
-        "src": "images/wiki/chi-tiet-dong-hanh/img-00.png",
+        "src": "images/wiki/chi-tiet-dong-hanh/img-00.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/chi-tiet-dong-hanh/img-01.png",
+        "src": "images/wiki/chi-tiet-dong-hanh/img-01.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/chi-tiet-dong-hanh/img-02.png",
+        "src": "images/wiki/chi-tiet-dong-hanh/img-02.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/chi-tiet-dong-hanh/img-03.png",
+        "src": "images/wiki/chi-tiet-dong-hanh/img-03.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/chi-tiet-dong-hanh/img-04.png",
+        "src": "images/wiki/chi-tiet-dong-hanh/img-04.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/chi-tiet-dong-hanh/img-05.png",
+        "src": "images/wiki/chi-tiet-dong-hanh/img-05.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/chi-tiet-dong-hanh/img-06.png",
+        "src": "images/wiki/chi-tiet-dong-hanh/img-06.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/chi-tiet-dong-hanh/img-07.png",
+        "src": "images/wiki/chi-tiet-dong-hanh/img-07.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/chi-tiet-dong-hanh/img-08.png",
+        "src": "images/wiki/chi-tiet-dong-hanh/img-08.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/chi-tiet-dong-hanh/img-09.png",
+        "src": "images/wiki/chi-tiet-dong-hanh/img-09.webp",
         "alt": null
       }
     ],
@@ -4504,17 +4504,17 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/chi-tiet-dong-hanh/img-00.png",
+        "src": "images/wiki/chi-tiet-dong-hanh/img-00.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/chi-tiet-dong-hanh/img-01.png",
+        "src": "images/wiki/chi-tiet-dong-hanh/img-01.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/chi-tiet-dong-hanh/img-02.png",
+        "src": "images/wiki/chi-tiet-dong-hanh/img-02.webp",
         "alt": null
       },
       {
@@ -4568,7 +4568,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/chi-tiet-dong-hanh/img-03.png",
+        "src": "images/wiki/chi-tiet-dong-hanh/img-03.webp",
         "alt": null
       },
       {
@@ -4577,12 +4577,12 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/chi-tiet-dong-hanh/img-04.png",
+        "src": "images/wiki/chi-tiet-dong-hanh/img-04.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/chi-tiet-dong-hanh/img-05.png",
+        "src": "images/wiki/chi-tiet-dong-hanh/img-05.webp",
         "alt": null
       },
       {
@@ -4607,12 +4607,12 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/chi-tiet-dong-hanh/img-06.png",
+        "src": "images/wiki/chi-tiet-dong-hanh/img-06.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/chi-tiet-dong-hanh/img-07.png",
+        "src": "images/wiki/chi-tiet-dong-hanh/img-07.webp",
         "alt": null
       },
       {
@@ -4641,7 +4641,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/chi-tiet-dong-hanh/img-08.png",
+        "src": "images/wiki/chi-tiet-dong-hanh/img-08.webp",
         "alt": null
       },
       {
@@ -4650,7 +4650,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/chi-tiet-dong-hanh/img-09.png",
+        "src": "images/wiki/chi-tiet-dong-hanh/img-09.webp",
         "alt": null
       }
     ]
@@ -4670,79 +4670,79 @@ window.WIKI_PAGES = [
     "contentLinks": [],
     "imgs": [
       {
-        "src": "images/wiki/item-co-ban/img-00.png",
+        "src": "images/wiki/item-co-ban/img-00.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/item-co-ban/img-01.png",
+        "src": "images/wiki/item-co-ban/img-01.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/item-co-ban/img-02.png",
+        "src": "images/wiki/item-co-ban/img-02.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/item-co-ban/img-03.png",
+        "src": "images/wiki/item-co-ban/img-03.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/item-co-ban/img-04.png",
+        "src": "images/wiki/item-co-ban/img-04.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/item-co-ban/img-05.png",
+        "src": "images/wiki/item-co-ban/img-05.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/item-co-ban/img-06.png",
+        "src": "images/wiki/item-co-ban/img-06.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/item-co-ban/img-07.png",
+        "src": "images/wiki/item-co-ban/img-07.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/item-co-ban/img-08.png",
+        "src": "images/wiki/item-co-ban/img-08.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/item-co-ban/img-09.png",
+        "src": "images/wiki/item-co-ban/img-09.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/item-co-ban/img-10.png",
+        "src": "images/wiki/item-co-ban/img-10.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/item-co-ban/img-11.png",
+        "src": "images/wiki/item-co-ban/img-11.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/item-co-ban/img-12.png",
+        "src": "images/wiki/item-co-ban/img-12.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/item-co-ban/img-13.png",
+        "src": "images/wiki/item-co-ban/img-13.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/item-co-ban/img-14.png",
+        "src": "images/wiki/item-co-ban/img-14.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/item-co-ban/img-15.png",
+        "src": "images/wiki/item-co-ban/img-15.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/item-co-ban/img-16.png",
+        "src": "images/wiki/item-co-ban/img-16.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/item-co-ban/img-17.png",
+        "src": "images/wiki/item-co-ban/img-17.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/item-co-ban/img-18.png",
+        "src": "images/wiki/item-co-ban/img-18.webp",
         "alt": null
       }
     ],
@@ -4756,17 +4756,17 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/item-co-ban/img-00.png",
+        "src": "images/wiki/item-co-ban/img-00.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/item-co-ban/img-01.png",
+        "src": "images/wiki/item-co-ban/img-01.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/item-co-ban/img-02.png",
+        "src": "images/wiki/item-co-ban/img-02.webp",
         "alt": null
       },
       {
@@ -4775,12 +4775,12 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/item-co-ban/img-03.png",
+        "src": "images/wiki/item-co-ban/img-03.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/item-co-ban/img-04.png",
+        "src": "images/wiki/item-co-ban/img-04.webp",
         "alt": null
       },
       {
@@ -4793,7 +4793,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/item-co-ban/img-05.png",
+        "src": "images/wiki/item-co-ban/img-05.webp",
         "alt": null
       },
       {
@@ -4822,7 +4822,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/item-co-ban/img-06.png",
+        "src": "images/wiki/item-co-ban/img-06.webp",
         "alt": null
       },
       {
@@ -4831,12 +4831,12 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/item-co-ban/img-07.png",
+        "src": "images/wiki/item-co-ban/img-07.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/item-co-ban/img-08.png",
+        "src": "images/wiki/item-co-ban/img-08.webp",
         "alt": null
       },
       {
@@ -4865,17 +4865,17 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/item-co-ban/img-09.png",
+        "src": "images/wiki/item-co-ban/img-09.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/item-co-ban/img-10.png",
+        "src": "images/wiki/item-co-ban/img-10.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/item-co-ban/img-11.png",
+        "src": "images/wiki/item-co-ban/img-11.webp",
         "alt": null
       },
       {
@@ -4916,17 +4916,17 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/item-co-ban/img-12.png",
+        "src": "images/wiki/item-co-ban/img-12.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/item-co-ban/img-13.png",
+        "src": "images/wiki/item-co-ban/img-13.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/item-co-ban/img-14.png",
+        "src": "images/wiki/item-co-ban/img-14.webp",
         "alt": null
       },
       {
@@ -4951,7 +4951,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/item-co-ban/img-15.png",
+        "src": "images/wiki/item-co-ban/img-15.webp",
         "alt": null
       },
       {
@@ -4960,17 +4960,17 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/item-co-ban/img-16.png",
+        "src": "images/wiki/item-co-ban/img-16.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/item-co-ban/img-17.png",
+        "src": "images/wiki/item-co-ban/img-17.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/item-co-ban/img-18.png",
+        "src": "images/wiki/item-co-ban/img-18.webp",
         "alt": null
       }
     ]
@@ -5019,79 +5019,79 @@ window.WIKI_PAGES = [
     ],
     "imgs": [
       {
-        "src": "images/wiki/da-quy/img-00.png",
+        "src": "images/wiki/da-quy/img-00.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/da-quy/img-01.png",
+        "src": "images/wiki/da-quy/img-01.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/da-quy/img-02.png",
+        "src": "images/wiki/da-quy/img-02.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/da-quy/img-03.png",
+        "src": "images/wiki/da-quy/img-03.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/da-quy/img-04.png",
+        "src": "images/wiki/da-quy/img-04.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/da-quy/img-05.png",
+        "src": "images/wiki/da-quy/img-05.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/da-quy/img-06.png",
+        "src": "images/wiki/da-quy/img-06.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/da-quy/img-07.png",
+        "src": "images/wiki/da-quy/img-07.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/da-quy/img-08.png",
+        "src": "images/wiki/da-quy/img-08.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/da-quy/img-09.png",
+        "src": "images/wiki/da-quy/img-09.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/da-quy/img-10.png",
+        "src": "images/wiki/da-quy/img-10.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/da-quy/img-11.png",
+        "src": "images/wiki/da-quy/img-11.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/da-quy/img-12.png",
+        "src": "images/wiki/da-quy/img-12.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/da-quy/img-13.png",
+        "src": "images/wiki/da-quy/img-13.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/da-quy/img-14.png",
+        "src": "images/wiki/da-quy/img-14.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/da-quy/img-15.png",
+        "src": "images/wiki/da-quy/img-15.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/da-quy/img-16.png",
+        "src": "images/wiki/da-quy/img-16.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/da-quy/img-17.png",
+        "src": "images/wiki/da-quy/img-17.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/da-quy/img-18.png",
+        "src": "images/wiki/da-quy/img-18.webp",
         "alt": null
       }
     ],
@@ -5105,7 +5105,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/da-quy/img-00.png",
+        "src": "images/wiki/da-quy/img-00.webp",
         "alt": null
       },
       {
@@ -5122,7 +5122,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/da-quy/img-01.png",
+        "src": "images/wiki/da-quy/img-01.webp",
         "alt": null
       },
       {
@@ -5139,7 +5139,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/da-quy/img-02.png",
+        "src": "images/wiki/da-quy/img-02.webp",
         "alt": null
       },
       {
@@ -5156,7 +5156,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/da-quy/img-03.png",
+        "src": "images/wiki/da-quy/img-03.webp",
         "alt": null
       },
       {
@@ -5173,7 +5173,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/da-quy/img-04.png",
+        "src": "images/wiki/da-quy/img-04.webp",
         "alt": null
       },
       {
@@ -5190,7 +5190,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/da-quy/img-05.png",
+        "src": "images/wiki/da-quy/img-05.webp",
         "alt": null
       },
       {
@@ -5207,7 +5207,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/da-quy/img-06.png",
+        "src": "images/wiki/da-quy/img-06.webp",
         "alt": null
       },
       {
@@ -5224,7 +5224,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/da-quy/img-07.png",
+        "src": "images/wiki/da-quy/img-07.webp",
         "alt": null
       },
       {
@@ -5241,7 +5241,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/da-quy/img-08.png",
+        "src": "images/wiki/da-quy/img-08.webp",
         "alt": null
       },
       {
@@ -5258,7 +5258,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/da-quy/img-09.png",
+        "src": "images/wiki/da-quy/img-09.webp",
         "alt": null
       },
       {
@@ -5275,7 +5275,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/da-quy/img-10.png",
+        "src": "images/wiki/da-quy/img-10.webp",
         "alt": null
       },
       {
@@ -5292,7 +5292,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/da-quy/img-11.png",
+        "src": "images/wiki/da-quy/img-11.webp",
         "alt": null
       },
       {
@@ -5309,7 +5309,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/da-quy/img-12.png",
+        "src": "images/wiki/da-quy/img-12.webp",
         "alt": null
       },
       {
@@ -5326,7 +5326,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/da-quy/img-13.png",
+        "src": "images/wiki/da-quy/img-13.webp",
         "alt": null
       },
       {
@@ -5343,7 +5343,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/da-quy/img-14.png",
+        "src": "images/wiki/da-quy/img-14.webp",
         "alt": null
       },
       {
@@ -5360,7 +5360,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/da-quy/img-15.png",
+        "src": "images/wiki/da-quy/img-15.webp",
         "alt": null
       },
       {
@@ -5373,12 +5373,12 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/da-quy/img-16.png",
+        "src": "images/wiki/da-quy/img-16.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/da-quy/img-17.png",
+        "src": "images/wiki/da-quy/img-17.webp",
         "alt": null
       },
       {
@@ -5395,7 +5395,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/da-quy/img-18.png",
+        "src": "images/wiki/da-quy/img-18.webp",
         "alt": null
       },
       {
@@ -5461,131 +5461,131 @@ window.WIKI_PAGES = [
     "contentLinks": [],
     "imgs": [
       {
-        "src": "images/wiki/buffs/img-00.png",
+        "src": "images/wiki/buffs/img-00.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/buffs/img-01.png",
+        "src": "images/wiki/buffs/img-01.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/buffs/img-02.png",
+        "src": "images/wiki/buffs/img-02.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/buffs/img-03.png",
+        "src": "images/wiki/buffs/img-03.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/buffs/img-04.png",
+        "src": "images/wiki/buffs/img-04.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/buffs/img-05.png",
+        "src": "images/wiki/buffs/img-05.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/buffs/img-06.png",
+        "src": "images/wiki/buffs/img-06.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/buffs/img-07.png",
+        "src": "images/wiki/buffs/img-07.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/buffs/img-08.png",
+        "src": "images/wiki/buffs/img-08.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/buffs/img-09.png",
+        "src": "images/wiki/buffs/img-09.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/buffs/img-10.png",
+        "src": "images/wiki/buffs/img-10.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/buffs/img-11.png",
+        "src": "images/wiki/buffs/img-11.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/buffs/img-12.png",
+        "src": "images/wiki/buffs/img-12.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/buffs/img-13.png",
+        "src": "images/wiki/buffs/img-13.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/buffs/img-14.png",
+        "src": "images/wiki/buffs/img-14.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/buffs/img-15.png",
+        "src": "images/wiki/buffs/img-15.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/buffs/img-16.png",
+        "src": "images/wiki/buffs/img-16.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/buffs/img-17.png",
+        "src": "images/wiki/buffs/img-17.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/buffs/img-18.png",
+        "src": "images/wiki/buffs/img-18.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/buffs/img-19.png",
+        "src": "images/wiki/buffs/img-19.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/buffs/img-20.png",
+        "src": "images/wiki/buffs/img-20.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/buffs/img-21.png",
+        "src": "images/wiki/buffs/img-21.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/buffs/img-22.png",
+        "src": "images/wiki/buffs/img-22.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/buffs/img-23.png",
+        "src": "images/wiki/buffs/img-23.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/buffs/img-24.png",
+        "src": "images/wiki/buffs/img-24.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/buffs/img-25.png",
+        "src": "images/wiki/buffs/img-25.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/buffs/img-26.png",
+        "src": "images/wiki/buffs/img-26.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/buffs/img-27.png",
+        "src": "images/wiki/buffs/img-27.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/buffs/img-28.png",
+        "src": "images/wiki/buffs/img-28.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/buffs/img-29.png",
+        "src": "images/wiki/buffs/img-29.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/buffs/img-30.png",
+        "src": "images/wiki/buffs/img-30.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/buffs/img-31.png",
+        "src": "images/wiki/buffs/img-31.webp",
         "alt": null
       }
     ],
@@ -5601,17 +5601,17 @@ window.WIKI_PAGES = [
     "blocks": [
       {
         "type": "img",
-        "src": "images/wiki/buffs/img-00.png",
+        "src": "images/wiki/buffs/img-00.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/buffs/img-01.png",
+        "src": "images/wiki/buffs/img-01.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/buffs/img-02.png",
+        "src": "images/wiki/buffs/img-02.webp",
         "alt": null
       },
       {
@@ -5620,7 +5620,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/buffs/img-03.png",
+        "src": "images/wiki/buffs/img-03.webp",
         "alt": null
       },
       {
@@ -5629,32 +5629,32 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/buffs/img-04.png",
+        "src": "images/wiki/buffs/img-04.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/buffs/img-05.png",
+        "src": "images/wiki/buffs/img-05.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/buffs/img-06.png",
+        "src": "images/wiki/buffs/img-06.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/buffs/img-07.png",
+        "src": "images/wiki/buffs/img-07.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/buffs/img-08.png",
+        "src": "images/wiki/buffs/img-08.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/buffs/img-09.png",
+        "src": "images/wiki/buffs/img-09.webp",
         "alt": null
       },
       {
@@ -5663,7 +5663,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/buffs/img-10.png",
+        "src": "images/wiki/buffs/img-10.webp",
         "alt": null
       },
       {
@@ -5672,32 +5672,32 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/buffs/img-11.png",
+        "src": "images/wiki/buffs/img-11.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/buffs/img-12.png",
+        "src": "images/wiki/buffs/img-12.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/buffs/img-13.png",
+        "src": "images/wiki/buffs/img-13.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/buffs/img-14.png",
+        "src": "images/wiki/buffs/img-14.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/buffs/img-15.png",
+        "src": "images/wiki/buffs/img-15.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/buffs/img-16.png",
+        "src": "images/wiki/buffs/img-16.webp",
         "alt": null
       },
       {
@@ -5714,12 +5714,12 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/buffs/img-17.png",
+        "src": "images/wiki/buffs/img-17.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/buffs/img-18.png",
+        "src": "images/wiki/buffs/img-18.webp",
         "alt": null
       },
       {
@@ -5729,17 +5729,17 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/buffs/img-19.png",
+        "src": "images/wiki/buffs/img-19.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/buffs/img-20.png",
+        "src": "images/wiki/buffs/img-20.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/buffs/img-21.png",
+        "src": "images/wiki/buffs/img-21.webp",
         "alt": null
       },
       {
@@ -5752,7 +5752,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/buffs/img-22.png",
+        "src": "images/wiki/buffs/img-22.webp",
         "alt": null
       },
       {
@@ -5765,7 +5765,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/buffs/img-23.png",
+        "src": "images/wiki/buffs/img-23.webp",
         "alt": null
       },
       {
@@ -5774,7 +5774,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/buffs/img-24.png",
+        "src": "images/wiki/buffs/img-24.webp",
         "alt": null
       },
       {
@@ -5783,7 +5783,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/buffs/img-25.png",
+        "src": "images/wiki/buffs/img-25.webp",
         "alt": null
       },
       {
@@ -5792,7 +5792,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/buffs/img-26.png",
+        "src": "images/wiki/buffs/img-26.webp",
         "alt": null
       },
       {
@@ -5801,7 +5801,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/buffs/img-27.png",
+        "src": "images/wiki/buffs/img-27.webp",
         "alt": null
       },
       {
@@ -5810,7 +5810,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/buffs/img-28.png",
+        "src": "images/wiki/buffs/img-28.webp",
         "alt": null
       },
       {
@@ -5819,7 +5819,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/buffs/img-29.png",
+        "src": "images/wiki/buffs/img-29.webp",
         "alt": null
       },
       {
@@ -5828,7 +5828,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/buffs/img-30.png",
+        "src": "images/wiki/buffs/img-30.webp",
         "alt": null
       },
       {
@@ -5837,7 +5837,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/buffs/img-31.png",
+        "src": "images/wiki/buffs/img-31.webp",
         "alt": null
       },
       {
@@ -5868,43 +5868,43 @@ window.WIKI_PAGES = [
     ],
     "imgs": [
       {
-        "src": "images/wiki/kenkei/img-00.png",
+        "src": "images/wiki/kenkei/img-00.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/kenkei/img-01.png",
+        "src": "images/wiki/kenkei/img-01.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/kenkei/img-02.png",
+        "src": "images/wiki/kenkei/img-02.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/kenkei/img-03.png",
+        "src": "images/wiki/kenkei/img-03.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/kenkei/img-04.png",
+        "src": "images/wiki/kenkei/img-04.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/kenkei/img-05.png",
+        "src": "images/wiki/kenkei/img-05.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/kenkei/img-06.png",
+        "src": "images/wiki/kenkei/img-06.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/kenkei/img-07.png",
+        "src": "images/wiki/kenkei/img-07.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/kenkei/img-08.png",
+        "src": "images/wiki/kenkei/img-08.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/kenkei/img-09.png",
+        "src": "images/wiki/kenkei/img-09.webp",
         "alt": null
       }
     ],
@@ -5933,52 +5933,52 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/kenkei/img-00.png",
+        "src": "images/wiki/kenkei/img-00.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/kenkei/img-01.png",
+        "src": "images/wiki/kenkei/img-01.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/kenkei/img-02.png",
+        "src": "images/wiki/kenkei/img-02.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/kenkei/img-03.png",
+        "src": "images/wiki/kenkei/img-03.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/kenkei/img-04.png",
+        "src": "images/wiki/kenkei/img-04.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/kenkei/img-05.png",
+        "src": "images/wiki/kenkei/img-05.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/kenkei/img-06.png",
+        "src": "images/wiki/kenkei/img-06.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/kenkei/img-07.png",
+        "src": "images/wiki/kenkei/img-07.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/kenkei/img-08.png",
+        "src": "images/wiki/kenkei/img-08.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/kenkei/img-09.png",
+        "src": "images/wiki/kenkei/img-09.webp",
         "alt": null
       },
       {
@@ -6002,31 +6002,31 @@ window.WIKI_PAGES = [
     "contentLinks": [],
     "imgs": [
       {
-        "src": "images/wiki/cam-thuat/img-00.png",
+        "src": "images/wiki/cam-thuat/img-00.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/cam-thuat/img-01.png",
+        "src": "images/wiki/cam-thuat/img-01.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/cam-thuat/img-02.png",
+        "src": "images/wiki/cam-thuat/img-02.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/cam-thuat/img-03.png",
+        "src": "images/wiki/cam-thuat/img-03.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/cam-thuat/img-04.png",
+        "src": "images/wiki/cam-thuat/img-04.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/cam-thuat/img-05.png",
+        "src": "images/wiki/cam-thuat/img-05.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/cam-thuat/img-06.png",
+        "src": "images/wiki/cam-thuat/img-06.webp",
         "alt": null
       }
     ],
@@ -6040,7 +6040,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/cam-thuat/img-00.png",
+        "src": "images/wiki/cam-thuat/img-00.webp",
         "alt": null
       },
       {
@@ -6049,7 +6049,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/cam-thuat/img-01.png",
+        "src": "images/wiki/cam-thuat/img-01.webp",
         "alt": null
       },
       {
@@ -6058,7 +6058,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/cam-thuat/img-02.png",
+        "src": "images/wiki/cam-thuat/img-02.webp",
         "alt": null
       },
       {
@@ -6067,7 +6067,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/cam-thuat/img-03.png",
+        "src": "images/wiki/cam-thuat/img-03.webp",
         "alt": null
       },
       {
@@ -6076,7 +6076,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/cam-thuat/img-04.png",
+        "src": "images/wiki/cam-thuat/img-04.webp",
         "alt": null
       },
       {
@@ -6085,7 +6085,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/cam-thuat/img-05.png",
+        "src": "images/wiki/cam-thuat/img-05.webp",
         "alt": null
       },
       {
@@ -6098,7 +6098,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/cam-thuat/img-06.png",
+        "src": "images/wiki/cam-thuat/img-06.webp",
         "alt": null
       },
       {
@@ -6120,67 +6120,67 @@ window.WIKI_PAGES = [
     "contentLinks": [],
     "imgs": [
       {
-        "src": "images/wiki/ashi/img-00.png",
+        "src": "images/wiki/ashi/img-00.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/ashi/img-01.png",
+        "src": "images/wiki/ashi/img-01.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/ashi/img-02.png",
+        "src": "images/wiki/ashi/img-02.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/ashi/img-03.png",
+        "src": "images/wiki/ashi/img-03.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/ashi/img-04.png",
+        "src": "images/wiki/ashi/img-04.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/ashi/img-05.png",
+        "src": "images/wiki/ashi/img-05.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/ashi/img-06.png",
+        "src": "images/wiki/ashi/img-06.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/ashi/img-07.png",
+        "src": "images/wiki/ashi/img-07.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/ashi/img-08.png",
+        "src": "images/wiki/ashi/img-08.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/ashi/img-09.png",
+        "src": "images/wiki/ashi/img-09.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/ashi/img-10.png",
+        "src": "images/wiki/ashi/img-10.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/ashi/img-11.png",
+        "src": "images/wiki/ashi/img-11.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/ashi/img-12.png",
+        "src": "images/wiki/ashi/img-12.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/ashi/img-13.png",
+        "src": "images/wiki/ashi/img-13.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/ashi/img-14.png",
+        "src": "images/wiki/ashi/img-14.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/ashi/img-15.png",
+        "src": "images/wiki/ashi/img-15.webp",
         "alt": null
       }
     ],
@@ -6190,82 +6190,82 @@ window.WIKI_PAGES = [
     "blocks": [
       {
         "type": "img",
-        "src": "images/wiki/ashi/img-00.png",
+        "src": "images/wiki/ashi/img-00.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/ashi/img-01.png",
+        "src": "images/wiki/ashi/img-01.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/ashi/img-02.png",
+        "src": "images/wiki/ashi/img-02.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/ashi/img-03.png",
+        "src": "images/wiki/ashi/img-03.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/ashi/img-04.png",
+        "src": "images/wiki/ashi/img-04.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/ashi/img-05.png",
+        "src": "images/wiki/ashi/img-05.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/ashi/img-06.png",
+        "src": "images/wiki/ashi/img-06.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/ashi/img-07.png",
+        "src": "images/wiki/ashi/img-07.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/ashi/img-08.png",
+        "src": "images/wiki/ashi/img-08.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/ashi/img-09.png",
+        "src": "images/wiki/ashi/img-09.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/ashi/img-10.png",
+        "src": "images/wiki/ashi/img-10.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/ashi/img-11.png",
+        "src": "images/wiki/ashi/img-11.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/ashi/img-12.png",
+        "src": "images/wiki/ashi/img-12.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/ashi/img-13.png",
+        "src": "images/wiki/ashi/img-13.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/ashi/img-14.png",
+        "src": "images/wiki/ashi/img-14.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/ashi/img-15.png",
+        "src": "images/wiki/ashi/img-15.webp",
         "alt": null
       }
     ]
@@ -6283,7 +6283,7 @@ window.WIKI_PAGES = [
     "contentLinks": [],
     "imgs": [
       {
-        "src": "images/wiki/8-mon/img-00.png",
+        "src": "images/wiki/8-mon/img-00.webp",
         "alt": null
       }
     ],
@@ -6293,7 +6293,7 @@ window.WIKI_PAGES = [
     "blocks": [
       {
         "type": "img",
-        "src": "images/wiki/8-mon/img-00.png",
+        "src": "images/wiki/8-mon/img-00.webp",
         "alt": null
       }
     ]
@@ -6313,39 +6313,39 @@ window.WIKI_PAGES = [
     "contentLinks": [],
     "imgs": [
       {
-        "src": "images/wiki/tool-map/img-00.png",
+        "src": "images/wiki/tool-map/img-00.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/tool-map/img-01.png",
+        "src": "images/wiki/tool-map/img-01.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/tool-map/img-02.png",
+        "src": "images/wiki/tool-map/img-02.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/tool-map/img-03.png",
+        "src": "images/wiki/tool-map/img-03.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/tool-map/img-04.png",
+        "src": "images/wiki/tool-map/img-04.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/tool-map/img-05.png",
+        "src": "images/wiki/tool-map/img-05.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/tool-map/img-06.png",
+        "src": "images/wiki/tool-map/img-06.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/tool-map/img-07.png",
+        "src": "images/wiki/tool-map/img-07.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/tool-map/img-08.png",
+        "src": "images/wiki/tool-map/img-08.webp",
         "alt": null
       }
     ],
@@ -6365,7 +6365,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/tool-map/img-00.png",
+        "src": "images/wiki/tool-map/img-00.webp",
         "alt": null
       },
       {
@@ -6374,7 +6374,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/tool-map/img-01.png",
+        "src": "images/wiki/tool-map/img-01.webp",
         "alt": null
       },
       {
@@ -6383,7 +6383,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/tool-map/img-02.png",
+        "src": "images/wiki/tool-map/img-02.webp",
         "alt": null
       },
       {
@@ -6392,7 +6392,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/tool-map/img-03.png",
+        "src": "images/wiki/tool-map/img-03.webp",
         "alt": null
       },
       {
@@ -6401,12 +6401,12 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/tool-map/img-04.png",
+        "src": "images/wiki/tool-map/img-04.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/tool-map/img-05.png",
+        "src": "images/wiki/tool-map/img-05.webp",
         "alt": null
       },
       {
@@ -6415,12 +6415,12 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/tool-map/img-06.png",
+        "src": "images/wiki/tool-map/img-06.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/tool-map/img-07.png",
+        "src": "images/wiki/tool-map/img-07.webp",
         "alt": null
       },
       {
@@ -6429,7 +6429,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/tool-map/img-08.png",
+        "src": "images/wiki/tool-map/img-08.webp",
         "alt": null
       },
       {
@@ -6581,235 +6581,235 @@ window.WIKI_PAGES = [
     ],
     "imgs": [
       {
-        "src": "images/wiki/shop-su-kien/img-00.png",
+        "src": "images/wiki/shop-su-kien/img-00.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-su-kien/img-01.png",
+        "src": "images/wiki/shop-su-kien/img-01.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-su-kien/img-02.png",
+        "src": "images/wiki/shop-su-kien/img-02.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-su-kien/img-03.png",
+        "src": "images/wiki/shop-su-kien/img-03.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-su-kien/img-04.png",
+        "src": "images/wiki/shop-su-kien/img-04.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-su-kien/img-05.png",
+        "src": "images/wiki/shop-su-kien/img-05.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-su-kien/img-06.png",
+        "src": "images/wiki/shop-su-kien/img-06.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-su-kien/img-07.png",
+        "src": "images/wiki/shop-su-kien/img-07.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-su-kien/img-08.png",
+        "src": "images/wiki/shop-su-kien/img-08.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-su-kien/img-09.png",
+        "src": "images/wiki/shop-su-kien/img-09.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-su-kien/img-10.png",
+        "src": "images/wiki/shop-su-kien/img-10.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-su-kien/img-11.png",
+        "src": "images/wiki/shop-su-kien/img-11.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-su-kien/img-12.png",
+        "src": "images/wiki/shop-su-kien/img-12.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-su-kien/img-13.png",
+        "src": "images/wiki/shop-su-kien/img-13.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-su-kien/img-14.png",
+        "src": "images/wiki/shop-su-kien/img-14.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-su-kien/img-15.png",
+        "src": "images/wiki/shop-su-kien/img-15.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-su-kien/img-16.png",
+        "src": "images/wiki/shop-su-kien/img-16.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-su-kien/img-17.png",
+        "src": "images/wiki/shop-su-kien/img-17.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-su-kien/img-18.png",
+        "src": "images/wiki/shop-su-kien/img-18.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-su-kien/img-19.png",
+        "src": "images/wiki/shop-su-kien/img-19.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-su-kien/img-20.png",
+        "src": "images/wiki/shop-su-kien/img-20.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-su-kien/img-21.png",
+        "src": "images/wiki/shop-su-kien/img-21.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-su-kien/img-22.png",
+        "src": "images/wiki/shop-su-kien/img-22.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-su-kien/img-23.png",
+        "src": "images/wiki/shop-su-kien/img-23.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-su-kien/img-24.png",
+        "src": "images/wiki/shop-su-kien/img-24.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-su-kien/img-25.png",
+        "src": "images/wiki/shop-su-kien/img-25.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-su-kien/img-26.png",
+        "src": "images/wiki/shop-su-kien/img-26.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-su-kien/img-27.png",
+        "src": "images/wiki/shop-su-kien/img-27.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-su-kien/img-28.png",
+        "src": "images/wiki/shop-su-kien/img-28.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-su-kien/img-29.png",
+        "src": "images/wiki/shop-su-kien/img-29.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-su-kien/img-30.png",
+        "src": "images/wiki/shop-su-kien/img-30.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-su-kien/img-31.png",
+        "src": "images/wiki/shop-su-kien/img-31.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-su-kien/img-32.png",
+        "src": "images/wiki/shop-su-kien/img-32.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-su-kien/img-33.png",
+        "src": "images/wiki/shop-su-kien/img-33.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-su-kien/img-34.png",
+        "src": "images/wiki/shop-su-kien/img-34.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-su-kien/img-35.png",
+        "src": "images/wiki/shop-su-kien/img-35.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-su-kien/img-36.png",
+        "src": "images/wiki/shop-su-kien/img-36.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-su-kien/img-37.png",
+        "src": "images/wiki/shop-su-kien/img-37.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-su-kien/img-38.png",
+        "src": "images/wiki/shop-su-kien/img-38.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-su-kien/img-39.png",
+        "src": "images/wiki/shop-su-kien/img-39.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-su-kien/img-40.png",
+        "src": "images/wiki/shop-su-kien/img-40.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-su-kien/img-41.png",
+        "src": "images/wiki/shop-su-kien/img-41.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-su-kien/img-42.png",
+        "src": "images/wiki/shop-su-kien/img-42.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-su-kien/img-43.png",
+        "src": "images/wiki/shop-su-kien/img-43.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-su-kien/img-44.png",
+        "src": "images/wiki/shop-su-kien/img-44.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-su-kien/img-45.png",
+        "src": "images/wiki/shop-su-kien/img-45.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-su-kien/img-46.png",
+        "src": "images/wiki/shop-su-kien/img-46.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-su-kien/img-47.png",
+        "src": "images/wiki/shop-su-kien/img-47.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-su-kien/img-48.png",
+        "src": "images/wiki/shop-su-kien/img-48.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-su-kien/img-49.png",
+        "src": "images/wiki/shop-su-kien/img-49.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-su-kien/img-50.png",
+        "src": "images/wiki/shop-su-kien/img-50.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-su-kien/img-51.png",
+        "src": "images/wiki/shop-su-kien/img-51.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-su-kien/img-52.png",
+        "src": "images/wiki/shop-su-kien/img-52.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-su-kien/img-53.png",
+        "src": "images/wiki/shop-su-kien/img-53.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-su-kien/img-54.png",
+        "src": "images/wiki/shop-su-kien/img-54.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-su-kien/img-55.png",
+        "src": "images/wiki/shop-su-kien/img-55.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-su-kien/img-56.png",
+        "src": "images/wiki/shop-su-kien/img-56.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-su-kien/img-57.png",
+        "src": "images/wiki/shop-su-kien/img-57.webp",
         "alt": null
       }
     ],
@@ -6831,7 +6831,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-su-kien/img-00.png",
+        "src": "images/wiki/shop-su-kien/img-00.webp",
         "alt": null
       },
       {
@@ -6848,7 +6848,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-su-kien/img-01.png",
+        "src": "images/wiki/shop-su-kien/img-01.webp",
         "alt": null
       },
       {
@@ -6865,7 +6865,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-su-kien/img-02.png",
+        "src": "images/wiki/shop-su-kien/img-02.webp",
         "alt": null
       },
       {
@@ -6882,7 +6882,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-su-kien/img-03.png",
+        "src": "images/wiki/shop-su-kien/img-03.webp",
         "alt": null
       },
       {
@@ -6899,7 +6899,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-su-kien/img-04.png",
+        "src": "images/wiki/shop-su-kien/img-04.webp",
         "alt": null
       },
       {
@@ -6916,7 +6916,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-su-kien/img-05.png",
+        "src": "images/wiki/shop-su-kien/img-05.webp",
         "alt": null
       },
       {
@@ -6933,7 +6933,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-su-kien/img-06.png",
+        "src": "images/wiki/shop-su-kien/img-06.webp",
         "alt": null
       },
       {
@@ -6950,7 +6950,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-su-kien/img-07.png",
+        "src": "images/wiki/shop-su-kien/img-07.webp",
         "alt": null
       },
       {
@@ -6967,7 +6967,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-su-kien/img-08.png",
+        "src": "images/wiki/shop-su-kien/img-08.webp",
         "alt": null
       },
       {
@@ -6984,7 +6984,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-su-kien/img-09.png",
+        "src": "images/wiki/shop-su-kien/img-09.webp",
         "alt": null
       },
       {
@@ -7001,7 +7001,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-su-kien/img-10.png",
+        "src": "images/wiki/shop-su-kien/img-10.webp",
         "alt": null
       },
       {
@@ -7018,7 +7018,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-su-kien/img-11.png",
+        "src": "images/wiki/shop-su-kien/img-11.webp",
         "alt": null
       },
       {
@@ -7035,7 +7035,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-su-kien/img-12.png",
+        "src": "images/wiki/shop-su-kien/img-12.webp",
         "alt": null
       },
       {
@@ -7052,7 +7052,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-su-kien/img-13.png",
+        "src": "images/wiki/shop-su-kien/img-13.webp",
         "alt": null
       },
       {
@@ -7069,7 +7069,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-su-kien/img-14.png",
+        "src": "images/wiki/shop-su-kien/img-14.webp",
         "alt": null
       },
       {
@@ -7086,7 +7086,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-su-kien/img-15.png",
+        "src": "images/wiki/shop-su-kien/img-15.webp",
         "alt": null
       },
       {
@@ -7103,7 +7103,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-su-kien/img-16.png",
+        "src": "images/wiki/shop-su-kien/img-16.webp",
         "alt": null
       },
       {
@@ -7120,7 +7120,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-su-kien/img-17.png",
+        "src": "images/wiki/shop-su-kien/img-17.webp",
         "alt": null
       },
       {
@@ -7137,7 +7137,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-su-kien/img-18.png",
+        "src": "images/wiki/shop-su-kien/img-18.webp",
         "alt": null
       },
       {
@@ -7154,7 +7154,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-su-kien/img-19.png",
+        "src": "images/wiki/shop-su-kien/img-19.webp",
         "alt": null
       },
       {
@@ -7171,7 +7171,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-su-kien/img-20.png",
+        "src": "images/wiki/shop-su-kien/img-20.webp",
         "alt": null
       },
       {
@@ -7188,7 +7188,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-su-kien/img-21.png",
+        "src": "images/wiki/shop-su-kien/img-21.webp",
         "alt": null
       },
       {
@@ -7205,7 +7205,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-su-kien/img-22.png",
+        "src": "images/wiki/shop-su-kien/img-22.webp",
         "alt": null
       },
       {
@@ -7222,7 +7222,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-su-kien/img-23.png",
+        "src": "images/wiki/shop-su-kien/img-23.webp",
         "alt": null
       },
       {
@@ -7239,7 +7239,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-su-kien/img-24.png",
+        "src": "images/wiki/shop-su-kien/img-24.webp",
         "alt": null
       },
       {
@@ -7256,7 +7256,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-su-kien/img-25.png",
+        "src": "images/wiki/shop-su-kien/img-25.webp",
         "alt": null
       },
       {
@@ -7273,7 +7273,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-su-kien/img-26.png",
+        "src": "images/wiki/shop-su-kien/img-26.webp",
         "alt": null
       },
       {
@@ -7294,7 +7294,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-su-kien/img-27.png",
+        "src": "images/wiki/shop-su-kien/img-27.webp",
         "alt": null
       },
       {
@@ -7311,7 +7311,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-su-kien/img-28.png",
+        "src": "images/wiki/shop-su-kien/img-28.webp",
         "alt": null
       },
       {
@@ -7328,7 +7328,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-su-kien/img-29.png",
+        "src": "images/wiki/shop-su-kien/img-29.webp",
         "alt": null
       },
       {
@@ -7345,7 +7345,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-su-kien/img-30.png",
+        "src": "images/wiki/shop-su-kien/img-30.webp",
         "alt": null
       },
       {
@@ -7362,7 +7362,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-su-kien/img-31.png",
+        "src": "images/wiki/shop-su-kien/img-31.webp",
         "alt": null
       },
       {
@@ -7379,7 +7379,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-su-kien/img-32.png",
+        "src": "images/wiki/shop-su-kien/img-32.webp",
         "alt": null
       },
       {
@@ -7396,7 +7396,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-su-kien/img-33.png",
+        "src": "images/wiki/shop-su-kien/img-33.webp",
         "alt": null
       },
       {
@@ -7413,7 +7413,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-su-kien/img-34.png",
+        "src": "images/wiki/shop-su-kien/img-34.webp",
         "alt": null
       },
       {
@@ -7430,7 +7430,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-su-kien/img-35.png",
+        "src": "images/wiki/shop-su-kien/img-35.webp",
         "alt": null
       },
       {
@@ -7447,7 +7447,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-su-kien/img-36.png",
+        "src": "images/wiki/shop-su-kien/img-36.webp",
         "alt": null
       },
       {
@@ -7464,7 +7464,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-su-kien/img-37.png",
+        "src": "images/wiki/shop-su-kien/img-37.webp",
         "alt": null
       },
       {
@@ -7481,7 +7481,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-su-kien/img-38.png",
+        "src": "images/wiki/shop-su-kien/img-38.webp",
         "alt": null
       },
       {
@@ -7498,7 +7498,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-su-kien/img-39.png",
+        "src": "images/wiki/shop-su-kien/img-39.webp",
         "alt": null
       },
       {
@@ -7515,7 +7515,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-su-kien/img-40.png",
+        "src": "images/wiki/shop-su-kien/img-40.webp",
         "alt": null
       },
       {
@@ -7532,7 +7532,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-su-kien/img-41.png",
+        "src": "images/wiki/shop-su-kien/img-41.webp",
         "alt": null
       },
       {
@@ -7549,7 +7549,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-su-kien/img-42.png",
+        "src": "images/wiki/shop-su-kien/img-42.webp",
         "alt": null
       },
       {
@@ -7566,7 +7566,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-su-kien/img-43.png",
+        "src": "images/wiki/shop-su-kien/img-43.webp",
         "alt": null
       },
       {
@@ -7583,7 +7583,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-su-kien/img-44.png",
+        "src": "images/wiki/shop-su-kien/img-44.webp",
         "alt": null
       },
       {
@@ -7600,7 +7600,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-su-kien/img-45.png",
+        "src": "images/wiki/shop-su-kien/img-45.webp",
         "alt": null
       },
       {
@@ -7617,7 +7617,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-su-kien/img-46.png",
+        "src": "images/wiki/shop-su-kien/img-46.webp",
         "alt": null
       },
       {
@@ -7634,7 +7634,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-su-kien/img-47.png",
+        "src": "images/wiki/shop-su-kien/img-47.webp",
         "alt": null
       },
       {
@@ -7651,7 +7651,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-su-kien/img-48.png",
+        "src": "images/wiki/shop-su-kien/img-48.webp",
         "alt": null
       },
       {
@@ -7668,7 +7668,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-su-kien/img-49.png",
+        "src": "images/wiki/shop-su-kien/img-49.webp",
         "alt": null
       },
       {
@@ -7685,7 +7685,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-su-kien/img-50.png",
+        "src": "images/wiki/shop-su-kien/img-50.webp",
         "alt": null
       },
       {
@@ -7702,7 +7702,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-su-kien/img-51.png",
+        "src": "images/wiki/shop-su-kien/img-51.webp",
         "alt": null
       },
       {
@@ -7719,7 +7719,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-su-kien/img-52.png",
+        "src": "images/wiki/shop-su-kien/img-52.webp",
         "alt": null
       },
       {
@@ -7736,7 +7736,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-su-kien/img-53.png",
+        "src": "images/wiki/shop-su-kien/img-53.webp",
         "alt": null
       },
       {
@@ -7753,7 +7753,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-su-kien/img-54.png",
+        "src": "images/wiki/shop-su-kien/img-54.webp",
         "alt": null
       },
       {
@@ -7762,7 +7762,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-su-kien/img-55.png",
+        "src": "images/wiki/shop-su-kien/img-55.webp",
         "alt": null
       },
       {
@@ -7775,7 +7775,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-su-kien/img-56.png",
+        "src": "images/wiki/shop-su-kien/img-56.webp",
         "alt": null
       },
       {
@@ -7792,7 +7792,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-su-kien/img-57.png",
+        "src": "images/wiki/shop-su-kien/img-57.webp",
         "alt": null
       },
       {
@@ -7842,39 +7842,39 @@ window.WIKI_PAGES = [
     ],
     "imgs": [
       {
-        "src": "images/wiki/shop-thien-dia/img-00.png",
+        "src": "images/wiki/shop-thien-dia/img-00.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-thien-dia/img-01.png",
+        "src": "images/wiki/shop-thien-dia/img-01.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-thien-dia/img-02.png",
+        "src": "images/wiki/shop-thien-dia/img-02.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-thien-dia/img-03.png",
+        "src": "images/wiki/shop-thien-dia/img-03.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-thien-dia/img-04.png",
+        "src": "images/wiki/shop-thien-dia/img-04.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-thien-dia/img-05.png",
+        "src": "images/wiki/shop-thien-dia/img-05.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-thien-dia/img-06.png",
+        "src": "images/wiki/shop-thien-dia/img-06.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-thien-dia/img-07.png",
+        "src": "images/wiki/shop-thien-dia/img-07.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-thien-dia/img-08.png",
+        "src": "images/wiki/shop-thien-dia/img-08.webp",
         "alt": null
       }
     ],
@@ -7896,7 +7896,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-thien-dia/img-00.png",
+        "src": "images/wiki/shop-thien-dia/img-00.webp",
         "alt": null
       },
       {
@@ -7913,7 +7913,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-thien-dia/img-01.png",
+        "src": "images/wiki/shop-thien-dia/img-01.webp",
         "alt": null
       },
       {
@@ -7930,7 +7930,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-thien-dia/img-02.png",
+        "src": "images/wiki/shop-thien-dia/img-02.webp",
         "alt": null
       },
       {
@@ -7947,7 +7947,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-thien-dia/img-03.png",
+        "src": "images/wiki/shop-thien-dia/img-03.webp",
         "alt": null
       },
       {
@@ -7964,7 +7964,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-thien-dia/img-04.png",
+        "src": "images/wiki/shop-thien-dia/img-04.webp",
         "alt": null
       },
       {
@@ -7981,7 +7981,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-thien-dia/img-05.png",
+        "src": "images/wiki/shop-thien-dia/img-05.webp",
         "alt": null
       },
       {
@@ -7998,7 +7998,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-thien-dia/img-06.png",
+        "src": "images/wiki/shop-thien-dia/img-06.webp",
         "alt": null
       },
       {
@@ -8015,7 +8015,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-thien-dia/img-07.png",
+        "src": "images/wiki/shop-thien-dia/img-07.webp",
         "alt": null
       },
       {
@@ -8032,7 +8032,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-thien-dia/img-08.png",
+        "src": "images/wiki/shop-thien-dia/img-08.webp",
         "alt": null
       },
       {
@@ -8073,15 +8073,15 @@ window.WIKI_PAGES = [
     ],
     "imgs": [
       {
-        "src": "images/wiki/shop-nb-le-kim/img-00.png",
+        "src": "images/wiki/shop-nb-le-kim/img-00.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-nb-le-kim/img-01.png",
+        "src": "images/wiki/shop-nb-le-kim/img-01.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-nb-le-kim/img-02.png",
+        "src": "images/wiki/shop-nb-le-kim/img-02.webp",
         "alt": null
       }
     ],
@@ -8103,17 +8103,17 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-nb-le-kim/img-00.png",
+        "src": "images/wiki/shop-nb-le-kim/img-00.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-nb-le-kim/img-01.png",
+        "src": "images/wiki/shop-nb-le-kim/img-01.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-nb-le-kim/img-02.png",
+        "src": "images/wiki/shop-nb-le-kim/img-02.webp",
         "alt": null
       }
     ]
@@ -8142,7 +8142,7 @@ window.WIKI_PAGES = [
     ],
     "imgs": [
       {
-        "src": "images/wiki/shop-diem-my-thuc/img-00.png",
+        "src": "images/wiki/shop-diem-my-thuc/img-00.webp",
         "alt": null
       }
     ],
@@ -8164,7 +8164,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-diem-my-thuc/img-00.png",
+        "src": "images/wiki/shop-diem-my-thuc/img-00.webp",
         "alt": null
       }
     ]
@@ -8197,7 +8197,7 @@ window.WIKI_PAGES = [
     ],
     "imgs": [
       {
-        "src": "images/wiki/dau-truong/img-00.png",
+        "src": "images/wiki/dau-truong/img-00.webp",
         "alt": null
       }
     ],
@@ -8227,7 +8227,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/dau-truong/img-00.png",
+        "src": "images/wiki/dau-truong/img-00.webp",
         "alt": null
       }
     ]
@@ -8250,155 +8250,155 @@ window.WIKI_PAGES = [
     "contentLinks": [],
     "imgs": [
       {
-        "src": "images/wiki/shop-lvl-50/img-00.png",
+        "src": "images/wiki/shop-lvl-50/img-00.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-50/img-01.png",
+        "src": "images/wiki/shop-lvl-50/img-01.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-50/img-02.png",
+        "src": "images/wiki/shop-lvl-50/img-02.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-50/img-03.png",
+        "src": "images/wiki/shop-lvl-50/img-03.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-50/img-04.png",
+        "src": "images/wiki/shop-lvl-50/img-04.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-50/img-05.png",
+        "src": "images/wiki/shop-lvl-50/img-05.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-50/img-06.png",
+        "src": "images/wiki/shop-lvl-50/img-06.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-50/img-07.png",
+        "src": "images/wiki/shop-lvl-50/img-07.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-50/img-08.png",
+        "src": "images/wiki/shop-lvl-50/img-08.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-50/img-09.png",
+        "src": "images/wiki/shop-lvl-50/img-09.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-50/img-10.png",
+        "src": "images/wiki/shop-lvl-50/img-10.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-50/img-11.png",
+        "src": "images/wiki/shop-lvl-50/img-11.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-50/img-12.png",
+        "src": "images/wiki/shop-lvl-50/img-12.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-50/img-13.png",
+        "src": "images/wiki/shop-lvl-50/img-13.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-50/img-14.png",
+        "src": "images/wiki/shop-lvl-50/img-14.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-50/img-15.png",
+        "src": "images/wiki/shop-lvl-50/img-15.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-50/img-16.png",
+        "src": "images/wiki/shop-lvl-50/img-16.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-50/img-17.png",
+        "src": "images/wiki/shop-lvl-50/img-17.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-50/img-18.png",
+        "src": "images/wiki/shop-lvl-50/img-18.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-50/img-19.png",
+        "src": "images/wiki/shop-lvl-50/img-19.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-50/img-20.png",
+        "src": "images/wiki/shop-lvl-50/img-20.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-50/img-21.png",
+        "src": "images/wiki/shop-lvl-50/img-21.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-50/img-22.png",
+        "src": "images/wiki/shop-lvl-50/img-22.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-50/img-23.png",
+        "src": "images/wiki/shop-lvl-50/img-23.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-50/img-24.png",
+        "src": "images/wiki/shop-lvl-50/img-24.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-50/img-25.png",
+        "src": "images/wiki/shop-lvl-50/img-25.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-50/img-26.png",
+        "src": "images/wiki/shop-lvl-50/img-26.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-50/img-27.png",
+        "src": "images/wiki/shop-lvl-50/img-27.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-50/img-28.png",
+        "src": "images/wiki/shop-lvl-50/img-28.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-50/img-29.png",
+        "src": "images/wiki/shop-lvl-50/img-29.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-50/img-30.png",
+        "src": "images/wiki/shop-lvl-50/img-30.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-50/img-31.png",
+        "src": "images/wiki/shop-lvl-50/img-31.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-50/img-32.png",
+        "src": "images/wiki/shop-lvl-50/img-32.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-50/img-33.png",
+        "src": "images/wiki/shop-lvl-50/img-33.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-50/img-34.png",
+        "src": "images/wiki/shop-lvl-50/img-34.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-50/img-35.png",
+        "src": "images/wiki/shop-lvl-50/img-35.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-50/img-36.png",
+        "src": "images/wiki/shop-lvl-50/img-36.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-50/img-37.png",
+        "src": "images/wiki/shop-lvl-50/img-37.webp",
         "alt": null
       }
     ],
@@ -8427,7 +8427,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-50/img-00.png",
+        "src": "images/wiki/shop-lvl-50/img-00.webp",
         "alt": null
       },
       {
@@ -8484,7 +8484,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-50/img-01.png",
+        "src": "images/wiki/shop-lvl-50/img-01.webp",
         "alt": null
       },
       {
@@ -8533,7 +8533,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-50/img-02.png",
+        "src": "images/wiki/shop-lvl-50/img-02.webp",
         "alt": null
       },
       {
@@ -8582,22 +8582,22 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-50/img-03.png",
+        "src": "images/wiki/shop-lvl-50/img-03.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-50/img-04.png",
+        "src": "images/wiki/shop-lvl-50/img-04.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-50/img-05.png",
+        "src": "images/wiki/shop-lvl-50/img-05.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-50/img-06.png",
+        "src": "images/wiki/shop-lvl-50/img-06.webp",
         "alt": null
       },
       {
@@ -8646,7 +8646,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-50/img-07.png",
+        "src": "images/wiki/shop-lvl-50/img-07.webp",
         "alt": null
       },
       {
@@ -8695,7 +8695,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-50/img-08.png",
+        "src": "images/wiki/shop-lvl-50/img-08.webp",
         "alt": null
       },
       {
@@ -8744,17 +8744,17 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-50/img-09.png",
+        "src": "images/wiki/shop-lvl-50/img-09.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-50/img-10.png",
+        "src": "images/wiki/shop-lvl-50/img-10.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-50/img-11.png",
+        "src": "images/wiki/shop-lvl-50/img-11.webp",
         "alt": null
       },
       {
@@ -8763,7 +8763,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-50/img-12.png",
+        "src": "images/wiki/shop-lvl-50/img-12.webp",
         "alt": null
       },
       {
@@ -8820,7 +8820,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-50/img-13.png",
+        "src": "images/wiki/shop-lvl-50/img-13.webp",
         "alt": null
       },
       {
@@ -8869,7 +8869,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-50/img-14.png",
+        "src": "images/wiki/shop-lvl-50/img-14.webp",
         "alt": null
       },
       {
@@ -8918,22 +8918,22 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-50/img-15.png",
+        "src": "images/wiki/shop-lvl-50/img-15.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-50/img-16.png",
+        "src": "images/wiki/shop-lvl-50/img-16.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-50/img-17.png",
+        "src": "images/wiki/shop-lvl-50/img-17.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-50/img-18.png",
+        "src": "images/wiki/shop-lvl-50/img-18.webp",
         "alt": null
       },
       {
@@ -8982,12 +8982,12 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-50/img-19.png",
+        "src": "images/wiki/shop-lvl-50/img-19.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-50/img-20.png",
+        "src": "images/wiki/shop-lvl-50/img-20.webp",
         "alt": null
       },
       {
@@ -9036,12 +9036,12 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-50/img-21.png",
+        "src": "images/wiki/shop-lvl-50/img-21.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-50/img-22.png",
+        "src": "images/wiki/shop-lvl-50/img-22.webp",
         "alt": null
       },
       {
@@ -9090,7 +9090,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-50/img-23.png",
+        "src": "images/wiki/shop-lvl-50/img-23.webp",
         "alt": null
       },
       {
@@ -9099,7 +9099,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-50/img-24.png",
+        "src": "images/wiki/shop-lvl-50/img-24.webp",
         "alt": null
       },
       {
@@ -9156,7 +9156,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-50/img-25.png",
+        "src": "images/wiki/shop-lvl-50/img-25.webp",
         "alt": null
       },
       {
@@ -9205,7 +9205,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-50/img-26.png",
+        "src": "images/wiki/shop-lvl-50/img-26.webp",
         "alt": null
       },
       {
@@ -9254,17 +9254,17 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-50/img-27.png",
+        "src": "images/wiki/shop-lvl-50/img-27.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-50/img-28.png",
+        "src": "images/wiki/shop-lvl-50/img-28.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-50/img-29.png",
+        "src": "images/wiki/shop-lvl-50/img-29.webp",
         "alt": null
       },
       {
@@ -9313,7 +9313,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-50/img-30.png",
+        "src": "images/wiki/shop-lvl-50/img-30.webp",
         "alt": null
       },
       {
@@ -9362,7 +9362,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-50/img-31.png",
+        "src": "images/wiki/shop-lvl-50/img-31.webp",
         "alt": null
       },
       {
@@ -9411,17 +9411,17 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-50/img-32.png",
+        "src": "images/wiki/shop-lvl-50/img-32.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-50/img-33.png",
+        "src": "images/wiki/shop-lvl-50/img-33.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-50/img-34.png",
+        "src": "images/wiki/shop-lvl-50/img-34.webp",
         "alt": null
       },
       {
@@ -9444,17 +9444,17 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-50/img-35.png",
+        "src": "images/wiki/shop-lvl-50/img-35.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-50/img-36.png",
+        "src": "images/wiki/shop-lvl-50/img-36.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-50/img-37.png",
+        "src": "images/wiki/shop-lvl-50/img-37.webp",
         "alt": null
       }
     ]
@@ -9477,143 +9477,143 @@ window.WIKI_PAGES = [
     "contentLinks": [],
     "imgs": [
       {
-        "src": "images/wiki/shop-lvl-90/img-00.png",
+        "src": "images/wiki/shop-lvl-90/img-00.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-90/img-01.png",
+        "src": "images/wiki/shop-lvl-90/img-01.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-90/img-02.png",
+        "src": "images/wiki/shop-lvl-90/img-02.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-90/img-03.png",
+        "src": "images/wiki/shop-lvl-90/img-03.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-90/img-04.png",
+        "src": "images/wiki/shop-lvl-90/img-04.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-90/img-05.png",
+        "src": "images/wiki/shop-lvl-90/img-05.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-90/img-06.png",
+        "src": "images/wiki/shop-lvl-90/img-06.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-90/img-07.png",
+        "src": "images/wiki/shop-lvl-90/img-07.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-90/img-08.png",
+        "src": "images/wiki/shop-lvl-90/img-08.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-90/img-09.png",
+        "src": "images/wiki/shop-lvl-90/img-09.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-90/img-10.png",
+        "src": "images/wiki/shop-lvl-90/img-10.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-90/img-11.png",
+        "src": "images/wiki/shop-lvl-90/img-11.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-90/img-12.png",
+        "src": "images/wiki/shop-lvl-90/img-12.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-90/img-13.png",
+        "src": "images/wiki/shop-lvl-90/img-13.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-90/img-14.png",
+        "src": "images/wiki/shop-lvl-90/img-14.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-90/img-15.png",
+        "src": "images/wiki/shop-lvl-90/img-15.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-90/img-16.png",
+        "src": "images/wiki/shop-lvl-90/img-16.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-90/img-17.png",
+        "src": "images/wiki/shop-lvl-90/img-17.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-90/img-18.png",
+        "src": "images/wiki/shop-lvl-90/img-18.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-90/img-19.png",
+        "src": "images/wiki/shop-lvl-90/img-19.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-90/img-20.png",
+        "src": "images/wiki/shop-lvl-90/img-20.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-90/img-21.png",
+        "src": "images/wiki/shop-lvl-90/img-21.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-90/img-22.png",
+        "src": "images/wiki/shop-lvl-90/img-22.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-90/img-23.png",
+        "src": "images/wiki/shop-lvl-90/img-23.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-90/img-24.png",
+        "src": "images/wiki/shop-lvl-90/img-24.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-90/img-25.png",
+        "src": "images/wiki/shop-lvl-90/img-25.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-90/img-26.png",
+        "src": "images/wiki/shop-lvl-90/img-26.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-90/img-27.png",
+        "src": "images/wiki/shop-lvl-90/img-27.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-90/img-28.png",
+        "src": "images/wiki/shop-lvl-90/img-28.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-90/img-29.png",
+        "src": "images/wiki/shop-lvl-90/img-29.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-90/img-30.png",
+        "src": "images/wiki/shop-lvl-90/img-30.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-90/img-31.png",
+        "src": "images/wiki/shop-lvl-90/img-31.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-90/img-32.png",
+        "src": "images/wiki/shop-lvl-90/img-32.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-90/img-33.png",
+        "src": "images/wiki/shop-lvl-90/img-33.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-90/img-34.png",
+        "src": "images/wiki/shop-lvl-90/img-34.webp",
         "alt": null
       }
     ],
@@ -9631,7 +9631,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-90/img-00.png",
+        "src": "images/wiki/shop-lvl-90/img-00.webp",
         "alt": null
       },
       {
@@ -9692,12 +9692,12 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-90/img-01.png",
+        "src": "images/wiki/shop-lvl-90/img-01.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-90/img-02.png",
+        "src": "images/wiki/shop-lvl-90/img-02.webp",
         "alt": null
       },
       {
@@ -9750,12 +9750,12 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-90/img-03.png",
+        "src": "images/wiki/shop-lvl-90/img-03.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-90/img-04.png",
+        "src": "images/wiki/shop-lvl-90/img-04.webp",
         "alt": null
       },
       {
@@ -9808,12 +9808,12 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-90/img-05.png",
+        "src": "images/wiki/shop-lvl-90/img-05.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-90/img-06.png",
+        "src": "images/wiki/shop-lvl-90/img-06.webp",
         "alt": null
       },
       {
@@ -9866,7 +9866,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-90/img-07.png",
+        "src": "images/wiki/shop-lvl-90/img-07.webp",
         "alt": null
       },
       {
@@ -9919,7 +9919,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-90/img-08.png",
+        "src": "images/wiki/shop-lvl-90/img-08.webp",
         "alt": null
       },
       {
@@ -9972,17 +9972,17 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-90/img-09.png",
+        "src": "images/wiki/shop-lvl-90/img-09.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-90/img-10.png",
+        "src": "images/wiki/shop-lvl-90/img-10.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-90/img-11.png",
+        "src": "images/wiki/shop-lvl-90/img-11.webp",
         "alt": null
       },
       {
@@ -9991,7 +9991,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-90/img-12.png",
+        "src": "images/wiki/shop-lvl-90/img-12.webp",
         "alt": null
       },
       {
@@ -10052,7 +10052,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-90/img-13.png",
+        "src": "images/wiki/shop-lvl-90/img-13.webp",
         "alt": null
       },
       {
@@ -10105,7 +10105,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-90/img-14.png",
+        "src": "images/wiki/shop-lvl-90/img-14.webp",
         "alt": null
       },
       {
@@ -10158,22 +10158,22 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-90/img-15.png",
+        "src": "images/wiki/shop-lvl-90/img-15.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-90/img-16.png",
+        "src": "images/wiki/shop-lvl-90/img-16.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-90/img-17.png",
+        "src": "images/wiki/shop-lvl-90/img-17.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-90/img-18.png",
+        "src": "images/wiki/shop-lvl-90/img-18.webp",
         "alt": null
       },
       {
@@ -10226,7 +10226,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-90/img-19.png",
+        "src": "images/wiki/shop-lvl-90/img-19.webp",
         "alt": null
       },
       {
@@ -10279,7 +10279,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-90/img-20.png",
+        "src": "images/wiki/shop-lvl-90/img-20.webp",
         "alt": null
       },
       {
@@ -10332,17 +10332,17 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-90/img-21.png",
+        "src": "images/wiki/shop-lvl-90/img-21.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-90/img-22.png",
+        "src": "images/wiki/shop-lvl-90/img-22.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-90/img-23.png",
+        "src": "images/wiki/shop-lvl-90/img-23.webp",
         "alt": null
       },
       {
@@ -10351,7 +10351,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-90/img-24.png",
+        "src": "images/wiki/shop-lvl-90/img-24.webp",
         "alt": null
       },
       {
@@ -10412,7 +10412,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-90/img-25.png",
+        "src": "images/wiki/shop-lvl-90/img-25.webp",
         "alt": null
       },
       {
@@ -10465,12 +10465,12 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-90/img-26.png",
+        "src": "images/wiki/shop-lvl-90/img-26.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-90/img-27.png",
+        "src": "images/wiki/shop-lvl-90/img-27.webp",
         "alt": null
       },
       {
@@ -10523,12 +10523,12 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-90/img-28.png",
+        "src": "images/wiki/shop-lvl-90/img-28.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-90/img-29.png",
+        "src": "images/wiki/shop-lvl-90/img-29.webp",
         "alt": null
       },
       {
@@ -10581,7 +10581,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-90/img-30.png",
+        "src": "images/wiki/shop-lvl-90/img-30.webp",
         "alt": null
       },
       {
@@ -10634,7 +10634,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-90/img-31.png",
+        "src": "images/wiki/shop-lvl-90/img-31.webp",
         "alt": null
       },
       {
@@ -10687,17 +10687,17 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-90/img-32.png",
+        "src": "images/wiki/shop-lvl-90/img-32.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-90/img-33.png",
+        "src": "images/wiki/shop-lvl-90/img-33.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-90/img-34.png",
+        "src": "images/wiki/shop-lvl-90/img-34.webp",
         "alt": null
       }
     ]
@@ -10731,59 +10731,59 @@ window.WIKI_PAGES = [
     ],
     "imgs": [
       {
-        "src": "images/wiki/shop-lvl-100/img-00.png",
+        "src": "images/wiki/shop-lvl-100/img-00.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-100/img-01.png",
+        "src": "images/wiki/shop-lvl-100/img-01.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-100/img-02.png",
+        "src": "images/wiki/shop-lvl-100/img-02.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-100/img-03.png",
+        "src": "images/wiki/shop-lvl-100/img-03.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-100/img-04.png",
+        "src": "images/wiki/shop-lvl-100/img-04.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-100/img-05.png",
+        "src": "images/wiki/shop-lvl-100/img-05.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-100/img-06.png",
+        "src": "images/wiki/shop-lvl-100/img-06.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-100/img-07.png",
+        "src": "images/wiki/shop-lvl-100/img-07.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-100/img-08.png",
+        "src": "images/wiki/shop-lvl-100/img-08.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-100/img-09.png",
+        "src": "images/wiki/shop-lvl-100/img-09.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-100/img-10.png",
+        "src": "images/wiki/shop-lvl-100/img-10.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-100/img-11.png",
+        "src": "images/wiki/shop-lvl-100/img-11.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-100/img-12.png",
+        "src": "images/wiki/shop-lvl-100/img-12.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-lvl-100/img-13.png",
+        "src": "images/wiki/shop-lvl-100/img-13.webp",
         "alt": null
       }
     ],
@@ -10801,7 +10801,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-100/img-00.png",
+        "src": "images/wiki/shop-lvl-100/img-00.webp",
         "alt": null
       },
       {
@@ -10854,7 +10854,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-100/img-01.png",
+        "src": "images/wiki/shop-lvl-100/img-01.webp",
         "alt": null
       },
       {
@@ -10907,7 +10907,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-100/img-02.png",
+        "src": "images/wiki/shop-lvl-100/img-02.webp",
         "alt": null
       },
       {
@@ -10960,7 +10960,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-100/img-03.png",
+        "src": "images/wiki/shop-lvl-100/img-03.webp",
         "alt": null
       },
       {
@@ -11013,7 +11013,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-100/img-04.png",
+        "src": "images/wiki/shop-lvl-100/img-04.webp",
         "alt": null
       },
       {
@@ -11066,7 +11066,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-100/img-05.png",
+        "src": "images/wiki/shop-lvl-100/img-05.webp",
         "alt": null
       },
       {
@@ -11119,7 +11119,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-100/img-06.png",
+        "src": "images/wiki/shop-lvl-100/img-06.webp",
         "alt": null
       },
       {
@@ -11308,37 +11308,37 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-100/img-07.png",
+        "src": "images/wiki/shop-lvl-100/img-07.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-100/img-08.png",
+        "src": "images/wiki/shop-lvl-100/img-08.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-100/img-09.png",
+        "src": "images/wiki/shop-lvl-100/img-09.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-100/img-10.png",
+        "src": "images/wiki/shop-lvl-100/img-10.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-100/img-11.png",
+        "src": "images/wiki/shop-lvl-100/img-11.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-100/img-12.png",
+        "src": "images/wiki/shop-lvl-100/img-12.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-lvl-100/img-13.png",
+        "src": "images/wiki/shop-lvl-100/img-13.webp",
         "alt": null
       }
     ]
@@ -11411,43 +11411,43 @@ window.WIKI_PAGES = [
     ],
     "imgs": [
       {
-        "src": "images/wiki/shop-chieu-mo/img-00.png",
+        "src": "images/wiki/shop-chieu-mo/img-00.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-chieu-mo/img-01.png",
+        "src": "images/wiki/shop-chieu-mo/img-01.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-chieu-mo/img-02.png",
+        "src": "images/wiki/shop-chieu-mo/img-02.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-chieu-mo/img-03.png",
+        "src": "images/wiki/shop-chieu-mo/img-03.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-chieu-mo/img-04.png",
+        "src": "images/wiki/shop-chieu-mo/img-04.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-chieu-mo/img-05.png",
+        "src": "images/wiki/shop-chieu-mo/img-05.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-chieu-mo/img-06.png",
+        "src": "images/wiki/shop-chieu-mo/img-06.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-chieu-mo/img-07.png",
+        "src": "images/wiki/shop-chieu-mo/img-07.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-chieu-mo/img-08.png",
+        "src": "images/wiki/shop-chieu-mo/img-08.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/shop-chieu-mo/img-09.png",
+        "src": "images/wiki/shop-chieu-mo/img-09.webp",
         "alt": null
       }
     ],
@@ -11461,17 +11461,17 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-chieu-mo/img-00.png",
+        "src": "images/wiki/shop-chieu-mo/img-00.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-chieu-mo/img-01.png",
+        "src": "images/wiki/shop-chieu-mo/img-01.webp",
         "alt": null
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-chieu-mo/img-02.png",
+        "src": "images/wiki/shop-chieu-mo/img-02.webp",
         "alt": null
       },
       {
@@ -11488,7 +11488,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-chieu-mo/img-03.png",
+        "src": "images/wiki/shop-chieu-mo/img-03.webp",
         "alt": null
       },
       {
@@ -11505,7 +11505,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-chieu-mo/img-04.png",
+        "src": "images/wiki/shop-chieu-mo/img-04.webp",
         "alt": null
       },
       {
@@ -11522,7 +11522,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-chieu-mo/img-05.png",
+        "src": "images/wiki/shop-chieu-mo/img-05.webp",
         "alt": null
       },
       {
@@ -11539,7 +11539,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-chieu-mo/img-06.png",
+        "src": "images/wiki/shop-chieu-mo/img-06.webp",
         "alt": null
       },
       {
@@ -11556,7 +11556,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-chieu-mo/img-07.png",
+        "src": "images/wiki/shop-chieu-mo/img-07.webp",
         "alt": null
       },
       {
@@ -11573,7 +11573,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-chieu-mo/img-08.png",
+        "src": "images/wiki/shop-chieu-mo/img-08.webp",
         "alt": null
       },
       {
@@ -11590,7 +11590,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/shop-chieu-mo/img-09.png",
+        "src": "images/wiki/shop-chieu-mo/img-09.webp",
         "alt": null
       },
       {
@@ -11638,31 +11638,31 @@ window.WIKI_PAGES = [
     ],
     "imgs": [
       {
-        "src": "images/wiki/dong-hanh-a/img-00.png",
+        "src": "images/wiki/dong-hanh-a/img-00.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/dong-hanh-a/img-01.png",
+        "src": "images/wiki/dong-hanh-a/img-01.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/dong-hanh-a/img-02.png",
+        "src": "images/wiki/dong-hanh-a/img-02.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/dong-hanh-a/img-03.png",
+        "src": "images/wiki/dong-hanh-a/img-03.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/dong-hanh-a/img-04.png",
+        "src": "images/wiki/dong-hanh-a/img-04.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/dong-hanh-a/img-05.png",
+        "src": "images/wiki/dong-hanh-a/img-05.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/dong-hanh-a/img-06.png",
+        "src": "images/wiki/dong-hanh-a/img-06.webp",
         "alt": null
       }
     ],
@@ -11680,7 +11680,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-a/img-00.png",
+        "src": "images/wiki/dong-hanh-a/img-00.webp",
         "alt": null
       },
       {
@@ -11689,7 +11689,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-a/img-01.png",
+        "src": "images/wiki/dong-hanh-a/img-01.webp",
         "alt": null
       },
       {
@@ -11698,7 +11698,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-a/img-02.png",
+        "src": "images/wiki/dong-hanh-a/img-02.webp",
         "alt": null
       },
       {
@@ -11707,7 +11707,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-a/img-03.png",
+        "src": "images/wiki/dong-hanh-a/img-03.webp",
         "alt": null
       },
       {
@@ -11716,7 +11716,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-a/img-04.png",
+        "src": "images/wiki/dong-hanh-a/img-04.webp",
         "alt": null
       },
       {
@@ -11725,7 +11725,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-a/img-05.png",
+        "src": "images/wiki/dong-hanh-a/img-05.webp",
         "alt": null
       },
       {
@@ -11734,7 +11734,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-a/img-06.png",
+        "src": "images/wiki/dong-hanh-a/img-06.webp",
         "alt": null
       },
       {
@@ -11776,31 +11776,31 @@ window.WIKI_PAGES = [
     ],
     "imgs": [
       {
-        "src": "images/wiki/dong-hanh-s/img-00.png",
+        "src": "images/wiki/dong-hanh-s/img-00.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/dong-hanh-s/img-01.png",
+        "src": "images/wiki/dong-hanh-s/img-01.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/dong-hanh-s/img-02.png",
+        "src": "images/wiki/dong-hanh-s/img-02.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/dong-hanh-s/img-03.png",
+        "src": "images/wiki/dong-hanh-s/img-03.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/dong-hanh-s/img-04.png",
+        "src": "images/wiki/dong-hanh-s/img-04.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/dong-hanh-s/img-05.png",
+        "src": "images/wiki/dong-hanh-s/img-05.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/dong-hanh-s/img-06.png",
+        "src": "images/wiki/dong-hanh-s/img-06.webp",
         "alt": null
       }
     ],
@@ -11818,7 +11818,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-s/img-00.png",
+        "src": "images/wiki/dong-hanh-s/img-00.webp",
         "alt": null
       },
       {
@@ -11931,7 +11931,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-s/img-01.png",
+        "src": "images/wiki/dong-hanh-s/img-01.webp",
         "alt": null
       },
       {
@@ -11944,7 +11944,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-s/img-02.png",
+        "src": "images/wiki/dong-hanh-s/img-02.webp",
         "alt": null
       },
       {
@@ -11957,7 +11957,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-s/img-03.png",
+        "src": "images/wiki/dong-hanh-s/img-03.webp",
         "alt": null
       },
       {
@@ -11970,7 +11970,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-s/img-04.png",
+        "src": "images/wiki/dong-hanh-s/img-04.webp",
         "alt": null
       },
       {
@@ -11983,7 +11983,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-s/img-05.png",
+        "src": "images/wiki/dong-hanh-s/img-05.webp",
         "alt": null
       },
       {
@@ -11996,7 +11996,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-s/img-06.png",
+        "src": "images/wiki/dong-hanh-s/img-06.webp",
         "alt": null
       },
       {
@@ -12118,119 +12118,119 @@ window.WIKI_PAGES = [
     ],
     "imgs": [
       {
-        "src": "images/wiki/dong-hanh-ss/img-00.png",
+        "src": "images/wiki/dong-hanh-ss/img-00.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/dong-hanh-ss/img-01.png",
+        "src": "images/wiki/dong-hanh-ss/img-01.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/dong-hanh-ss/img-02.png",
+        "src": "images/wiki/dong-hanh-ss/img-02.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/dong-hanh-ss/img-03.png",
+        "src": "images/wiki/dong-hanh-ss/img-03.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/dong-hanh-ss/img-04.png",
+        "src": "images/wiki/dong-hanh-ss/img-04.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/dong-hanh-ss/img-05.png",
+        "src": "images/wiki/dong-hanh-ss/img-05.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/dong-hanh-ss/img-06.png",
+        "src": "images/wiki/dong-hanh-ss/img-06.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/dong-hanh-ss/img-07.png",
+        "src": "images/wiki/dong-hanh-ss/img-07.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/dong-hanh-ss/img-08.png",
+        "src": "images/wiki/dong-hanh-ss/img-08.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/dong-hanh-ss/img-09.png",
+        "src": "images/wiki/dong-hanh-ss/img-09.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/dong-hanh-ss/img-10.png",
+        "src": "images/wiki/dong-hanh-ss/img-10.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/dong-hanh-ss/img-11.png",
+        "src": "images/wiki/dong-hanh-ss/img-11.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/dong-hanh-ss/img-12.png",
+        "src": "images/wiki/dong-hanh-ss/img-12.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/dong-hanh-ss/img-13.png",
+        "src": "images/wiki/dong-hanh-ss/img-13.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/dong-hanh-ss/img-14.png",
+        "src": "images/wiki/dong-hanh-ss/img-14.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/dong-hanh-ss/img-15.png",
+        "src": "images/wiki/dong-hanh-ss/img-15.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/dong-hanh-ss/img-16.png",
+        "src": "images/wiki/dong-hanh-ss/img-16.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/dong-hanh-ss/img-17.png",
+        "src": "images/wiki/dong-hanh-ss/img-17.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/dong-hanh-ss/img-18.png",
+        "src": "images/wiki/dong-hanh-ss/img-18.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/dong-hanh-ss/img-19.png",
+        "src": "images/wiki/dong-hanh-ss/img-19.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/dong-hanh-ss/img-20.png",
+        "src": "images/wiki/dong-hanh-ss/img-20.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/dong-hanh-ss/img-21.png",
+        "src": "images/wiki/dong-hanh-ss/img-21.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/dong-hanh-ss/img-22.png",
+        "src": "images/wiki/dong-hanh-ss/img-22.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/dong-hanh-ss/img-23.png",
+        "src": "images/wiki/dong-hanh-ss/img-23.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/dong-hanh-ss/img-24.png",
+        "src": "images/wiki/dong-hanh-ss/img-24.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/dong-hanh-ss/img-25.png",
+        "src": "images/wiki/dong-hanh-ss/img-25.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/dong-hanh-ss/img-26.png",
+        "src": "images/wiki/dong-hanh-ss/img-26.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/dong-hanh-ss/img-27.png",
+        "src": "images/wiki/dong-hanh-ss/img-27.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/dong-hanh-ss/img-28.png",
+        "src": "images/wiki/dong-hanh-ss/img-28.webp",
         "alt": null
       }
     ],
@@ -12256,7 +12256,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-ss/img-00.png",
+        "src": "images/wiki/dong-hanh-ss/img-00.webp",
         "alt": null
       },
       {
@@ -12365,7 +12365,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-ss/obito-cuong-no.jpg",
+        "src": "images/wiki/dong-hanh-ss/obito-cuong-no.webp",
         "alt": "Obito Cuồng Nộ"
       },
       {
@@ -12470,7 +12470,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-ss/img-01.png",
+        "src": "images/wiki/dong-hanh-ss/img-01.webp",
         "alt": null
       },
       {
@@ -12575,7 +12575,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-ss/img-02.png",
+        "src": "images/wiki/dong-hanh-ss/img-02.webp",
         "alt": null
       },
       {
@@ -12684,7 +12684,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-ss/img-03.png",
+        "src": "images/wiki/dong-hanh-ss/img-03.webp",
         "alt": null
       },
       {
@@ -12789,7 +12789,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-ss/img-04.png",
+        "src": "images/wiki/dong-hanh-ss/img-04.webp",
         "alt": null
       },
       {
@@ -12898,7 +12898,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-ss/img-05.png",
+        "src": "images/wiki/dong-hanh-ss/img-05.webp",
         "alt": null
       },
       {
@@ -13003,7 +13003,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-ss/img-06.png",
+        "src": "images/wiki/dong-hanh-ss/img-06.webp",
         "alt": null
       },
       {
@@ -13116,7 +13116,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-ss/img-07.png",
+        "src": "images/wiki/dong-hanh-ss/img-07.webp",
         "alt": null
       },
       {
@@ -13221,7 +13221,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-ss/img-08.png",
+        "src": "images/wiki/dong-hanh-ss/img-08.webp",
         "alt": null
       },
       {
@@ -13326,7 +13326,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-ss/img-09.png",
+        "src": "images/wiki/dong-hanh-ss/img-09.webp",
         "alt": null
       },
       {
@@ -13439,7 +13439,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-ss/img-10.png",
+        "src": "images/wiki/dong-hanh-ss/img-10.webp",
         "alt": null
       },
       {
@@ -13552,7 +13552,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-ss/img-11.png",
+        "src": "images/wiki/dong-hanh-ss/img-11.webp",
         "alt": null
       },
       {
@@ -13657,7 +13657,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-ss/img-12.png",
+        "src": "images/wiki/dong-hanh-ss/img-12.webp",
         "alt": null
       },
       {
@@ -13766,7 +13766,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-ss/img-13.png",
+        "src": "images/wiki/dong-hanh-ss/img-13.webp",
         "alt": null
       },
       {
@@ -13875,7 +13875,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-ss/img-14.png",
+        "src": "images/wiki/dong-hanh-ss/img-14.webp",
         "alt": null
       },
       {
@@ -13980,7 +13980,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-ss/img-15.png",
+        "src": "images/wiki/dong-hanh-ss/img-15.webp",
         "alt": null
       },
       {
@@ -14085,7 +14085,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-ss/img-16.png",
+        "src": "images/wiki/dong-hanh-ss/img-16.webp",
         "alt": null
       },
       {
@@ -14190,7 +14190,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-ss/img-17.png",
+        "src": "images/wiki/dong-hanh-ss/img-17.webp",
         "alt": null
       },
       {
@@ -14287,7 +14287,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-ss/img-18.png",
+        "src": "images/wiki/dong-hanh-ss/img-18.webp",
         "alt": null
       },
       {
@@ -14392,7 +14392,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-ss/img-19.png",
+        "src": "images/wiki/dong-hanh-ss/img-19.webp",
         "alt": null
       },
       {
@@ -14497,7 +14497,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-ss/img-20.png",
+        "src": "images/wiki/dong-hanh-ss/img-20.webp",
         "alt": null
       },
       {
@@ -14602,7 +14602,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-ss/img-21.png",
+        "src": "images/wiki/dong-hanh-ss/img-21.webp",
         "alt": null
       },
       {
@@ -14707,7 +14707,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-ss/img-22.png",
+        "src": "images/wiki/dong-hanh-ss/img-22.webp",
         "alt": null
       },
       {
@@ -14812,7 +14812,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-ss/img-23.png",
+        "src": "images/wiki/dong-hanh-ss/img-23.webp",
         "alt": null
       },
       {
@@ -14921,7 +14921,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-ss/img-24.png",
+        "src": "images/wiki/dong-hanh-ss/img-24.webp",
         "alt": null
       },
       {
@@ -15026,7 +15026,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-ss/img-25.png",
+        "src": "images/wiki/dong-hanh-ss/img-25.webp",
         "alt": null
       },
       {
@@ -15131,7 +15131,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-ss/img-26.png",
+        "src": "images/wiki/dong-hanh-ss/img-26.webp",
         "alt": null
       },
       {
@@ -15232,7 +15232,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-ss/img-27.png",
+        "src": "images/wiki/dong-hanh-ss/img-27.webp",
         "alt": null
       },
       {
@@ -15337,7 +15337,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-ss/img-28.png",
+        "src": "images/wiki/dong-hanh-ss/img-28.webp",
         "alt": null
       },
       {
@@ -15501,55 +15501,55 @@ window.WIKI_PAGES = [
     ],
     "imgs": [
       {
-        "src": "images/wiki/dong-hanh-sss/img-00.png",
+        "src": "images/wiki/dong-hanh-sss/img-00.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/dong-hanh-sss/img-01.png",
+        "src": "images/wiki/dong-hanh-sss/img-01.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/dong-hanh-sss/img-02.png",
+        "src": "images/wiki/dong-hanh-sss/img-02.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/dong-hanh-sss/img-03.png",
+        "src": "images/wiki/dong-hanh-sss/img-03.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/dong-hanh-sss/img-04.png",
+        "src": "images/wiki/dong-hanh-sss/img-04.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/dong-hanh-sss/img-05.png",
+        "src": "images/wiki/dong-hanh-sss/img-05.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/dong-hanh-sss/img-06.png",
+        "src": "images/wiki/dong-hanh-sss/img-06.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/dong-hanh-sss/img-07.png",
+        "src": "images/wiki/dong-hanh-sss/img-07.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/dong-hanh-sss/img-08.png",
+        "src": "images/wiki/dong-hanh-sss/img-08.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/dong-hanh-sss/img-09.png",
+        "src": "images/wiki/dong-hanh-sss/img-09.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/dong-hanh-sss/img-10.png",
+        "src": "images/wiki/dong-hanh-sss/img-10.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/dong-hanh-sss/img-11.png",
+        "src": "images/wiki/dong-hanh-sss/img-11.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/dong-hanh-sss/img-12.png",
+        "src": "images/wiki/dong-hanh-sss/img-12.webp",
         "alt": null
       }
     ],
@@ -15575,7 +15575,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-sss/img-00.png",
+        "src": "images/wiki/dong-hanh-sss/img-00.webp",
         "alt": null
       },
       {
@@ -15680,7 +15680,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-sss/img-01.png",
+        "src": "images/wiki/dong-hanh-sss/img-01.webp",
         "alt": null
       },
       {
@@ -15781,7 +15781,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-sss/img-02.png",
+        "src": "images/wiki/dong-hanh-sss/img-02.webp",
         "alt": null
       },
       {
@@ -15886,7 +15886,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-sss/img-03.png",
+        "src": "images/wiki/dong-hanh-sss/img-03.webp",
         "alt": null
       },
       {
@@ -15995,7 +15995,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-sss/img-04.png",
+        "src": "images/wiki/dong-hanh-sss/img-04.webp",
         "alt": null
       },
       {
@@ -16108,7 +16108,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-sss/img-05.png",
+        "src": "images/wiki/dong-hanh-sss/img-05.webp",
         "alt": null
       },
       {
@@ -16217,7 +16217,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-sss/img-06.png",
+        "src": "images/wiki/dong-hanh-sss/img-06.webp",
         "alt": null
       },
       {
@@ -16338,7 +16338,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-sss/img-07.png",
+        "src": "images/wiki/dong-hanh-sss/img-07.webp",
         "alt": null
       },
       {
@@ -16455,7 +16455,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-sss/img-08.png",
+        "src": "images/wiki/dong-hanh-sss/img-08.webp",
         "alt": null
       },
       {
@@ -16568,7 +16568,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-sss/img-09.png",
+        "src": "images/wiki/dong-hanh-sss/img-09.webp",
         "alt": null
       },
       {
@@ -16681,7 +16681,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-sss/img-10.png",
+        "src": "images/wiki/dong-hanh-sss/img-10.webp",
         "alt": null
       },
       {
@@ -16810,7 +16810,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-sss/img-11.png",
+        "src": "images/wiki/dong-hanh-sss/img-11.webp",
         "alt": null
       },
       {
@@ -16927,7 +16927,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-sss/img-12.png",
+        "src": "images/wiki/dong-hanh-sss/img-12.webp",
         "alt": null
       },
       {
@@ -17123,39 +17123,39 @@ window.WIKI_PAGES = [
     ],
     "imgs": [
       {
-        "src": "images/wiki/build-dong-hanh/img-00.png",
+        "src": "images/wiki/build-dong-hanh/img-00.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/build-dong-hanh/img-01.png",
+        "src": "images/wiki/build-dong-hanh/img-01.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/build-dong-hanh/img-02.png",
+        "src": "images/wiki/build-dong-hanh/img-02.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/build-dong-hanh/img-03.png",
+        "src": "images/wiki/build-dong-hanh/img-03.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/build-dong-hanh/img-04.png",
+        "src": "images/wiki/build-dong-hanh/img-04.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/build-dong-hanh/img-05.png",
+        "src": "images/wiki/build-dong-hanh/img-05.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/build-dong-hanh/img-06.png",
+        "src": "images/wiki/build-dong-hanh/img-06.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/build-dong-hanh/img-07.png",
+        "src": "images/wiki/build-dong-hanh/img-07.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/build-dong-hanh/img-08.png",
+        "src": "images/wiki/build-dong-hanh/img-08.webp",
         "alt": null
       }
     ],
@@ -17217,17 +17217,17 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/build-dong-hanh/img-00.png",
+        "src": "images/wiki/build-dong-hanh/img-00.webp",
         "alt": "Build Main - Ảnh 1"
       },
       {
         "type": "img",
-        "src": "images/wiki/build-dong-hanh/img-01.png",
+        "src": "images/wiki/build-dong-hanh/img-01.webp",
         "alt": "Build Main - Ảnh 2"
       },
       {
         "type": "img",
-        "src": "images/wiki/build-dong-hanh/img-02.png",
+        "src": "images/wiki/build-dong-hanh/img-02.webp",
         "alt": "Build Main - Ảnh 3"
       },
       {
@@ -17268,12 +17268,12 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/build-dong-hanh/img-03.png",
+        "src": "images/wiki/build-dong-hanh/img-03.webp",
         "alt": "Đá quý Main - Ảnh 1"
       },
       {
         "type": "img",
-        "src": "images/wiki/build-dong-hanh/img-04.png",
+        "src": "images/wiki/build-dong-hanh/img-04.webp",
         "alt": "Đá quý Main - Ảnh 2"
       },
       {
@@ -17290,7 +17290,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/build-dong-hanh/img-05.png",
+        "src": "images/wiki/build-dong-hanh/img-05.webp",
         "alt": "Build đồng hành full sát thương"
       },
       {
@@ -17347,7 +17347,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/build-dong-hanh/img-06.png",
+        "src": "images/wiki/build-dong-hanh/img-06.webp",
         "alt": "Build đồng hành không có CC"
       },
       {
@@ -17384,12 +17384,12 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/build-dong-hanh/img-07.png",
+        "src": "images/wiki/build-dong-hanh/img-07.webp",
         "alt": "Build đồng hành Tank Dame có CC - Ảnh 1"
       },
       {
         "type": "img",
-        "src": "images/wiki/build-dong-hanh/img-08.png",
+        "src": "images/wiki/build-dong-hanh/img-08.webp",
         "alt": "Build đồng hành Tank Dame có CC - Ảnh 2"
       },
       {
@@ -17443,6 +17443,38 @@ window.WIKI_PAGES = [
     "blocks": []
   },
   {
+    "id": "p40c",
+    "slug": "phân-tích-đồng-hành/tier-list-đồng-hành",
+    "category": "analysis",
+    "depth": 2,
+    "title": "Tier List Đồng Hành",
+    "url": "",
+    "bodyText": "Tier List xếp hạng đồng hành theo PvP, Đánh Boss, Hỗ trợ / Buff và Dễ farm cho người mới.",
+    "headings": [
+      "Tier List Đồng Hành"
+    ],
+    "tables": [],
+    "contentLinks": [
+      {
+        "href": "#p40",
+        "text": "Build Đồng hành"
+      },
+      {
+        "href": "#p40b",
+        "text": "Tính Build & Ghép cặp Đồng hành"
+      },
+      {
+        "href": "#p39",
+        "text": "Phân Tích Đồng Hành"
+      }
+    ],
+    "imgs": [],
+    "imgsCount": 0,
+    "iframes": [],
+    "expanded": false,
+    "blocks": []
+  },
+  {
     "id": "p41",
     "slug": "phân-tích-đồng-hành/phân-tích-hanzo-s",
     "category": "analysis",
@@ -17484,11 +17516,11 @@ window.WIKI_PAGES = [
     ],
     "imgs": [
       {
-        "src": "images/wiki/hanzo-s/img-00.png",
+        "src": "images/wiki/hanzo-s/img-00.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/hanzo-s/img-01.png",
+        "src": "images/wiki/hanzo-s/img-01.webp",
         "alt": null
       }
     ],
@@ -17512,7 +17544,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/hanzo-s/img-00.png",
+        "src": "images/wiki/hanzo-s/img-00.webp",
         "alt": "Phân tích Hanzo S - Ảnh"
       },
       {
@@ -17689,7 +17721,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/hanzo-s/img-01.png",
+        "src": "images/wiki/hanzo-s/img-01.webp",
         "alt": "Phân tích Hanzo S - Ảnh"
       },
       {
@@ -17789,19 +17821,19 @@ window.WIKI_PAGES = [
     ],
     "imgs": [
       {
-        "src": "images/wiki/jin9/img-00.png",
+        "src": "images/wiki/jin9/img-00.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/jin9/img-01.png",
+        "src": "images/wiki/jin9/img-01.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/jin9/img-02.png",
+        "src": "images/wiki/jin9/img-02.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/jin9/img-03.png",
+        "src": "images/wiki/jin9/img-03.webp",
         "alt": null
       }
     ],
@@ -17815,7 +17847,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/jin9/img-00.png",
+        "src": "images/wiki/jin9/img-00.webp",
         "alt": "Phân Tích Jin9 - Ảnh"
       },
       {
@@ -18000,7 +18032,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/jin9/img-01.png",
+        "src": "images/wiki/jin9/img-01.webp",
         "alt": "Phân Tích Jin9 - Ảnh"
       },
       {
@@ -18033,12 +18065,12 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/jin9/img-02.png",
+        "src": "images/wiki/jin9/img-02.webp",
         "alt": "Phân Tích Jin9 - Ảnh"
       },
       {
         "type": "img",
-        "src": "images/wiki/jin9/img-03.png",
+        "src": "images/wiki/jin9/img-03.webp",
         "alt": "Phân Tích Jin9 - Ảnh"
       },
       {
@@ -18228,7 +18260,7 @@ window.WIKI_PAGES = [
     ],
     "imgs": [
       {
-        "src": "images/wiki/jin1/img-00.png",
+        "src": "images/wiki/jin1/img-00.webp",
         "alt": null
       }
     ],
@@ -18246,7 +18278,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/jin1/img-00.png",
+        "src": "images/wiki/jin1/img-00.webp",
         "alt": "Phân Tích Jin1 - Ảnh"
       },
       {
@@ -18732,23 +18764,23 @@ window.WIKI_PAGES = [
     ],
     "imgs": [
       {
-        "src": "images/wiki/d4/img-00.png",
+        "src": "images/wiki/d4/img-00.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/d4/img-01.png",
+        "src": "images/wiki/d4/img-01.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/d4/img-02.png",
+        "src": "images/wiki/d4/img-02.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/d4/img-03.png",
+        "src": "images/wiki/d4/img-03.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/d4/img-04.png",
+        "src": "images/wiki/d4/img-04.webp",
         "alt": null
       }
     ],
@@ -18766,7 +18798,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/d4/img-00.png",
+        "src": "images/wiki/d4/img-00.webp",
         "alt": "Phân tích - D4 - Ảnh"
       },
       {
@@ -18891,7 +18923,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/d4/img-01.png",
+        "src": "images/wiki/d4/img-01.webp",
         "alt": "Phân tích - D4 - Ảnh"
       },
       {
@@ -18936,12 +18968,12 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/d4/img-02.png",
+        "src": "images/wiki/d4/img-02.webp",
         "alt": "Phân tích - D4 - Ảnh"
       },
       {
         "type": "img",
-        "src": "images/wiki/d4/img-03.png",
+        "src": "images/wiki/d4/img-03.webp",
         "alt": "Phân tích - D4 - Ảnh"
       },
       {
@@ -19030,7 +19062,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/d4/img-04.png",
+        "src": "images/wiki/d4/img-04.webp",
         "alt": "Phân tích - D4 - Ảnh"
       }
     ]
@@ -19077,19 +19109,19 @@ window.WIKI_PAGES = [
     ],
     "imgs": [
       {
-        "src": "images/wiki/jin6/img-00.png",
+        "src": "images/wiki/jin6/img-00.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/jin6/img-01.png",
+        "src": "images/wiki/jin6/img-01.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/jin6/img-02.png",
+        "src": "images/wiki/jin6/img-02.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/jin6/img-03.png",
+        "src": "images/wiki/jin6/img-03.webp",
         "alt": null
       }
     ],
@@ -19107,7 +19139,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/jin6/img-00.png",
+        "src": "images/wiki/jin6/img-00.webp",
         "alt": "Phân Tích Jin6 - Ảnh"
       },
       {
@@ -19252,7 +19284,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/jin6/img-01.png",
+        "src": "images/wiki/jin6/img-01.webp",
         "alt": "Phân Tích Jin6 - Ảnh"
       },
       {
@@ -19277,12 +19309,12 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/jin6/img-02.png",
+        "src": "images/wiki/jin6/img-02.webp",
         "alt": "Phân Tích Jin6 - Ảnh"
       },
       {
         "type": "img",
-        "src": "images/wiki/jin6/img-03.png",
+        "src": "images/wiki/jin6/img-03.webp",
         "alt": "Phân Tích Jin6 - Ảnh"
       },
       {
@@ -19436,19 +19468,19 @@ window.WIKI_PAGES = [
     ],
     "imgs": [
       {
-        "src": "images/wiki/hidan/img-00.png",
+        "src": "images/wiki/hidan/img-00.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/hidan/img-01.png",
+        "src": "images/wiki/hidan/img-01.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/hidan/img-02.png",
+        "src": "images/wiki/hidan/img-02.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/hidan/img-03.png",
+        "src": "images/wiki/hidan/img-03.webp",
         "alt": null
       }
     ],
@@ -19462,7 +19494,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/hidan/img-00.png",
+        "src": "images/wiki/hidan/img-00.webp",
         "alt": "Phân Tích Hidan - Ảnh"
       },
       {
@@ -19611,7 +19643,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/hidan/img-01.png",
+        "src": "images/wiki/hidan/img-01.webp",
         "alt": "Phân Tích Hidan - Ảnh"
       },
       {
@@ -19632,12 +19664,12 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/hidan/img-02.png",
+        "src": "images/wiki/hidan/img-02.webp",
         "alt": "Phân Tích Hidan - Ảnh"
       },
       {
         "type": "img",
-        "src": "images/wiki/hidan/img-03.png",
+        "src": "images/wiki/hidan/img-03.webp",
         "alt": "Phân Tích Hidan - Ảnh"
       },
       {
@@ -19775,19 +19807,19 @@ window.WIKI_PAGES = [
     ],
     "imgs": [
       {
-        "src": "images/wiki/hebi-sasuke/img-00.png",
+        "src": "images/wiki/hebi-sasuke/img-00.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/hebi-sasuke/img-01.png",
+        "src": "images/wiki/hebi-sasuke/img-01.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/hebi-sasuke/img-02.png",
+        "src": "images/wiki/hebi-sasuke/img-02.webp",
         "alt": null
       },
       {
-        "src": "images/wiki/hebi-sasuke/img-03.png",
+        "src": "images/wiki/hebi-sasuke/img-03.webp",
         "alt": null
       }
     ],
@@ -19801,7 +19833,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/hebi-sasuke/img-00.png",
+        "src": "images/wiki/hebi-sasuke/img-00.webp",
         "alt": "Phân Tích Hebi Sasuke - Ảnh"
       },
       {
@@ -19950,7 +19982,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/hebi-sasuke/img-01.png",
+        "src": "images/wiki/hebi-sasuke/img-01.webp",
         "alt": "Phân Tích Hebi Sasuke - Ảnh"
       },
       {
@@ -19975,12 +20007,12 @@ window.WIKI_PAGES = [
       },
       {
         "type": "img",
-        "src": "images/wiki/hebi-sasuke/img-02.png",
+        "src": "images/wiki/hebi-sasuke/img-02.webp",
         "alt": "Phân Tích Hebi Sasuke - Ảnh"
       },
       {
         "type": "img",
-        "src": "images/wiki/hebi-sasuke/img-03.png",
+        "src": "images/wiki/hebi-sasuke/img-03.webp",
         "alt": "Phân Tích Hebi Sasuke - Ảnh"
       },
       {
@@ -20113,7 +20145,7 @@ window.WIKI_PAGES = [
       }
     ],
     "imgs": [
-      "images/wiki/dong-hanh-ss/img-00.png"
+      "images/wiki/dong-hanh-ss/img-00.webp"
     ],
     "imgsCount": 1,
     "iframes": [],
@@ -20121,7 +20153,7 @@ window.WIKI_PAGES = [
     "blocks": [
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-ss/img-00.png",
+        "src": "images/wiki/dong-hanh-ss/img-00.webp",
         "alt": "Phân Tích Uchiha Obito"
       },
       {
@@ -20326,7 +20358,7 @@ window.WIKI_PAGES = [
       }
     ],
     "imgs": [
-      "images/wiki/dong-hanh-ss/obito-cuong-no.jpg"
+      "images/wiki/dong-hanh-ss/obito-cuong-no.webp"
     ],
     "imgsCount": 1,
     "iframes": [],
@@ -20334,7 +20366,7 @@ window.WIKI_PAGES = [
     "blocks": [
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-ss/obito-cuong-no.jpg",
+        "src": "images/wiki/dong-hanh-ss/obito-cuong-no.webp",
         "alt": "Phân Tích Obito Cuồng Nộ"
       },
       {
@@ -20535,7 +20567,7 @@ window.WIKI_PAGES = [
       }
     ],
     "imgs": [
-      "images/wiki/dong-hanh-sss/img-01.png"
+      "images/wiki/dong-hanh-sss/img-01.webp"
     ],
     "imgsCount": 1,
     "iframes": [],
@@ -20543,7 +20575,7 @@ window.WIKI_PAGES = [
     "blocks": [
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-sss/img-01.png",
+        "src": "images/wiki/dong-hanh-sss/img-01.webp",
         "alt": "Phân Tích Jin2"
       },
       {
@@ -20736,7 +20768,7 @@ window.WIKI_PAGES = [
       }
     ],
     "imgs": [
-      "images/wiki/dong-hanh-sss/img-02.png"
+      "images/wiki/dong-hanh-sss/img-02.webp"
     ],
     "imgsCount": 1,
     "iframes": [],
@@ -20744,7 +20776,7 @@ window.WIKI_PAGES = [
     "blocks": [
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-sss/img-02.png",
+        "src": "images/wiki/dong-hanh-sss/img-02.webp",
         "alt": "Phân Tích Jin3"
       },
       {
@@ -20941,7 +20973,7 @@ window.WIKI_PAGES = [
       }
     ],
     "imgs": [
-      "images/wiki/dong-hanh-sss/img-03.png"
+      "images/wiki/dong-hanh-sss/img-03.webp"
     ],
     "imgsCount": 1,
     "iframes": [],
@@ -20949,7 +20981,7 @@ window.WIKI_PAGES = [
     "blocks": [
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-sss/img-03.png",
+        "src": "images/wiki/dong-hanh-sss/img-03.webp",
         "alt": "Phân Tích Jin4"
       },
       {
@@ -21154,7 +21186,7 @@ window.WIKI_PAGES = [
       }
     ],
     "imgs": [
-      "images/wiki/dong-hanh-sss/img-04.png"
+      "images/wiki/dong-hanh-sss/img-04.webp"
     ],
     "imgsCount": 1,
     "iframes": [],
@@ -21162,7 +21194,7 @@ window.WIKI_PAGES = [
     "blocks": [
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-sss/img-04.png",
+        "src": "images/wiki/dong-hanh-sss/img-04.webp",
         "alt": "Phân Tích Jin5"
       },
       {
@@ -21371,7 +21403,7 @@ window.WIKI_PAGES = [
       }
     ],
     "imgs": [
-      "images/wiki/dong-hanh-sss/img-06.png"
+      "images/wiki/dong-hanh-sss/img-06.webp"
     ],
     "imgsCount": 1,
     "iframes": [],
@@ -21379,7 +21411,7 @@ window.WIKI_PAGES = [
     "blocks": [
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-sss/img-06.png",
+        "src": "images/wiki/dong-hanh-sss/img-06.webp",
         "alt": "Phân Tích Jin7"
       },
       {
@@ -21596,7 +21628,7 @@ window.WIKI_PAGES = [
       }
     ],
     "imgs": [
-      "images/wiki/dong-hanh-sss/img-07.png"
+      "images/wiki/dong-hanh-sss/img-07.webp"
     ],
     "imgsCount": 1,
     "iframes": [],
@@ -21604,7 +21636,7 @@ window.WIKI_PAGES = [
     "blocks": [
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-sss/img-07.png",
+        "src": "images/wiki/dong-hanh-sss/img-07.webp",
         "alt": "Phân Tích Jin8"
       },
       {
@@ -21817,7 +21849,7 @@ window.WIKI_PAGES = [
       }
     ],
     "imgs": [
-      "images/wiki/dong-hanh-sss/img-09.png"
+      "images/wiki/dong-hanh-sss/img-09.webp"
     ],
     "imgsCount": 1,
     "iframes": [],
@@ -21825,7 +21857,7 @@ window.WIKI_PAGES = [
     "blocks": [
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-sss/img-09.png",
+        "src": "images/wiki/dong-hanh-sss/img-09.webp",
         "alt": "Phân Tích Jin10"
       },
       {
@@ -22034,7 +22066,7 @@ window.WIKI_PAGES = [
       }
     ],
     "imgs": [
-      "images/wiki/dong-hanh-sss/img-10.png"
+      "images/wiki/dong-hanh-sss/img-10.webp"
     ],
     "imgsCount": 1,
     "iframes": [],
@@ -22042,7 +22074,7 @@ window.WIKI_PAGES = [
     "blocks": [
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-sss/img-10.png",
+        "src": "images/wiki/dong-hanh-sss/img-10.webp",
         "alt": "Phân Tích Kabuto Tiên Nhân"
       },
       {
@@ -22267,7 +22299,7 @@ window.WIKI_PAGES = [
       }
     ],
     "imgs": [
-      "images/wiki/dong-hanh-sss/img-11.png"
+      "images/wiki/dong-hanh-sss/img-11.webp"
     ],
     "imgsCount": 1,
     "iframes": [],
@@ -22275,7 +22307,7 @@ window.WIKI_PAGES = [
     "blocks": [
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-sss/img-11.png",
+        "src": "images/wiki/dong-hanh-sss/img-11.webp",
         "alt": "Phân Tích Uchiha Madara"
       },
       {
@@ -22484,7 +22516,7 @@ window.WIKI_PAGES = [
       }
     ],
     "imgs": [
-      "images/wiki/dong-hanh-sss/img-12.png"
+      "images/wiki/dong-hanh-sss/img-12.webp"
     ],
     "imgsCount": 1,
     "iframes": [],
@@ -22492,7 +22524,7 @@ window.WIKI_PAGES = [
     "blocks": [
       {
         "type": "img",
-        "src": "images/wiki/dong-hanh-sss/img-12.png",
+        "src": "images/wiki/dong-hanh-sss/img-12.webp",
         "alt": "Phân Tích Ōtsutsuki Madara"
       },
       {
@@ -22658,6 +22690,4767 @@ window.WIKI_PAGES = [
       {
         "type": "text",
         "text": "Đá quý: Máu (HP), Dẻo dai, Chính xác, Phòng TK (cân nhắc Phòng hệ phái nếu gặp kèo thể thuật mạnh), Phá kích, Chống đỡ (set 10)."
+      }
+    ]
+  },
+  {
+    "id": "p60",
+    "slug": "phân-tích-đồng-hành/phân-tích-naruto-cửu-vĩ",
+    "category": "analysis",
+    "depth": 2,
+    "title": "Phân Tích Naruto Cửu Vĩ",
+    "url": "",
+    "bodyText": "KỸ NĂNG\nKỹ năng 1\nHồi chiêu : 3 hiệp\n200% công tuyệt kỹ. hấp thụ 37 chakra của kẻ địch.\nTiêu hao : 35 chakra\nKỹ năng 2\nHồi chiêu :4 hiệp\n275% công tuyệt kỹ. hấp thụ 37 chakra của kẻ địch, tấn công 2 lần mỗi lần gây 55% st.\nTiêu hao : 50 chakra\nKỹ năng 3\nHồi chiêu : 5 hiệp\n280% công tuyệt kỹ. hấp thụ 37 chakra của kẻ địch,tấn công 3 lần mỗi lần gây 35% st và giảm hồi phục kẻ địch đi 50% trong 4 lượt.\nTiêu hao : 90 chakra\nKỹ năng 4\nHồi chiêu : 6 hiệp\nGây 355% công tk, 50% làm choáng 1 hiệp, tấn công 5 lần mỗi lần gây 25% st.\nTiêu hao : 125 chakra\nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 30%\n4.Tài năng + 35% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP + 15%\nChakra+85\n1. Mỗi hiệp kẻ địch mất 5% HP tối đa, sát thương bạo kích gây ra tăng 200%(cụ thể là tất sát x3)-Chỉ PVP\n2.Nếu bạo kích bản thân > dẻo đối thủ, cứ 2 lượt chắc chắn có 1 lượt bạo kích.\nGiới thiệu chung\nNaruto Cửu Vĩ (SS) thuộc hướng build gợi ý: Full Sát Thương.\nXem bảng giá nâng bậc chi tiết trực tiếp bằng nút \"Giá nâng bậc (SS)\" ở đầu trang hoặc công cụ Duo Builder.\nƯu điểm\nSở hữu hiệu ứng khống chế (choáng) giúp kiểm soát nhịp đấu PvP.\nCó khả năng hồi phục / hút máu hoặc hồi sinh, tăng sức trụ sân khi đánh kéo dài.\nCó kỹ năng nhiều hit liên kích — tương tác tốt với đồ Ảo 90 (hút máu theo liên kích).\nNhược điểm\nỞ meta cuối game thường thua thiệt về trần chỉ số so với nhóm SSS (+50% Tài năng, +40% HP).\nLối chơi & Cách build\nĐịnh hướng: Full Sát Thương.\nTrang bị Lục Đạo gợi ý: 1 Gama 50, 1 Nhẫn 90, 1 Thể 90; 2 món phụ tùy chọn Ảo 90 (nếu nhiều liên kích), Sên 50 (nếu full dame/bạo) hoặc Máu/Phòng TK 120.\nVũ khí (Thất Kiếm): Thể 9x (ưu tiên CC), Hiramekarei (dame ổn định), Kabutowari (phá bị động) hoặc VIP 9 (đốt máu).\nĐá quý: Công TK / Máu (HP), Dẻo dai, Tốc đánh (hoặc Phòng TK), Chính xác, Phá kích, Bạo kích.",
+    "headings": [
+      "KỸ NĂNG",
+      "THIÊN PHÚ",
+      "Giới thiệu chung",
+      "Ưu điểm",
+      "Nhược điểm",
+      "Lối chơi & Cách build"
+    ],
+    "tables": [],
+    "contentLinks": [
+      {
+        "href": "#p40",
+        "text": "Build Đồng hành"
+      },
+      {
+        "href": "#p40b",
+        "text": "Tính Build & Ghép cặp Đồng hành"
+      },
+      {
+        "href": "#p40c",
+        "text": "Tier List Đồng Hành"
+      },
+      {
+        "href": "#p32",
+        "text": "SHOP LVL 100 (Thất Kiếm)"
+      }
+    ],
+    "imgs": [
+      "images/wiki/dong-hanh-ss/img-01.webp"
+    ],
+    "imgsCount": 1,
+    "iframes": [],
+    "expanded": false,
+    "blocks": [
+      {
+        "type": "img",
+        "src": "images/wiki/dong-hanh-ss/img-01.webp",
+        "alt": "Naruto Cửu Vĩ"
+      },
+      {
+        "type": "heading",
+        "text": "KỸ NĂNG"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 1"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 3 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "200% công tuyệt kỹ. hấp thụ 37 chakra của kẻ địch."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 35 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 2"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu :4 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "275% công tuyệt kỹ. hấp thụ 37 chakra của kẻ địch, tấn công 2 lần mỗi lần gây 55% st."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 50 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 3"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 5 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "280% công tuyệt kỹ. hấp thụ 37 chakra của kẻ địch,tấn công 3 lần mỗi lần gây 35% st và giảm hồi phục kẻ địch đi 50% trong 4 lượt."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 90 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 4"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 6 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Gây 355% công tk, 50% làm choáng 1 hiệp, tấn công 5 lần mỗi lần gây 25% st."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 125 chakra"
+      },
+      {
+        "type": "heading",
+        "text": "THIÊN PHÚ"
+      },
+      {
+        "type": "text",
+        "text": "3. Nhẫn, thể, ảo + 30%"
+      },
+      {
+        "type": "text",
+        "text": "4.Tài năng + 35% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)"
+      },
+      {
+        "type": "text",
+        "text": "HP + 15%"
+      },
+      {
+        "type": "text",
+        "text": "Chakra+85"
+      },
+      {
+        "type": "text",
+        "text": "1. Mỗi hiệp kẻ địch mất 5% HP tối đa, sát thương bạo kích gây ra tăng 200%(cụ thể là tất sát x3)-Chỉ PVP"
+      },
+      {
+        "type": "text",
+        "text": "2.Nếu bạo kích bản thân > dẻo đối thủ, cứ 2 lượt chắc chắn có 1 lượt bạo kích."
+      },
+      {
+        "type": "heading",
+        "text": "Giới thiệu chung"
+      },
+      {
+        "type": "text",
+        "text": "Naruto Cửu Vĩ (SS) thuộc hướng build gợi ý: Full Sát Thương."
+      },
+      {
+        "type": "text",
+        "text": "Xem bảng giá nâng bậc chi tiết trực tiếp bằng nút \"Giá nâng bậc (SS)\" ở đầu trang hoặc công cụ Duo Builder."
+      },
+      {
+        "type": "heading",
+        "text": "Ưu điểm"
+      },
+      {
+        "type": "text",
+        "text": "Sở hữu hiệu ứng khống chế (choáng) giúp kiểm soát nhịp đấu PvP."
+      },
+      {
+        "type": "text",
+        "text": "Có khả năng hồi phục / hút máu hoặc hồi sinh, tăng sức trụ sân khi đánh kéo dài."
+      },
+      {
+        "type": "text",
+        "text": "Có kỹ năng nhiều hit liên kích — tương tác tốt với đồ Ảo 90 (hút máu theo liên kích)."
+      },
+      {
+        "type": "heading",
+        "text": "Nhược điểm"
+      },
+      {
+        "type": "text",
+        "text": "Ở meta cuối game thường thua thiệt về trần chỉ số so với nhóm SSS (+50% Tài năng, +40% HP)."
+      },
+      {
+        "type": "heading",
+        "text": "Lối chơi & Cách build"
+      },
+      {
+        "type": "text",
+        "text": "Định hướng: Full Sát Thương."
+      },
+      {
+        "type": "text",
+        "text": "Trang bị Lục Đạo gợi ý: 1 Gama 50, 1 Nhẫn 90, 1 Thể 90; 2 món phụ tùy chọn Ảo 90 (nếu nhiều liên kích), Sên 50 (nếu full dame/bạo) hoặc Máu/Phòng TK 120."
+      },
+      {
+        "type": "text",
+        "text": "Vũ khí (Thất Kiếm): Thể 9x (ưu tiên CC), Hiramekarei (dame ổn định), Kabutowari (phá bị động) hoặc VIP 9 (đốt máu)."
+      },
+      {
+        "type": "text",
+        "text": "Đá quý: Công TK / Máu (HP), Dẻo dai, Tốc đánh (hoặc Phòng TK), Chính xác, Phá kích, Bạo kích."
+      }
+    ]
+  },
+  {
+    "id": "p61",
+    "slug": "phân-tích-đồng-hành/phân-tích-kinkaku-ginkaku",
+    "category": "analysis",
+    "depth": 2,
+    "title": "Phân Tích Kinkaku & Ginkaku",
+    "url": "",
+    "bodyText": "KỸ NĂNG\nKỹ năng 1\nHồi chiêu : 3 hiệp\n180% công tuyệt kỹ. Tấn công 6 lần mỗi lần gây 20% st , kẻ địch bị rút 5% HP ( tối đa 100k) trong 2 hiệp.\nTiêu hao : 30 chakra\nKỹ năng 2\nHồi chiêu :4 hiệp\n200% công tuyệt kỹ. Tấn công 10 lần mỗi lần gây 15% st,55% câm lặng kẻ địch 1 hiệp.\nTiêu hao : 50 chakra\nKỹ năng 3\nHồi chiêu : 5 hiệp\n300% công tuyệt kỹ. 25% cơ hội làm choáng 1 hiệp, giảm bạo kích và chống đỡ đối thủ đi 2500 trong 4 hiệp.\nTiêu hao : 70 chakra\nKỹ năng 4\nHồi chiêu : 6 hiệp\n355% công tk, 35% choáng 1 hiệp,hấp thụ 60 chakra và hút máu bằng 40% st gây ra (tối đa 200k)\nTiêu hao : 100 chakra\nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 30%\n4.Tài năng + 25% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP + 20%\nChakra+100\n1. Không nhận st từ đòn đánh thường ( chỉ skill mới có thể gây st cho KinGin\n2. Phong ấn kỹ năng cấm thuật kẻ địch trong 4 hiệp.\nGiới thiệu chung\nKinkaku & Ginkaku (SS) thuộc hướng build gợi ý: Tank Dame / Cân bằng có CC.\nXem bảng giá nâng bậc chi tiết trực tiếp bằng nút \"Giá nâng bậc (SS)\" ở đầu trang hoặc công cụ Duo Builder.\nƯu điểm\nSở hữu hiệu ứng khống chế (choáng, câm lặng, phong ấn/trói) giúp kiểm soát nhịp đấu PvP.\nCó khả năng hồi phục / hút máu hoặc hồi sinh, tăng sức trụ sân khi đánh kéo dài.\nCó kỹ năng nhiều hit liên kích — tương tác tốt với đồ Ảo 90 (hút máu theo liên kích).\nNhược điểm\nỞ meta cuối game thường thua thiệt về trần chỉ số so với nhóm SSS (+50% Tài năng, +40% HP).\nLối chơi & Cách build\nĐịnh hướng: Tank Dame / Cân bằng có CC.\nTrang bị Lục Đạo gợi ý: 1 Gama 50, 1 Nhẫn 90, 1 Thể 90; 2 món phụ tùy chọn Ảo 90 (nếu nhiều liên kích), Sên 50 (nếu full dame/bạo) hoặc Máu/Phòng TK 120.\nVũ khí (Thất Kiếm): Thể 9x (ưu tiên CC), Hiramekarei (dame ổn định), Kabutowari (phá bị động) hoặc VIP 9 (đốt máu).\nĐá quý: Công TK / Máu (HP), Dẻo dai, Tốc đánh (hoặc Phòng TK), Chính xác, Phá kích, Bạo kích.",
+    "headings": [
+      "KỸ NĂNG",
+      "THIÊN PHÚ",
+      "Giới thiệu chung",
+      "Ưu điểm",
+      "Nhược điểm",
+      "Lối chơi & Cách build"
+    ],
+    "tables": [],
+    "contentLinks": [
+      {
+        "href": "#p40",
+        "text": "Build Đồng hành"
+      },
+      {
+        "href": "#p40b",
+        "text": "Tính Build & Ghép cặp Đồng hành"
+      },
+      {
+        "href": "#p40c",
+        "text": "Tier List Đồng Hành"
+      },
+      {
+        "href": "#p32",
+        "text": "SHOP LVL 100 (Thất Kiếm)"
+      }
+    ],
+    "imgs": [
+      "images/wiki/dong-hanh-ss/img-03.webp"
+    ],
+    "imgsCount": 1,
+    "iframes": [],
+    "expanded": false,
+    "blocks": [
+      {
+        "type": "img",
+        "src": "images/wiki/dong-hanh-ss/img-03.webp",
+        "alt": "Kinkaku & Ginkaku"
+      },
+      {
+        "type": "heading",
+        "text": "KỸ NĂNG"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 1"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 3 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "180% công tuyệt kỹ. Tấn công 6 lần mỗi lần gây 20% st , kẻ địch bị rút 5% HP ( tối đa 100k) trong 2 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 30 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 2"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu :4 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "200% công tuyệt kỹ. Tấn công 10 lần mỗi lần gây 15% st,55% câm lặng kẻ địch 1 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 50 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 3"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 5 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "300% công tuyệt kỹ. 25% cơ hội làm choáng 1 hiệp, giảm bạo kích và chống đỡ đối thủ đi 2500 trong 4 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 70 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 4"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 6 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "355% công tk, 35% choáng 1 hiệp,hấp thụ 60 chakra và hút máu bằng 40% st gây ra (tối đa 200k)"
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 100 chakra"
+      },
+      {
+        "type": "heading",
+        "text": "THIÊN PHÚ"
+      },
+      {
+        "type": "text",
+        "text": "3. Nhẫn, thể, ảo + 30%"
+      },
+      {
+        "type": "text",
+        "text": "4.Tài năng + 25% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)"
+      },
+      {
+        "type": "text",
+        "text": "HP + 20%"
+      },
+      {
+        "type": "text",
+        "text": "Chakra+100"
+      },
+      {
+        "type": "text",
+        "text": "1. Không nhận st từ đòn đánh thường ( chỉ skill mới có thể gây st cho KinGin"
+      },
+      {
+        "type": "text",
+        "text": "2. Phong ấn kỹ năng cấm thuật kẻ địch trong 4 hiệp."
+      },
+      {
+        "type": "heading",
+        "text": "Giới thiệu chung"
+      },
+      {
+        "type": "text",
+        "text": "Kinkaku & Ginkaku (SS) thuộc hướng build gợi ý: Tank Dame / Cân bằng có CC."
+      },
+      {
+        "type": "text",
+        "text": "Xem bảng giá nâng bậc chi tiết trực tiếp bằng nút \"Giá nâng bậc (SS)\" ở đầu trang hoặc công cụ Duo Builder."
+      },
+      {
+        "type": "heading",
+        "text": "Ưu điểm"
+      },
+      {
+        "type": "text",
+        "text": "Sở hữu hiệu ứng khống chế (choáng, câm lặng, phong ấn/trói) giúp kiểm soát nhịp đấu PvP."
+      },
+      {
+        "type": "text",
+        "text": "Có khả năng hồi phục / hút máu hoặc hồi sinh, tăng sức trụ sân khi đánh kéo dài."
+      },
+      {
+        "type": "text",
+        "text": "Có kỹ năng nhiều hit liên kích — tương tác tốt với đồ Ảo 90 (hút máu theo liên kích)."
+      },
+      {
+        "type": "heading",
+        "text": "Nhược điểm"
+      },
+      {
+        "type": "text",
+        "text": "Ở meta cuối game thường thua thiệt về trần chỉ số so với nhóm SSS (+50% Tài năng, +40% HP)."
+      },
+      {
+        "type": "heading",
+        "text": "Lối chơi & Cách build"
+      },
+      {
+        "type": "text",
+        "text": "Định hướng: Tank Dame / Cân bằng có CC."
+      },
+      {
+        "type": "text",
+        "text": "Trang bị Lục Đạo gợi ý: 1 Gama 50, 1 Nhẫn 90, 1 Thể 90; 2 món phụ tùy chọn Ảo 90 (nếu nhiều liên kích), Sên 50 (nếu full dame/bạo) hoặc Máu/Phòng TK 120."
+      },
+      {
+        "type": "text",
+        "text": "Vũ khí (Thất Kiếm): Thể 9x (ưu tiên CC), Hiramekarei (dame ổn định), Kabutowari (phá bị động) hoặc VIP 9 (đốt máu)."
+      },
+      {
+        "type": "text",
+        "text": "Đá quý: Công TK / Máu (HP), Dẻo dai, Tốc đánh (hoặc Phòng TK), Chính xác, Phá kích, Bạo kích."
+      }
+    ]
+  },
+  {
+    "id": "p62",
+    "slug": "phân-tích-đồng-hành/phân-tích-bà-già-chiyo",
+    "category": "analysis",
+    "depth": 2,
+    "title": "Phân Tích Bà Già Chiyo",
+    "url": "",
+    "bodyText": "KỸ NĂNG\nKỹ năng 1\nHồi chiêu : 3 hiệp\n200% công tuyệt kỹ. Tấn công 5 lần mỗi lần gây 25% st,50% khiến kẻ địch bị rút 15%HP (tối đa 80k) trong 3 hiệp.\nTiêu hao : 50 chakra\nKỹ năng 2(bị động)\nHồi chiêu :4 hiệp\nKhông nhận st, phản lại 25% st đáng ra phải nhận (tối đa 100k)\nTỉ lệ: 20%\nKỹ năng 3\nHồi chiêu : 5 hiệp\n285% công tuyệt kỹ. bỏ qua chống đỡ và né tránh, 40% cơ hội làm choáng 1 hiệp.\nTiêu hao : 100 chakra\nKỹ năng 4\nHồi chiêu : 6 hiệp\n300% công tk, tấn công 10 lần mỗi lần gây 20% st, hút máu bằng 25% st mỗi lần gây ra( tối đa 40k).\nTiêu hao : 150 chakra\nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 20%\n4.Tài năng + 25% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP + 12%\nChakra+65\n1. Kẻ địch mất 3% HP(tối đa 150k) và 5 chakra mỗi lượt\n2. Khi tấn công có tỉ lệ khiến đối thủ bị giảm 60% công tk trong 2 lượt.\nGiới thiệu chung\nBà Già Chiyo (SS) thuộc hướng build gợi ý: Tank Dame / Cân bằng có CC.\nXem bảng giá nâng bậc chi tiết trực tiếp bằng nút \"Giá nâng bậc (SS)\" ở đầu trang hoặc công cụ Duo Builder.\nƯu điểm\nSở hữu hiệu ứng khống chế (choáng) giúp kiểm soát nhịp đấu PvP.\nCó khả năng hồi phục / hút máu hoặc hồi sinh, tăng sức trụ sân khi đánh kéo dài.\nCó cơ chế phản sát thương gây áp lực ngược lại lên tướng Full DPS.\nCó kỹ năng nhiều hit liên kích — tương tác tốt với đồ Ảo 90 (hút máu theo liên kích).\nNhược điểm\nỞ meta cuối game thường thua thiệt về trần chỉ số so với nhóm SSS (+50% Tài năng, +40% HP).\nLối chơi & Cách build\nĐịnh hướng: Tank Dame / Cân bằng có CC.\nTrang bị Lục Đạo gợi ý: 1 Gama 50, 1 Nhẫn 90, 1 Thể 90; 2 món phụ tùy chọn Ảo 90 (nếu nhiều liên kích), Sên 50 (nếu full dame/bạo) hoặc Máu/Phòng TK 120.\nVũ khí (Thất Kiếm): Thể 9x (ưu tiên CC), Hiramekarei (dame ổn định), Kabutowari (phá bị động) hoặc VIP 9 (đốt máu).\nĐá quý: Công TK / Máu (HP), Dẻo dai, Tốc đánh (hoặc Phòng TK), Chính xác, Phá kích, Bạo kích.",
+    "headings": [
+      "KỸ NĂNG",
+      "THIÊN PHÚ",
+      "Giới thiệu chung",
+      "Ưu điểm",
+      "Nhược điểm",
+      "Lối chơi & Cách build"
+    ],
+    "tables": [],
+    "contentLinks": [
+      {
+        "href": "#p40",
+        "text": "Build Đồng hành"
+      },
+      {
+        "href": "#p40b",
+        "text": "Tính Build & Ghép cặp Đồng hành"
+      },
+      {
+        "href": "#p40c",
+        "text": "Tier List Đồng Hành"
+      },
+      {
+        "href": "#p32",
+        "text": "SHOP LVL 100 (Thất Kiếm)"
+      }
+    ],
+    "imgs": [
+      "images/wiki/dong-hanh-ss/img-04.webp"
+    ],
+    "imgsCount": 1,
+    "iframes": [],
+    "expanded": false,
+    "blocks": [
+      {
+        "type": "img",
+        "src": "images/wiki/dong-hanh-ss/img-04.webp",
+        "alt": "Bà Già Chiyo"
+      },
+      {
+        "type": "heading",
+        "text": "KỸ NĂNG"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 1"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 3 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "200% công tuyệt kỹ. Tấn công 5 lần mỗi lần gây 25% st,50% khiến kẻ địch bị rút 15%HP (tối đa 80k) trong 3 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 50 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 2(bị động)"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu :4 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Không nhận st, phản lại 25% st đáng ra phải nhận (tối đa 100k)"
+      },
+      {
+        "type": "text",
+        "text": "Tỉ lệ: 20%"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 3"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 5 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "285% công tuyệt kỹ. bỏ qua chống đỡ và né tránh, 40% cơ hội làm choáng 1 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 100 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 4"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 6 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "300% công tk, tấn công 10 lần mỗi lần gây 20% st, hút máu bằng 25% st mỗi lần gây ra( tối đa 40k)."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 150 chakra"
+      },
+      {
+        "type": "heading",
+        "text": "THIÊN PHÚ"
+      },
+      {
+        "type": "text",
+        "text": "3. Nhẫn, thể, ảo + 20%"
+      },
+      {
+        "type": "text",
+        "text": "4.Tài năng + 25% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)"
+      },
+      {
+        "type": "text",
+        "text": "HP + 12%"
+      },
+      {
+        "type": "text",
+        "text": "Chakra+65"
+      },
+      {
+        "type": "text",
+        "text": "1. Kẻ địch mất 3% HP(tối đa 150k) và 5 chakra mỗi lượt"
+      },
+      {
+        "type": "text",
+        "text": "2. Khi tấn công có tỉ lệ khiến đối thủ bị giảm 60% công tk trong 2 lượt."
+      },
+      {
+        "type": "heading",
+        "text": "Giới thiệu chung"
+      },
+      {
+        "type": "text",
+        "text": "Bà Già Chiyo (SS) thuộc hướng build gợi ý: Tank Dame / Cân bằng có CC."
+      },
+      {
+        "type": "text",
+        "text": "Xem bảng giá nâng bậc chi tiết trực tiếp bằng nút \"Giá nâng bậc (SS)\" ở đầu trang hoặc công cụ Duo Builder."
+      },
+      {
+        "type": "heading",
+        "text": "Ưu điểm"
+      },
+      {
+        "type": "text",
+        "text": "Sở hữu hiệu ứng khống chế (choáng) giúp kiểm soát nhịp đấu PvP."
+      },
+      {
+        "type": "text",
+        "text": "Có khả năng hồi phục / hút máu hoặc hồi sinh, tăng sức trụ sân khi đánh kéo dài."
+      },
+      {
+        "type": "text",
+        "text": "Có cơ chế phản sát thương gây áp lực ngược lại lên tướng Full DPS."
+      },
+      {
+        "type": "text",
+        "text": "Có kỹ năng nhiều hit liên kích — tương tác tốt với đồ Ảo 90 (hút máu theo liên kích)."
+      },
+      {
+        "type": "heading",
+        "text": "Nhược điểm"
+      },
+      {
+        "type": "text",
+        "text": "Ở meta cuối game thường thua thiệt về trần chỉ số so với nhóm SSS (+50% Tài năng, +40% HP)."
+      },
+      {
+        "type": "heading",
+        "text": "Lối chơi & Cách build"
+      },
+      {
+        "type": "text",
+        "text": "Định hướng: Tank Dame / Cân bằng có CC."
+      },
+      {
+        "type": "text",
+        "text": "Trang bị Lục Đạo gợi ý: 1 Gama 50, 1 Nhẫn 90, 1 Thể 90; 2 món phụ tùy chọn Ảo 90 (nếu nhiều liên kích), Sên 50 (nếu full dame/bạo) hoặc Máu/Phòng TK 120."
+      },
+      {
+        "type": "text",
+        "text": "Vũ khí (Thất Kiếm): Thể 9x (ưu tiên CC), Hiramekarei (dame ổn định), Kabutowari (phá bị động) hoặc VIP 9 (đốt máu)."
+      },
+      {
+        "type": "text",
+        "text": "Đá quý: Công TK / Máu (HP), Dẻo dai, Tốc đánh (hoặc Phòng TK), Chính xác, Phá kích, Bạo kích."
+      }
+    ]
+  },
+  {
+    "id": "p63",
+    "slug": "phân-tích-đồng-hành/phân-tích-hashirama-d1",
+    "category": "analysis",
+    "depth": 2,
+    "title": "Phân Tích Hashirama (D1)",
+    "url": "",
+    "bodyText": "KỸ NĂNG\nKỹ năng 1\nHồi chiêu : 3 hiệp\n205% công hệ phái. Né +1000 và chống đỡ +2000 kéo dài 2 hiệp\nTiêu hao : 50 chakra\nKỹ năng 2\nHồi chiêu :4 hiệp\n280% công tuyệt kỹ. Hấp thụ 20% st gây ra thành HP (tối đa 80k), 30% trói kẻ địch 1 lượt\nTiêu hao : 50 chakra\nKỹ năng 3 (bị động)\nHồi chiêu : 5 hiệp\nTránh sát thương, hồi 30k HP và dẻo +2000 trong 3 lượt. 5% choáng 1 lượt\nTỉ lệ : 25%\nKỹ năng 4\nHồi chiêu : 6 hiệp\nGây 415% công hệ phái. Bạo kích +3000. Giảm 77% công tuyệt kỹ của kẻ địch trong 3 lượt.\nTiêu hao : 150 chakra\nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 40%\n4.Tài năng + 45% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP + 20%\nChakra+100\n1. Công tuyệt kỹ, phòng tuyệt kỹ và chakra +15%\n2. HP tối đa +25%, mỗi hiệp hồi 75k HP.\nGiới thiệu chung\nHashirama (D1) (SS) thuộc hướng build gợi ý: Tank / Bị động mạnh.\nXem bảng giá nâng bậc chi tiết trực tiếp bằng nút \"Giá nâng bậc (SS)\" ở đầu trang hoặc công cụ Duo Builder.\nƯu điểm\nSở hữu hiệu ứng khống chế (choáng, phong ấn/trói) giúp kiểm soát nhịp đấu PvP.\nNhược điểm\nThiếu hồi phục trực tiếp nên cần trang bị Ảo 90 hoặc đồng đội/pet hỗ trợ.\nỞ meta cuối game thường thua thiệt về trần chỉ số so với nhóm SSS (+50% Tài năng, +40% HP).\nLối chơi & Cách build\nĐịnh hướng: Tank / Bị động mạnh.\nTrang bị Lục Đạo gợi ý: 1 Gama 50, 1 Nhẫn 90, 1 Thể 90; 2 món phụ tùy chọn Ảo 90 (nếu nhiều liên kích), Sên 50 (nếu full dame/bạo) hoặc Máu/Phòng TK 120.\nVũ khí (Thất Kiếm): Thể 9x (ưu tiên CC), Hiramekarei (dame ổn định), Kabutowari (phá bị động) hoặc VIP 9 (đốt máu).\nĐá quý: Công TK / Máu (HP), Dẻo dai, Tốc đánh (hoặc Phòng TK), Chính xác, Phá kích, Bạo kích.",
+    "headings": [
+      "KỸ NĂNG",
+      "THIÊN PHÚ",
+      "Giới thiệu chung",
+      "Ưu điểm",
+      "Nhược điểm",
+      "Lối chơi & Cách build"
+    ],
+    "tables": [],
+    "contentLinks": [
+      {
+        "href": "#p40",
+        "text": "Build Đồng hành"
+      },
+      {
+        "href": "#p40b",
+        "text": "Tính Build & Ghép cặp Đồng hành"
+      },
+      {
+        "href": "#p40c",
+        "text": "Tier List Đồng Hành"
+      },
+      {
+        "href": "#p32",
+        "text": "SHOP LVL 100 (Thất Kiếm)"
+      }
+    ],
+    "imgs": [
+      "images/wiki/dong-hanh-ss/img-05.webp"
+    ],
+    "imgsCount": 1,
+    "iframes": [],
+    "expanded": false,
+    "blocks": [
+      {
+        "type": "img",
+        "src": "images/wiki/dong-hanh-ss/img-05.webp",
+        "alt": "Hashirama (D1)"
+      },
+      {
+        "type": "heading",
+        "text": "KỸ NĂNG"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 1"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 3 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "205% công hệ phái. Né +1000 và chống đỡ +2000 kéo dài 2 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 50 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 2"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu :4 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "280% công tuyệt kỹ. Hấp thụ 20% st gây ra thành HP (tối đa 80k), 30% trói kẻ địch 1 lượt"
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 50 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 3 (bị động)"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 5 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Tránh sát thương, hồi 30k HP và dẻo +2000 trong 3 lượt. 5% choáng 1 lượt"
+      },
+      {
+        "type": "text",
+        "text": "Tỉ lệ : 25%"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 4"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 6 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Gây 415% công hệ phái. Bạo kích +3000. Giảm 77% công tuyệt kỹ của kẻ địch trong 3 lượt."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 150 chakra"
+      },
+      {
+        "type": "heading",
+        "text": "THIÊN PHÚ"
+      },
+      {
+        "type": "text",
+        "text": "3. Nhẫn, thể, ảo + 40%"
+      },
+      {
+        "type": "text",
+        "text": "4.Tài năng + 45% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)"
+      },
+      {
+        "type": "text",
+        "text": "HP + 20%"
+      },
+      {
+        "type": "text",
+        "text": "Chakra+100"
+      },
+      {
+        "type": "text",
+        "text": "1. Công tuyệt kỹ, phòng tuyệt kỹ và chakra +15%"
+      },
+      {
+        "type": "text",
+        "text": "2. HP tối đa +25%, mỗi hiệp hồi 75k HP."
+      },
+      {
+        "type": "heading",
+        "text": "Giới thiệu chung"
+      },
+      {
+        "type": "text",
+        "text": "Hashirama (D1) (SS) thuộc hướng build gợi ý: Tank / Bị động mạnh."
+      },
+      {
+        "type": "text",
+        "text": "Xem bảng giá nâng bậc chi tiết trực tiếp bằng nút \"Giá nâng bậc (SS)\" ở đầu trang hoặc công cụ Duo Builder."
+      },
+      {
+        "type": "heading",
+        "text": "Ưu điểm"
+      },
+      {
+        "type": "text",
+        "text": "Sở hữu hiệu ứng khống chế (choáng, phong ấn/trói) giúp kiểm soát nhịp đấu PvP."
+      },
+      {
+        "type": "heading",
+        "text": "Nhược điểm"
+      },
+      {
+        "type": "text",
+        "text": "Thiếu hồi phục trực tiếp nên cần trang bị Ảo 90 hoặc đồng đội/pet hỗ trợ."
+      },
+      {
+        "type": "text",
+        "text": "Ở meta cuối game thường thua thiệt về trần chỉ số so với nhóm SSS (+50% Tài năng, +40% HP)."
+      },
+      {
+        "type": "heading",
+        "text": "Lối chơi & Cách build"
+      },
+      {
+        "type": "text",
+        "text": "Định hướng: Tank / Bị động mạnh."
+      },
+      {
+        "type": "text",
+        "text": "Trang bị Lục Đạo gợi ý: 1 Gama 50, 1 Nhẫn 90, 1 Thể 90; 2 món phụ tùy chọn Ảo 90 (nếu nhiều liên kích), Sên 50 (nếu full dame/bạo) hoặc Máu/Phòng TK 120."
+      },
+      {
+        "type": "text",
+        "text": "Vũ khí (Thất Kiếm): Thể 9x (ưu tiên CC), Hiramekarei (dame ổn định), Kabutowari (phá bị động) hoặc VIP 9 (đốt máu)."
+      },
+      {
+        "type": "text",
+        "text": "Đá quý: Công TK / Máu (HP), Dẻo dai, Tốc đánh (hoặc Phòng TK), Chính xác, Phá kích, Bạo kích."
+      }
+    ]
+  },
+  {
+    "id": "p64",
+    "slug": "phân-tích-đồng-hành/phân-tích-tobirama-d2",
+    "category": "analysis",
+    "depth": 2,
+    "title": "Phân Tích Tobirama (D2)",
+    "url": "",
+    "bodyText": "KỸ NĂNG\nKỹ năng 1\nHồi chiêu : 3 hiệp\n200% công tuyệt kỹ. Hồi phục 5% HP (tối đa 50k) trong 2 lượt.\nTiêu hao : 30 chakra\nKỹ năng 2\nHồi chiêu :4 hiệp\n230% công tuyệt kỹ. Né tránh + 1000 và chống đỡ +2000 kéo dài 2 hiệp.\nTiêu hao : 50 chakra\nKỹ năng 3\nHồi chiêu : 5 hiệp\n285% công tuyệt kỹ. 50% choáng kẻ địch 1 lượt, giảm 1000 né tránh của kẻ địch 5 lượt.\nTiêu hao : 90 chakra Hồi chiêu : 5 hiệp\nTránh sát thương, hồi 30k HP và dẻo +2000 trong 3 lượt. 5% choáng 1 lượt\nTỉ lệ : 25%\nKỹ năng 4\nHồi chiêu : 6 hiệp\nGây 355% công tk , giảm 40% chakra hiện tại của kẻ địch,hút máu bằng 40% st gây ra ( tối đa 200k) , trong 2 lượt tiếp theo kích hoạt khả năng hồi sinh 10% HP tối đa khi chết.\nTiêu hao : 120 chakra\nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 40%\n4.Tài năng + 45% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP + 20%\nChakra+100\n1. Lỗi\n2. Lỗi\nGiới thiệu chung\nTobirama (D2) (SS) thuộc hướng build gợi ý: Tank Dame / Cân bằng có CC.\nXem bảng giá nâng bậc chi tiết trực tiếp bằng nút \"Giá nâng bậc (SS)\" ở đầu trang hoặc công cụ Duo Builder.\nƯu điểm\nSở hữu hiệu ứng khống chế (choáng) giúp kiểm soát nhịp đấu PvP.\nCó khả năng hồi phục / hút máu hoặc hồi sinh, tăng sức trụ sân khi đánh kéo dài.\nNhược điểm\nỞ meta cuối game thường thua thiệt về trần chỉ số so với nhóm SSS (+50% Tài năng, +40% HP).\nLối chơi & Cách build\nĐịnh hướng: Tank Dame / Cân bằng có CC.\nTrang bị Lục Đạo gợi ý: 1 Gama 50, 1 Nhẫn 90, 1 Thể 90; 2 món phụ tùy chọn Ảo 90 (nếu nhiều liên kích), Sên 50 (nếu full dame/bạo) hoặc Máu/Phòng TK 120.\nVũ khí (Thất Kiếm): Thể 9x (ưu tiên CC), Hiramekarei (dame ổn định), Kabutowari (phá bị động) hoặc VIP 9 (đốt máu).\nĐá quý: Công TK / Máu (HP), Dẻo dai, Tốc đánh (hoặc Phòng TK), Chính xác, Phá kích, Bạo kích.",
+    "headings": [
+      "KỸ NĂNG",
+      "THIÊN PHÚ",
+      "Giới thiệu chung",
+      "Ưu điểm",
+      "Nhược điểm",
+      "Lối chơi & Cách build"
+    ],
+    "tables": [],
+    "contentLinks": [
+      {
+        "href": "#p40",
+        "text": "Build Đồng hành"
+      },
+      {
+        "href": "#p40b",
+        "text": "Tính Build & Ghép cặp Đồng hành"
+      },
+      {
+        "href": "#p40c",
+        "text": "Tier List Đồng Hành"
+      },
+      {
+        "href": "#p32",
+        "text": "SHOP LVL 100 (Thất Kiếm)"
+      }
+    ],
+    "imgs": [
+      "images/wiki/dong-hanh-ss/img-06.webp"
+    ],
+    "imgsCount": 1,
+    "iframes": [],
+    "expanded": false,
+    "blocks": [
+      {
+        "type": "img",
+        "src": "images/wiki/dong-hanh-ss/img-06.webp",
+        "alt": "Tobirama (D2)"
+      },
+      {
+        "type": "heading",
+        "text": "KỸ NĂNG"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 1"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 3 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "200% công tuyệt kỹ. Hồi phục 5% HP (tối đa 50k) trong 2 lượt."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 30 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 2"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu :4 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "230% công tuyệt kỹ. Né tránh + 1000 và chống đỡ +2000 kéo dài 2 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 50 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 3"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 5 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "285% công tuyệt kỹ. 50% choáng kẻ địch 1 lượt, giảm 1000 né tránh của kẻ địch 5 lượt."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 90 chakra Hồi chiêu : 5 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Tránh sát thương, hồi 30k HP và dẻo +2000 trong 3 lượt. 5% choáng 1 lượt"
+      },
+      {
+        "type": "text",
+        "text": "Tỉ lệ : 25%"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 4"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 6 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Gây 355% công tk , giảm 40% chakra hiện tại của kẻ địch,hút máu bằng 40% st gây ra ( tối đa 200k) , trong 2 lượt tiếp theo kích hoạt khả năng hồi sinh 10% HP tối đa khi chết."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 120 chakra"
+      },
+      {
+        "type": "heading",
+        "text": "THIÊN PHÚ"
+      },
+      {
+        "type": "text",
+        "text": "3. Nhẫn, thể, ảo + 40%"
+      },
+      {
+        "type": "text",
+        "text": "4.Tài năng + 45% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)"
+      },
+      {
+        "type": "text",
+        "text": "HP + 20%"
+      },
+      {
+        "type": "text",
+        "text": "Chakra+100"
+      },
+      {
+        "type": "text",
+        "text": "1. Lỗi"
+      },
+      {
+        "type": "text",
+        "text": "2. Lỗi"
+      },
+      {
+        "type": "heading",
+        "text": "Giới thiệu chung"
+      },
+      {
+        "type": "text",
+        "text": "Tobirama (D2) (SS) thuộc hướng build gợi ý: Tank Dame / Cân bằng có CC."
+      },
+      {
+        "type": "text",
+        "text": "Xem bảng giá nâng bậc chi tiết trực tiếp bằng nút \"Giá nâng bậc (SS)\" ở đầu trang hoặc công cụ Duo Builder."
+      },
+      {
+        "type": "heading",
+        "text": "Ưu điểm"
+      },
+      {
+        "type": "text",
+        "text": "Sở hữu hiệu ứng khống chế (choáng) giúp kiểm soát nhịp đấu PvP."
+      },
+      {
+        "type": "text",
+        "text": "Có khả năng hồi phục / hút máu hoặc hồi sinh, tăng sức trụ sân khi đánh kéo dài."
+      },
+      {
+        "type": "heading",
+        "text": "Nhược điểm"
+      },
+      {
+        "type": "text",
+        "text": "Ở meta cuối game thường thua thiệt về trần chỉ số so với nhóm SSS (+50% Tài năng, +40% HP)."
+      },
+      {
+        "type": "heading",
+        "text": "Lối chơi & Cách build"
+      },
+      {
+        "type": "text",
+        "text": "Định hướng: Tank Dame / Cân bằng có CC."
+      },
+      {
+        "type": "text",
+        "text": "Trang bị Lục Đạo gợi ý: 1 Gama 50, 1 Nhẫn 90, 1 Thể 90; 2 món phụ tùy chọn Ảo 90 (nếu nhiều liên kích), Sên 50 (nếu full dame/bạo) hoặc Máu/Phòng TK 120."
+      },
+      {
+        "type": "text",
+        "text": "Vũ khí (Thất Kiếm): Thể 9x (ưu tiên CC), Hiramekarei (dame ổn định), Kabutowari (phá bị động) hoặc VIP 9 (đốt máu)."
+      },
+      {
+        "type": "text",
+        "text": "Đá quý: Công TK / Máu (HP), Dẻo dai, Tốc đánh (hoặc Phòng TK), Chính xác, Phá kích, Bạo kích."
+      }
+    ]
+  },
+  {
+    "id": "p65",
+    "slug": "phân-tích-đồng-hành/phân-tích-hiruzen-d3",
+    "category": "analysis",
+    "depth": 2,
+    "title": "Phân Tích Hiruzen (D3)",
+    "url": "",
+    "bodyText": "KỸ NĂNG\nKỹ năng 1\nHồi chiêu : 3 hiệp\n200% công tuyệt kỹ. 50% đốt cháy kẻ địch gây mất 15% HP (tối đa 60k) trong 3 hiệp.\nTiêu hao : 35 chakra\nKỹ năng 2\nHồi chiêu :4 hiệp\n240% công tuyệt kỹ. Phòng nhẫn và công thể của đối thủ -50% trong 3 hiệp.\nTiêu hao : 50 chakra\nKỹ năng 3\nHồi chiêu : 5 hiệp\n295% công tuyệt kỹ. 40% cơ hội làm choáng 1 hiệp, tăng 3000 bạo kích trong 3 hiệp.\nTiêu hao : 90 chakra\nKỹ năng 4\nHồi chiêu : 6 hiệp\n355% công tuyệt kỹ, xóa 120 chakra của kẻ địch, giảm 70% công tk của kẻ địch trong 5 hiệp.\nTiêu hao : 120 chakra\nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 30%\n4.Tài năng + 35% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP + 15%\nChakra+85\n1. Giảm 50% hồi máu và giảm 5% st của kẻ địch cộng dồn tối đa 3 lần (chỉ PVP)\n2. Mỗi 5 chakra hiện tại sẽ giảm 1% st nhận vào (tối đa giảm 25%)\nGiới thiệu chung\nHiruzen (D3) (SS) thuộc hướng build gợi ý: Full Sát Thương.\nXem bảng giá nâng bậc chi tiết trực tiếp bằng nút \"Giá nâng bậc (SS)\" ở đầu trang hoặc công cụ Duo Builder.\nƯu điểm\nSở hữu hiệu ứng khống chế (choáng) giúp kiểm soát nhịp đấu PvP.\nCó sát thương theo thời gian (đốt/bỏng/chảy máu/độc), rất hữu ích khi gặp kèo Tank máu dày.\nCó kỹ năng nhiều hit liên kích — tương tác tốt với đồ Ảo 90 (hút máu theo liên kích).\nNhược điểm\nThiếu hồi phục trực tiếp nên cần trang bị Ảo 90 hoặc đồng đội/pet hỗ trợ.\nỞ meta cuối game thường thua thiệt về trần chỉ số so với nhóm SSS (+50% Tài năng, +40% HP).\nLối chơi & Cách build\nĐịnh hướng: Full Sát Thương.\nTrang bị Lục Đạo gợi ý: 1 Gama 50, 1 Nhẫn 90, 1 Thể 90; 2 món phụ tùy chọn Ảo 90 (nếu nhiều liên kích), Sên 50 (nếu full dame/bạo) hoặc Máu/Phòng TK 120.\nVũ khí (Thất Kiếm): Thể 9x (ưu tiên CC), Hiramekarei (dame ổn định), Kabutowari (phá bị động) hoặc VIP 9 (đốt máu).\nĐá quý: Máu (HP), Dẻo dai, Chính xác, Phòng TK, Phá kích, Chống đỡ (ưu tiên set Chống đỡ 10).",
+    "headings": [
+      "KỸ NĂNG",
+      "THIÊN PHÚ",
+      "Giới thiệu chung",
+      "Ưu điểm",
+      "Nhược điểm",
+      "Lối chơi & Cách build"
+    ],
+    "tables": [],
+    "contentLinks": [
+      {
+        "href": "#p40",
+        "text": "Build Đồng hành"
+      },
+      {
+        "href": "#p40b",
+        "text": "Tính Build & Ghép cặp Đồng hành"
+      },
+      {
+        "href": "#p40c",
+        "text": "Tier List Đồng Hành"
+      },
+      {
+        "href": "#p32",
+        "text": "SHOP LVL 100 (Thất Kiếm)"
+      }
+    ],
+    "imgs": [
+      "images/wiki/dong-hanh-ss/img-07.webp"
+    ],
+    "imgsCount": 1,
+    "iframes": [],
+    "expanded": false,
+    "blocks": [
+      {
+        "type": "img",
+        "src": "images/wiki/dong-hanh-ss/img-07.webp",
+        "alt": "Hiruzen (D3)"
+      },
+      {
+        "type": "heading",
+        "text": "KỸ NĂNG"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 1"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 3 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "200% công tuyệt kỹ. 50% đốt cháy kẻ địch gây mất 15% HP (tối đa 60k) trong 3 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 35 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 2"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu :4 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "240% công tuyệt kỹ. Phòng nhẫn và công thể của đối thủ -50% trong 3 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 50 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 3"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 5 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "295% công tuyệt kỹ. 40% cơ hội làm choáng 1 hiệp, tăng 3000 bạo kích trong 3 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 90 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 4"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 6 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "355% công tuyệt kỹ, xóa 120 chakra của kẻ địch, giảm 70% công tk của kẻ địch trong 5 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 120 chakra"
+      },
+      {
+        "type": "heading",
+        "text": "THIÊN PHÚ"
+      },
+      {
+        "type": "text",
+        "text": "3. Nhẫn, thể, ảo + 30%"
+      },
+      {
+        "type": "text",
+        "text": "4.Tài năng + 35% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)"
+      },
+      {
+        "type": "text",
+        "text": "HP + 15%"
+      },
+      {
+        "type": "text",
+        "text": "Chakra+85"
+      },
+      {
+        "type": "text",
+        "text": "1. Giảm 50% hồi máu và giảm 5% st của kẻ địch cộng dồn tối đa 3 lần (chỉ PVP)"
+      },
+      {
+        "type": "text",
+        "text": "2. Mỗi 5 chakra hiện tại sẽ giảm 1% st nhận vào (tối đa giảm 25%)"
+      },
+      {
+        "type": "heading",
+        "text": "Giới thiệu chung"
+      },
+      {
+        "type": "text",
+        "text": "Hiruzen (D3) (SS) thuộc hướng build gợi ý: Full Sát Thương."
+      },
+      {
+        "type": "text",
+        "text": "Xem bảng giá nâng bậc chi tiết trực tiếp bằng nút \"Giá nâng bậc (SS)\" ở đầu trang hoặc công cụ Duo Builder."
+      },
+      {
+        "type": "heading",
+        "text": "Ưu điểm"
+      },
+      {
+        "type": "text",
+        "text": "Sở hữu hiệu ứng khống chế (choáng) giúp kiểm soát nhịp đấu PvP."
+      },
+      {
+        "type": "text",
+        "text": "Có sát thương theo thời gian (đốt/bỏng/chảy máu/độc), rất hữu ích khi gặp kèo Tank máu dày."
+      },
+      {
+        "type": "text",
+        "text": "Có kỹ năng nhiều hit liên kích — tương tác tốt với đồ Ảo 90 (hút máu theo liên kích)."
+      },
+      {
+        "type": "heading",
+        "text": "Nhược điểm"
+      },
+      {
+        "type": "text",
+        "text": "Thiếu hồi phục trực tiếp nên cần trang bị Ảo 90 hoặc đồng đội/pet hỗ trợ."
+      },
+      {
+        "type": "text",
+        "text": "Ở meta cuối game thường thua thiệt về trần chỉ số so với nhóm SSS (+50% Tài năng, +40% HP)."
+      },
+      {
+        "type": "heading",
+        "text": "Lối chơi & Cách build"
+      },
+      {
+        "type": "text",
+        "text": "Định hướng: Full Sát Thương."
+      },
+      {
+        "type": "text",
+        "text": "Trang bị Lục Đạo gợi ý: 1 Gama 50, 1 Nhẫn 90, 1 Thể 90; 2 món phụ tùy chọn Ảo 90 (nếu nhiều liên kích), Sên 50 (nếu full dame/bạo) hoặc Máu/Phòng TK 120."
+      },
+      {
+        "type": "text",
+        "text": "Vũ khí (Thất Kiếm): Thể 9x (ưu tiên CC), Hiramekarei (dame ổn định), Kabutowari (phá bị động) hoặc VIP 9 (đốt máu)."
+      },
+      {
+        "type": "text",
+        "text": "Đá quý: Máu (HP), Dẻo dai, Chính xác, Phòng TK, Phá kích, Chống đỡ (ưu tiên set Chống đỡ 10)."
+      }
+    ]
+  },
+  {
+    "id": "p66",
+    "slug": "phân-tích-đồng-hành/phân-tích-tsunade-hokage",
+    "category": "analysis",
+    "depth": 2,
+    "title": "Phân Tích Tsunade Hokage",
+    "url": "",
+    "bodyText": "KỸ NĂNG\nKỹ năng 1\nHồi chiêu : 3 hiệp\n200% công tuyệt kỹ. 49% làm choáng 1 hiệp.\nTiêu hao : 30 chakra\nKỹ năng 2\nHồi chiêu :4 hiệp\n275% công tuyệt kỹ. 49% làm choáng 1 hiệp, công ảo kẻ địch -20% trong 10 hiệp,né tránh kẻ địch -2000 trong 3 hiệp.\nTiêu hao : 50 chakra\nKỹ năng 3\nHồi chiêu : 5 hiệp\n345% công tuyệt kỹ. hút máu bằng 20% st gây ra ( tối đa 80k), và hấp thụ 50 chakra kẻ địch,kẻ địch bị rút máu 5% (tối đa 40k) trong 3 hiệp.\nTiêu hao : 90 chakra\nKỹ năng 4\nHồi chiêu : 6 hiệp\nLập tức hồi phục 55% HP (tối đa 200k). Trong 3 lượt tiếp theo hồi phục 15% HP(tối đa 75k) và phản lại 30% st(tối đa 150k) mỗi lượt.\nTiêu hao : 125 chakra\nQTE : chống đỡ +3000 trong 2 hiệp.\nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 40%\n4.Tài năng + 40% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP + 20%\nChakra+100\n1. Tăng 20% st lên đối thủ hệ ảo thuật\nCả đội nhận chính xác +1000\n2. Nếu chakra >= 85 , công thể thuật bản thân tăng 100%.\nGiới thiệu chung\nTsunade Hokage (SS) thuộc hướng build gợi ý: Tank Dame / Cân bằng có CC.\nXem bảng giá nâng bậc chi tiết trực tiếp bằng nút \"Giá nâng bậc (SS)\" ở đầu trang hoặc công cụ Duo Builder.\nƯu điểm\nSở hữu hiệu ứng khống chế (choáng) giúp kiểm soát nhịp đấu PvP.\nCó khả năng hồi phục / hút máu hoặc hồi sinh, tăng sức trụ sân khi đánh kéo dài.\nCó sát thương theo thời gian (đốt/bỏng/chảy máu/độc), rất hữu ích khi gặp kèo Tank máu dày.\nCó cơ chế phản sát thương gây áp lực ngược lại lên tướng Full DPS.\nNhược điểm\nỞ meta cuối game thường thua thiệt về trần chỉ số so với nhóm SSS (+50% Tài năng, +40% HP).\nLối chơi & Cách build\nĐịnh hướng: Tank Dame / Cân bằng có CC.\nTrang bị Lục Đạo gợi ý: 1 Gama 50, 1 Nhẫn 90, 1 Thể 90; 2 món phụ tùy chọn Ảo 90 (nếu nhiều liên kích), Sên 50 (nếu full dame/bạo) hoặc Máu/Phòng TK 120.\nVũ khí (Thất Kiếm): Thể 9x (ưu tiên CC), Hiramekarei (dame ổn định), Kabutowari (phá bị động) hoặc VIP 9 (đốt máu).\nĐá quý: Máu (HP), Dẻo dai, Chính xác, Phòng TK, Phá kích, Chống đỡ (ưu tiên set Chống đỡ 10).",
+    "headings": [
+      "KỸ NĂNG",
+      "THIÊN PHÚ",
+      "Giới thiệu chung",
+      "Ưu điểm",
+      "Nhược điểm",
+      "Lối chơi & Cách build"
+    ],
+    "tables": [],
+    "contentLinks": [
+      {
+        "href": "#p40",
+        "text": "Build Đồng hành"
+      },
+      {
+        "href": "#p40b",
+        "text": "Tính Build & Ghép cặp Đồng hành"
+      },
+      {
+        "href": "#p40c",
+        "text": "Tier List Đồng Hành"
+      },
+      {
+        "href": "#p32",
+        "text": "SHOP LVL 100 (Thất Kiếm)"
+      }
+    ],
+    "imgs": [
+      "images/wiki/dong-hanh-ss/img-09.webp"
+    ],
+    "imgsCount": 1,
+    "iframes": [],
+    "expanded": false,
+    "blocks": [
+      {
+        "type": "img",
+        "src": "images/wiki/dong-hanh-ss/img-09.webp",
+        "alt": "Tsunade Hokage"
+      },
+      {
+        "type": "heading",
+        "text": "KỸ NĂNG"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 1"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 3 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "200% công tuyệt kỹ. 49% làm choáng 1 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 30 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 2"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu :4 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "275% công tuyệt kỹ. 49% làm choáng 1 hiệp, công ảo kẻ địch -20% trong 10 hiệp,né tránh kẻ địch -2000 trong 3 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 50 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 3"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 5 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "345% công tuyệt kỹ. hút máu bằng 20% st gây ra ( tối đa 80k), và hấp thụ 50 chakra kẻ địch,kẻ địch bị rút máu 5% (tối đa 40k) trong 3 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 90 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 4"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 6 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Lập tức hồi phục 55% HP (tối đa 200k). Trong 3 lượt tiếp theo hồi phục 15% HP(tối đa 75k) và phản lại 30% st(tối đa 150k) mỗi lượt."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 125 chakra"
+      },
+      {
+        "type": "text",
+        "text": "QTE : chống đỡ +3000 trong 2 hiệp."
+      },
+      {
+        "type": "heading",
+        "text": "THIÊN PHÚ"
+      },
+      {
+        "type": "text",
+        "text": "3. Nhẫn, thể, ảo + 40%"
+      },
+      {
+        "type": "text",
+        "text": "4.Tài năng + 40% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)"
+      },
+      {
+        "type": "text",
+        "text": "HP + 20%"
+      },
+      {
+        "type": "text",
+        "text": "Chakra+100"
+      },
+      {
+        "type": "text",
+        "text": "1. Tăng 20% st lên đối thủ hệ ảo thuật"
+      },
+      {
+        "type": "text",
+        "text": "Cả đội nhận chính xác +1000"
+      },
+      {
+        "type": "text",
+        "text": "2. Nếu chakra >= 85 , công thể thuật bản thân tăng 100%."
+      },
+      {
+        "type": "heading",
+        "text": "Giới thiệu chung"
+      },
+      {
+        "type": "text",
+        "text": "Tsunade Hokage (SS) thuộc hướng build gợi ý: Tank Dame / Cân bằng có CC."
+      },
+      {
+        "type": "text",
+        "text": "Xem bảng giá nâng bậc chi tiết trực tiếp bằng nút \"Giá nâng bậc (SS)\" ở đầu trang hoặc công cụ Duo Builder."
+      },
+      {
+        "type": "heading",
+        "text": "Ưu điểm"
+      },
+      {
+        "type": "text",
+        "text": "Sở hữu hiệu ứng khống chế (choáng) giúp kiểm soát nhịp đấu PvP."
+      },
+      {
+        "type": "text",
+        "text": "Có khả năng hồi phục / hút máu hoặc hồi sinh, tăng sức trụ sân khi đánh kéo dài."
+      },
+      {
+        "type": "text",
+        "text": "Có sát thương theo thời gian (đốt/bỏng/chảy máu/độc), rất hữu ích khi gặp kèo Tank máu dày."
+      },
+      {
+        "type": "text",
+        "text": "Có cơ chế phản sát thương gây áp lực ngược lại lên tướng Full DPS."
+      },
+      {
+        "type": "heading",
+        "text": "Nhược điểm"
+      },
+      {
+        "type": "text",
+        "text": "Ở meta cuối game thường thua thiệt về trần chỉ số so với nhóm SSS (+50% Tài năng, +40% HP)."
+      },
+      {
+        "type": "heading",
+        "text": "Lối chơi & Cách build"
+      },
+      {
+        "type": "text",
+        "text": "Định hướng: Tank Dame / Cân bằng có CC."
+      },
+      {
+        "type": "text",
+        "text": "Trang bị Lục Đạo gợi ý: 1 Gama 50, 1 Nhẫn 90, 1 Thể 90; 2 món phụ tùy chọn Ảo 90 (nếu nhiều liên kích), Sên 50 (nếu full dame/bạo) hoặc Máu/Phòng TK 120."
+      },
+      {
+        "type": "text",
+        "text": "Vũ khí (Thất Kiếm): Thể 9x (ưu tiên CC), Hiramekarei (dame ổn định), Kabutowari (phá bị động) hoặc VIP 9 (đốt máu)."
+      },
+      {
+        "type": "text",
+        "text": "Đá quý: Máu (HP), Dẻo dai, Chính xác, Phòng TK, Phá kích, Chống đỡ (ưu tiên set Chống đỡ 10)."
+      }
+    ]
+  },
+  {
+    "id": "p67",
+    "slug": "phân-tích-đồng-hành/phân-tích-onoki-tsuchikage",
+    "category": "analysis",
+    "depth": 2,
+    "title": "Phân Tích Onoki (Tsuchikage)",
+    "url": "",
+    "bodyText": "KỸ NĂNG\nKỹ năng 1\nHồi chiêu : 3 hiệp\n200% công tuyệt kỹ. Bạo kích +2000 dài 3 hiệp. 25% choáng kẻ địch 1 hiệp.\nTiêu hao : 30 chakra\nKỹ năng 2\nHồi chiêu :4 hiệp\n230% công tuyệt kỹ. Tất sát + 2000 trong 3 lượt, st phải nhận giảm 50% dame kéo dài 2 hiệp\nTiêu hao : 50 chakra\nKỹ năng 3\nHồi chiêu : 5 hiệp\n300% công tuyệt kỹ. 45% cơ hội làm choáng kẻ địch 1 hiệp. Giảm 30% công thể thuật của kẻ địch\ntrong 5 lượt\nTiêu hao : 80 chakra\nKỹ năng 4\nHồi chiêu : 6 hiệp\n410% công tuyệt kỹ. 45% cơ hội làm câm lặng kẻ địch 2 hiệp. Giảm chakra hiện tại của kẻ địch\nđi 40%.\nTiêu hao : 125 chakra\nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 40%\n4.Tài năng + 45% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP + 20%\nChakra+100\n1. +20% dame lên kẻ địch hệ thể thuật. Toàn đội +1000 tất sát\n2. Đối thủ k thể hồi phục HP trong 5 lượt.\nGiới thiệu chung\nOnoki (Tsuchikage) (SS) thuộc hướng build gợi ý: Tank Dame có CC / Full DPS.\nXem bảng giá nâng bậc chi tiết trực tiếp bằng nút \"Giá nâng bậc (SS)\" ở đầu trang hoặc công cụ Duo Builder.\nƯu điểm\nSở hữu hiệu ứng khống chế (choáng, câm lặng) giúp kiểm soát nhịp đấu PvP.\nCó khả năng hồi phục / hút máu hoặc hồi sinh, tăng sức trụ sân khi đánh kéo dài.\nCó Thiên phú/kỹ năng buff chỉ số cho cả đội hình.\nNhược điểm\nỞ meta cuối game thường thua thiệt về trần chỉ số so với nhóm SSS (+50% Tài năng, +40% HP).\nLối chơi & Cách build\nĐịnh hướng: Tank Dame có CC / Full DPS.\nTrang bị Lục Đạo gợi ý: 1 Gama 50, 1 Nhẫn 90, 1 Thể 90; 2 món phụ tùy chọn Ảo 90 (nếu nhiều liên kích), Sên 50 (nếu full dame/bạo) hoặc Máu/Phòng TK 120.\nVũ khí (Thất Kiếm): Thể 9x (ưu tiên CC), Hiramekarei (dame ổn định), Kabutowari (phá bị động) hoặc VIP 9 (đốt máu).\nĐá quý: Công TK / Máu (HP), Dẻo dai, Tốc đánh (hoặc Phòng TK), Chính xác, Phá kích, Bạo kích.",
+    "headings": [
+      "KỸ NĂNG",
+      "THIÊN PHÚ",
+      "Giới thiệu chung",
+      "Ưu điểm",
+      "Nhược điểm",
+      "Lối chơi & Cách build"
+    ],
+    "tables": [],
+    "contentLinks": [
+      {
+        "href": "#p40",
+        "text": "Build Đồng hành"
+      },
+      {
+        "href": "#p40b",
+        "text": "Tính Build & Ghép cặp Đồng hành"
+      },
+      {
+        "href": "#p40c",
+        "text": "Tier List Đồng Hành"
+      },
+      {
+        "href": "#p32",
+        "text": "SHOP LVL 100 (Thất Kiếm)"
+      }
+    ],
+    "imgs": [
+      "images/wiki/dong-hanh-ss/img-10.webp"
+    ],
+    "imgsCount": 1,
+    "iframes": [],
+    "expanded": false,
+    "blocks": [
+      {
+        "type": "img",
+        "src": "images/wiki/dong-hanh-ss/img-10.webp",
+        "alt": "Onoki (Tsuchikage)"
+      },
+      {
+        "type": "heading",
+        "text": "KỸ NĂNG"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 1"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 3 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "200% công tuyệt kỹ. Bạo kích +2000 dài 3 hiệp. 25% choáng kẻ địch 1 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 30 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 2"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu :4 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "230% công tuyệt kỹ. Tất sát + 2000 trong 3 lượt, st phải nhận giảm 50% dame kéo dài 2 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 50 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 3"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 5 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "300% công tuyệt kỹ. 45% cơ hội làm choáng kẻ địch 1 hiệp. Giảm 30% công thể thuật của kẻ địch"
+      },
+      {
+        "type": "text",
+        "text": "trong 5 lượt"
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 80 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 4"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 6 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "410% công tuyệt kỹ. 45% cơ hội làm câm lặng kẻ địch 2 hiệp. Giảm chakra hiện tại của kẻ địch"
+      },
+      {
+        "type": "text",
+        "text": "đi 40%."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 125 chakra"
+      },
+      {
+        "type": "heading",
+        "text": "THIÊN PHÚ"
+      },
+      {
+        "type": "text",
+        "text": "3. Nhẫn, thể, ảo + 40%"
+      },
+      {
+        "type": "text",
+        "text": "4.Tài năng + 45% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)"
+      },
+      {
+        "type": "text",
+        "text": "HP + 20%"
+      },
+      {
+        "type": "text",
+        "text": "Chakra+100"
+      },
+      {
+        "type": "text",
+        "text": "1. +20% dame lên kẻ địch hệ thể thuật. Toàn đội +1000 tất sát"
+      },
+      {
+        "type": "text",
+        "text": "2. Đối thủ k thể hồi phục HP trong 5 lượt."
+      },
+      {
+        "type": "heading",
+        "text": "Giới thiệu chung"
+      },
+      {
+        "type": "text",
+        "text": "Onoki (Tsuchikage) (SS) thuộc hướng build gợi ý: Tank Dame có CC / Full DPS."
+      },
+      {
+        "type": "text",
+        "text": "Xem bảng giá nâng bậc chi tiết trực tiếp bằng nút \"Giá nâng bậc (SS)\" ở đầu trang hoặc công cụ Duo Builder."
+      },
+      {
+        "type": "heading",
+        "text": "Ưu điểm"
+      },
+      {
+        "type": "text",
+        "text": "Sở hữu hiệu ứng khống chế (choáng, câm lặng) giúp kiểm soát nhịp đấu PvP."
+      },
+      {
+        "type": "text",
+        "text": "Có khả năng hồi phục / hút máu hoặc hồi sinh, tăng sức trụ sân khi đánh kéo dài."
+      },
+      {
+        "type": "text",
+        "text": "Có Thiên phú/kỹ năng buff chỉ số cho cả đội hình."
+      },
+      {
+        "type": "heading",
+        "text": "Nhược điểm"
+      },
+      {
+        "type": "text",
+        "text": "Ở meta cuối game thường thua thiệt về trần chỉ số so với nhóm SSS (+50% Tài năng, +40% HP)."
+      },
+      {
+        "type": "heading",
+        "text": "Lối chơi & Cách build"
+      },
+      {
+        "type": "text",
+        "text": "Định hướng: Tank Dame có CC / Full DPS."
+      },
+      {
+        "type": "text",
+        "text": "Trang bị Lục Đạo gợi ý: 1 Gama 50, 1 Nhẫn 90, 1 Thể 90; 2 món phụ tùy chọn Ảo 90 (nếu nhiều liên kích), Sên 50 (nếu full dame/bạo) hoặc Máu/Phòng TK 120."
+      },
+      {
+        "type": "text",
+        "text": "Vũ khí (Thất Kiếm): Thể 9x (ưu tiên CC), Hiramekarei (dame ổn định), Kabutowari (phá bị động) hoặc VIP 9 (đốt máu)."
+      },
+      {
+        "type": "text",
+        "text": "Đá quý: Công TK / Máu (HP), Dẻo dai, Tốc đánh (hoặc Phòng TK), Chính xác, Phá kích, Bạo kích."
+      }
+    ]
+  },
+  {
+    "id": "p68",
+    "slug": "phân-tích-đồng-hành/phân-tích-a-raikage",
+    "category": "analysis",
+    "depth": 2,
+    "title": "Phân Tích A (Raikage)",
+    "url": "",
+    "bodyText": "KỸ NĂNG\nKỹ năng 1\nHồi chiêu : 3 hiệp\n200% công tuyệt kỹ. Phòng thể của kể địch -20% kéo dài 10 hiệp\nTiêu hao : 30 chakra\nKỹ năng 2\nHồi chiêu :4 hiệp\n230% công tuyệt kỹ. Né tránh của kẻ địch -2000 kéo dài 3 hiệp. 30% choáng kẻ địch 1 hiệp.\nTiêu hao : 50 chakra\nKỹ năng 3 (bị động)\nHồi chiêu : 5 hiệp\n300% công tuyệt kỹ. Hấp thụ 50 chakra, 40% cơ hội làm choáng 1 lượt\nTiêu hao : 80 chakra\nKỹ năng 4\nHồi chiêu: 6\n410% công tuyệt kỹ. Tấn công liên tiếp 5 lần, mỗi lần gây 25% sát thương (bỏ qua bị động).Hồi phục địch -99% trong 3 lượt\nTiêu hao: 125 chakra\nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 40%\n4.Tài năng + 45% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP + 20%\nChakra+100\n1. +20% tỉ lệ tấn công thêm 1 lần. Toàn đội +2000 phá kích\n2. Tăng 100% st lên kẻ địch bị choáng.\nGiới thiệu chung\nA (Raikage) (SS) thuộc hướng build gợi ý: Full Sát Thương / Tank Dame.\nXem bảng giá nâng bậc chi tiết trực tiếp bằng nút \"Giá nâng bậc (SS)\" ở đầu trang hoặc công cụ Duo Builder.\nƯu điểm\nSở hữu hiệu ứng khống chế (choáng) giúp kiểm soát nhịp đấu PvP.\nCó khả năng hồi phục / hút máu hoặc hồi sinh, tăng sức trụ sân khi đánh kéo dài.\nCó Thiên phú/kỹ năng buff chỉ số cho cả đội hình.\nCó kỹ năng nhiều hit liên kích — tương tác tốt với đồ Ảo 90 (hút máu theo liên kích).\nNhược điểm\nỞ meta cuối game thường thua thiệt về trần chỉ số so với nhóm SSS (+50% Tài năng, +40% HP).\nLối chơi & Cách build\nĐịnh hướng: Full Sát Thương / Tank Dame.\nTrang bị Lục Đạo gợi ý: 1 Gama 50, 1 Nhẫn 90, 1 Thể 90; 2 món phụ tùy chọn Ảo 90 (nếu nhiều liên kích), Sên 50 (nếu full dame/bạo) hoặc Máu/Phòng TK 120.\nVũ khí (Thất Kiếm): Thể 9x (ưu tiên CC), Hiramekarei (dame ổn định), Kabutowari (phá bị động) hoặc VIP 9 (đốt máu).\nĐá quý: Công TK / Máu (HP), Dẻo dai, Tốc đánh (hoặc Phòng TK), Chính xác, Phá kích, Bạo kích.",
+    "headings": [
+      "KỸ NĂNG",
+      "THIÊN PHÚ",
+      "Giới thiệu chung",
+      "Ưu điểm",
+      "Nhược điểm",
+      "Lối chơi & Cách build"
+    ],
+    "tables": [],
+    "contentLinks": [
+      {
+        "href": "#p40",
+        "text": "Build Đồng hành"
+      },
+      {
+        "href": "#p40b",
+        "text": "Tính Build & Ghép cặp Đồng hành"
+      },
+      {
+        "href": "#p40c",
+        "text": "Tier List Đồng Hành"
+      },
+      {
+        "href": "#p32",
+        "text": "SHOP LVL 100 (Thất Kiếm)"
+      }
+    ],
+    "imgs": [
+      "images/wiki/dong-hanh-ss/img-11.webp"
+    ],
+    "imgsCount": 1,
+    "iframes": [],
+    "expanded": false,
+    "blocks": [
+      {
+        "type": "img",
+        "src": "images/wiki/dong-hanh-ss/img-11.webp",
+        "alt": "A (Raikage)"
+      },
+      {
+        "type": "heading",
+        "text": "KỸ NĂNG"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 1"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 3 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "200% công tuyệt kỹ. Phòng thể của kể địch -20% kéo dài 10 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 30 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 2"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu :4 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "230% công tuyệt kỹ. Né tránh của kẻ địch -2000 kéo dài 3 hiệp. 30% choáng kẻ địch 1 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 50 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 3 (bị động)"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 5 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "300% công tuyệt kỹ. Hấp thụ 50 chakra, 40% cơ hội làm choáng 1 lượt"
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 80 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 4"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu: 6"
+      },
+      {
+        "type": "text",
+        "text": "410% công tuyệt kỹ. Tấn công liên tiếp 5 lần, mỗi lần gây 25% sát thương (bỏ qua bị động).Hồi phục địch -99% trong 3 lượt"
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao: 125 chakra"
+      },
+      {
+        "type": "heading",
+        "text": "THIÊN PHÚ"
+      },
+      {
+        "type": "text",
+        "text": "3. Nhẫn, thể, ảo + 40%"
+      },
+      {
+        "type": "text",
+        "text": "4.Tài năng + 45% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)"
+      },
+      {
+        "type": "text",
+        "text": "HP + 20%"
+      },
+      {
+        "type": "text",
+        "text": "Chakra+100"
+      },
+      {
+        "type": "text",
+        "text": "1. +20% tỉ lệ tấn công thêm 1 lần. Toàn đội +2000 phá kích"
+      },
+      {
+        "type": "text",
+        "text": "2. Tăng 100% st lên kẻ địch bị choáng."
+      },
+      {
+        "type": "heading",
+        "text": "Giới thiệu chung"
+      },
+      {
+        "type": "text",
+        "text": "A (Raikage) (SS) thuộc hướng build gợi ý: Full Sát Thương / Tank Dame."
+      },
+      {
+        "type": "text",
+        "text": "Xem bảng giá nâng bậc chi tiết trực tiếp bằng nút \"Giá nâng bậc (SS)\" ở đầu trang hoặc công cụ Duo Builder."
+      },
+      {
+        "type": "heading",
+        "text": "Ưu điểm"
+      },
+      {
+        "type": "text",
+        "text": "Sở hữu hiệu ứng khống chế (choáng) giúp kiểm soát nhịp đấu PvP."
+      },
+      {
+        "type": "text",
+        "text": "Có khả năng hồi phục / hút máu hoặc hồi sinh, tăng sức trụ sân khi đánh kéo dài."
+      },
+      {
+        "type": "text",
+        "text": "Có Thiên phú/kỹ năng buff chỉ số cho cả đội hình."
+      },
+      {
+        "type": "text",
+        "text": "Có kỹ năng nhiều hit liên kích — tương tác tốt với đồ Ảo 90 (hút máu theo liên kích)."
+      },
+      {
+        "type": "heading",
+        "text": "Nhược điểm"
+      },
+      {
+        "type": "text",
+        "text": "Ở meta cuối game thường thua thiệt về trần chỉ số so với nhóm SSS (+50% Tài năng, +40% HP)."
+      },
+      {
+        "type": "heading",
+        "text": "Lối chơi & Cách build"
+      },
+      {
+        "type": "text",
+        "text": "Định hướng: Full Sát Thương / Tank Dame."
+      },
+      {
+        "type": "text",
+        "text": "Trang bị Lục Đạo gợi ý: 1 Gama 50, 1 Nhẫn 90, 1 Thể 90; 2 món phụ tùy chọn Ảo 90 (nếu nhiều liên kích), Sên 50 (nếu full dame/bạo) hoặc Máu/Phòng TK 120."
+      },
+      {
+        "type": "text",
+        "text": "Vũ khí (Thất Kiếm): Thể 9x (ưu tiên CC), Hiramekarei (dame ổn định), Kabutowari (phá bị động) hoặc VIP 9 (đốt máu)."
+      },
+      {
+        "type": "text",
+        "text": "Đá quý: Công TK / Máu (HP), Dẻo dai, Tốc đánh (hoặc Phòng TK), Chính xác, Phá kích, Bạo kích."
+      }
+    ]
+  },
+  {
+    "id": "p69",
+    "slug": "phân-tích-đồng-hành/phân-tích-mei-mizukage",
+    "category": "analysis",
+    "depth": 2,
+    "title": "Phân Tích Mei (Mizukage)",
+    "url": "",
+    "bodyText": "KỸ NĂNG\nKỹ năng 1\nHồi chiêu : 3 hiệp\n200% công tuyệt kỹ. Gây bỏng trong 2 lượt bằng 15% HP ( tối đa 150k). 30% tỉ lệ làm choáng 1 lượt.\nTiêu hao. 30 chakra\nKỹ năng 2\nHồi chiêu :4 hiệp\n275% công tuyệt kỹ. Né +3500 trong lượt tiếp theo, hấp thụ 50 chakra kẻ địch và hút máu bằng 20% st gây ra (tối đa 150k)\nTiêu hao : 50 chakra\nKỹ năng 3 (bị động)\nHồi chiêu : 5 hiệp\nTránh nhận sát thương và ngay lập tức hồi 20%HP (tối đa 150k) trong 2 lượt. Đồng thời +10000 dẻo\nTỉ lệ :20%\nKỹ năng 4\nHồi chiêu :6 hiệp\n410% công tuyệt kỹ. Bỏ qua né tránh và chống đỡ của kẻ địch, giảm 35% st phải nhận trong lượt tiếp theo.\nTiêu hao : 125 chakra\nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 40%\n4.Tài năng + 45% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP + 20%\nChakra+100\n1. Tăng sát thương lên kẻ địch Nhẫn thuật +20%\nToàn đội nhận 1000 dẻo dai\n2. Bỏ qua chống đỡ và né tránh trong 5 lượt đầu. Đồng thời kẻ địch không thể dùng cấm thuật trong 5 lượt.\nGiới thiệu chung\nMei (Mizukage) (SS) thuộc hướng build gợi ý: Full Sát Thương / Tank Dame có CC.\nXem bảng giá nâng bậc chi tiết trực tiếp bằng nút \"Giá nâng bậc (SS)\" ở đầu trang hoặc công cụ Duo Builder.\nƯu điểm\nSở hữu hiệu ứng khống chế (choáng) giúp kiểm soát nhịp đấu PvP.\nCó khả năng hồi phục / hút máu hoặc hồi sinh, tăng sức trụ sân khi đánh kéo dài.\nCó sát thương theo thời gian (đốt/bỏng/chảy máu/độc), rất hữu ích khi gặp kèo Tank máu dày.\nCó Thiên phú/kỹ năng buff chỉ số cho cả đội hình.\nNhược điểm\nỞ meta cuối game thường thua thiệt về trần chỉ số so với nhóm SSS (+50% Tài năng, +40% HP).\nLối chơi & Cách build\nĐịnh hướng: Full Sát Thương / Tank Dame có CC.\nTrang bị Lục Đạo gợi ý: 1 Gama 50, 1 Nhẫn 90, 1 Thể 90; 2 món phụ tùy chọn Ảo 90 (nếu nhiều liên kích), Sên 50 (nếu full dame/bạo) hoặc Máu/Phòng TK 120.\nVũ khí (Thất Kiếm): Thể 9x (ưu tiên CC), Hiramekarei (dame ổn định), Kabutowari (phá bị động) hoặc VIP 9 (đốt máu).\nĐá quý: Máu (HP), Dẻo dai, Chính xác, Phòng TK, Phá kích, Chống đỡ (ưu tiên set Chống đỡ 10).",
+    "headings": [
+      "KỸ NĂNG",
+      "THIÊN PHÚ",
+      "Giới thiệu chung",
+      "Ưu điểm",
+      "Nhược điểm",
+      "Lối chơi & Cách build"
+    ],
+    "tables": [],
+    "contentLinks": [
+      {
+        "href": "#p40",
+        "text": "Build Đồng hành"
+      },
+      {
+        "href": "#p40b",
+        "text": "Tính Build & Ghép cặp Đồng hành"
+      },
+      {
+        "href": "#p40c",
+        "text": "Tier List Đồng Hành"
+      },
+      {
+        "href": "#p32",
+        "text": "SHOP LVL 100 (Thất Kiếm)"
+      }
+    ],
+    "imgs": [
+      "images/wiki/dong-hanh-ss/img-12.webp"
+    ],
+    "imgsCount": 1,
+    "iframes": [],
+    "expanded": false,
+    "blocks": [
+      {
+        "type": "img",
+        "src": "images/wiki/dong-hanh-ss/img-12.webp",
+        "alt": "Mei (Mizukage)"
+      },
+      {
+        "type": "heading",
+        "text": "KỸ NĂNG"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 1"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 3 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "200% công tuyệt kỹ. Gây bỏng trong 2 lượt bằng 15% HP ( tối đa 150k). 30% tỉ lệ làm choáng 1 lượt."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao. 30 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 2"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu :4 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "275% công tuyệt kỹ. Né +3500 trong lượt tiếp theo, hấp thụ 50 chakra kẻ địch và hút máu bằng 20% st gây ra (tối đa 150k)"
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 50 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 3 (bị động)"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 5 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Tránh nhận sát thương và ngay lập tức hồi 20%HP (tối đa 150k) trong 2 lượt. Đồng thời +10000 dẻo"
+      },
+      {
+        "type": "text",
+        "text": "Tỉ lệ :20%"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 4"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu :6 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "410% công tuyệt kỹ. Bỏ qua né tránh và chống đỡ của kẻ địch, giảm 35% st phải nhận trong lượt tiếp theo."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 125 chakra"
+      },
+      {
+        "type": "heading",
+        "text": "THIÊN PHÚ"
+      },
+      {
+        "type": "text",
+        "text": "3. Nhẫn, thể, ảo + 40%"
+      },
+      {
+        "type": "text",
+        "text": "4.Tài năng + 45% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)"
+      },
+      {
+        "type": "text",
+        "text": "HP + 20%"
+      },
+      {
+        "type": "text",
+        "text": "Chakra+100"
+      },
+      {
+        "type": "text",
+        "text": "1. Tăng sát thương lên kẻ địch Nhẫn thuật +20%"
+      },
+      {
+        "type": "text",
+        "text": "Toàn đội nhận 1000 dẻo dai"
+      },
+      {
+        "type": "text",
+        "text": "2. Bỏ qua chống đỡ và né tránh trong 5 lượt đầu. Đồng thời kẻ địch không thể dùng cấm thuật trong 5 lượt."
+      },
+      {
+        "type": "heading",
+        "text": "Giới thiệu chung"
+      },
+      {
+        "type": "text",
+        "text": "Mei (Mizukage) (SS) thuộc hướng build gợi ý: Full Sát Thương / Tank Dame có CC."
+      },
+      {
+        "type": "text",
+        "text": "Xem bảng giá nâng bậc chi tiết trực tiếp bằng nút \"Giá nâng bậc (SS)\" ở đầu trang hoặc công cụ Duo Builder."
+      },
+      {
+        "type": "heading",
+        "text": "Ưu điểm"
+      },
+      {
+        "type": "text",
+        "text": "Sở hữu hiệu ứng khống chế (choáng) giúp kiểm soát nhịp đấu PvP."
+      },
+      {
+        "type": "text",
+        "text": "Có khả năng hồi phục / hút máu hoặc hồi sinh, tăng sức trụ sân khi đánh kéo dài."
+      },
+      {
+        "type": "text",
+        "text": "Có sát thương theo thời gian (đốt/bỏng/chảy máu/độc), rất hữu ích khi gặp kèo Tank máu dày."
+      },
+      {
+        "type": "text",
+        "text": "Có Thiên phú/kỹ năng buff chỉ số cho cả đội hình."
+      },
+      {
+        "type": "heading",
+        "text": "Nhược điểm"
+      },
+      {
+        "type": "text",
+        "text": "Ở meta cuối game thường thua thiệt về trần chỉ số so với nhóm SSS (+50% Tài năng, +40% HP)."
+      },
+      {
+        "type": "heading",
+        "text": "Lối chơi & Cách build"
+      },
+      {
+        "type": "text",
+        "text": "Định hướng: Full Sát Thương / Tank Dame có CC."
+      },
+      {
+        "type": "text",
+        "text": "Trang bị Lục Đạo gợi ý: 1 Gama 50, 1 Nhẫn 90, 1 Thể 90; 2 món phụ tùy chọn Ảo 90 (nếu nhiều liên kích), Sên 50 (nếu full dame/bạo) hoặc Máu/Phòng TK 120."
+      },
+      {
+        "type": "text",
+        "text": "Vũ khí (Thất Kiếm): Thể 9x (ưu tiên CC), Hiramekarei (dame ổn định), Kabutowari (phá bị động) hoặc VIP 9 (đốt máu)."
+      },
+      {
+        "type": "text",
+        "text": "Đá quý: Máu (HP), Dẻo dai, Chính xác, Phòng TK, Phá kích, Chống đỡ (ưu tiên set Chống đỡ 10)."
+      }
+    ]
+  },
+  {
+    "id": "p70",
+    "slug": "phân-tích-đồng-hành/phân-tích-gaara-kazekage",
+    "category": "analysis",
+    "depth": 2,
+    "title": "Phân Tích Gaara (Kazekage)",
+    "url": "",
+    "bodyText": "KỸ NĂNG\nKỹ năng 1\nHồi chiêu : 3 hiệp\n200% công tuyệt kỹ. Giảm 20% phòng Nhẫn trong 10 hiệp.\nTiêu hao: 30 chakra\nKỹ năng 2(bị động)\nHồi chiêu :4 hiệp\nChặn và phản lại 50% st (tối đa 200k) cho kẻ địch, có 5% khiến kẻ địch bị choáng trong 2 lượt\nTỉ lệ : 20%\nKỹ năng 3\nHồi chiêu : 5 hiệp\n300% công tuyệt kỹ. -2000 chống đỡ địch trong 5 lượt. 50% choáng kẻ địch 1 lượt.\nTiêu hao : 80 chakra\nKỹ năng 4\nHồi chiêu : 6 hiệp\n410% công tuyệt kỹ. Tấn công kẻ địch 15 lần,mỗi lần gây 9% sát thương (bỏ qua bị động), đồng thời hấp thụ 7% st gây ra thành HP (tối đa 20000 cho mỗi lần)\nTiêu hao : 125 chakra\nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 40%\n4.Tài năng + 45% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP + 20%\nChakra+100\n1. Gây thêm 20% st lên kẻ địch thể thuật. Toàn đội nhận 1000 chống đỡ\n2. Giảm 15% dame nhận vào và phản lại st đã giảm đó cho kẻ địch.\nGiới thiệu chung\nGaara (Kazekage) (SS) thuộc hướng build gợi ý: Full Sát Thương.\nXem bảng giá nâng bậc chi tiết trực tiếp bằng nút \"Giá nâng bậc (SS)\" ở đầu trang hoặc công cụ Duo Builder.\nƯu điểm\nSở hữu hiệu ứng khống chế (choáng) giúp kiểm soát nhịp đấu PvP.\nCó Thiên phú/kỹ năng buff chỉ số cho cả đội hình.\nCó cơ chế phản sát thương gây áp lực ngược lại lên tướng Full DPS.\nCó kỹ năng nhiều hit liên kích — tương tác tốt với đồ Ảo 90 (hút máu theo liên kích).\nNhược điểm\nThiếu hồi phục trực tiếp nên cần trang bị Ảo 90 hoặc đồng đội/pet hỗ trợ.\nỞ meta cuối game thường thua thiệt về trần chỉ số so với nhóm SSS (+50% Tài năng, +40% HP).\nLối chơi & Cách build\nĐịnh hướng: Full Sát Thương.\nTrang bị Lục Đạo gợi ý: 1 Gama 50, 1 Nhẫn 90, 1 Thể 90; 2 món phụ tùy chọn Ảo 90 (nếu nhiều liên kích), Sên 50 (nếu full dame/bạo) hoặc Máu/Phòng TK 120.\nVũ khí (Thất Kiếm): Thể 9x (ưu tiên CC), Hiramekarei (dame ổn định), Kabutowari (phá bị động) hoặc VIP 9 (đốt máu).\nĐá quý: Công TK / Máu (HP), Dẻo dai, Tốc đánh (hoặc Phòng TK), Chính xác, Phá kích, Bạo kích.",
+    "headings": [
+      "KỸ NĂNG",
+      "THIÊN PHÚ",
+      "Giới thiệu chung",
+      "Ưu điểm",
+      "Nhược điểm",
+      "Lối chơi & Cách build"
+    ],
+    "tables": [],
+    "contentLinks": [
+      {
+        "href": "#p40",
+        "text": "Build Đồng hành"
+      },
+      {
+        "href": "#p40b",
+        "text": "Tính Build & Ghép cặp Đồng hành"
+      },
+      {
+        "href": "#p40c",
+        "text": "Tier List Đồng Hành"
+      },
+      {
+        "href": "#p32",
+        "text": "SHOP LVL 100 (Thất Kiếm)"
+      }
+    ],
+    "imgs": [
+      "images/wiki/dong-hanh-ss/img-13.webp"
+    ],
+    "imgsCount": 1,
+    "iframes": [],
+    "expanded": false,
+    "blocks": [
+      {
+        "type": "img",
+        "src": "images/wiki/dong-hanh-ss/img-13.webp",
+        "alt": "Gaara (Kazekage)"
+      },
+      {
+        "type": "heading",
+        "text": "KỸ NĂNG"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 1"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 3 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "200% công tuyệt kỹ. Giảm 20% phòng Nhẫn trong 10 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao: 30 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 2(bị động)"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu :4 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Chặn và phản lại 50% st (tối đa 200k) cho kẻ địch, có 5% khiến kẻ địch bị choáng trong 2 lượt"
+      },
+      {
+        "type": "text",
+        "text": "Tỉ lệ : 20%"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 3"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 5 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "300% công tuyệt kỹ. -2000 chống đỡ địch trong 5 lượt. 50% choáng kẻ địch 1 lượt."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 80 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 4"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 6 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "410% công tuyệt kỹ. Tấn công kẻ địch 15 lần,mỗi lần gây 9% sát thương (bỏ qua bị động), đồng thời hấp thụ 7% st gây ra thành HP (tối đa 20000 cho mỗi lần)"
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 125 chakra"
+      },
+      {
+        "type": "heading",
+        "text": "THIÊN PHÚ"
+      },
+      {
+        "type": "text",
+        "text": "3. Nhẫn, thể, ảo + 40%"
+      },
+      {
+        "type": "text",
+        "text": "4.Tài năng + 45% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)"
+      },
+      {
+        "type": "text",
+        "text": "HP + 20%"
+      },
+      {
+        "type": "text",
+        "text": "Chakra+100"
+      },
+      {
+        "type": "text",
+        "text": "1. Gây thêm 20% st lên kẻ địch thể thuật. Toàn đội nhận 1000 chống đỡ"
+      },
+      {
+        "type": "text",
+        "text": "2. Giảm 15% dame nhận vào và phản lại st đã giảm đó cho kẻ địch."
+      },
+      {
+        "type": "heading",
+        "text": "Giới thiệu chung"
+      },
+      {
+        "type": "text",
+        "text": "Gaara (Kazekage) (SS) thuộc hướng build gợi ý: Full Sát Thương."
+      },
+      {
+        "type": "text",
+        "text": "Xem bảng giá nâng bậc chi tiết trực tiếp bằng nút \"Giá nâng bậc (SS)\" ở đầu trang hoặc công cụ Duo Builder."
+      },
+      {
+        "type": "heading",
+        "text": "Ưu điểm"
+      },
+      {
+        "type": "text",
+        "text": "Sở hữu hiệu ứng khống chế (choáng) giúp kiểm soát nhịp đấu PvP."
+      },
+      {
+        "type": "text",
+        "text": "Có Thiên phú/kỹ năng buff chỉ số cho cả đội hình."
+      },
+      {
+        "type": "text",
+        "text": "Có cơ chế phản sát thương gây áp lực ngược lại lên tướng Full DPS."
+      },
+      {
+        "type": "text",
+        "text": "Có kỹ năng nhiều hit liên kích — tương tác tốt với đồ Ảo 90 (hút máu theo liên kích)."
+      },
+      {
+        "type": "heading",
+        "text": "Nhược điểm"
+      },
+      {
+        "type": "text",
+        "text": "Thiếu hồi phục trực tiếp nên cần trang bị Ảo 90 hoặc đồng đội/pet hỗ trợ."
+      },
+      {
+        "type": "text",
+        "text": "Ở meta cuối game thường thua thiệt về trần chỉ số so với nhóm SSS (+50% Tài năng, +40% HP)."
+      },
+      {
+        "type": "heading",
+        "text": "Lối chơi & Cách build"
+      },
+      {
+        "type": "text",
+        "text": "Định hướng: Full Sát Thương."
+      },
+      {
+        "type": "text",
+        "text": "Trang bị Lục Đạo gợi ý: 1 Gama 50, 1 Nhẫn 90, 1 Thể 90; 2 món phụ tùy chọn Ảo 90 (nếu nhiều liên kích), Sên 50 (nếu full dame/bạo) hoặc Máu/Phòng TK 120."
+      },
+      {
+        "type": "text",
+        "text": "Vũ khí (Thất Kiếm): Thể 9x (ưu tiên CC), Hiramekarei (dame ổn định), Kabutowari (phá bị động) hoặc VIP 9 (đốt máu)."
+      },
+      {
+        "type": "text",
+        "text": "Đá quý: Công TK / Máu (HP), Dẻo dai, Tốc đánh (hoặc Phòng TK), Chính xác, Phá kích, Bạo kích."
+      }
+    ]
+  },
+  {
+    "id": "p71",
+    "slug": "phân-tích-đồng-hành/phân-tích-pain-yahiko",
+    "category": "analysis",
+    "depth": 2,
+    "title": "Phân Tích Pain Yahiko",
+    "url": "",
+    "bodyText": "KỸ NĂNG\nKỹ năng 1\nHồi chiêu :3 hiệp\nGây 156% công tuyệt kỹ , tấn công 2 lần mỗi lần gây 50% st, 34% khiến kẻ địch câm lặng 2 hiệp.\nTiêu hao : 15 chakra\nKỹ năng 2\nHồi chiêu :4 hiệp\nGây 204% công tuyệt kỹ , 34% khiến kẻ địch bị choáng 1 hiệp.\nTiêu hao : 25 chakra\nKỹ năng 3 (bị động)\nHồi chiêu :4 hiệp\nKhông nhận st và phản lại 47% st (tối đa 100k) đáng ra phải nhận cho kẻ địch.\nTỉ lệ : 24%\nKỹ năng 4\nHồi chiêu :6 hiệp\nGây 337% công tuyệt kỹ , hấp thụ 80 chakra và hồi HP bằng 40% st gây ra (tối đa 200k).\nTiêu hao : 85 chakra\nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 30%\n4.Tài năng + 35% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP + 15%\nChakra+85\n1. Hồi chiêu các kỹ năng ngay lập tức.\n2. Phong ấn các kỹ năng bị động của đối thủ 5 lượt đầu.\nGiới thiệu chung\nPain Yahiko (SS · nhóm Akatsuki) thuộc hướng build gợi ý: Tank Dame / Cân bằng có CC.\nLợi thế chi phí: nhóm Akatsuki (SS) KHÔNG tốn Tinh túy lục đạo khi nâng bậc (chỉ cần Danh vọng, Điểm chiêu mộ, Cuộn SS và Thẻ đồng đội S ngẫu nhiên).\nƯu điểm\nSở hữu hiệu ứng khống chế (choáng, câm lặng, phong ấn/trói) giúp kiểm soát nhịp đấu PvP.\nCó cơ chế phản sát thương gây áp lực ngược lại lên tướng Full DPS.\nCó kỹ năng nhiều hit liên kích — tương tác tốt với đồ Ảo 90 (hút máu theo liên kích).\nDễ nâng bậc hơn SS thường vì thuộc nhóm Akatsuki (không tốn Tinh túy lục đạo).\nNhược điểm\nThiếu hồi phục trực tiếp nên cần trang bị Ảo 90 hoặc đồng đội/pet hỗ trợ.\nỞ meta cuối game thường thua thiệt về trần chỉ số so với nhóm SSS (+50% Tài năng, +40% HP).\nLối chơi & Cách build\nĐịnh hướng: Tank Dame / Cân bằng có CC.\nTrang bị Lục Đạo gợi ý: 1 Gama 50, 1 Nhẫn 90, 1 Thể 90; 2 món phụ tùy chọn Ảo 90 (nếu nhiều liên kích), Sên 50 (nếu full dame/bạo) hoặc Máu/Phòng TK 120.\nVũ khí (Thất Kiếm): Thể 9x (ưu tiên CC), Hiramekarei (dame ổn định), Kabutowari (phá bị động) hoặc VIP 9 (đốt máu).\nĐá quý: Công TK / Máu (HP), Dẻo dai, Tốc đánh (hoặc Phòng TK), Chính xác, Phá kích, Bạo kích.",
+    "headings": [
+      "KỸ NĂNG",
+      "THIÊN PHÚ",
+      "Giới thiệu chung",
+      "Ưu điểm",
+      "Nhược điểm",
+      "Lối chơi & Cách build"
+    ],
+    "tables": [],
+    "contentLinks": [
+      {
+        "href": "#p40",
+        "text": "Build Đồng hành"
+      },
+      {
+        "href": "#p40b",
+        "text": "Tính Build & Ghép cặp Đồng hành"
+      },
+      {
+        "href": "#p40c",
+        "text": "Tier List Đồng Hành"
+      },
+      {
+        "href": "#p32",
+        "text": "SHOP LVL 100 (Thất Kiếm)"
+      }
+    ],
+    "imgs": [
+      "images/wiki/dong-hanh-ss/img-14.webp"
+    ],
+    "imgsCount": 1,
+    "iframes": [],
+    "expanded": false,
+    "blocks": [
+      {
+        "type": "img",
+        "src": "images/wiki/dong-hanh-ss/img-14.webp",
+        "alt": "Pain Yahiko"
+      },
+      {
+        "type": "heading",
+        "text": "KỸ NĂNG"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 1"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu :3 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Gây 156% công tuyệt kỹ , tấn công 2 lần mỗi lần gây 50% st, 34% khiến kẻ địch câm lặng 2 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 15 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 2"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu :4 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Gây 204% công tuyệt kỹ , 34% khiến kẻ địch bị choáng 1 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 25 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 3 (bị động)"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu :4 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Không nhận st và phản lại 47% st (tối đa 100k) đáng ra phải nhận cho kẻ địch."
+      },
+      {
+        "type": "text",
+        "text": "Tỉ lệ : 24%"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 4"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu :6 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Gây 337% công tuyệt kỹ , hấp thụ 80 chakra và hồi HP bằng 40% st gây ra (tối đa 200k)."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 85 chakra"
+      },
+      {
+        "type": "heading",
+        "text": "THIÊN PHÚ"
+      },
+      {
+        "type": "text",
+        "text": "3. Nhẫn, thể, ảo + 30%"
+      },
+      {
+        "type": "text",
+        "text": "4.Tài năng + 35% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)"
+      },
+      {
+        "type": "text",
+        "text": "HP + 15%"
+      },
+      {
+        "type": "text",
+        "text": "Chakra+85"
+      },
+      {
+        "type": "text",
+        "text": "1. Hồi chiêu các kỹ năng ngay lập tức."
+      },
+      {
+        "type": "text",
+        "text": "2. Phong ấn các kỹ năng bị động của đối thủ 5 lượt đầu."
+      },
+      {
+        "type": "heading",
+        "text": "Giới thiệu chung"
+      },
+      {
+        "type": "text",
+        "text": "Pain Yahiko (SS · nhóm Akatsuki) thuộc hướng build gợi ý: Tank Dame / Cân bằng có CC."
+      },
+      {
+        "type": "text",
+        "text": "Lợi thế chi phí: nhóm Akatsuki (SS) KHÔNG tốn Tinh túy lục đạo khi nâng bậc (chỉ cần Danh vọng, Điểm chiêu mộ, Cuộn SS và Thẻ đồng đội S ngẫu nhiên)."
+      },
+      {
+        "type": "heading",
+        "text": "Ưu điểm"
+      },
+      {
+        "type": "text",
+        "text": "Sở hữu hiệu ứng khống chế (choáng, câm lặng, phong ấn/trói) giúp kiểm soát nhịp đấu PvP."
+      },
+      {
+        "type": "text",
+        "text": "Có cơ chế phản sát thương gây áp lực ngược lại lên tướng Full DPS."
+      },
+      {
+        "type": "text",
+        "text": "Có kỹ năng nhiều hit liên kích — tương tác tốt với đồ Ảo 90 (hút máu theo liên kích)."
+      },
+      {
+        "type": "text",
+        "text": "Dễ nâng bậc hơn SS thường vì thuộc nhóm Akatsuki (không tốn Tinh túy lục đạo)."
+      },
+      {
+        "type": "heading",
+        "text": "Nhược điểm"
+      },
+      {
+        "type": "text",
+        "text": "Thiếu hồi phục trực tiếp nên cần trang bị Ảo 90 hoặc đồng đội/pet hỗ trợ."
+      },
+      {
+        "type": "text",
+        "text": "Ở meta cuối game thường thua thiệt về trần chỉ số so với nhóm SSS (+50% Tài năng, +40% HP)."
+      },
+      {
+        "type": "heading",
+        "text": "Lối chơi & Cách build"
+      },
+      {
+        "type": "text",
+        "text": "Định hướng: Tank Dame / Cân bằng có CC."
+      },
+      {
+        "type": "text",
+        "text": "Trang bị Lục Đạo gợi ý: 1 Gama 50, 1 Nhẫn 90, 1 Thể 90; 2 món phụ tùy chọn Ảo 90 (nếu nhiều liên kích), Sên 50 (nếu full dame/bạo) hoặc Máu/Phòng TK 120."
+      },
+      {
+        "type": "text",
+        "text": "Vũ khí (Thất Kiếm): Thể 9x (ưu tiên CC), Hiramekarei (dame ổn định), Kabutowari (phá bị động) hoặc VIP 9 (đốt máu)."
+      },
+      {
+        "type": "text",
+        "text": "Đá quý: Công TK / Máu (HP), Dẻo dai, Tốc đánh (hoặc Phòng TK), Chính xác, Phá kích, Bạo kích."
+      }
+    ]
+  },
+  {
+    "id": "p72",
+    "slug": "phân-tích-đồng-hành/phân-tích-kakuzu",
+    "category": "analysis",
+    "depth": 2,
+    "title": "Phân Tích Kakuzu",
+    "url": "",
+    "bodyText": "KỸ NĂNG\nKỹ năng 1\nHồi chiêu :3 hiệp\nGây 156% công tuyệt kỹ , 34% làm choáng kẻ địch 1 hiệp, +3000 bạo kích cho bản thân trong 2 hiệp.\nTiêu hao : 15 chakra\nKỹ năng 2\nHồi chiêu :4 hiệp\nGây 204% công tuyệt kỹ , tấn công liên kích 3 lần mỗi lần gây 35% st, +10k phòng tk cho bản thân trong 1 hiệp.\nTiêu hao : 25 chakra\nKỹ năng 3 (bị động)\nHồi chiêu :5 hiệp\nChặn đòn tấn công của đối thủ.\nTỉ lệ :20%\nKỹ năng 4\nHồi chiêu :6 hiệp\nGây 337% công tuyệt kỹ , tấn công liên kích 3 lần mỗi lần gây 35% st, hút 60% st gây ra (tối đa 75k) thành HP cho bản thân và hấp thụ 50 chakra của kẻ địch.\nTiêu hao : 85 chakra\nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 30%\n4.Tài năng + 30% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP + 15%\nChakra+85\n1. Khi tấn công hấp thụ 5% chakra hiện tại của kẻ địch. Khi kết liễu đối thủ,hấp thụ toàn bộ chakra hiện tại của chúng.\n2. Khi đối thủ gây st kết liễu bạn( trừ st từ độc,phản dame...) bạn sẽ k chết nhưng mất toàn bộ chakra. Hiệu quả xảy ra tối đa 2 lần trong 1 trận.\nGiới thiệu chung\nKakuzu (SS · nhóm Akatsuki) thuộc hướng build gợi ý: Tank Dame / Cân bằng có CC.\nLợi thế chi phí: nhóm Akatsuki (SS) KHÔNG tốn Tinh túy lục đạo khi nâng bậc (chỉ cần Danh vọng, Điểm chiêu mộ, Cuộn SS và Thẻ đồng đội S ngẫu nhiên).\nƯu điểm\nSở hữu hiệu ứng khống chế (choáng) giúp kiểm soát nhịp đấu PvP.\nCó sát thương theo thời gian (đốt/bỏng/chảy máu/độc), rất hữu ích khi gặp kèo Tank máu dày.\nCó kỹ năng nhiều hit liên kích — tương tác tốt với đồ Ảo 90 (hút máu theo liên kích).\nDễ nâng bậc hơn SS thường vì thuộc nhóm Akatsuki (không tốn Tinh túy lục đạo).\nNhược điểm\nThiếu hồi phục trực tiếp nên cần trang bị Ảo 90 hoặc đồng đội/pet hỗ trợ.\nỞ meta cuối game thường thua thiệt về trần chỉ số so với nhóm SSS (+50% Tài năng, +40% HP).\nLối chơi & Cách build\nĐịnh hướng: Tank Dame / Cân bằng có CC.\nTrang bị Lục Đạo gợi ý: 1 Gama 50, 1 Nhẫn 90, 1 Thể 90; 2 món phụ tùy chọn Ảo 90 (nếu nhiều liên kích), Sên 50 (nếu full dame/bạo) hoặc Máu/Phòng TK 120.\nVũ khí (Thất Kiếm): Thể 9x (ưu tiên CC), Hiramekarei (dame ổn định), Kabutowari (phá bị động) hoặc VIP 9 (đốt máu).\nĐá quý: Máu (HP), Dẻo dai, Chính xác, Phòng TK, Phá kích, Chống đỡ (ưu tiên set Chống đỡ 10).",
+    "headings": [
+      "KỸ NĂNG",
+      "THIÊN PHÚ",
+      "Giới thiệu chung",
+      "Ưu điểm",
+      "Nhược điểm",
+      "Lối chơi & Cách build"
+    ],
+    "tables": [],
+    "contentLinks": [
+      {
+        "href": "#p40",
+        "text": "Build Đồng hành"
+      },
+      {
+        "href": "#p40b",
+        "text": "Tính Build & Ghép cặp Đồng hành"
+      },
+      {
+        "href": "#p40c",
+        "text": "Tier List Đồng Hành"
+      },
+      {
+        "href": "#p32",
+        "text": "SHOP LVL 100 (Thất Kiếm)"
+      }
+    ],
+    "imgs": [
+      "images/wiki/dong-hanh-ss/img-15.webp"
+    ],
+    "imgsCount": 1,
+    "iframes": [],
+    "expanded": false,
+    "blocks": [
+      {
+        "type": "img",
+        "src": "images/wiki/dong-hanh-ss/img-15.webp",
+        "alt": "Kakuzu"
+      },
+      {
+        "type": "heading",
+        "text": "KỸ NĂNG"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 1"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu :3 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Gây 156% công tuyệt kỹ , 34% làm choáng kẻ địch 1 hiệp, +3000 bạo kích cho bản thân trong 2 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 15 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 2"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu :4 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Gây 204% công tuyệt kỹ , tấn công liên kích 3 lần mỗi lần gây 35% st, +10k phòng tk cho bản thân trong 1 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 25 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 3 (bị động)"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu :5 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Chặn đòn tấn công của đối thủ."
+      },
+      {
+        "type": "text",
+        "text": "Tỉ lệ :20%"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 4"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu :6 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Gây 337% công tuyệt kỹ , tấn công liên kích 3 lần mỗi lần gây 35% st, hút 60% st gây ra (tối đa 75k) thành HP cho bản thân và hấp thụ 50 chakra của kẻ địch."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 85 chakra"
+      },
+      {
+        "type": "heading",
+        "text": "THIÊN PHÚ"
+      },
+      {
+        "type": "text",
+        "text": "3. Nhẫn, thể, ảo + 30%"
+      },
+      {
+        "type": "text",
+        "text": "4.Tài năng + 30% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)"
+      },
+      {
+        "type": "text",
+        "text": "HP + 15%"
+      },
+      {
+        "type": "text",
+        "text": "Chakra+85"
+      },
+      {
+        "type": "text",
+        "text": "1. Khi tấn công hấp thụ 5% chakra hiện tại của kẻ địch. Khi kết liễu đối thủ,hấp thụ toàn bộ chakra hiện tại của chúng."
+      },
+      {
+        "type": "text",
+        "text": "2. Khi đối thủ gây st kết liễu bạn( trừ st từ độc,phản dame...) bạn sẽ k chết nhưng mất toàn bộ chakra. Hiệu quả xảy ra tối đa 2 lần trong 1 trận."
+      },
+      {
+        "type": "heading",
+        "text": "Giới thiệu chung"
+      },
+      {
+        "type": "text",
+        "text": "Kakuzu (SS · nhóm Akatsuki) thuộc hướng build gợi ý: Tank Dame / Cân bằng có CC."
+      },
+      {
+        "type": "text",
+        "text": "Lợi thế chi phí: nhóm Akatsuki (SS) KHÔNG tốn Tinh túy lục đạo khi nâng bậc (chỉ cần Danh vọng, Điểm chiêu mộ, Cuộn SS và Thẻ đồng đội S ngẫu nhiên)."
+      },
+      {
+        "type": "heading",
+        "text": "Ưu điểm"
+      },
+      {
+        "type": "text",
+        "text": "Sở hữu hiệu ứng khống chế (choáng) giúp kiểm soát nhịp đấu PvP."
+      },
+      {
+        "type": "text",
+        "text": "Có sát thương theo thời gian (đốt/bỏng/chảy máu/độc), rất hữu ích khi gặp kèo Tank máu dày."
+      },
+      {
+        "type": "text",
+        "text": "Có kỹ năng nhiều hit liên kích — tương tác tốt với đồ Ảo 90 (hút máu theo liên kích)."
+      },
+      {
+        "type": "text",
+        "text": "Dễ nâng bậc hơn SS thường vì thuộc nhóm Akatsuki (không tốn Tinh túy lục đạo)."
+      },
+      {
+        "type": "heading",
+        "text": "Nhược điểm"
+      },
+      {
+        "type": "text",
+        "text": "Thiếu hồi phục trực tiếp nên cần trang bị Ảo 90 hoặc đồng đội/pet hỗ trợ."
+      },
+      {
+        "type": "text",
+        "text": "Ở meta cuối game thường thua thiệt về trần chỉ số so với nhóm SSS (+50% Tài năng, +40% HP)."
+      },
+      {
+        "type": "heading",
+        "text": "Lối chơi & Cách build"
+      },
+      {
+        "type": "text",
+        "text": "Định hướng: Tank Dame / Cân bằng có CC."
+      },
+      {
+        "type": "text",
+        "text": "Trang bị Lục Đạo gợi ý: 1 Gama 50, 1 Nhẫn 90, 1 Thể 90; 2 món phụ tùy chọn Ảo 90 (nếu nhiều liên kích), Sên 50 (nếu full dame/bạo) hoặc Máu/Phòng TK 120."
+      },
+      {
+        "type": "text",
+        "text": "Vũ khí (Thất Kiếm): Thể 9x (ưu tiên CC), Hiramekarei (dame ổn định), Kabutowari (phá bị động) hoặc VIP 9 (đốt máu)."
+      },
+      {
+        "type": "text",
+        "text": "Đá quý: Máu (HP), Dẻo dai, Chính xác, Phòng TK, Phá kích, Chống đỡ (ưu tiên set Chống đỡ 10)."
+      }
+    ]
+  },
+  {
+    "id": "p73",
+    "slug": "phân-tích-đồng-hành/phân-tích-deidara",
+    "category": "analysis",
+    "depth": 2,
+    "title": "Phân Tích Deidara",
+    "url": "",
+    "bodyText": "KỸ NĂNG\nKỹ năng 1\nHồi chiêu :3 hiệp\nGây 156% công tuyệt kỹ , tấn công liên kích 3 lần mỗi lần gây 35% st.\nTiêu hao : 19 chakra\nKỹ năng 2\nHồi chiêu :4 hiệp\nGây 204% công tuyệt kỹ , Tất sát +2000 trong 1 hiệp.\nTiêu hao : 25 chakra .\nKỹ năng 3\nHồi chiêu :5 hiệp\nGây 289% công tuyệt kỹ , tất sát +3000 trong 1 hiệp.\nTiêu hao : 55 chakra\nKỹ năng 4(bị động)\nHồi chiêu:1 hiệp\nKhi chết phát nổ gây 500% công tk thành st.\nTỉ lệ:47%\nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 25%\n4.Tài năng + 25% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP + 12%\nChakra+65\n1. Khi tấn công tăng 650 bạo kích, cộng dồn tối đa 3 lần.\n2. Lượt thứ 2 chính xác tăng 100% , st gây ra tăng 200%.(1lần/trận)\nGiới thiệu chung\nDeidara (SS · nhóm Akatsuki) thuộc hướng build gợi ý: Không có CC (Full Tank).\nLợi thế chi phí: nhóm Akatsuki (SS) KHÔNG tốn Tinh túy lục đạo khi nâng bậc (chỉ cần Danh vọng, Điểm chiêu mộ, Cuộn SS và Thẻ đồng đội S ngẫu nhiên).\nƯu điểm\nCó kỹ năng nhiều hit liên kích — tương tác tốt với đồ Ảo 90 (hút máu theo liên kích).\nDễ nâng bậc hơn SS thường vì thuộc nhóm Akatsuki (không tốn Tinh túy lục đạo).\nNhược điểm\nKhông có hoặc rất ít hiệu ứng khống chế cứng (CC) để khóa đối thủ.\nThiếu hồi phục trực tiếp nên cần trang bị Ảo 90 hoặc đồng đội/pet hỗ trợ.\nỞ meta cuối game thường thua thiệt về trần chỉ số so với nhóm SSS (+50% Tài năng, +40% HP).\nLối chơi & Cách build\nĐịnh hướng: Không có CC (Full Tank).\nTrang bị Lục Đạo gợi ý (không có CC): 1 Gama 50, 3 Nhẫn 90, 1 Ảo 90 (tối ưu sát thương và hút máu khi đánh dài hơi).\nVũ khí (Thất Kiếm): Kabutowari (Cây Phá Kích) hoặc VIP 9 (dame đốt cho trận đấu dài hơi).\nĐá quý: Máu (HP), Dẻo dai, Chính xác, Phòng TK, Phá kích, Chống đỡ (ưu tiên set Chống đỡ 10).",
+    "headings": [
+      "KỸ NĂNG",
+      "THIÊN PHÚ",
+      "Giới thiệu chung",
+      "Ưu điểm",
+      "Nhược điểm",
+      "Lối chơi & Cách build"
+    ],
+    "tables": [],
+    "contentLinks": [
+      {
+        "href": "#p40",
+        "text": "Build Đồng hành"
+      },
+      {
+        "href": "#p40b",
+        "text": "Tính Build & Ghép cặp Đồng hành"
+      },
+      {
+        "href": "#p40c",
+        "text": "Tier List Đồng Hành"
+      },
+      {
+        "href": "#p32",
+        "text": "SHOP LVL 100 (Thất Kiếm)"
+      }
+    ],
+    "imgs": [
+      "images/wiki/dong-hanh-ss/img-16.webp"
+    ],
+    "imgsCount": 1,
+    "iframes": [],
+    "expanded": false,
+    "blocks": [
+      {
+        "type": "img",
+        "src": "images/wiki/dong-hanh-ss/img-16.webp",
+        "alt": "Deidara"
+      },
+      {
+        "type": "heading",
+        "text": "KỸ NĂNG"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 1"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu :3 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Gây 156% công tuyệt kỹ , tấn công liên kích 3 lần mỗi lần gây 35% st."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 19 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 2"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu :4 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Gây 204% công tuyệt kỹ , Tất sát +2000 trong 1 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 25 chakra ."
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 3"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu :5 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Gây 289% công tuyệt kỹ , tất sát +3000 trong 1 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 55 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 4(bị động)"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu:1 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Khi chết phát nổ gây 500% công tk thành st."
+      },
+      {
+        "type": "text",
+        "text": "Tỉ lệ:47%"
+      },
+      {
+        "type": "heading",
+        "text": "THIÊN PHÚ"
+      },
+      {
+        "type": "text",
+        "text": "3. Nhẫn, thể, ảo + 25%"
+      },
+      {
+        "type": "text",
+        "text": "4.Tài năng + 25% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)"
+      },
+      {
+        "type": "text",
+        "text": "HP + 12%"
+      },
+      {
+        "type": "text",
+        "text": "Chakra+65"
+      },
+      {
+        "type": "text",
+        "text": "1. Khi tấn công tăng 650 bạo kích, cộng dồn tối đa 3 lần."
+      },
+      {
+        "type": "text",
+        "text": "2. Lượt thứ 2 chính xác tăng 100% , st gây ra tăng 200%.(1lần/trận)"
+      },
+      {
+        "type": "heading",
+        "text": "Giới thiệu chung"
+      },
+      {
+        "type": "text",
+        "text": "Deidara (SS · nhóm Akatsuki) thuộc hướng build gợi ý: Không có CC (Full Tank)."
+      },
+      {
+        "type": "text",
+        "text": "Lợi thế chi phí: nhóm Akatsuki (SS) KHÔNG tốn Tinh túy lục đạo khi nâng bậc (chỉ cần Danh vọng, Điểm chiêu mộ, Cuộn SS và Thẻ đồng đội S ngẫu nhiên)."
+      },
+      {
+        "type": "heading",
+        "text": "Ưu điểm"
+      },
+      {
+        "type": "text",
+        "text": "Có kỹ năng nhiều hit liên kích — tương tác tốt với đồ Ảo 90 (hút máu theo liên kích)."
+      },
+      {
+        "type": "text",
+        "text": "Dễ nâng bậc hơn SS thường vì thuộc nhóm Akatsuki (không tốn Tinh túy lục đạo)."
+      },
+      {
+        "type": "heading",
+        "text": "Nhược điểm"
+      },
+      {
+        "type": "text",
+        "text": "Không có hoặc rất ít hiệu ứng khống chế cứng (CC) để khóa đối thủ."
+      },
+      {
+        "type": "text",
+        "text": "Thiếu hồi phục trực tiếp nên cần trang bị Ảo 90 hoặc đồng đội/pet hỗ trợ."
+      },
+      {
+        "type": "text",
+        "text": "Ở meta cuối game thường thua thiệt về trần chỉ số so với nhóm SSS (+50% Tài năng, +40% HP)."
+      },
+      {
+        "type": "heading",
+        "text": "Lối chơi & Cách build"
+      },
+      {
+        "type": "text",
+        "text": "Định hướng: Không có CC (Full Tank)."
+      },
+      {
+        "type": "text",
+        "text": "Trang bị Lục Đạo gợi ý (không có CC): 1 Gama 50, 3 Nhẫn 90, 1 Ảo 90 (tối ưu sát thương và hút máu khi đánh dài hơi)."
+      },
+      {
+        "type": "text",
+        "text": "Vũ khí (Thất Kiếm): Kabutowari (Cây Phá Kích) hoặc VIP 9 (dame đốt cho trận đấu dài hơi)."
+      },
+      {
+        "type": "text",
+        "text": "Đá quý: Máu (HP), Dẻo dai, Chính xác, Phòng TK, Phá kích, Chống đỡ (ưu tiên set Chống đỡ 10)."
+      }
+    ]
+  },
+  {
+    "id": "p74",
+    "slug": "phân-tích-đồng-hành/phân-tích-tobi",
+    "category": "analysis",
+    "depth": 2,
+    "title": "Phân Tích Tobi",
+    "url": "",
+    "bodyText": "KỸ NĂNG\nKỹ năng 1\nHồi chiêu :4 hiệp\nGây 124% công tuyệt kỹ , tăng st hiệp sau lên 33%.\nTiêu hao : 15 chakra\nKỹ năng 2\nHồi chiêu :4 hiệp\nGây 204% công tuyệt kỹ , tăng st hiệp sau lên 33%.\nTiêu hao : 25 chakra\nKỹ năng 3(bị động)\nKhông nhận st và hồi 1 máu :))\nKỹ năng 4\nHồi chiêu :6 hiệp\nGây 337% công tuyệt kỹ , khiến kẻ địch mất 48% chakra hiện tại\nTiêu hao : 85 chakra\nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 20%\n4.Tài năng + 25% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP + 12%\nChakra+65\n1. Khi bắt đầu trận nhận 1 trong 2 hiệu ứng : tăng 15% công hp hoặc tăng 15% phòng hp trong 3 hiệp. *\n2. Né tránh +200 ( tối đa 2000) với mỗi 10% HP mất đi.\nGiới thiệu chung\nTobi (SS · nhóm Akatsuki) thuộc hướng build gợi ý: Không có CC (Full Tank).\nLợi thế chi phí: nhóm Akatsuki (SS) KHÔNG tốn Tinh túy lục đạo khi nâng bậc (chỉ cần Danh vọng, Điểm chiêu mộ, Cuộn SS và Thẻ đồng đội S ngẫu nhiên).\nƯu điểm\nDễ nâng bậc hơn SS thường vì thuộc nhóm Akatsuki (không tốn Tinh túy lục đạo).\nNhược điểm\nKhông có hoặc rất ít hiệu ứng khống chế cứng (CC) để khóa đối thủ.\nThiếu hồi phục trực tiếp nên cần trang bị Ảo 90 hoặc đồng đội/pet hỗ trợ.\nỞ meta cuối game thường thua thiệt về trần chỉ số so với nhóm SSS (+50% Tài năng, +40% HP).\nLối chơi & Cách build\nĐịnh hướng: Không có CC (Full Tank).\nTrang bị Lục Đạo gợi ý (không có CC): 1 Gama 50, 3 Nhẫn 90, 1 Ảo 90 (tối ưu sát thương và hút máu khi đánh dài hơi).\nVũ khí (Thất Kiếm): Kabutowari (Cây Phá Kích) hoặc VIP 9 (dame đốt cho trận đấu dài hơi).\nĐá quý: Máu (HP), Dẻo dai, Chính xác, Phòng TK, Phá kích, Chống đỡ (ưu tiên set Chống đỡ 10).",
+    "headings": [
+      "KỸ NĂNG",
+      "THIÊN PHÚ",
+      "Giới thiệu chung",
+      "Ưu điểm",
+      "Nhược điểm",
+      "Lối chơi & Cách build"
+    ],
+    "tables": [],
+    "contentLinks": [
+      {
+        "href": "#p40",
+        "text": "Build Đồng hành"
+      },
+      {
+        "href": "#p40b",
+        "text": "Tính Build & Ghép cặp Đồng hành"
+      },
+      {
+        "href": "#p40c",
+        "text": "Tier List Đồng Hành"
+      },
+      {
+        "href": "#p32",
+        "text": "SHOP LVL 100 (Thất Kiếm)"
+      }
+    ],
+    "imgs": [
+      "images/wiki/dong-hanh-ss/img-17.webp"
+    ],
+    "imgsCount": 1,
+    "iframes": [],
+    "expanded": false,
+    "blocks": [
+      {
+        "type": "img",
+        "src": "images/wiki/dong-hanh-ss/img-17.webp",
+        "alt": "Tobi"
+      },
+      {
+        "type": "heading",
+        "text": "KỸ NĂNG"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 1"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu :4 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Gây 124% công tuyệt kỹ , tăng st hiệp sau lên 33%."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 15 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 2"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu :4 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Gây 204% công tuyệt kỹ , tăng st hiệp sau lên 33%."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 25 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 3(bị động)"
+      },
+      {
+        "type": "text",
+        "text": "Không nhận st và hồi 1 máu :))"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 4"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu :6 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Gây 337% công tuyệt kỹ , khiến kẻ địch mất 48% chakra hiện tại"
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 85 chakra"
+      },
+      {
+        "type": "heading",
+        "text": "THIÊN PHÚ"
+      },
+      {
+        "type": "text",
+        "text": "3. Nhẫn, thể, ảo + 20%"
+      },
+      {
+        "type": "text",
+        "text": "4.Tài năng + 25% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)"
+      },
+      {
+        "type": "text",
+        "text": "HP + 12%"
+      },
+      {
+        "type": "text",
+        "text": "Chakra+65"
+      },
+      {
+        "type": "text",
+        "text": "1. Khi bắt đầu trận nhận 1 trong 2 hiệu ứng : tăng 15% công hp hoặc tăng 15% phòng hp trong 3 hiệp. *"
+      },
+      {
+        "type": "text",
+        "text": "2. Né tránh +200 ( tối đa 2000) với mỗi 10% HP mất đi."
+      },
+      {
+        "type": "heading",
+        "text": "Giới thiệu chung"
+      },
+      {
+        "type": "text",
+        "text": "Tobi (SS · nhóm Akatsuki) thuộc hướng build gợi ý: Không có CC (Full Tank)."
+      },
+      {
+        "type": "text",
+        "text": "Lợi thế chi phí: nhóm Akatsuki (SS) KHÔNG tốn Tinh túy lục đạo khi nâng bậc (chỉ cần Danh vọng, Điểm chiêu mộ, Cuộn SS và Thẻ đồng đội S ngẫu nhiên)."
+      },
+      {
+        "type": "heading",
+        "text": "Ưu điểm"
+      },
+      {
+        "type": "text",
+        "text": "Dễ nâng bậc hơn SS thường vì thuộc nhóm Akatsuki (không tốn Tinh túy lục đạo)."
+      },
+      {
+        "type": "heading",
+        "text": "Nhược điểm"
+      },
+      {
+        "type": "text",
+        "text": "Không có hoặc rất ít hiệu ứng khống chế cứng (CC) để khóa đối thủ."
+      },
+      {
+        "type": "text",
+        "text": "Thiếu hồi phục trực tiếp nên cần trang bị Ảo 90 hoặc đồng đội/pet hỗ trợ."
+      },
+      {
+        "type": "text",
+        "text": "Ở meta cuối game thường thua thiệt về trần chỉ số so với nhóm SSS (+50% Tài năng, +40% HP)."
+      },
+      {
+        "type": "heading",
+        "text": "Lối chơi & Cách build"
+      },
+      {
+        "type": "text",
+        "text": "Định hướng: Không có CC (Full Tank)."
+      },
+      {
+        "type": "text",
+        "text": "Trang bị Lục Đạo gợi ý (không có CC): 1 Gama 50, 3 Nhẫn 90, 1 Ảo 90 (tối ưu sát thương và hút máu khi đánh dài hơi)."
+      },
+      {
+        "type": "text",
+        "text": "Vũ khí (Thất Kiếm): Kabutowari (Cây Phá Kích) hoặc VIP 9 (dame đốt cho trận đấu dài hơi)."
+      },
+      {
+        "type": "text",
+        "text": "Đá quý: Máu (HP), Dẻo dai, Chính xác, Phòng TK, Phá kích, Chống đỡ (ưu tiên set Chống đỡ 10)."
+      }
+    ]
+  },
+  {
+    "id": "p75",
+    "slug": "phân-tích-đồng-hành/phân-tích-konan",
+    "category": "analysis",
+    "depth": 2,
+    "title": "Phân Tích Konan",
+    "url": "",
+    "bodyText": "KỸ NĂNG\nKỹ năng 1\nHồi chiêu :3 hiệp\nGây 156% công tuyệt kỹ , tấn công liên kích 3 lần mỗi lần gây 35% st, né tránh của kẻ địch -10k trong 1 hiệp.\nTiêu hao : 15 chakra\nKỹ năng 2\nHồi chiêu :4 hiệp\nGây 204% công tuyệt kỹ , 34% choáng kẻ địch 1 hiệp.\nTiêu hao : 25 chakra\nKỹ năng 3\nHồi chiêu :5 hiệp\nGây 289% công tuyệt kỹ , tấn công liên kích 4 lần mỗi lần gây 30% st\nTiêu hao : 55 chakra\nKỹ năng 4\nHồi chiêu :6 hiệp\nGây 337% công tuyệt kỹ , tấn công liên kích 5 lần mỗi lần gây 25% st, tăng 2000 bạo kích cho bản thân trong 3 hiệp.\nTiêu hao : 85 chakra\nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 20%\n4.Tài năng + 25% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP + 12%\nChakra+65\n1. Dùng kỹ năng sẽ tăng chính xác và né tránh 300 mỗi lần. Cộng dồn 10 lần.Có hiệu quả với tất cả đồng hành.\n2. Vô hiệu hóa né tránh của đối thủ, gây st mọi lúc. Thời gian duy trì 5 hiệp.\nGiới thiệu chung\nKonan (SS · nhóm Akatsuki) thuộc hướng build gợi ý: Tank Dame / Cân bằng có CC.\nLợi thế chi phí: nhóm Akatsuki (SS) KHÔNG tốn Tinh túy lục đạo khi nâng bậc (chỉ cần Danh vọng, Điểm chiêu mộ, Cuộn SS và Thẻ đồng đội S ngẫu nhiên).\nƯu điểm\nSở hữu hiệu ứng khống chế (choáng) giúp kiểm soát nhịp đấu PvP.\nCó kỹ năng nhiều hit liên kích — tương tác tốt với đồ Ảo 90 (hút máu theo liên kích).\nDễ nâng bậc hơn SS thường vì thuộc nhóm Akatsuki (không tốn Tinh túy lục đạo).\nNhược điểm\nThiếu hồi phục trực tiếp nên cần trang bị Ảo 90 hoặc đồng đội/pet hỗ trợ.\nỞ meta cuối game thường thua thiệt về trần chỉ số so với nhóm SSS (+50% Tài năng, +40% HP).\nLối chơi & Cách build\nĐịnh hướng: Tank Dame / Cân bằng có CC.\nTrang bị Lục Đạo gợi ý: 1 Gama 50, 1 Nhẫn 90, 1 Thể 90; 2 món phụ tùy chọn Ảo 90 (nếu nhiều liên kích), Sên 50 (nếu full dame/bạo) hoặc Máu/Phòng TK 120.\nVũ khí (Thất Kiếm): Thể 9x (ưu tiên CC), Hiramekarei (dame ổn định), Kabutowari (phá bị động) hoặc VIP 9 (đốt máu).\nĐá quý: Công TK / Máu (HP), Dẻo dai, Tốc đánh (hoặc Phòng TK), Chính xác, Phá kích, Bạo kích.",
+    "headings": [
+      "KỸ NĂNG",
+      "THIÊN PHÚ",
+      "Giới thiệu chung",
+      "Ưu điểm",
+      "Nhược điểm",
+      "Lối chơi & Cách build"
+    ],
+    "tables": [],
+    "contentLinks": [
+      {
+        "href": "#p40",
+        "text": "Build Đồng hành"
+      },
+      {
+        "href": "#p40b",
+        "text": "Tính Build & Ghép cặp Đồng hành"
+      },
+      {
+        "href": "#p40c",
+        "text": "Tier List Đồng Hành"
+      },
+      {
+        "href": "#p32",
+        "text": "SHOP LVL 100 (Thất Kiếm)"
+      }
+    ],
+    "imgs": [
+      "images/wiki/dong-hanh-ss/img-19.webp"
+    ],
+    "imgsCount": 1,
+    "iframes": [],
+    "expanded": false,
+    "blocks": [
+      {
+        "type": "img",
+        "src": "images/wiki/dong-hanh-ss/img-19.webp",
+        "alt": "Konan"
+      },
+      {
+        "type": "heading",
+        "text": "KỸ NĂNG"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 1"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu :3 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Gây 156% công tuyệt kỹ , tấn công liên kích 3 lần mỗi lần gây 35% st, né tránh của kẻ địch -10k trong 1 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 15 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 2"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu :4 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Gây 204% công tuyệt kỹ , 34% choáng kẻ địch 1 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 25 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 3"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu :5 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Gây 289% công tuyệt kỹ , tấn công liên kích 4 lần mỗi lần gây 30% st"
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 55 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 4"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu :6 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Gây 337% công tuyệt kỹ , tấn công liên kích 5 lần mỗi lần gây 25% st, tăng 2000 bạo kích cho bản thân trong 3 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 85 chakra"
+      },
+      {
+        "type": "heading",
+        "text": "THIÊN PHÚ"
+      },
+      {
+        "type": "text",
+        "text": "3. Nhẫn, thể, ảo + 20%"
+      },
+      {
+        "type": "text",
+        "text": "4.Tài năng + 25% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)"
+      },
+      {
+        "type": "text",
+        "text": "HP + 12%"
+      },
+      {
+        "type": "text",
+        "text": "Chakra+65"
+      },
+      {
+        "type": "text",
+        "text": "1. Dùng kỹ năng sẽ tăng chính xác và né tránh 300 mỗi lần. Cộng dồn 10 lần.Có hiệu quả với tất cả đồng hành."
+      },
+      {
+        "type": "text",
+        "text": "2. Vô hiệu hóa né tránh của đối thủ, gây st mọi lúc. Thời gian duy trì 5 hiệp."
+      },
+      {
+        "type": "heading",
+        "text": "Giới thiệu chung"
+      },
+      {
+        "type": "text",
+        "text": "Konan (SS · nhóm Akatsuki) thuộc hướng build gợi ý: Tank Dame / Cân bằng có CC."
+      },
+      {
+        "type": "text",
+        "text": "Lợi thế chi phí: nhóm Akatsuki (SS) KHÔNG tốn Tinh túy lục đạo khi nâng bậc (chỉ cần Danh vọng, Điểm chiêu mộ, Cuộn SS và Thẻ đồng đội S ngẫu nhiên)."
+      },
+      {
+        "type": "heading",
+        "text": "Ưu điểm"
+      },
+      {
+        "type": "text",
+        "text": "Sở hữu hiệu ứng khống chế (choáng) giúp kiểm soát nhịp đấu PvP."
+      },
+      {
+        "type": "text",
+        "text": "Có kỹ năng nhiều hit liên kích — tương tác tốt với đồ Ảo 90 (hút máu theo liên kích)."
+      },
+      {
+        "type": "text",
+        "text": "Dễ nâng bậc hơn SS thường vì thuộc nhóm Akatsuki (không tốn Tinh túy lục đạo)."
+      },
+      {
+        "type": "heading",
+        "text": "Nhược điểm"
+      },
+      {
+        "type": "text",
+        "text": "Thiếu hồi phục trực tiếp nên cần trang bị Ảo 90 hoặc đồng đội/pet hỗ trợ."
+      },
+      {
+        "type": "text",
+        "text": "Ở meta cuối game thường thua thiệt về trần chỉ số so với nhóm SSS (+50% Tài năng, +40% HP)."
+      },
+      {
+        "type": "heading",
+        "text": "Lối chơi & Cách build"
+      },
+      {
+        "type": "text",
+        "text": "Định hướng: Tank Dame / Cân bằng có CC."
+      },
+      {
+        "type": "text",
+        "text": "Trang bị Lục Đạo gợi ý: 1 Gama 50, 1 Nhẫn 90, 1 Thể 90; 2 món phụ tùy chọn Ảo 90 (nếu nhiều liên kích), Sên 50 (nếu full dame/bạo) hoặc Máu/Phòng TK 120."
+      },
+      {
+        "type": "text",
+        "text": "Vũ khí (Thất Kiếm): Thể 9x (ưu tiên CC), Hiramekarei (dame ổn định), Kabutowari (phá bị động) hoặc VIP 9 (đốt máu)."
+      },
+      {
+        "type": "text",
+        "text": "Đá quý: Công TK / Máu (HP), Dẻo dai, Tốc đánh (hoặc Phòng TK), Chính xác, Phá kích, Bạo kích."
+      }
+    ]
+  },
+  {
+    "id": "p76",
+    "slug": "phân-tích-đồng-hành/phân-tích-kisame",
+    "category": "analysis",
+    "depth": 2,
+    "title": "Phân Tích Kisame",
+    "url": "",
+    "bodyText": "KỸ NĂNG\nKỹ năng 1\nHồi chiêu :3 hiệp\nGây 156% công tuyệt kỹ.\nTiêu hao : 15 chakra\nKỹ năng 2\nHồi chiêu :4 hiệp\nGây 204% công tuyệt kỹ , 34% choáng kẻ địch trong 1 hiệp.\nTiêu hao : 25 chakra\nKỹ năng 3\nHồi chiêu :5 hiệp\nGây 289% công tuyệt kỹ , tấn công liên kích 4 lần mỗi lần gây 30% st, phản lại 20% st trong 1 hiệp.\nTiêu hao : 55 chakra\nKỹ năng 4\nHồi chiêu :6 hiệp\nGây 337% công tuyệt kỹ ,hấp thụ 68 chakra của kẻ địch\nTiêu hao : 85 chakra\nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 20%\n4.Tài năng + 25% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP + 12%\nChakra+65\n1. Dùng kỹ năng sẽ tăng chính xác 150 mỗi lần. Cộng dồn 10 lần.Có hiệu quả với tất cả đồng hành.\n2. Tăng 20% HP tối đa, tự động hồi 15 chakra mỗi lượt.\nGiới thiệu chung\nKisame (SS · nhóm Akatsuki) thuộc hướng build gợi ý: Tank Dame / Cân bằng có CC.\nLợi thế chi phí: nhóm Akatsuki (SS) KHÔNG tốn Tinh túy lục đạo khi nâng bậc (chỉ cần Danh vọng, Điểm chiêu mộ, Cuộn SS và Thẻ đồng đội S ngẫu nhiên).\nƯu điểm\nSở hữu hiệu ứng khống chế (choáng) giúp kiểm soát nhịp đấu PvP.\nCó cơ chế phản sát thương gây áp lực ngược lại lên tướng Full DPS.\nCó kỹ năng nhiều hit liên kích — tương tác tốt với đồ Ảo 90 (hút máu theo liên kích).\nDễ nâng bậc hơn SS thường vì thuộc nhóm Akatsuki (không tốn Tinh túy lục đạo).\nNhược điểm\nThiếu hồi phục trực tiếp nên cần trang bị Ảo 90 hoặc đồng đội/pet hỗ trợ.\nỞ meta cuối game thường thua thiệt về trần chỉ số so với nhóm SSS (+50% Tài năng, +40% HP).\nLối chơi & Cách build\nĐịnh hướng: Tank Dame / Cân bằng có CC.\nTrang bị Lục Đạo gợi ý: 1 Gama 50, 1 Nhẫn 90, 1 Thể 90; 2 món phụ tùy chọn Ảo 90 (nếu nhiều liên kích), Sên 50 (nếu full dame/bạo) hoặc Máu/Phòng TK 120.\nVũ khí (Thất Kiếm): Thể 9x (ưu tiên CC), Hiramekarei (dame ổn định), Kabutowari (phá bị động) hoặc VIP 9 (đốt máu).\nĐá quý: Công TK / Máu (HP), Dẻo dai, Tốc đánh (hoặc Phòng TK), Chính xác, Phá kích, Bạo kích.",
+    "headings": [
+      "KỸ NĂNG",
+      "THIÊN PHÚ",
+      "Giới thiệu chung",
+      "Ưu điểm",
+      "Nhược điểm",
+      "Lối chơi & Cách build"
+    ],
+    "tables": [],
+    "contentLinks": [
+      {
+        "href": "#p40",
+        "text": "Build Đồng hành"
+      },
+      {
+        "href": "#p40b",
+        "text": "Tính Build & Ghép cặp Đồng hành"
+      },
+      {
+        "href": "#p40c",
+        "text": "Tier List Đồng Hành"
+      },
+      {
+        "href": "#p32",
+        "text": "SHOP LVL 100 (Thất Kiếm)"
+      }
+    ],
+    "imgs": [
+      "images/wiki/dong-hanh-ss/img-20.webp"
+    ],
+    "imgsCount": 1,
+    "iframes": [],
+    "expanded": false,
+    "blocks": [
+      {
+        "type": "img",
+        "src": "images/wiki/dong-hanh-ss/img-20.webp",
+        "alt": "Kisame"
+      },
+      {
+        "type": "heading",
+        "text": "KỸ NĂNG"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 1"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu :3 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Gây 156% công tuyệt kỹ."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 15 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 2"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu :4 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Gây 204% công tuyệt kỹ , 34% choáng kẻ địch trong 1 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 25 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 3"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu :5 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Gây 289% công tuyệt kỹ , tấn công liên kích 4 lần mỗi lần gây 30% st, phản lại 20% st trong 1 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 55 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 4"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu :6 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Gây 337% công tuyệt kỹ ,hấp thụ 68 chakra của kẻ địch"
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 85 chakra"
+      },
+      {
+        "type": "heading",
+        "text": "THIÊN PHÚ"
+      },
+      {
+        "type": "text",
+        "text": "3. Nhẫn, thể, ảo + 20%"
+      },
+      {
+        "type": "text",
+        "text": "4.Tài năng + 25% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)"
+      },
+      {
+        "type": "text",
+        "text": "HP + 12%"
+      },
+      {
+        "type": "text",
+        "text": "Chakra+65"
+      },
+      {
+        "type": "text",
+        "text": "1. Dùng kỹ năng sẽ tăng chính xác 150 mỗi lần. Cộng dồn 10 lần.Có hiệu quả với tất cả đồng hành."
+      },
+      {
+        "type": "text",
+        "text": "2. Tăng 20% HP tối đa, tự động hồi 15 chakra mỗi lượt."
+      },
+      {
+        "type": "heading",
+        "text": "Giới thiệu chung"
+      },
+      {
+        "type": "text",
+        "text": "Kisame (SS · nhóm Akatsuki) thuộc hướng build gợi ý: Tank Dame / Cân bằng có CC."
+      },
+      {
+        "type": "text",
+        "text": "Lợi thế chi phí: nhóm Akatsuki (SS) KHÔNG tốn Tinh túy lục đạo khi nâng bậc (chỉ cần Danh vọng, Điểm chiêu mộ, Cuộn SS và Thẻ đồng đội S ngẫu nhiên)."
+      },
+      {
+        "type": "heading",
+        "text": "Ưu điểm"
+      },
+      {
+        "type": "text",
+        "text": "Sở hữu hiệu ứng khống chế (choáng) giúp kiểm soát nhịp đấu PvP."
+      },
+      {
+        "type": "text",
+        "text": "Có cơ chế phản sát thương gây áp lực ngược lại lên tướng Full DPS."
+      },
+      {
+        "type": "text",
+        "text": "Có kỹ năng nhiều hit liên kích — tương tác tốt với đồ Ảo 90 (hút máu theo liên kích)."
+      },
+      {
+        "type": "text",
+        "text": "Dễ nâng bậc hơn SS thường vì thuộc nhóm Akatsuki (không tốn Tinh túy lục đạo)."
+      },
+      {
+        "type": "heading",
+        "text": "Nhược điểm"
+      },
+      {
+        "type": "text",
+        "text": "Thiếu hồi phục trực tiếp nên cần trang bị Ảo 90 hoặc đồng đội/pet hỗ trợ."
+      },
+      {
+        "type": "text",
+        "text": "Ở meta cuối game thường thua thiệt về trần chỉ số so với nhóm SSS (+50% Tài năng, +40% HP)."
+      },
+      {
+        "type": "heading",
+        "text": "Lối chơi & Cách build"
+      },
+      {
+        "type": "text",
+        "text": "Định hướng: Tank Dame / Cân bằng có CC."
+      },
+      {
+        "type": "text",
+        "text": "Trang bị Lục Đạo gợi ý: 1 Gama 50, 1 Nhẫn 90, 1 Thể 90; 2 món phụ tùy chọn Ảo 90 (nếu nhiều liên kích), Sên 50 (nếu full dame/bạo) hoặc Máu/Phòng TK 120."
+      },
+      {
+        "type": "text",
+        "text": "Vũ khí (Thất Kiếm): Thể 9x (ưu tiên CC), Hiramekarei (dame ổn định), Kabutowari (phá bị động) hoặc VIP 9 (đốt máu)."
+      },
+      {
+        "type": "text",
+        "text": "Đá quý: Công TK / Máu (HP), Dẻo dai, Tốc đánh (hoặc Phòng TK), Chính xác, Phá kích, Bạo kích."
+      }
+    ]
+  },
+  {
+    "id": "p77",
+    "slug": "phân-tích-đồng-hành/phân-tích-uchiha-itachi",
+    "category": "analysis",
+    "depth": 2,
+    "title": "Phân Tích Uchiha Itachi",
+    "url": "",
+    "bodyText": "KỸ NĂNG\nKỹ năng 1\nHồi chiêu :3 hiệp\nGây 156% công tuyệt kỹ.\nTiêu hao : 15 chakra\nKỹ năng 2\nHồi chiêu :4 hiệp\nGây 204% công tuyệt kỹ , giảm 50 chakra của kẻ địch, kháng khống chế +50% trong 5 hiệp.\nTiêu hao : 25 chakra\nKỹ năng 3\nHồi chiêu :5 hiệp\nGây 289% công tuyệt kỹ , 38% câm lặng kẻ địch trong 2 hiệp, kẻ địch bị đốt máu 10% HP trong 1 hiệp.\nTiêu hao : 55 chakra\nKỹ năng 4\nHồi chiêu :6 hiệp\nGây 337% công tuyệt kỹ ,bỏ qua né tránh và chống đỡ của đối thủ , 50% bỏ qua phòng thủ của đối thủ.\nTiêu hao : 85 chakra\nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 30%\n4.Tài năng + 35% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP + 15%\nChakra+85\n1. Mỗi lần dùng kỹ năng tăng 150 né tránh, cộng dồn tối đa 10 lần.\n2. Phòng Nhẫn +30%, tỉ lệ kích hoạt cấm thuật izanagi +25%.\nGiới thiệu chung\nUchiha Itachi (SS · nhóm Akatsuki) thuộc hướng build gợi ý: Tank Dame / Cân bằng có CC.\nLợi thế chi phí: nhóm Akatsuki (SS) KHÔNG tốn Tinh túy lục đạo khi nâng bậc (chỉ cần Danh vọng, Điểm chiêu mộ, Cuộn SS và Thẻ đồng đội S ngẫu nhiên).\nƯu điểm\nSở hữu hiệu ứng khống chế (câm lặng) giúp kiểm soát nhịp đấu PvP.\nCó sát thương theo thời gian (đốt/bỏng/chảy máu/độc), rất hữu ích khi gặp kèo Tank máu dày.\nCó kỹ năng nhiều hit liên kích — tương tác tốt với đồ Ảo 90 (hút máu theo liên kích).\nDễ nâng bậc hơn SS thường vì thuộc nhóm Akatsuki (không tốn Tinh túy lục đạo).\nNhược điểm\nThiếu hồi phục trực tiếp nên cần trang bị Ảo 90 hoặc đồng đội/pet hỗ trợ.\nỞ meta cuối game thường thua thiệt về trần chỉ số so với nhóm SSS (+50% Tài năng, +40% HP).\nLối chơi & Cách build\nĐịnh hướng: Tank Dame / Cân bằng có CC.\nTrang bị Lục Đạo gợi ý: 1 Gama 50, 1 Nhẫn 90, 1 Thể 90; 2 món phụ tùy chọn Ảo 90 (nếu nhiều liên kích), Sên 50 (nếu full dame/bạo) hoặc Máu/Phòng TK 120.\nVũ khí (Thất Kiếm): Thể 9x (ưu tiên CC), Hiramekarei (dame ổn định), Kabutowari (phá bị động) hoặc VIP 9 (đốt máu).\nĐá quý: Máu (HP), Dẻo dai, Chính xác, Phòng TK, Phá kích, Chống đỡ (ưu tiên set Chống đỡ 10).",
+    "headings": [
+      "KỸ NĂNG",
+      "THIÊN PHÚ",
+      "Giới thiệu chung",
+      "Ưu điểm",
+      "Nhược điểm",
+      "Lối chơi & Cách build"
+    ],
+    "tables": [],
+    "contentLinks": [
+      {
+        "href": "#p40",
+        "text": "Build Đồng hành"
+      },
+      {
+        "href": "#p40b",
+        "text": "Tính Build & Ghép cặp Đồng hành"
+      },
+      {
+        "href": "#p40c",
+        "text": "Tier List Đồng Hành"
+      },
+      {
+        "href": "#p32",
+        "text": "SHOP LVL 100 (Thất Kiếm)"
+      }
+    ],
+    "imgs": [
+      "images/wiki/dong-hanh-ss/img-21.webp"
+    ],
+    "imgsCount": 1,
+    "iframes": [],
+    "expanded": false,
+    "blocks": [
+      {
+        "type": "img",
+        "src": "images/wiki/dong-hanh-ss/img-21.webp",
+        "alt": "Uchiha Itachi"
+      },
+      {
+        "type": "heading",
+        "text": "KỸ NĂNG"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 1"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu :3 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Gây 156% công tuyệt kỹ."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 15 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 2"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu :4 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Gây 204% công tuyệt kỹ , giảm 50 chakra của kẻ địch, kháng khống chế +50% trong 5 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 25 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 3"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu :5 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Gây 289% công tuyệt kỹ , 38% câm lặng kẻ địch trong 2 hiệp, kẻ địch bị đốt máu 10% HP trong 1 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 55 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 4"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu :6 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Gây 337% công tuyệt kỹ ,bỏ qua né tránh và chống đỡ của đối thủ , 50% bỏ qua phòng thủ của đối thủ."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 85 chakra"
+      },
+      {
+        "type": "heading",
+        "text": "THIÊN PHÚ"
+      },
+      {
+        "type": "text",
+        "text": "3. Nhẫn, thể, ảo + 30%"
+      },
+      {
+        "type": "text",
+        "text": "4.Tài năng + 35% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)"
+      },
+      {
+        "type": "text",
+        "text": "HP + 15%"
+      },
+      {
+        "type": "text",
+        "text": "Chakra+85"
+      },
+      {
+        "type": "text",
+        "text": "1. Mỗi lần dùng kỹ năng tăng 150 né tránh, cộng dồn tối đa 10 lần."
+      },
+      {
+        "type": "text",
+        "text": "2. Phòng Nhẫn +30%, tỉ lệ kích hoạt cấm thuật izanagi +25%."
+      },
+      {
+        "type": "heading",
+        "text": "Giới thiệu chung"
+      },
+      {
+        "type": "text",
+        "text": "Uchiha Itachi (SS · nhóm Akatsuki) thuộc hướng build gợi ý: Tank Dame / Cân bằng có CC."
+      },
+      {
+        "type": "text",
+        "text": "Lợi thế chi phí: nhóm Akatsuki (SS) KHÔNG tốn Tinh túy lục đạo khi nâng bậc (chỉ cần Danh vọng, Điểm chiêu mộ, Cuộn SS và Thẻ đồng đội S ngẫu nhiên)."
+      },
+      {
+        "type": "heading",
+        "text": "Ưu điểm"
+      },
+      {
+        "type": "text",
+        "text": "Sở hữu hiệu ứng khống chế (câm lặng) giúp kiểm soát nhịp đấu PvP."
+      },
+      {
+        "type": "text",
+        "text": "Có sát thương theo thời gian (đốt/bỏng/chảy máu/độc), rất hữu ích khi gặp kèo Tank máu dày."
+      },
+      {
+        "type": "text",
+        "text": "Có kỹ năng nhiều hit liên kích — tương tác tốt với đồ Ảo 90 (hút máu theo liên kích)."
+      },
+      {
+        "type": "text",
+        "text": "Dễ nâng bậc hơn SS thường vì thuộc nhóm Akatsuki (không tốn Tinh túy lục đạo)."
+      },
+      {
+        "type": "heading",
+        "text": "Nhược điểm"
+      },
+      {
+        "type": "text",
+        "text": "Thiếu hồi phục trực tiếp nên cần trang bị Ảo 90 hoặc đồng đội/pet hỗ trợ."
+      },
+      {
+        "type": "text",
+        "text": "Ở meta cuối game thường thua thiệt về trần chỉ số so với nhóm SSS (+50% Tài năng, +40% HP)."
+      },
+      {
+        "type": "heading",
+        "text": "Lối chơi & Cách build"
+      },
+      {
+        "type": "text",
+        "text": "Định hướng: Tank Dame / Cân bằng có CC."
+      },
+      {
+        "type": "text",
+        "text": "Trang bị Lục Đạo gợi ý: 1 Gama 50, 1 Nhẫn 90, 1 Thể 90; 2 món phụ tùy chọn Ảo 90 (nếu nhiều liên kích), Sên 50 (nếu full dame/bạo) hoặc Máu/Phòng TK 120."
+      },
+      {
+        "type": "text",
+        "text": "Vũ khí (Thất Kiếm): Thể 9x (ưu tiên CC), Hiramekarei (dame ổn định), Kabutowari (phá bị động) hoặc VIP 9 (đốt máu)."
+      },
+      {
+        "type": "text",
+        "text": "Đá quý: Máu (HP), Dẻo dai, Chính xác, Phòng TK, Phá kích, Chống đỡ (ưu tiên set Chống đỡ 10)."
+      }
+    ]
+  },
+  {
+    "id": "p78",
+    "slug": "phân-tích-đồng-hành/phân-tích-zetsu",
+    "category": "analysis",
+    "depth": 2,
+    "title": "Phân Tích Zetsu",
+    "url": "",
+    "bodyText": "KỸ NĂNG\nKỹ năng 1\nHồi chiêu :3 hiệp\nGây 156% công tuyệt kỹ. Chính xác bản thân +10k 1 hiệp.\nTiêu hao : 15 chakra\nKỹ năng 2\nHồi chiêu :3 hiệp\nGây 156% công tuyệt kỹ. Chính xác bản thân +10k 1 hiệp.\nTiêu hao : 15 chakra\nKỹ năng 3\nHồi chiêu :5 hiệp\nGây 289% công tuyệt kỹ , tấn công 2 lần mỗi lần gây 55% st, né tránh bản thân +10k trong 1 hiệp.\nTiêu hao : 55 chakra\nKỹ năng 4\nHồi chiêu :6 hiệp\nGây 337% công tuyệt kỹ ,tấn công 2 lần mỗi lần gây 50% st, hút máu bằng 60% st gây ra.\nTiêu hao : 85 chakra\nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 20%\n4.Tài năng + 25% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP + 12%\nChakra+65\n1. Hồi phục 5% HP tối đa mỗi lượt\n2. Phản lại hiệu ứng khống chế lên đối thủ ( trừ câm lặng).\nGiới thiệu chung\nZetsu (SS · nhóm Akatsuki) thuộc hướng build gợi ý: Không có CC (Full Tank).\nLợi thế chi phí: nhóm Akatsuki (SS) KHÔNG tốn Tinh túy lục đạo khi nâng bậc (chỉ cần Danh vọng, Điểm chiêu mộ, Cuộn SS và Thẻ đồng đội S ngẫu nhiên).\nƯu điểm\nSở hữu hiệu ứng khống chế (câm lặng) giúp kiểm soát nhịp đấu PvP.\nCó khả năng hồi phục / hút máu hoặc hồi sinh, tăng sức trụ sân khi đánh kéo dài.\nCó cơ chế phản sát thương gây áp lực ngược lại lên tướng Full DPS.\nCó kỹ năng nhiều hit liên kích — tương tác tốt với đồ Ảo 90 (hút máu theo liên kích).\nDễ nâng bậc hơn SS thường vì thuộc nhóm Akatsuki (không tốn Tinh túy lục đạo).\nNhược điểm\nỞ meta cuối game thường thua thiệt về trần chỉ số so với nhóm SSS (+50% Tài năng, +40% HP).\nLối chơi & Cách build\nĐịnh hướng: Không có CC (Full Tank).\nTrang bị Lục Đạo gợi ý: 1 Gama 50, 1 Nhẫn 90, 1 Thể 90; 2 món phụ tùy chọn Ảo 90 (nếu nhiều liên kích), Sên 50 (nếu full dame/bạo) hoặc Máu/Phòng TK 120.\nVũ khí (Thất Kiếm): Thể 9x (ưu tiên CC), Hiramekarei (dame ổn định), Kabutowari (phá bị động) hoặc VIP 9 (đốt máu).\nĐá quý: Công TK / Máu (HP), Dẻo dai, Tốc đánh (hoặc Phòng TK), Chính xác, Phá kích, Bạo kích.",
+    "headings": [
+      "KỸ NĂNG",
+      "THIÊN PHÚ",
+      "Giới thiệu chung",
+      "Ưu điểm",
+      "Nhược điểm",
+      "Lối chơi & Cách build"
+    ],
+    "tables": [],
+    "contentLinks": [
+      {
+        "href": "#p40",
+        "text": "Build Đồng hành"
+      },
+      {
+        "href": "#p40b",
+        "text": "Tính Build & Ghép cặp Đồng hành"
+      },
+      {
+        "href": "#p40c",
+        "text": "Tier List Đồng Hành"
+      },
+      {
+        "href": "#p32",
+        "text": "SHOP LVL 100 (Thất Kiếm)"
+      }
+    ],
+    "imgs": [
+      "images/wiki/dong-hanh-ss/img-22.webp"
+    ],
+    "imgsCount": 1,
+    "iframes": [],
+    "expanded": false,
+    "blocks": [
+      {
+        "type": "img",
+        "src": "images/wiki/dong-hanh-ss/img-22.webp",
+        "alt": "Zetsu"
+      },
+      {
+        "type": "heading",
+        "text": "KỸ NĂNG"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 1"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu :3 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Gây 156% công tuyệt kỹ. Chính xác bản thân +10k 1 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 15 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 2"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu :3 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Gây 156% công tuyệt kỹ. Chính xác bản thân +10k 1 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 15 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 3"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu :5 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Gây 289% công tuyệt kỹ , tấn công 2 lần mỗi lần gây 55% st, né tránh bản thân +10k trong 1 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 55 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 4"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu :6 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Gây 337% công tuyệt kỹ ,tấn công 2 lần mỗi lần gây 50% st, hút máu bằng 60% st gây ra."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 85 chakra"
+      },
+      {
+        "type": "heading",
+        "text": "THIÊN PHÚ"
+      },
+      {
+        "type": "text",
+        "text": "3. Nhẫn, thể, ảo + 20%"
+      },
+      {
+        "type": "text",
+        "text": "4.Tài năng + 25% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)"
+      },
+      {
+        "type": "text",
+        "text": "HP + 12%"
+      },
+      {
+        "type": "text",
+        "text": "Chakra+65"
+      },
+      {
+        "type": "text",
+        "text": "1. Hồi phục 5% HP tối đa mỗi lượt"
+      },
+      {
+        "type": "text",
+        "text": "2. Phản lại hiệu ứng khống chế lên đối thủ ( trừ câm lặng)."
+      },
+      {
+        "type": "heading",
+        "text": "Giới thiệu chung"
+      },
+      {
+        "type": "text",
+        "text": "Zetsu (SS · nhóm Akatsuki) thuộc hướng build gợi ý: Không có CC (Full Tank)."
+      },
+      {
+        "type": "text",
+        "text": "Lợi thế chi phí: nhóm Akatsuki (SS) KHÔNG tốn Tinh túy lục đạo khi nâng bậc (chỉ cần Danh vọng, Điểm chiêu mộ, Cuộn SS và Thẻ đồng đội S ngẫu nhiên)."
+      },
+      {
+        "type": "heading",
+        "text": "Ưu điểm"
+      },
+      {
+        "type": "text",
+        "text": "Sở hữu hiệu ứng khống chế (câm lặng) giúp kiểm soát nhịp đấu PvP."
+      },
+      {
+        "type": "text",
+        "text": "Có khả năng hồi phục / hút máu hoặc hồi sinh, tăng sức trụ sân khi đánh kéo dài."
+      },
+      {
+        "type": "text",
+        "text": "Có cơ chế phản sát thương gây áp lực ngược lại lên tướng Full DPS."
+      },
+      {
+        "type": "text",
+        "text": "Có kỹ năng nhiều hit liên kích — tương tác tốt với đồ Ảo 90 (hút máu theo liên kích)."
+      },
+      {
+        "type": "text",
+        "text": "Dễ nâng bậc hơn SS thường vì thuộc nhóm Akatsuki (không tốn Tinh túy lục đạo)."
+      },
+      {
+        "type": "heading",
+        "text": "Nhược điểm"
+      },
+      {
+        "type": "text",
+        "text": "Ở meta cuối game thường thua thiệt về trần chỉ số so với nhóm SSS (+50% Tài năng, +40% HP)."
+      },
+      {
+        "type": "heading",
+        "text": "Lối chơi & Cách build"
+      },
+      {
+        "type": "text",
+        "text": "Định hướng: Không có CC (Full Tank)."
+      },
+      {
+        "type": "text",
+        "text": "Trang bị Lục Đạo gợi ý: 1 Gama 50, 1 Nhẫn 90, 1 Thể 90; 2 món phụ tùy chọn Ảo 90 (nếu nhiều liên kích), Sên 50 (nếu full dame/bạo) hoặc Máu/Phòng TK 120."
+      },
+      {
+        "type": "text",
+        "text": "Vũ khí (Thất Kiếm): Thể 9x (ưu tiên CC), Hiramekarei (dame ổn định), Kabutowari (phá bị động) hoặc VIP 9 (đốt máu)."
+      },
+      {
+        "type": "text",
+        "text": "Đá quý: Công TK / Máu (HP), Dẻo dai, Tốc đánh (hoặc Phòng TK), Chính xác, Phá kích, Bạo kích."
+      }
+    ]
+  },
+  {
+    "id": "p79",
+    "slug": "phân-tích-đồng-hành/phân-tích-sasori",
+    "category": "analysis",
+    "depth": 2,
+    "title": "Phân Tích Sasori",
+    "url": "",
+    "bodyText": "KỸ NĂNG\nKỹ năng 1\nHồi chiêu :3 hiệp\nGây 156% công tuyệt kỹ. Khiến đối thủ dính độc mất 5% HP (tối đa 35k) mỗi hiệp trong 2 hiệp.\nTiêu hao : 15 chakra\nKỹ năng 2\nHồi chiêu :4 hiệp\nGây 204% công tuyệt kỹ. Khiến đối thủ dính độc mất 5% HP (tối đa 30k) mỗi hiệp trong 3 hiệp.\nTiêu hao : 25 chakra\nKỹ năng 3\nHồi chiêu :5 hiệp\nGây 289% công tuyệt kỹ. Khiến đối thủ dính độc mất 5% HP (tối đa 25k) mỗi hiệp trong 4 hiệp.\nTiêu hao : 55 chakra\nKỹ năng 4\nHồi chiêu :6 hiệp\nGây 337% công tuyệt kỹ. Tấn công liên kích 6 lần mỗi lần gây 20% st.\nTiêu hao : 85 chakra\nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 30%\n4.Tài năng + 35% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP + 15%\nChakra+85\n1. Mỗi lượt tăng 5% st gây ra cộng dồn tối đa 3 lần, sau 3 lượt kể từ khi đạt cộng dồn tối đa bắt đầu cộng dồn lại từ đầu. *\n2. Đảo ngược hiệu ứng bị rút máu thành hồi máu cho bản thân.\nGiới thiệu chung\nSasori (SS · nhóm Akatsuki) thuộc hướng build gợi ý: Không có CC (Full Tank).\nLợi thế chi phí: nhóm Akatsuki (SS) KHÔNG tốn Tinh túy lục đạo khi nâng bậc (chỉ cần Danh vọng, Điểm chiêu mộ, Cuộn SS và Thẻ đồng đội S ngẫu nhiên).\nƯu điểm\nCó sát thương theo thời gian (đốt/bỏng/chảy máu/độc), rất hữu ích khi gặp kèo Tank máu dày.\nCó kỹ năng nhiều hit liên kích — tương tác tốt với đồ Ảo 90 (hút máu theo liên kích).\nDễ nâng bậc hơn SS thường vì thuộc nhóm Akatsuki (không tốn Tinh túy lục đạo).\nNhược điểm\nKhông có hoặc rất ít hiệu ứng khống chế cứng (CC) để khóa đối thủ.\nThiếu hồi phục trực tiếp nên cần trang bị Ảo 90 hoặc đồng đội/pet hỗ trợ.\nỞ meta cuối game thường thua thiệt về trần chỉ số so với nhóm SSS (+50% Tài năng, +40% HP).\nLối chơi & Cách build\nĐịnh hướng: Không có CC (Full Tank).\nTrang bị Lục Đạo gợi ý (không có CC): 1 Gama 50, 3 Nhẫn 90, 1 Ảo 90 (tối ưu sát thương và hút máu khi đánh dài hơi).\nVũ khí (Thất Kiếm): Kabutowari (Cây Phá Kích) hoặc VIP 9 (dame đốt cho trận đấu dài hơi).\nĐá quý: Máu (HP), Dẻo dai, Chính xác, Phòng TK, Phá kích, Chống đỡ (ưu tiên set Chống đỡ 10).",
+    "headings": [
+      "KỸ NĂNG",
+      "THIÊN PHÚ",
+      "Giới thiệu chung",
+      "Ưu điểm",
+      "Nhược điểm",
+      "Lối chơi & Cách build"
+    ],
+    "tables": [],
+    "contentLinks": [
+      {
+        "href": "#p40",
+        "text": "Build Đồng hành"
+      },
+      {
+        "href": "#p40b",
+        "text": "Tính Build & Ghép cặp Đồng hành"
+      },
+      {
+        "href": "#p40c",
+        "text": "Tier List Đồng Hành"
+      },
+      {
+        "href": "#p32",
+        "text": "SHOP LVL 100 (Thất Kiếm)"
+      }
+    ],
+    "imgs": [
+      "images/wiki/dong-hanh-ss/img-23.webp"
+    ],
+    "imgsCount": 1,
+    "iframes": [],
+    "expanded": false,
+    "blocks": [
+      {
+        "type": "img",
+        "src": "images/wiki/dong-hanh-ss/img-23.webp",
+        "alt": "Sasori"
+      },
+      {
+        "type": "heading",
+        "text": "KỸ NĂNG"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 1"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu :3 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Gây 156% công tuyệt kỹ. Khiến đối thủ dính độc mất 5% HP (tối đa 35k) mỗi hiệp trong 2 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 15 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 2"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu :4 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Gây 204% công tuyệt kỹ. Khiến đối thủ dính độc mất 5% HP (tối đa 30k) mỗi hiệp trong 3 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 25 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 3"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu :5 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Gây 289% công tuyệt kỹ. Khiến đối thủ dính độc mất 5% HP (tối đa 25k) mỗi hiệp trong 4 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 55 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 4"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu :6 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Gây 337% công tuyệt kỹ. Tấn công liên kích 6 lần mỗi lần gây 20% st."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 85 chakra"
+      },
+      {
+        "type": "heading",
+        "text": "THIÊN PHÚ"
+      },
+      {
+        "type": "text",
+        "text": "3. Nhẫn, thể, ảo + 30%"
+      },
+      {
+        "type": "text",
+        "text": "4.Tài năng + 35% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)"
+      },
+      {
+        "type": "text",
+        "text": "HP + 15%"
+      },
+      {
+        "type": "text",
+        "text": "Chakra+85"
+      },
+      {
+        "type": "text",
+        "text": "1. Mỗi lượt tăng 5% st gây ra cộng dồn tối đa 3 lần, sau 3 lượt kể từ khi đạt cộng dồn tối đa bắt đầu cộng dồn lại từ đầu. *"
+      },
+      {
+        "type": "text",
+        "text": "2. Đảo ngược hiệu ứng bị rút máu thành hồi máu cho bản thân."
+      },
+      {
+        "type": "heading",
+        "text": "Giới thiệu chung"
+      },
+      {
+        "type": "text",
+        "text": "Sasori (SS · nhóm Akatsuki) thuộc hướng build gợi ý: Không có CC (Full Tank)."
+      },
+      {
+        "type": "text",
+        "text": "Lợi thế chi phí: nhóm Akatsuki (SS) KHÔNG tốn Tinh túy lục đạo khi nâng bậc (chỉ cần Danh vọng, Điểm chiêu mộ, Cuộn SS và Thẻ đồng đội S ngẫu nhiên)."
+      },
+      {
+        "type": "heading",
+        "text": "Ưu điểm"
+      },
+      {
+        "type": "text",
+        "text": "Có sát thương theo thời gian (đốt/bỏng/chảy máu/độc), rất hữu ích khi gặp kèo Tank máu dày."
+      },
+      {
+        "type": "text",
+        "text": "Có kỹ năng nhiều hit liên kích — tương tác tốt với đồ Ảo 90 (hút máu theo liên kích)."
+      },
+      {
+        "type": "text",
+        "text": "Dễ nâng bậc hơn SS thường vì thuộc nhóm Akatsuki (không tốn Tinh túy lục đạo)."
+      },
+      {
+        "type": "heading",
+        "text": "Nhược điểm"
+      },
+      {
+        "type": "text",
+        "text": "Không có hoặc rất ít hiệu ứng khống chế cứng (CC) để khóa đối thủ."
+      },
+      {
+        "type": "text",
+        "text": "Thiếu hồi phục trực tiếp nên cần trang bị Ảo 90 hoặc đồng đội/pet hỗ trợ."
+      },
+      {
+        "type": "text",
+        "text": "Ở meta cuối game thường thua thiệt về trần chỉ số so với nhóm SSS (+50% Tài năng, +40% HP)."
+      },
+      {
+        "type": "heading",
+        "text": "Lối chơi & Cách build"
+      },
+      {
+        "type": "text",
+        "text": "Định hướng: Không có CC (Full Tank)."
+      },
+      {
+        "type": "text",
+        "text": "Trang bị Lục Đạo gợi ý (không có CC): 1 Gama 50, 3 Nhẫn 90, 1 Ảo 90 (tối ưu sát thương và hút máu khi đánh dài hơi)."
+      },
+      {
+        "type": "text",
+        "text": "Vũ khí (Thất Kiếm): Kabutowari (Cây Phá Kích) hoặc VIP 9 (dame đốt cho trận đấu dài hơi)."
+      },
+      {
+        "type": "text",
+        "text": "Đá quý: Máu (HP), Dẻo dai, Chính xác, Phòng TK, Phá kích, Chống đỡ (ưu tiên set Chống đỡ 10)."
+      }
+    ]
+  },
+  {
+    "id": "p80",
+    "slug": "phân-tích-đồng-hành/phân-tích-pain-lục-đạo",
+    "category": "analysis",
+    "depth": 2,
+    "title": "Phân Tích Pain Lục Đạo",
+    "url": "",
+    "bodyText": "Pain Ningendo\nKỸ NĂNG\nKỹ năng 1\nHồi chiêu : 3 hiệp\n186% công tuyệt kỹ.Tấn công 4 lần liên tiếp mỗi lần gây 30% st, 10% giảm công hp kẻ địch đi 25% trong 4 hiệp.\nTiêu hao : 50 chakra\nKỹ năng 2\nHồi chiêu :4 hiệp\n214% công tuyệt kỹ. Né +2000,chống +2000,phòng hệ phái bản thân -50% trong 3 hiệp.\nTiêu hao : 80 chakra\nKỹ năng 3\nHồi chiêu : 5 hiệp\n284% công tuyệt kỹ,25% choáng 3 hiệp,25% câm lặng 3 hiệp.\nTiêu hao : 120 chakra\nKỹ năng 4\nHồi chiêu : 0\nKhi chết có tỉ lệ hồi sinh với 1 HP\nTỉ lệ : 24%\nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 20%\n4.Tài năng + 25% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP + 12%\nChakra+65\n1. Lỗi\n2. Lỗi\nPain Jigokudo\nKỸ NĂNG\nKỹ năng 1\nHồi chiêu : 3 hiệp\n186% công tuyệt kỹ.25% choáng 3 hiệp,25% câm lặng 3 hiệp.\nTiêu hao : 50 chakra\nKỹ năng 2\nHồi chiêu :4 hiệp\nHồi lập tức 30%HP (tối đa 95k),công hp +35%,phòng hp bản thân -25% trong 3 hiệp.\nTiêu hao : 80 chakra\nKỹ năng 3(bị động)\nHồi chiêu : 5 hiệp\nKhông nhận st, hấp thụ 15% st đáng ra phải nhận thành HP(tối đa 50k), Né +1000 trong 4 lượt.\nTiêu hao : 80 chakra\nKỹ năng 4\nHồi chiêu : 6 hiệp\nGây 299% công tk, tấn công 5 lần mỗi lần gây 25% st.\nTiêu hao : 150 chakra\nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 20%\n4.Tài năng + 25% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP + 12%\nChakra+65\n1. Lỗi\n2. Lỗi\nPain Gakido\nKỸ NĂNG\nKỹ năng 1\nHồi chiêu : 3 hiệp\nCông tk +30%,công hp +60%,nhưng mất 10%HP (tối đa 55k) trong 4 lượt.\nTiêu hao : 50 chakra\nKỹ năng 2\nHồi chiêu :4 hiệp\n214% công tuyệt kỹ. 25% làm choáng 1 hiệp, 25% hấp thụ 42 chakra.\nTiêu hao : 100 chakra\nKỹ năng 3\nHồi chiêu : 5 hiệp\n284% công tuyệt kỹ,25% hấp thụ 56 chakra, hút máu bằng 15% st gây ra( tối đa 50k).\nKỹ năng 4(bị động)\nHồi chiêu : 1 hiệp\nKhi chết phát nổ gây st.\nTỉ lệ : 30%\nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 20%\n4.Tài năng + 25% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP + 12%\nChakra+65\n1.Khi bắt đầu trận,hút 25% chakra của kẻ địch.Nếu chakra của bạn > kẻ địch,có 15% cơ hội nhận giảm st kỹ năng xuống 1, trong 5 hiệp.\n2. Nếu chakra bạn > kẻ địch,thì mỗi khi bạn tấn công có 15% cơ hội choáng kẻ địch 1 hiệp.(chỉ PVP)\nPain Shurado\nKỸ NĂNG\nKỹ năng 1\nHồi chiêu : 3 hiệp\n186% công tuyệt kỹ.Tấn công 5 lần mỗi làn gây 30% st,\nTiêu hao : 50 chakra\nKỹ năng 2\nHồi chiêu :4 hiệp\nMiễn nhiễm khống chế và câm lặng, phòng ảo+52%, phòng hệ phái +56% trong 3 hiệp.\nTiêu hao : 100 chakra\nKỹ năng 3\nHồi chiêu : 5 hiệp\n231% công tuyệt kỹ, tấn công 5 lần mỗi lần gây 30% st, 25% cơ hội khiến kẻ địch bị rút máu 7% mỗi lượt (tối đa 25k) trong 5 lượt.\nTiêu hao : 120 chakra\nKỹ năng 4\nHồi chiêu : 6 hiệp\nGây 299% công tk,tấn công 4 lần mỗi lần gây 30% st, 25% cơ hội khiến kẻ địch bị rút máu 8% trong 4 lượt, hút máu bằng 15% st gây ra ( tối đa 50k).\nTiêu hao : 150 chakra\nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 20%\n4.Tài năng + 25% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP + 12%\nChakra+65\n1. Lỗi\n2. Lỗi\nPain Chikushodo\nKỸ NĂNG\nKỹ năng 1\nHồi chiêu : 3 hiệp\nHồi lập tức 15%HP (tối đa 57k), chống đỡ +1500 trong 3 hiệp.\nTiêu hao : 50 chakra\nKỹ năng 2\nHồi chiêu :4 hiệp\nHồi lập tức 10% HP(tối đa 57k), giảm 25% st nhận vào, phản lại 25% st (tối đa 30k),miễn nhiễm khống chế trong 3 lượt.\nTiêu hao : 80 chakra\nKỹ năng 3\nHồi chiêu : 5 hiệp\nGây 284% công tuyệt kỹ,25% làm choáng 1 hiệp, giảm công tk đối thủ -25% trong 3 lượt.\nTiêu hao : 120 chakra\nKỹ năng 4\nHồi chiêu : 6 hiệp\nGây 299% công tk,tấn công 4 lần mỗi lần gây 30% st,hút máu bằng 15% st mỗi lần gây ra(tối đa 50k).\nTiêu hao : 150 chakra\nTHIÊN PHÚ\n3. Nhẫn, thể, ảo + 20%\n4.Tài năng + 25% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)\nHP + 12%\nChakra+65\n1. Lỗi\n2. Lỗi\nGiới thiệu chung\nPain Lục Đạo (SS · nhóm Akatsuki) thuộc hướng build gợi ý: Tank Dame / Cân bằng có CC.\nLợi thế chi phí: nhóm Akatsuki (SS) KHÔNG tốn Tinh túy lục đạo khi nâng bậc (chỉ cần Danh vọng, Điểm chiêu mộ, Cuộn SS và Thẻ đồng đội S ngẫu nhiên).\nƯu điểm\nSở hữu hiệu ứng khống chế (choáng, câm lặng) giúp kiểm soát nhịp đấu PvP.\nCó khả năng hồi phục / hút máu hoặc hồi sinh, tăng sức trụ sân khi đánh kéo dài.\nCó sát thương theo thời gian (đốt/bỏng/chảy máu/độc), rất hữu ích khi gặp kèo Tank máu dày.\nCó cơ chế phản sát thương gây áp lực ngược lại lên tướng Full DPS.\nCó kỹ năng nhiều hit liên kích — tương tác tốt với đồ Ảo 90 (hút máu theo liên kích).\nDễ nâng bậc hơn SS thường vì thuộc nhóm Akatsuki (không tốn Tinh túy lục đạo).\nNhược điểm\nỞ meta cuối game thường thua thiệt về trần chỉ số so với nhóm SSS (+50% Tài năng, +40% HP).\nLối chơi & Cách build\nĐịnh hướng: Tank Dame / Cân bằng có CC.\nTrang bị Lục Đạo gợi ý: 1 Gama 50, 1 Nhẫn 90, 1 Thể 90; 2 món phụ tùy chọn Ảo 90 (nếu nhiều liên kích), Sên 50 (nếu full dame/bạo) hoặc Máu/Phòng TK 120.\nVũ khí (Thất Kiếm): Thể 9x (ưu tiên CC), Hiramekarei (dame ổn định), Kabutowari (phá bị động) hoặc VIP 9 (đốt máu).\nĐá quý: Máu (HP), Dẻo dai, Chính xác, Phòng TK, Phá kích, Chống đỡ (ưu tiên set Chống đỡ 10).",
+    "headings": [
+      "KỸ NĂNG",
+      "THIÊN PHÚ",
+      "KỸ NĂNG",
+      "THIÊN PHÚ",
+      "KỸ NĂNG",
+      "THIÊN PHÚ",
+      "KỸ NĂNG",
+      "THIÊN PHÚ",
+      "KỸ NĂNG",
+      "THIÊN PHÚ",
+      "Giới thiệu chung",
+      "Ưu điểm",
+      "Nhược điểm",
+      "Lối chơi & Cách build"
+    ],
+    "tables": [],
+    "contentLinks": [
+      {
+        "href": "#p40",
+        "text": "Build Đồng hành"
+      },
+      {
+        "href": "#p40b",
+        "text": "Tính Build & Ghép cặp Đồng hành"
+      },
+      {
+        "href": "#p40c",
+        "text": "Tier List Đồng Hành"
+      },
+      {
+        "href": "#p32",
+        "text": "SHOP LVL 100 (Thất Kiếm)"
+      }
+    ],
+    "imgs": [
+      "images/wiki/dong-hanh-ss/img-24.webp",
+      "images/wiki/dong-hanh-ss/img-25.webp",
+      "images/wiki/dong-hanh-ss/img-26.webp",
+      "images/wiki/dong-hanh-ss/img-27.webp",
+      "images/wiki/dong-hanh-ss/img-28.webp"
+    ],
+    "imgsCount": 5,
+    "iframes": [],
+    "expanded": false,
+    "blocks": [
+      {
+        "type": "text",
+        "text": "Pain Ningendo"
+      },
+      {
+        "type": "img",
+        "src": "images/wiki/dong-hanh-ss/img-24.webp",
+        "alt": "Pain Lục Đạo"
+      },
+      {
+        "type": "heading",
+        "text": "KỸ NĂNG"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 1"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 3 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "186% công tuyệt kỹ.Tấn công 4 lần liên tiếp mỗi lần gây 30% st, 10% giảm công hp kẻ địch đi 25% trong 4 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 50 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 2"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu :4 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "214% công tuyệt kỹ. Né +2000,chống +2000,phòng hệ phái bản thân -50% trong 3 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 80 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 3"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 5 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "284% công tuyệt kỹ,25% choáng 3 hiệp,25% câm lặng 3 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 120 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 4"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 0"
+      },
+      {
+        "type": "text",
+        "text": "Khi chết có tỉ lệ hồi sinh với 1 HP"
+      },
+      {
+        "type": "text",
+        "text": "Tỉ lệ : 24%"
+      },
+      {
+        "type": "heading",
+        "text": "THIÊN PHÚ"
+      },
+      {
+        "type": "text",
+        "text": "3. Nhẫn, thể, ảo + 20%"
+      },
+      {
+        "type": "text",
+        "text": "4.Tài năng + 25% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)"
+      },
+      {
+        "type": "text",
+        "text": "HP + 12%"
+      },
+      {
+        "type": "text",
+        "text": "Chakra+65"
+      },
+      {
+        "type": "text",
+        "text": "1. Lỗi"
+      },
+      {
+        "type": "text",
+        "text": "2. Lỗi"
+      },
+      {
+        "type": "text",
+        "text": "Pain Jigokudo"
+      },
+      {
+        "type": "img",
+        "src": "images/wiki/dong-hanh-ss/img-25.webp",
+        "alt": "Pain Lục Đạo"
+      },
+      {
+        "type": "heading",
+        "text": "KỸ NĂNG"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 1"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 3 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "186% công tuyệt kỹ.25% choáng 3 hiệp,25% câm lặng 3 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 50 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 2"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu :4 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Hồi lập tức 30%HP (tối đa 95k),công hp +35%,phòng hp bản thân -25% trong 3 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 80 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 3(bị động)"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 5 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Không nhận st, hấp thụ 15% st đáng ra phải nhận thành HP(tối đa 50k), Né +1000 trong 4 lượt."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 80 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 4"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 6 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Gây 299% công tk, tấn công 5 lần mỗi lần gây 25% st."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 150 chakra"
+      },
+      {
+        "type": "heading",
+        "text": "THIÊN PHÚ"
+      },
+      {
+        "type": "text",
+        "text": "3. Nhẫn, thể, ảo + 20%"
+      },
+      {
+        "type": "text",
+        "text": "4.Tài năng + 25% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)"
+      },
+      {
+        "type": "text",
+        "text": "HP + 12%"
+      },
+      {
+        "type": "text",
+        "text": "Chakra+65"
+      },
+      {
+        "type": "text",
+        "text": "1. Lỗi"
+      },
+      {
+        "type": "text",
+        "text": "2. Lỗi"
+      },
+      {
+        "type": "text",
+        "text": "Pain Gakido"
+      },
+      {
+        "type": "img",
+        "src": "images/wiki/dong-hanh-ss/img-26.webp",
+        "alt": "Pain Lục Đạo"
+      },
+      {
+        "type": "heading",
+        "text": "KỸ NĂNG"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 1"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 3 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Công tk +30%,công hp +60%,nhưng mất 10%HP (tối đa 55k) trong 4 lượt."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 50 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 2"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu :4 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "214% công tuyệt kỹ. 25% làm choáng 1 hiệp, 25% hấp thụ 42 chakra."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 100 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 3"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 5 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "284% công tuyệt kỹ,25% hấp thụ 56 chakra, hút máu bằng 15% st gây ra( tối đa 50k)."
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 4(bị động)"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 1 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Khi chết phát nổ gây st."
+      },
+      {
+        "type": "text",
+        "text": "Tỉ lệ : 30%"
+      },
+      {
+        "type": "heading",
+        "text": "THIÊN PHÚ"
+      },
+      {
+        "type": "text",
+        "text": "3. Nhẫn, thể, ảo + 20%"
+      },
+      {
+        "type": "text",
+        "text": "4.Tài năng + 25% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)"
+      },
+      {
+        "type": "text",
+        "text": "HP + 12%"
+      },
+      {
+        "type": "text",
+        "text": "Chakra+65"
+      },
+      {
+        "type": "text",
+        "text": "1.Khi bắt đầu trận,hút 25% chakra của kẻ địch.Nếu chakra của bạn > kẻ địch,có 15% cơ hội nhận giảm st kỹ năng xuống 1, trong 5 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "2. Nếu chakra bạn > kẻ địch,thì mỗi khi bạn tấn công có 15% cơ hội choáng kẻ địch 1 hiệp.(chỉ PVP)"
+      },
+      {
+        "type": "text",
+        "text": "Pain Shurado"
+      },
+      {
+        "type": "img",
+        "src": "images/wiki/dong-hanh-ss/img-27.webp",
+        "alt": "Pain Lục Đạo"
+      },
+      {
+        "type": "heading",
+        "text": "KỸ NĂNG"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 1"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 3 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "186% công tuyệt kỹ.Tấn công 5 lần mỗi làn gây 30% st,"
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 50 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 2"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu :4 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Miễn nhiễm khống chế và câm lặng, phòng ảo+52%, phòng hệ phái +56% trong 3 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 100 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 3"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 5 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "231% công tuyệt kỹ, tấn công 5 lần mỗi lần gây 30% st, 25% cơ hội khiến kẻ địch bị rút máu 7% mỗi lượt (tối đa 25k) trong 5 lượt."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 120 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 4"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 6 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Gây 299% công tk,tấn công 4 lần mỗi lần gây 30% st, 25% cơ hội khiến kẻ địch bị rút máu 8% trong 4 lượt, hút máu bằng 15% st gây ra ( tối đa 50k)."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 150 chakra"
+      },
+      {
+        "type": "heading",
+        "text": "THIÊN PHÚ"
+      },
+      {
+        "type": "text",
+        "text": "3. Nhẫn, thể, ảo + 20%"
+      },
+      {
+        "type": "text",
+        "text": "4.Tài năng + 25% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)"
+      },
+      {
+        "type": "text",
+        "text": "HP + 12%"
+      },
+      {
+        "type": "text",
+        "text": "Chakra+65"
+      },
+      {
+        "type": "text",
+        "text": "1. Lỗi"
+      },
+      {
+        "type": "text",
+        "text": "2. Lỗi"
+      },
+      {
+        "type": "text",
+        "text": "Pain Chikushodo"
+      },
+      {
+        "type": "img",
+        "src": "images/wiki/dong-hanh-ss/img-28.webp",
+        "alt": "Pain Lục Đạo"
+      },
+      {
+        "type": "heading",
+        "text": "KỸ NĂNG"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 1"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 3 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Hồi lập tức 15%HP (tối đa 57k), chống đỡ +1500 trong 3 hiệp."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 50 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 2"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu :4 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Hồi lập tức 10% HP(tối đa 57k), giảm 25% st nhận vào, phản lại 25% st (tối đa 30k),miễn nhiễm khống chế trong 3 lượt."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 80 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 3"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 5 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Gây 284% công tuyệt kỹ,25% làm choáng 1 hiệp, giảm công tk đối thủ -25% trong 3 lượt."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 120 chakra"
+      },
+      {
+        "type": "text",
+        "text": "Kỹ năng 4"
+      },
+      {
+        "type": "text",
+        "text": "Hồi chiêu : 6 hiệp"
+      },
+      {
+        "type": "text",
+        "text": "Gây 299% công tk,tấn công 4 lần mỗi lần gây 30% st,hút máu bằng 15% st mỗi lần gây ra(tối đa 50k)."
+      },
+      {
+        "type": "text",
+        "text": "Tiêu hao : 150 chakra"
+      },
+      {
+        "type": "heading",
+        "text": "THIÊN PHÚ"
+      },
+      {
+        "type": "text",
+        "text": "3. Nhẫn, thể, ảo + 20%"
+      },
+      {
+        "type": "text",
+        "text": "4.Tài năng + 25% (tài năng là gồm công tuyệt kỹ và phòng tuyệt kỹ)"
+      },
+      {
+        "type": "text",
+        "text": "HP + 12%"
+      },
+      {
+        "type": "text",
+        "text": "Chakra+65"
+      },
+      {
+        "type": "text",
+        "text": "1. Lỗi"
+      },
+      {
+        "type": "text",
+        "text": "2. Lỗi"
+      },
+      {
+        "type": "heading",
+        "text": "Giới thiệu chung"
+      },
+      {
+        "type": "text",
+        "text": "Pain Lục Đạo (SS · nhóm Akatsuki) thuộc hướng build gợi ý: Tank Dame / Cân bằng có CC."
+      },
+      {
+        "type": "text",
+        "text": "Lợi thế chi phí: nhóm Akatsuki (SS) KHÔNG tốn Tinh túy lục đạo khi nâng bậc (chỉ cần Danh vọng, Điểm chiêu mộ, Cuộn SS và Thẻ đồng đội S ngẫu nhiên)."
+      },
+      {
+        "type": "heading",
+        "text": "Ưu điểm"
+      },
+      {
+        "type": "text",
+        "text": "Sở hữu hiệu ứng khống chế (choáng, câm lặng) giúp kiểm soát nhịp đấu PvP."
+      },
+      {
+        "type": "text",
+        "text": "Có khả năng hồi phục / hút máu hoặc hồi sinh, tăng sức trụ sân khi đánh kéo dài."
+      },
+      {
+        "type": "text",
+        "text": "Có sát thương theo thời gian (đốt/bỏng/chảy máu/độc), rất hữu ích khi gặp kèo Tank máu dày."
+      },
+      {
+        "type": "text",
+        "text": "Có cơ chế phản sát thương gây áp lực ngược lại lên tướng Full DPS."
+      },
+      {
+        "type": "text",
+        "text": "Có kỹ năng nhiều hit liên kích — tương tác tốt với đồ Ảo 90 (hút máu theo liên kích)."
+      },
+      {
+        "type": "text",
+        "text": "Dễ nâng bậc hơn SS thường vì thuộc nhóm Akatsuki (không tốn Tinh túy lục đạo)."
+      },
+      {
+        "type": "heading",
+        "text": "Nhược điểm"
+      },
+      {
+        "type": "text",
+        "text": "Ở meta cuối game thường thua thiệt về trần chỉ số so với nhóm SSS (+50% Tài năng, +40% HP)."
+      },
+      {
+        "type": "heading",
+        "text": "Lối chơi & Cách build"
+      },
+      {
+        "type": "text",
+        "text": "Định hướng: Tank Dame / Cân bằng có CC."
+      },
+      {
+        "type": "text",
+        "text": "Trang bị Lục Đạo gợi ý: 1 Gama 50, 1 Nhẫn 90, 1 Thể 90; 2 món phụ tùy chọn Ảo 90 (nếu nhiều liên kích), Sên 50 (nếu full dame/bạo) hoặc Máu/Phòng TK 120."
+      },
+      {
+        "type": "text",
+        "text": "Vũ khí (Thất Kiếm): Thể 9x (ưu tiên CC), Hiramekarei (dame ổn định), Kabutowari (phá bị động) hoặc VIP 9 (đốt máu)."
+      },
+      {
+        "type": "text",
+        "text": "Đá quý: Máu (HP), Dẻo dai, Chính xác, Phòng TK, Phá kích, Chống đỡ (ưu tiên set Chống đỡ 10)."
       }
     ]
   }

@@ -32,7 +32,28 @@
     'phân-tích-đồng-hành/phân-tích-otsutsuki-madara': { name: 'ŌTSUTSUKI MADARA', tier: 'SSS' },
     'phân-tích-đồng-hành/phân-tích-uchiha-obito': { name: 'UCHIHA OBITO', tier: 'SS' },
     'phân-tích-đồng-hành/phân-tích-obito-cuồng-nộ': { name: 'OBITO CUỒNG NỘ', tier: 'SS' },
-    'phân-tích-đồng-hành/phân-tích-d4': { name: 'D4', tier: 'SS' }
+    'phân-tích-đồng-hành/phân-tích-d4': { name: 'D4', tier: 'SS' },
+    'phân-tích-đồng-hành/phân-tích-naruto-cửu-vĩ': { name: 'NARUTO CỬU VĨ', tier: 'SS' },
+    'phân-tích-đồng-hành/phân-tích-kinkaku-ginkaku': { name: 'KINKAKU- GINKAKU', tier: 'SS' },
+    'phân-tích-đồng-hành/phân-tích-bà-già-chiyo': { name: 'BÀ GIÀ CHIYO', tier: 'SS' },
+    'phân-tích-đồng-hành/phân-tích-hashirama-d1': { name: 'HASHIRAMA- HOKAGE', tier: 'SS' },
+    'phân-tích-đồng-hành/phân-tích-tobirama-d2': { name: 'TOBIRARA- HOKAGE', tier: 'SS' },
+    'phân-tích-đồng-hành/phân-tích-hiruzen-d3': { name: 'HIRUZEN- HOKAGE', tier: 'SS' },
+    'phân-tích-đồng-hành/phân-tích-tsunade-hokage': { name: 'TSUNADE- HOKAGE', tier: 'SS' },
+    'phân-tích-đồng-hành/phân-tích-onoki-tsuchikage': { name: 'ONOKI- TSUCHIKAGE', tier: 'SS' },
+    'phân-tích-đồng-hành/phân-tích-a-raikage': { name: 'A- RAIKACE', tier: 'SS' },
+    'phân-tích-đồng-hành/phân-tích-mei-mizukage': { name: 'MEI- MIZUKACE', tier: 'SS' },
+    'phân-tích-đồng-hành/phân-tích-gaara-kazekage': { name: 'GAARA- KAZEKAGE', tier: 'SS' },
+    'phân-tích-đồng-hành/phân-tích-pain-yahiko': { name: 'PAIN YAHIKO', tier: 'SS' },
+    'phân-tích-đồng-hành/phân-tích-kakuzu': { name: 'KAKUZU', tier: 'SS' },
+    'phân-tích-đồng-hành/phân-tích-deidara': { name: 'DEIDARA', tier: 'SS' },
+    'phân-tích-đồng-hành/phân-tích-tobi': { name: 'TOBI', tier: 'SS' },
+    'phân-tích-đồng-hành/phân-tích-konan': { name: 'KONAN', tier: 'SS' },
+    'phân-tích-đồng-hành/phân-tích-kisame': { name: 'KISAME', tier: 'SS' },
+    'phân-tích-đồng-hành/phân-tích-uchiha-itachi': { name: 'UCHIHA ITACHI', tier: 'SS' },
+    'phân-tích-đồng-hành/phân-tích-zetsu': { name: 'ZETSU', tier: 'SS' },
+    'phân-tích-đồng-hành/phân-tích-sasori': { name: 'SASORI', tier: 'SS' },
+    'phân-tích-đồng-hành/phân-tích-pain-lục-đạo': { name: 'PAIN LỤC ĐẠO', tier: 'SS' }
   };
   const NON_CHAR_HEADINGS = new Set([
     'ĐỒNG HÀNH A', 'ĐỒNG HÀNH S', 'ĐỒNG HÀNH SS', 'ĐỒNG HÀNH SSS',
@@ -671,9 +692,10 @@
     return `
       <div class="wiki-welcome-banner">
         <h3>Chào mừng đến với Naruto Wiki</h3>
-        <p>Tổng hợp đầy đủ <b>${PAGES.length} trang hướng dẫn</b>, <b>Cẩm nang 103 Nhiệm vụ</b> (checklist &amp; còn thiếu), <b>Duo Builder</b> và <b>Thư viện Video</b> trong cùng một chỗ.</p>
+        <p>Tổng hợp đầy đủ <b>${PAGES.length} trang hướng dẫn</b>, <b>Cẩm nang 119 Nhiệm vụ</b> (checklist &amp; còn thiếu), <b>Duo Builder</b> và <b>Thư viện Video</b> trong cùng một chỗ.</p>
         <div class="bg-quick-actions" style="margin-top:10px">
           <button type="button" class="btn btn-sm btn-primary" data-jump="${esc(duoId)}">🛠️ Duo Builder</button>
+          <button type="button" class="btn btn-sm btn-ghost" data-jump="${esc(findPageIdBySlug('tier-list-đồng-hành') || 'p40c')}">🏆 Tier List</button>
           <button type="button" class="btn btn-sm btn-ghost" data-jump="${esc(buildId)}">⚔️ Build Đồng hành</button>
           <button type="button" class="btn btn-sm btn-ghost" id="backupExportBtn">💾 Xuất backup cá nhân (.json)</button>
           <label class="btn btn-sm btn-ghost" style="cursor:pointer;margin:0">
@@ -1596,8 +1618,29 @@
       if (/uchiha\s*madara/.test(k)) return 'p58';
       if (/obito\s*cuồng\s*nộ/.test(k)) return 'p49';
       if (/uchiha\s*obito|^obito\b/.test(k)) return 'p48';
-      if (/^d4\b/.test(k)) return 'p44';
+      if (/naruto\s*ss|naruto\s*cửu\s*vĩ/.test(k)) return 'p60';
+      if (/kinkaku|ginkaku/.test(k)) return 'p61';
+      if (/chiyo/.test(k)) return 'p62';
+      if (/^d1\b|hashirama/.test(k)) return 'p63';
+      if (/^d2\b|tobirama/.test(k)) return 'p64';
+      if (/^d3\b|hiruzen/.test(k)) return 'p65';
+      if (/^d4\b|minato/.test(k)) return 'p44';
+      if (/^d5\b|tsunade/.test(k)) return 'p66';
+      if (/tsuchikage|onoki/.test(k)) return 'p67';
+      if (/raikage/.test(k)) return 'p68';
+      if (/mizukage|mizu\b/.test(k)) return 'p69';
+      if (/kazekage|gaara/.test(k)) return 'p70';
+      if (/pain\s*yahiko/.test(k)) return 'p71';
+      if (/pain\s*lục\s*đạo/.test(k)) return 'p80';
+      if (/kakuzu/.test(k)) return 'p72';
+      if (/deidara/.test(k)) return 'p73';
+      if (/tobi/.test(k)) return 'p74';
       if (/^hidan\b/.test(k)) return 'p46';
+      if (/konan/.test(k)) return 'p75';
+      if (/kisame/.test(k)) return 'p76';
+      if (/itachi/.test(k)) return 'p77';
+      if (/zetsu/.test(k)) return 'p78';
+      if (/sasori/.test(k)) return 'p79';
       if (/^hanzo\b/.test(k)) return 'p41';
       if (/hebi/.test(k)) return 'p47';
       return '';
@@ -1760,9 +1803,9 @@
             </div>
             <div class="wiki-sec-body">
               ${renderImgGroup([
-                'images/wiki/build-dong-hanh/img-00.png',
-                'images/wiki/build-dong-hanh/img-01.png',
-                'images/wiki/build-dong-hanh/img-02.png'
+                'images/wiki/build-dong-hanh/img-00.webp',
+                'images/wiki/build-dong-hanh/img-01.webp',
+                'images/wiki/build-dong-hanh/img-02.webp'
               ], 'Build Main - Nhân Vật Chính')}
 
               <h4 class="bg-subhead">🗡️ Vũ khí khuyên dùng</h4>
@@ -1806,8 +1849,8 @@
               ])}
               <div class="w-callout">Lưu ý: <strong>Đá Né</strong> chỉ dùng cho Main Ảo cầm VIP 9 để one-hit boss, cơ bản không cần thiết.</div>
               ${renderImgGroup([
-                'images/wiki/build-dong-hanh/img-03.png',
-                'images/wiki/build-dong-hanh/img-04.png'
+                'images/wiki/build-dong-hanh/img-03.webp',
+                'images/wiki/build-dong-hanh/img-04.webp'
               ], 'Đá quý Main tham khảo')}
             </div>
           </section>
@@ -1822,7 +1865,7 @@
                 ${renderPartnerBadges('SSS', ['Jin7', 'Jin9', 'Jin8 (full dame)', 'Kabuto (full dame)', 'Jin1 (full dame)'])}
                 ${renderPartnerBadges('SS', ['Mizukage (full dame)', 'Tsuchikage', 'Naruto SS', 'D3', 'Raikage', 'Kazekage (full dame)'])}
               </div>
-              ${renderImgGroup(['images/wiki/build-dong-hanh/img-05.png'], 'Build đồng hành Full Sát Thương')}
+              ${renderImgGroup(['images/wiki/build-dong-hanh/img-05.webp'], 'Build đồng hành Full Sát Thương')}
 
               <h4 class="bg-subhead">🗡️ Vũ khí khuyên dùng</h4>
               ${renderWeapons([
@@ -1885,7 +1928,7 @@
                 ${renderPartnerBadges('SSS', ['Jin3', 'Jin4'])}
                 ${renderPartnerBadges('SS', ['Zetsu', 'D5', 'Deidara', 'Tobi', 'Sasori', 'Uchiha Obito'])}
               </div>
-              ${renderImgGroup(['images/wiki/build-dong-hanh/img-06.png'], 'Build đồng hành không có khống chế (CC)')}
+              ${renderImgGroup(['images/wiki/build-dong-hanh/img-06.webp'], 'Build đồng hành không có khống chế (CC)')}
 
               <h4 class="bg-subhead">🗡️ Vũ khí khuyên dùng</h4>
               ${renderWeapons([
@@ -1923,8 +1966,8 @@
                 ${renderPartnerBadges('SS', ['Tsuchikage', 'Mizukage', 'D4'])}
               </div>
               ${renderImgGroup([
-                'images/wiki/build-dong-hanh/img-07.png',
-                'images/wiki/build-dong-hanh/img-08.png'
+                'images/wiki/build-dong-hanh/img-07.webp',
+                'images/wiki/build-dong-hanh/img-08.webp'
               ], 'Build đồng hành Tank Dame có CC')}
 
               <h4 class="bg-subhead">🗡️ Vũ khí khuyên dùng</h4>
@@ -2285,6 +2328,129 @@
     }
   }
 
+  // ==================== TIER LIST ĐỒNG HÀNH (p40c) ====================
+  function renderTierListPage(art, page, prev, next, cat, catHubPage) {
+    const duoId = findPageIdBySlug('tính-build-cặp-đồng-hành') || 'p40b';
+    const buildId = findPageIdBySlug('build-đồng-hành') || 'p40';
+    const tiers = [
+      {
+        rank: 'S+',
+        label: 'Đỉnh cao Meta',
+        color: '#f97316',
+        items: [
+          { name: 'Jin9 (Cửu Vĩ)', tier: 'SSS', pid: 'p42', tags: ['pvp', 'support'], note: 'Vua PvP, buff +10% mọi chỉ số, QTE 5% kết liễu + phản dame' },
+          { name: 'Kabuto Tiên Nhân', tier: 'SSS', pid: 'p57', tags: ['pvp'], note: 'Hồi 7% HP bất chấp giảm hồi máu, hồi sinh, phản CC' },
+          { name: 'Ōtsutsuki Madara', tier: 'SSS', pid: 'p59', tags: ['pvp'], note: 'Miễn 100% ST đòn thường, +100% công thể thuật, QTE 5% kết liễu' },
+          { name: 'Jin8 (Bát Vĩ)', tier: 'SSS', pid: 'p55', tags: ['pvp', 'support'], note: 'Buff +20% HP, khóa hồi chakra 5 hiệp, 25% phản toàn bộ ST' },
+          { name: 'Jin10 (Thập Vĩ)', tier: 'SSS', pid: 'p56', tags: ['pvp'], note: 'Né mọi đòn 3 hiệp đầu PvP, bỏ qua hồi chiêu tất cả kỹ năng' }
+        ]
+      },
+      {
+        rank: 'S',
+        label: 'Rất mạnh / Chuyên dụng',
+        color: '#eab308',
+        items: [
+          { name: 'Jin7 (Thất Vĩ)', tier: 'SSS', pid: 'p54', tags: ['pvp'], note: '3/4 skill choáng, +50% tất sát PvP, tự giải debuff' },
+          { name: 'Jin1 (Nhất Vĩ)', tier: 'SSS', pid: 'p43', tags: ['pvp'], note: 'Tank Dame có CC & bị động khó chịu' },
+          { name: 'Jin4 (Tứ Vĩ)', tier: 'SSS', pid: 'p52', tags: ['boss', 'support'], note: 'Đốt 3% HP tối đa (ăn được boss), phản dame kép, buff +20% công TK' },
+          { name: 'Uchiha Madara', tier: 'SSS', pid: 'p58', tags: ['pvp', 'support'], note: '+100% công hệ phái theo chakra, buff +200 chakra toàn đội' },
+          { name: 'Jin6 (Lục Vĩ)', tier: 'SSS', pid: 'p45', tags: ['pvp'], note: 'Sát thương/hiệu ứng khó chịu trong PvP' },
+          { name: 'Jin5 (Ngũ Vĩ)', tier: 'SSS', pid: 'p53', tags: ['pvp', 'support'], note: 'Khắc chế team bạo kích/hồi máu, KN3 55% choáng' },
+          { name: 'Hanzo (S)', tier: 'S', pid: 'p41', tags: ['boss', 'f2p'], note: 'Vua ăn boss trước khi có VIP 9 (đốt theo % máu + né)' },
+          { name: 'Obito Cuồng Nộ', tier: 'SS', pid: 'p49', tags: ['pvp'], note: 'Tích Mầm Mộc + kích nổ Kamui + trạng thái Điên Loạn' },
+          { name: 'Minato (D4)', tier: 'SS', pid: 'p44', tags: ['pvp'], note: 'Tank Dame có CC rất bền trong nhóm SS' }
+        ]
+      },
+      {
+        rank: 'A',
+        label: 'Tốt / Dễ dùng giữa game',
+        color: '#22c55e',
+        items: [
+          { name: 'Jin3 (Tam Vĩ)', tier: 'SSS', pid: 'p51', tags: ['support'], note: 'Buff +50% def TK, +60% def hệ phái, +2000 dẻo' },
+          { name: 'Jin2 (Nhị Vĩ)', tier: 'SSS', pid: 'p50', tags: ['support'], note: 'Buff +2000 chính xác, +2000 né, +4000 chống đỡ' },
+          { name: 'Uchiha Obito', tier: 'SS', pid: 'p48', tags: ['pvp'], note: 'Khóa hồi chakra 3 hiệp, giảm 50% ST nhận vào' },
+          { name: 'Mei (Mizukage)', tier: 'SS', pid: 'p69', tags: ['pvp', 'f2p'], note: 'Lên được cả Full Dame lẫn Tank Dame có CC' },
+          { name: 'Onoki (Tsuchikage)', tier: 'SS', pid: 'p67', tags: ['pvp', 'f2p'], note: 'Đa dụng, dùng tốt Full DPS lẫn Tank CC' },
+          { name: 'Naruto Cửu Vĩ', tier: 'SS', pid: 'p60', tags: ['pvp', 'f2p'], note: 'DPS liên kích mạnh, hợp đồ Ảo 90' },
+          { name: 'Hebi Sasuke', tier: 'SS', pid: 'p47', tags: ['pvp', 'f2p'], note: 'SS Lục Đạo 50, dễ nâng hơn SS thường' },
+          { name: 'Hidan', tier: 'SS', pid: 'p46', tags: ['f2p'], note: 'Nhóm Akatsuki không tốn Tinh túy lục đạo' },
+          { name: 'Deidara / Tobi / Zetsu / Sasori', tier: 'SS', pid: 'p73', tags: ['f2p'], note: 'Nhóm Akatsuki rẻ, hợp build Full Tank' },
+          { name: 'Hiruzen (D3) / Raikage / Kazekage', tier: 'SS', pid: 'p65', tags: ['pvp'], note: 'Nhóm SS Full Sát Thương giữa game' }
+        ]
+      }
+    ];
+
+    const filters = [
+      { id: 'all', label: 'Tất cả' },
+      { id: 'pvp', label: '⚔️ PvP' },
+      { id: 'boss', label: '👹 Đánh Boss' },
+      { id: 'support', label: '🛡️ Hỗ trợ / Buff' },
+      { id: 'f2p', label: '💰 Dễ farm / Người mới' }
+    ];
+
+    let active = 'all';
+    const draw = () => {
+      const rowsHtml = tiers.map(t => {
+        const list = active === 'all' ? t.items : t.items.filter(it => it.tags.includes(active));
+        if (!list.length) return '';
+        return `
+          <div class="tl-row">
+            <div class="tl-badge" style="background:${t.color}">
+              <strong>${esc(t.rank)}</strong>
+              <small>${esc(t.label)}</small>
+            </div>
+            <div class="tl-grid">
+              ${list.map(it => `
+                <button type="button" class="tl-card" data-jump="${esc(it.pid)}">
+                  <div class="tl-card-head">
+                    <strong>${esc(it.name)}</strong>
+                    <span class="badge ${it.tier === 'SSS' ? 'badge-milestone' : it.tier === 'SS' ? 'badge-edited' : 'badge-note'}">${esc(it.tier)}</span>
+                  </div>
+                  <span>${esc(it.note)}</span>
+                </button>`).join('')}
+            </div>
+          </div>`;
+      }).join('');
+
+      art.innerHTML = `
+        <div class="wiki-doc-layout no-rail">
+          <div class="wiki-doc-body">
+            <header class="wiki-art-head">
+              <div class="wiki-breadcrumb">
+                <button type="button" class="wiki-bc-btn" data-jump="${esc(PAGES[0].id)}">Trang chủ</button>
+                ${cat ? `<span>›</span>${catHubPage && catHubPage.id !== page.id ? `<button type="button" class="wiki-bc-btn" data-jump="${esc(catHubPage.id)}">${esc(cat.title)}</button>` : `<span>${esc(cat.title)}</span>`}` : ''}
+                <span>›</span><span>${esc(page.title)}</span>
+              </div>
+              <h2>🏆 ${esc(page.title)}</h2>
+              <p class="bg-lead">Bảng xếp hạng tham khảo tổng hợp từ bộ kỹ năng/thiên phú thực tế và hướng dẫn trong Wiki. Bấm vào từng đồng hành để mở bài phân tích chi tiết.</p>
+              <div class="bg-quick-actions">
+                <button type="button" class="btn btn-sm btn-primary" data-jump="${esc(duoId)}">🛠️ Tính Build &amp; Ghép cặp</button>
+                <button type="button" class="btn btn-sm btn-ghost" data-jump="${esc(buildId)}">⚔️ Build Đồng hành</button>
+              </div>
+            </header>
+
+            <div class="filter-chips" style="margin:12px 0 16px">
+              ${filters.map(f => `<button type="button" class="chip tl-filter ${active === f.id ? 'active' : ''}" data-tlf="${esc(f.id)}">${esc(f.label)}</button>`).join('')}
+            </div>
+
+            <div class="tl-list">${rowsHtml || '<p class="field-hint">Không có mục nào trong bộ lọc này.</p>'}</div>
+
+            <div class="wiki-pager">
+              ${prev ? `<button type="button" class="btn btn-ghost" data-jump="${esc(prev.id)}">← ${esc(prev.title)}</button>` : '<span></span>'}
+              ${next ? `<button type="button" class="btn btn-primary" data-jump="${esc(next.id)}">${esc(next.title)} →</button>` : '<span></span>'}
+            </div>
+          </div>
+        </div>`;
+
+      art.querySelectorAll('[data-jump]').forEach(btn => btn.addEventListener('click', () => selectPage(btn.dataset.jump)));
+      art.querySelectorAll('.tl-filter').forEach(btn => btn.addEventListener('click', () => {
+        active = btn.dataset.tlf;
+        draw();
+      }));
+    };
+    draw();
+  }
+
   // ==================== ARTICLE ====================
   let tocObserver = null;
 
@@ -2303,6 +2469,12 @@
     if (page.slug === 'phân-tích-đồng-hành/tính-build-cặp-đồng-hành') {
       if (tocObserver) tocObserver.disconnect();
       renderDuoBuilderPage(art, page, prev, next, cat, catHubPage);
+      return;
+    }
+
+    if (page.slug === 'phân-tích-đồng-hành/tier-list-đồng-hành') {
+      if (tocObserver) tocObserver.disconnect();
+      renderTierListPage(art, page, prev, next, cat, catHubPage);
       return;
     }
 

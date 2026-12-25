@@ -1431,4 +1431,86 @@
   background: rgba(34, 197, 94, 0.12);
 }
 
+/* ==================== TIER LIST (p40c) ==================== */
+.tl-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.tl-row {
+  display: grid;
+  grid-template-columns: 124px minmax(0, 1fr);
+  gap: 10px;
+  align-items: stretch;
+}
+.tl-badge {
+  border-radius: 11px;
+  color: #111827;
+  padding: 12px 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 3px;
+}
+.tl-badge strong {
+  font-size: 26px;
+  font-weight: 800;
+  line-height: 1;
+}
+.tl-badge small {
+  font-size: 11px;
+  font-weight: 700;
+  opacity: 0.85;
+  line-height: 1.2;
+}
+.tl-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 8px;
+}
+.tl-card {
+  text-align: left;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  color: var(--text-2);
+  font-family: inherit;
+  font-size: 12.2px;
+  line-height: 1.4;
+  transition: border-color 0.14s, transform 0.12s;
+}
+.tl-card:hover {
+  border-color: var(--accent);
+  transform: translateY(-1px);
+}
+.tl-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  color: var(--text);
+  font-size: 13.2px;
+}
+@media (max-width: 720px) {
+  .tl-row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .tl-badge {
+    flex-direction: row;
+    justify-content: flex-start;
+    padding: 8px 12px;
+    gap: 10px;
+  }
+  .tl-badge strong {
+    font-size: 20px;
+  }
+}
+
 
