@@ -1513,4 +1513,138 @@
   }
 }
 
+.tl-meta-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 2px;
+}
+.tl-tag {
+  font-size: 10.8px;
+  padding: 2px 7px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+}
+.tl-tag.syn {
+  border-color: rgba(34, 197, 94, 0.35);
+  color: #4ade80;
+}
+.tl-tag.ctr {
+  border-color: rgba(245, 158, 11, 0.35);
+  color: #fbbf24;
+}
+.tl-edit-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 4px;
+  font-size: 11.5px;
+  color: var(--text-3);
+}
+.tl-rank-sel {
+  background: var(--bg);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 3px 6px;
+  font-size: 12px;
+}
+
+/* ==================== LEVEL TIMELINE (p10b) ==================== */
+.tl-nav-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 12px 0 16px;
+}
+.tl-ms-tab.is-done {
+  border-color: rgba(34, 197, 94, 0.45);
+}
+.tm-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.tm-card {
+  display: grid;
+  grid-template-columns: 128px minmax(0, 1fr);
+  gap: 12px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px 15px;
+}
+.tm-card.is-done {
+  border-color: rgba(34, 197, 94, 0.4);
+  background: color-mix(in srgb, rgba(34, 197, 94, 0.05) 100%, var(--surface));
+}
+.tm-rail {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border-right: 1px dashed var(--border);
+  padding-right: 12px;
+  text-align: center;
+}
+.tm-dot {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 2px solid var(--accent);
+  background: var(--accent-soft);
+  color: #22c55e;
+  font-size: 13px;
+  font-weight: 800;
+  display: grid;
+  place-items: center;
+}
+.tm-card.is-done .tm-dot {
+  border-color: #22c55e;
+  background: rgba(34, 197, 94, 0.16);
+}
+.tm-lv {
+  font-size: 13.5px;
+  font-family: var(--font-mono);
+  color: var(--text);
+}
+.tm-body {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+}
+.tm-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.tm-head h3 {
+  margin: 0 0 4px;
+  font-size: 15.5px;
+  color: var(--text);
+}
+.tm-summary {
+  margin: 0;
+  font-size: 13px;
+  color: var(--text-2);
+  line-height: 1.5;
+}
+@media (max-width: 720px) {
+  .tm-card {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .tm-rail {
+    flex-direction: row;
+    justify-content: flex-start;
+    border-right: none;
+    border-bottom: 1px dashed var(--border);
+    padding: 0 0 8px;
+  }
+}
+
 

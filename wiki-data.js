@@ -2439,6 +2439,46 @@ window.WIKI_PAGES = [
     ]
   },
   {
+    "id": "p10b",
+    "slug": "thông-tin-cơ-bản/lộ-trình-theo-mốc-level",
+    "category": "info",
+    "depth": 2,
+    "title": "Lộ Trình Theo Mốc Level (1 → 120)",
+    "url": "",
+    "bodyText": "Timeline lộ trình chơi game tương tác theo từng mốc level 1, 50, 70, 85, 90, 100, 110, 120: việc cần làm, shop nên mua, nhiệm vụ ưu tiên và đồng hành nên build.",
+    "headings": [
+      "Lộ Trình Theo Mốc Level"
+    ],
+    "tables": [],
+    "contentLinks": [
+      {
+        "href": "#p10",
+        "text": "Lộ Trình Chơi Game (Bản gốc 43 ảnh)"
+      },
+      {
+        "href": "#p40",
+        "text": "Build Đồng hành"
+      },
+      {
+        "href": "#p40b",
+        "text": "Duo Builder"
+      },
+      {
+        "href": "#p40c",
+        "text": "Tier List Đồng Hành"
+      },
+      {
+        "href": "#p32",
+        "text": "SHOP LVL 100 (Thất Kiếm)"
+      }
+    ],
+    "imgs": [],
+    "imgsCount": 0,
+    "iframes": [],
+    "expanded": false,
+    "blocks": []
+  },
+  {
     "id": "p11",
     "slug": "thông-tin-cơ-bản/tips-chơi-game",
     "category": "info",

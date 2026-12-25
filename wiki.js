@@ -696,6 +696,7 @@
         <div class="bg-quick-actions" style="margin-top:10px">
           <button type="button" class="btn btn-sm btn-primary" data-jump="${esc(duoId)}">🛠️ Duo Builder</button>
           <button type="button" class="btn btn-sm btn-ghost" data-jump="${esc(findPageIdBySlug('tier-list-đồng-hành') || 'p40c')}">🏆 Tier List</button>
+          <button type="button" class="btn btn-sm btn-ghost" data-jump="${esc(findPageIdBySlug('lộ-trình-theo-mốc-level') || 'p10b')}">🗺️ Lộ trình Level</button>
           <button type="button" class="btn btn-sm btn-ghost" data-jump="${esc(buildId)}">⚔️ Build Đồng hành</button>
           <button type="button" class="btn btn-sm btn-ghost" id="backupExportBtn">💾 Xuất backup cá nhân (.json)</button>
           <label class="btn btn-sm btn-ghost" style="cursor:pointer;margin:0">
@@ -2328,86 +2329,365 @@
     }
   }
 
-  // ==================== TIER LIST ĐỒNG HÀNH (p40c) ====================
-  function renderTierListPage(art, page, prev, next, cat, catHubPage) {
-    const duoId = findPageIdBySlug('tính-build-cặp-đồng-hành') || 'p40b';
-    const buildId = findPageIdBySlug('build-đồng-hành') || 'p40';
-    const tiers = [
+  // ==================== LEVEL TIMELINE (p10b) ====================
+  function renderLevelTimelinePage(art, page, prev, next, cat, catHubPage) {
+    const milestones = [
       {
-        rank: 'S+',
-        label: 'Đỉnh cao Meta',
-        color: '#f97316',
-        items: [
-          { name: 'Jin9 (Cửu Vĩ)', tier: 'SSS', pid: 'p42', tags: ['pvp', 'support'], note: 'Vua PvP, buff +10% mọi chỉ số, QTE 5% kết liễu + phản dame' },
-          { name: 'Kabuto Tiên Nhân', tier: 'SSS', pid: 'p57', tags: ['pvp'], note: 'Hồi 7% HP bất chấp giảm hồi máu, hồi sinh, phản CC' },
-          { name: 'Ōtsutsuki Madara', tier: 'SSS', pid: 'p59', tags: ['pvp'], note: 'Miễn 100% ST đòn thường, +100% công thể thuật, QTE 5% kết liễu' },
-          { name: 'Jin8 (Bát Vĩ)', tier: 'SSS', pid: 'p55', tags: ['pvp', 'support'], note: 'Buff +20% HP, khóa hồi chakra 5 hiệp, 25% phản toàn bộ ST' },
-          { name: 'Jin10 (Thập Vĩ)', tier: 'SSS', pid: 'p56', tags: ['pvp'], note: 'Né mọi đòn 3 hiệp đầu PvP, bỏ qua hồi chiêu tất cả kỹ năng' }
+        id: 'lv1',
+        lv: 'Lv 1 – 49',
+        title: 'Khởi động & Tích lũy tài nguyên',
+        badge: 'Giai đoạn 1',
+        badgeCls: 'badge-note',
+        summary: 'Làm sạch nhiệm vụ đầu game, tạo clone nông trại + bang cày lễ kim và tích sẵn trang bị 4x.',
+        tasks: [
+          'Nhập toàn bộ giftcode ở trang DONATE (code) và tick mã đã nhập.',
+          'Tạo clone nông trại + vào bang để cày lễ kim & hưởng buff bang.',
+          'Giữ trang bị từ Lv 4x để hợp thành về sau, tiết kiệm bạc và danh vọng.',
+          'Hoàn thành chuỗi Nhiệm vụ Giai đoạn 1 (Nhóm A, B, BL10–BL40).'
+        ],
+        links: [
+          { label: '🎁 DONATE (code)', pid: 'p4' },
+          { label: '📘 Lộ Trình gốc (43 ảnh)', pid: 'p10' },
+          { label: '📜 Nhiệm vụ GĐ 1', href: 'quests.html' }
+        ],
+        partners: [{ label: 'Hanzo (S)', pid: 'p41' }]
+      },
+      {
+        id: 'lv50',
+        lv: 'Lv 50',
+        title: 'Đúc đồ Lục Đạo Lv 50 chuẩn',
+        badge: 'Mốc quan trọng',
+        badgeCls: 'badge-edited',
+        summary: 'Mốc đầu tiên mở hiệu ứng set Lục Đạo — chỉ cần đeo 1 món là kích hiệu ứng.',
+        tasks: [
+          'Ưu tiên 1 món **Gama (Cóc)** (+15% ST kỹ năng) cho mọi đồng hành.',
+          'Sắm 1 món **Manda (Rắn)** (rút 2% máu hiện tại) gắn cho đồng hành chuyên boss (Hanzo).',
+          'Đồng hành full dame/chí mạng lấy thêm 1 món **Katsuyu (Sên)** (+15% ST chí mạng).'
+        ],
+        links: [
+          { label: '⚔️ Build Đồng hành', pid: 'p40' },
+          { label: '🛒 Shop Lv 50', pid: findPageIdBySlug('shop-lvl-50') || 'p30' }
+        ],
+        partners: [{ label: 'Hanzo (S) ăn boss', pid: 'p41' }]
+      },
+      {
+        id: 'lv70',
+        lv: 'Lv 70 – 84',
+        title: 'Mở nhóm Akatsuki SS & Tối ưu Đá quý / Bát môn',
+        badge: 'Early–Mid',
+        badgeCls: 'badge-guided',
+        summary: 'Bắt đầu chiêu mộ đồng hành SS giá rẻ (nhóm Akatsuki không tốn Tinh túy lục đạo).',
+        tasks: [
+          'Ưu tiên nhóm Akatsuki SS (Hidan, Deidara, Tobi, Zetsu, Sasori) để dễ lên bậc.',
+          'Hoàn thiện Bát môn chính (Chính xác + Né tránh cho Hanzo đánh boss).',
+          'Lắp đá quý theo đúng vai trò (Tank ưu tiên HP + Dẻo dai + Phòng TK + Chống đỡ).'
+        ],
+        links: [
+          { label: '💎 Trang Đá Quý', pid: 'p16' },
+          { label: '⚡ Bát Môn', pid: 'p21' },
+          { label: '🏆 Tier List Early–Mid', pid: 'p40c' }
+        ],
+        partners: [
+          { label: 'Hidan', pid: 'p46' },
+          { label: 'Deidara', pid: 'p73' },
+          { label: 'Zetsu', pid: 'p78' }
         ]
       },
       {
-        rank: 'S',
-        label: 'Rất mạnh / Chuyên dụng',
-        color: '#eab308',
-        items: [
-          { name: 'Jin7 (Thất Vĩ)', tier: 'SSS', pid: 'p54', tags: ['pvp'], note: '3/4 skill choáng, +50% tất sát PvP, tự giải debuff' },
-          { name: 'Jin1 (Nhất Vĩ)', tier: 'SSS', pid: 'p43', tags: ['pvp'], note: 'Tank Dame có CC & bị động khó chịu' },
-          { name: 'Jin4 (Tứ Vĩ)', tier: 'SSS', pid: 'p52', tags: ['boss', 'support'], note: 'Đốt 3% HP tối đa (ăn được boss), phản dame kép, buff +20% công TK' },
-          { name: 'Uchiha Madara', tier: 'SSS', pid: 'p58', tags: ['pvp', 'support'], note: '+100% công hệ phái theo chakra, buff +200 chakra toàn đội' },
-          { name: 'Jin6 (Lục Vĩ)', tier: 'SSS', pid: 'p45', tags: ['pvp'], note: 'Sát thương/hiệu ứng khó chịu trong PvP' },
-          { name: 'Jin5 (Ngũ Vĩ)', tier: 'SSS', pid: 'p53', tags: ['pvp', 'support'], note: 'Khắc chế team bạo kích/hồi máu, KN3 55% choáng' },
-          { name: 'Hanzo (S)', tier: 'S', pid: 'p41', tags: ['boss', 'f2p'], note: 'Vua ăn boss trước khi có VIP 9 (đốt theo % máu + né)' },
-          { name: 'Obito Cuồng Nộ', tier: 'SS', pid: 'p49', tags: ['pvp'], note: 'Tích Mầm Mộc + kích nổ Kamui + trạng thái Điên Loạn' },
-          { name: 'Minato (D4)', tier: 'SS', pid: 'p44', tags: ['pvp'], note: 'Tank Dame có CC rất bền trong nhóm SS' }
+        id: 'lv85',
+        lv: 'Lv 85 – 89',
+        title: 'Nhóm SS Lục Đạo 50 & Hoàn tất Giai đoạn 2',
+        badge: 'Mid game',
+        badgeCls: 'badge-edited',
+        summary: 'Chuyển sang các đồng hành SS mạnh hơn (Obito Cuồng Nộ, Hebi Sasuke, Naruto Cửu Vĩ).',
+        tasks: [
+          'Cày xong Nhiệm vụ Giai đoạn 2 (đặc biệt mốc P5.5 cấp 85) để gom thẻ [Obito Cuồng Nộ].',
+          'Dùng Duo Builder kiểm tra điều kiện kích Thiên phú trước khi đầu tư bậc cao.',
+          'Chuẩn bị Tinh túy lục đạo và Danh vọng cho mốc đồ 90.'
+        ],
+        links: [
+          { label: '🛠️ Duo Builder', pid: 'p40b' },
+          { label: '📜 Nhiệm vụ GĐ 2', href: 'quests.html' }
+        ],
+        partners: [
+          { label: 'Obito Cuồng Nộ', pid: 'p49' },
+          { label: 'Hebi Sasuke', pid: 'p47' },
+          { label: 'Naruto Cửu Vĩ', pid: 'p60' }
         ]
       },
       {
-        rank: 'A',
-        label: 'Tốt / Dễ dùng giữa game',
-        color: '#22c55e',
-        items: [
-          { name: 'Jin3 (Tam Vĩ)', tier: 'SSS', pid: 'p51', tags: ['support'], note: 'Buff +50% def TK, +60% def hệ phái, +2000 dẻo' },
-          { name: 'Jin2 (Nhị Vĩ)', tier: 'SSS', pid: 'p50', tags: ['support'], note: 'Buff +2000 chính xác, +2000 né, +4000 chống đỡ' },
-          { name: 'Uchiha Obito', tier: 'SS', pid: 'p48', tags: ['pvp'], note: 'Khóa hồi chakra 3 hiệp, giảm 50% ST nhận vào' },
-          { name: 'Mei (Mizukage)', tier: 'SS', pid: 'p69', tags: ['pvp', 'f2p'], note: 'Lên được cả Full Dame lẫn Tank Dame có CC' },
-          { name: 'Onoki (Tsuchikage)', tier: 'SS', pid: 'p67', tags: ['pvp', 'f2p'], note: 'Đa dụng, dùng tốt Full DPS lẫn Tank CC' },
-          { name: 'Naruto Cửu Vĩ', tier: 'SS', pid: 'p60', tags: ['pvp', 'f2p'], note: 'DPS liên kích mạnh, hợp đồ Ảo 90' },
-          { name: 'Hebi Sasuke', tier: 'SS', pid: 'p47', tags: ['pvp', 'f2p'], note: 'SS Lục Đạo 50, dễ nâng hơn SS thường' },
-          { name: 'Hidan', tier: 'SS', pid: 'p46', tags: ['f2p'], note: 'Nhóm Akatsuki không tốn Tinh túy lục đạo' },
-          { name: 'Deidara / Tobi / Zetsu / Sasori', tier: 'SS', pid: 'p73', tags: ['f2p'], note: 'Nhóm Akatsuki rẻ, hợp build Full Tank' },
-          { name: 'Hiruzen (D3) / Raikage / Kazekage', tier: 'SS', pid: 'p65', tags: ['pvp'], note: 'Nhóm SS Full Sát Thương giữa game' }
+        id: 'lv90',
+        lv: 'Lv 90',
+        title: 'Mốc đồ Lục Đạo 9x (Thể / Nhẫn / Ảo)',
+        badge: 'Bùng nổ sức mạnh',
+        badgeCls: 'badge-milestone',
+        summary: 'Hoàn thiện 2 vị trí Mũ (Phòng TK) và Hộ Ngạch (HP) bằng set Lục Đạo 9x.',
+        tasks: [
+          'Mọi đồng hành đều nên có **1 Nhẫn 9x** (+15% ST gây ra).',
+          'Đồng hành có CC lấy thêm **1 Thể 9x** (+15% tỉ lệ choáng).',
+          'Đồng hành nhiều hit liên kích lấy **1 Ảo 9x** (hút máu 10% ST gây ra).'
+        ],
+        links: [
+          { label: '🛒 Shop Lv 90', pid: findPageIdBySlug('shop-lvl-90') || 'p31' },
+          { label: '⚔️ Build Đồng hành', pid: 'p40' }
+        ],
+        partners: [
+          { label: 'Mei (Mizukage)', pid: 'p69' },
+          { label: 'Onoki (Tsuchikage)', pid: 'p67' },
+          { label: 'Minato (D4)', pid: 'p44' }
+        ]
+      },
+      {
+        id: 'lv100',
+        lv: 'Lv 100',
+        title: 'Mở Thất Kiếm Sương Mù (Vũ khí End-game)',
+        badge: 'Mốc lớn',
+        badgeCls: 'badge-milestone',
+        summary: 'Chọn đúng 1 trong 7 thanh Thất Kiếm theo vai trò (one-hit, ổn định, phá bị động, né hiệp 1).',
+        tasks: [
+          'Full dame: **Nuibari** (one-hit), **Hiramekarei** (ổn định), **Kabutowari** (phá bị động) hoặc **Kiba** (chính xác).',
+          'Main / đánh trước: **Shibuki** (né hiệp đầu, không cần đá tốc).',
+          'Tank Dame: **Thể 9x**, **Samehada** hoặc **VIP 9** (đốt máu).'
+        ],
+        links: [
+          { label: '🗡️ SHOP LVL 100 (Thất Kiếm)', pid: 'p32' },
+          { label: '⚔️ Build Đồng hành', pid: 'p40' }
+        ],
+        partners: [
+          { label: 'Jin7 (Thất Vĩ)', pid: 'p54' },
+          { label: 'Jin8 (Bát Vĩ)', pid: 'p55' }
+        ]
+      },
+      {
+        id: 'lv110',
+        lv: 'Lv 110 – 119',
+        title: 'Kích TP2 nhóm SSS & Chuẩn bị Huyết kế cao',
+        badge: 'End game',
+        badgeCls: 'badge-video',
+        summary: 'Giai đoạn lên đỉnh meta với Jin9 (+20), Kabuto, Ōtsutsuki Madara, Jin8, Jin10.',
+        tasks: [
+          'Ưu tiên nâng **Jin9** kích TP2 sớm (giá rẻ hơn nhiều so với Kabuto / Madara CS).',
+          'Dùng máy tính Huyết kế (KK) & Budget Planner trong Duo Builder để phân bổ Bí thuật / EXP.',
+          'Ghép cặp chuẩn (ví dụ Jin9 + Jin8 lấy +20% HP hoặc Jin9 + Jin4 lấy +20% công TK).'
+        ],
+        links: [
+          { label: '🛠️ Duo Builder + Budget', pid: 'p40b' },
+          { label: '🧬 Kenkei', pid: 'p18' },
+          { label: '🏆 Tier List PvP', pid: 'p40c' }
+        ],
+        partners: [
+          { label: 'Jin9 (Cửu Vĩ)', pid: 'p42' },
+          { label: 'Jin8 (Bát Vĩ)', pid: 'p55' },
+          { label: 'Kabuto Tiên Nhân', pid: 'p57' },
+          { label: 'Ōtsutsuki Madara', pid: 'p59' }
+        ]
+      },
+      {
+        id: 'lv120',
+        lv: 'Lv 120',
+        title: 'Hoàn thiện set 120 & Giai đoạn 3 · Hồi kết',
+        badge: 'Max cấp',
+        badgeCls: 'badge-guided',
+        summary: 'Phối đồ 120 tối ưu HP / Phòng TK và hoàn thành 15 việc Hồi kết (mốc H.M).',
+        tasks: [
+          'Main: **1 món 120 (HP) · 1 Ảo 9x · 1 Nhẫn 9x · 1 Thể 9x · 1 Gama 50**.',
+          'Tank Dame có CC: thay món ít cần thiết bằng **1 Phòng TK 120** (hoặc set 3 Thể lấy 54k máu).',
+          'Cày hoàn tất **Giai đoạn 3 · Hồi kết (H.1–H.15 & H.M)** để nhận *Khế ước Bát Vĩ, Khế ước Cửu Vĩ & Thức tỉnh Susanoo Indra*.'
+        ],
+        links: [
+          { label: '📜 Nhiệm vụ GĐ 3 · Hồi kết', href: 'quests.html' },
+          { label: '⚔️ Build Đồng hành', pid: 'p40' }
+        ],
+        partners: [
+          { label: 'Jin10 (Thập Vĩ)', pid: 'p56' },
+          { label: 'Uchiha Madara', pid: 'p58' }
         ]
       }
     ];
 
-    const filters = [
-      { id: 'all', label: 'Tất cả' },
-      { id: 'pvp', label: '⚔️ PvP' },
-      { id: 'boss', label: '👹 Đánh Boss' },
-      { id: 'support', label: '🛡️ Hỗ trợ / Buff' },
-      { id: 'f2p', label: '💰 Dễ farm / Người mới' }
+    let selectedId = 'all';
+    const loadDone = () => {
+      try { return new Set(JSON.parse(localStorage.getItem('naruto_timeline_done_v1') || '[]')); } catch { return new Set(); }
+    };
+    const saveDone = (s) => {
+      try { localStorage.setItem('naruto_timeline_done_v1', JSON.stringify([...s])); } catch {}
+    };
+
+    const draw = () => {
+      const done = loadDone();
+      const visible = selectedId === 'all' ? milestones : milestones.filter(m => m.id === selectedId);
+      const pct = Math.round((done.size / milestones.length) * 100);
+
+      art.innerHTML = `
+        <div class="wiki-doc-layout no-rail">
+          <div class="wiki-doc-body">
+            <header class="wiki-art-head">
+              <div class="wiki-breadcrumb">
+                <button type="button" class="wiki-bc-btn" data-jump="${esc(PAGES[0].id)}">Trang chủ</button>
+                ${cat ? `<span>›</span>${catHubPage && catHubPage.id !== page.id ? `<button type="button" class="wiki-bc-btn" data-jump="${esc(catHubPage.id)}">${esc(cat.title)}</button>` : `<span>${esc(cat.title)}</span>`}` : ''}
+                <span>›</span><span>${esc(page.title)}</span>
+              </div>
+              <h2>🗺️ ${esc(page.title)}</h2>
+              <p class="bg-lead">Bấm vào từng mốc cấp độ để xem việc cần làm, shop nên mua, đồng hành nên ưu tiên và tick tiến độ cá nhân.</p>
+              <div class="bg-quick-actions">
+                <button type="button" class="btn btn-sm btn-ghost" data-jump="p10">📘 Xem bản gốc chi tiết (43 ảnh)</button>
+                <button type="button" class="btn btn-sm btn-primary" data-jump="p40b">🛠️ Duo Builder</button>
+                <span class="badge badge-guided">Tiến độ: ${done.size}/${milestones.length} (${pct}%)</span>
+              </div>
+            </header>
+
+            <div class="tl-nav-strip">
+              <button type="button" class="chip tl-ms-tab ${selectedId === 'all' ? 'active' : ''}" data-ms="all">Tất cả</button>
+              ${milestones.map(m => `<button type="button" class="chip tl-ms-tab ${selectedId === m.id ? 'active' : ''} ${done.has(m.id) ? 'is-done' : ''}" data-ms="${esc(m.id)}">${done.has(m.id) ? '✓ ' : ''}${esc(m.lv)}</button>`).join('')}
+            </div>
+
+            <div class="tm-list">
+              ${visible.map(m => {
+                const isDone = done.has(m.id);
+                return `
+                <section class="tm-card ${isDone ? 'is-done' : ''}">
+                  <div class="tm-rail">
+                    <span class="tm-dot">${isDone ? '✓' : ''}</span>
+                    <strong class="tm-lv">${esc(m.lv)}</strong>
+                  </div>
+                  <div class="tm-body">
+                    <div class="tm-head">
+                      <div>
+                        <h3>${esc(m.title)}</h3>
+                        <span class="badge ${m.badgeCls}">${esc(m.badge)}</span>
+                      </div>
+                      <label class="code-used-lbl">
+                        <input type="checkbox" class="tm-done-cb" data-msid="${esc(m.id)}" ${isDone ? 'checked' : ''} />
+                        <span>Đã xong</span>
+                      </label>
+                    </div>
+                    <p class="tm-summary">${esc(m.summary)}</p>
+                    <ul class="w-list">${m.tasks.map(t => `<li>${esc(t).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')}</li>`).join('')}</ul>
+                    <div class="bg-quick-actions" style="margin-top:8px">
+                      ${m.partners.map(p => `<button type="button" class="bg-partner-chip is-link" data-jump="${esc(p.pid)}">${esc(p.label)} ↗</button>`).join('')}
+                      ${m.links.map(l => l.href
+                        ? `<a class="btn btn-sm btn-ghost" href="${esc(l.href)}">${esc(l.label)}</a>`
+                        : `<button type="button" class="btn btn-sm btn-ghost" data-jump="${esc(l.pid)}">${esc(l.label)}</button>`).join('')}
+                    </div>
+                  </div>
+                </section>`;
+              }).join('')}
+            </div>
+
+            <div class="wiki-pager">
+              ${prev ? `<button type="button" class="btn btn-ghost" data-jump="${esc(prev.id)}">← ${esc(prev.title)}</button>` : '<span></span>'}
+              ${next ? `<button type="button" class="btn btn-primary" data-jump="${esc(next.id)}">${esc(next.title)} →</button>` : '<span></span>'}
+            </div>
+          </div>
+        </div>`;
+
+      art.querySelectorAll('[data-jump]').forEach(btn => btn.addEventListener('click', () => selectPage(btn.dataset.jump)));
+      art.querySelectorAll('.tl-ms-tab').forEach(btn => btn.addEventListener('click', () => {
+        selectedId = btn.dataset.ms;
+        draw();
+      }));
+      art.querySelectorAll('.tm-done-cb').forEach(cb => cb.addEventListener('change', () => {
+        const s = loadDone();
+        if (cb.checked) s.add(cb.dataset.msid);
+        else s.delete(cb.dataset.msid);
+        saveDone(s);
+        draw();
+      }));
+    };
+    draw();
+  }
+
+  // ==================== TIER LIST ĐỒNG HÀNH (p40c) ====================
+  function renderTierListPage(art, page, prev, next, cat, catHubPage) {
+    const duoId = findPageIdBySlug('tính-build-cặp-đồng-hành') || 'p40b';
+    const buildId = findPageIdBySlug('build-đồng-hành') || 'p40';
+    const LS_TL_KEY = 'naruto_tierlist_custom_v1';
+
+    const ALL_ITEMS = [
+      { id: 'jin9', name: 'Jin9 (Cửu Vĩ)', tier: 'SSS', pid: 'p42', note: 'Buff +10% mọi chỉ số, QTE 5% kết liễu + phản dame', syn: 'Jin8, Jin4', ctr: 'Tốn chakra', ranks: { all: 'S+', pvp: 'S+', boss: 'S', early: 'A' } },
+      { id: 'kabuto', name: 'Kabuto Tiên Nhân', tier: 'SSS', pid: 'p57', note: 'Hồi 7% HP bất chấp giảm hồi máu, hồi sinh, phản CC', syn: 'Jin9, Jin8', ctr: 'Giá nâng đắt', ranks: { all: 'S+', pvp: 'S+', boss: 'A', early: 'B' } },
+      { id: 'omad', name: 'Ōtsutsuki Madara', tier: 'SSS', pid: 'p59', note: 'Miễn 100% ST đòn thường, +100% công thể thuật, QTE 5%', syn: 'Kabutowari', ctr: 'Thể thuật burst (-50% def TT)', ranks: { all: 'S+', pvp: 'S+', boss: 'S', early: 'B' } },
+      { id: 'jin8', name: 'Jin8 (Bát Vĩ)', tier: 'SSS', pid: 'p55', note: 'Buff +20% HP, khóa hồi chakra 5 hiệp, 25% phản toàn bộ ST', syn: 'Jin9, Kabuto', ctr: 'Câm lặng', ranks: { all: 'S+', pvp: 'S+', boss: 'A', early: 'A' } },
+      { id: 'jin10', name: 'Jin10 (Thập Vĩ)', tier: 'SSS', pid: 'p56', note: 'Né mọi đòn 3 hiệp đầu PvP, bỏ qua hồi chiêu tất cả KN', syn: 'Jin9', ctr: 'Máu nền thấp hơn (+30%)', ranks: { all: 'S+', pvp: 'S+', boss: 'A', early: 'B' } },
+      { id: 'jin7', name: 'Jin7 (Thất Vĩ)', tier: 'SSS', pid: 'p54', note: '3/4 skill choáng, +50% tất sát PvP, tự giải debuff', syn: 'Đồ Thể 9x', ctr: 'Phản dame (Jin9)', ranks: { all: 'S', pvp: 'S', boss: 'A', early: 'A' } },
+      { id: 'jin1', name: 'Jin1 (Nhất Vĩ)', tier: 'SSS', pid: 'p43', note: 'Tank Dame có CC & bị động khó chịu', syn: 'Đồ Ảo 9x', ctr: 'Kabutowari', ranks: { all: 'S', pvp: 'S', boss: 'B', early: 'A' } },
+      { id: 'jin4', name: 'Jin4 (Tứ Vĩ)', tier: 'SSS', pid: 'p52', note: 'Đốt 3% HP tối đa (ăn được boss), phản dame kép, buff +20% công TK', syn: 'Jin9, Kabutowari', ctr: 'Ít CC cứng', ranks: { all: 'S', pvp: 'A', boss: 'S+', early: 'A' } },
+      { id: 'umad', name: 'Uchiha Madara', tier: 'SSS', pid: 'p58', note: '+100% công hệ phái theo chakra, buff +200 chakra toàn đội', syn: 'Jin10, Obito', ctr: 'Khóa chakra (Jin8)', ranks: { all: 'S', pvp: 'S', boss: 'A', early: 'B' } },
+      { id: 'jin6', name: 'Jin6 (Lục Vĩ)', tier: 'SSS', pid: 'p45', note: 'Sát thương / hiệu ứng khó chịu trong PvP', syn: 'Jin9', ctr: 'Hồi phục cao', ranks: { all: 'S', pvp: 'S', boss: 'A', early: 'B' } },
+      { id: 'jin5', name: 'Jin5 (Ngũ Vĩ)', tier: 'SSS', pid: 'p53', note: 'Khắc chế bạo kích/hồi máu, KN3 55% choáng', syn: 'Đồ Thể 9x', ctr: 'CD KN3 dài (6 hiệp)', ranks: { all: 'S', pvp: 'S', boss: 'A', early: 'A' } },
+      { id: 'hanzo', name: 'Hanzo (S)', tier: 'S', pid: 'p41', note: 'Vua ăn boss trước khi có VIP 9 (đốt % máu + né)', syn: 'Manda, Pet né', ctr: 'Yếu PvP', ranks: { all: 'S', pvp: 'B', boss: 'S+', early: 'S+' } },
+      { id: 'or', name: 'Obito Cuồng Nộ', tier: 'SS', pid: 'p49', note: 'Tích Mầm Mộc + kích nổ Kamui + trạng thái Điên Loạn', syn: 'Nuibari / Ảo 9x', ctr: 'Mất hồi máu khi Điên Loạn', ranks: { all: 'S', pvp: 'S', boss: 'S', early: 'S' } },
+      { id: 'd4', name: 'Minato (D4)', tier: 'SS', pid: 'p44', note: 'Tank Dame có CC rất bền trong nhóm SS', syn: 'Thể 9x / Set 2', ctr: 'Hồi phục chậm', ranks: { all: 'S', pvp: 'S', boss: 'A', early: 'S' } },
+      { id: 'jin3', name: 'Jin3 (Tam Vĩ)', tier: 'SSS', pid: 'p51', note: 'Buff +50% def TK, +60% def hệ phái, +2000 dẻo', syn: 'Kabutowari, Ảo 90', ctr: 'Không có CC', ranks: { all: 'A', pvp: 'A', boss: 'A', early: 'B' } },
+      { id: 'jin2', name: 'Jin2 (Nhị Vĩ)', tier: 'SSS', pid: 'p50', note: 'Buff +2000 chính xác, +2000 né, +4000 chống đỡ', syn: 'Trị kèo né cao', ctr: 'Ít hồi phục', ranks: { all: 'A', pvp: 'A', boss: 'A', early: 'B' } },
+      { id: 'obito', name: 'Uchiha Obito', tier: 'SS', pid: 'p48', note: 'Khóa hồi chakra 3 hiệp, giảm 50% ST nhận vào', syn: 'VIP 9', ctr: 'Sát thương dồn thấp', ranks: { all: 'A', pvp: 'A', boss: 'B', early: 'S' } },
+      { id: 'mei', name: 'Mei (Mizukage)', tier: 'SS', pid: 'p69', note: 'Đa dụng: lên Full Dame hoặc Tank Dame có CC', syn: 'Đồ Ảo 9x', ctr: 'Kabutowari', ranks: { all: 'A', pvp: 'A', boss: 'A', early: 'S' } },
+      { id: 'onoki', name: 'Onoki (Tsuchikage)', tier: 'SS', pid: 'p67', note: 'Đa dụng, dùng tốt Full DPS lẫn Tank CC', syn: 'Đồ Thể 9x', ctr: 'End-game SSS', ranks: { all: 'A', pvp: 'A', boss: 'B', early: 'S' } },
+      { id: 'narss', name: 'Naruto Cửu Vĩ', tier: 'SS', pid: 'p60', note: 'DPS liên kích mạnh, hợp đồ Ảo 90', syn: 'Đồ Ảo 90', ctr: 'Phản dame', ranks: { all: 'A', pvp: 'A', boss: 'A', early: 'S' } },
+      { id: 'hebi', name: 'Hebi Sasuke', tier: 'SS', pid: 'p47', note: 'SS Lục Đạo 50, dễ nâng hơn SS thường', syn: 'Đồ 9x', ctr: 'End-game SSS', ranks: { all: 'A', pvp: 'A', boss: 'B', early: 'S+' } },
+      { id: 'hidan', name: 'Hidan', tier: 'SS', pid: 'p46', note: 'Akatsuki rẻ, không tốn TTLĐ nhiều như SS thường', syn: 'Akatsuki', ctr: 'End-game SSS', ranks: { all: 'A', pvp: 'B', boss: 'A', early: 'S+' } },
+      { id: 'akats', name: 'Deidara / Tobi / Zetsu / Sasori', tier: 'SS', pid: 'p73', note: 'Nhóm Akatsuki rẻ, hợp build Full Tank', syn: 'Kabutowari, VIP 9', ctr: 'Không có CC', ranks: { all: 'A', pvp: 'B', boss: 'B', early: 'S' } },
+      { id: 'd3', name: 'Hiruzen (D3) / Raikage / Kazekage', tier: 'SS', pid: 'p65', note: 'Nhóm SS Full Sát Thương giữa game', syn: 'Nuibari / Sên 50', ctr: 'Máu mỏng', ranks: { all: 'A', pvp: 'A', boss: 'B', early: 'S' } }
     ];
 
-    let active = 'all';
+    const RANK_META = [
+      { key: 'S+', label: 'Đỉnh cao Meta', color: '#f97316' },
+      { key: 'S', label: 'Rất mạnh / Chuyên dụng', color: '#eab308' },
+      { key: 'A', label: 'Tốt / Dễ dùng', color: '#22c55e' },
+      { key: 'B', label: 'Tình huống / Phụ trợ', color: '#64748b' }
+    ];
+
+    const modes = [
+      { id: 'all', label: '🏆 Tổng hợp' },
+      { id: 'pvp', label: '⚔️ PvP' },
+      { id: 'boss', label: '👹 Đánh Boss' },
+      { id: 'early', label: '🌱 Early–Mid' }
+    ];
+
+    let mode = 'all';
+    let editMode = false;
+
+    const loadOverrides = () => {
+      try { return JSON.parse(localStorage.getItem(LS_TL_KEY) || '{}'); } catch { return {}; }
+    };
+    const saveOverrides = (obj) => {
+      try { localStorage.setItem(LS_TL_KEY, JSON.stringify(obj)); } catch {}
+    };
+
     const draw = () => {
-      const rowsHtml = tiers.map(t => {
-        const list = active === 'all' ? t.items : t.items.filter(it => it.tags.includes(active));
+      const overrides = loadOverrides();
+      const hasCustom = Object.keys(overrides).length > 0;
+      const getRank = (it) => overrides[`${mode}:${it.id}`] || it.ranks[mode] || 'A';
+
+      const rowsHtml = RANK_META.map(rm => {
+        const list = ALL_ITEMS.filter(it => getRank(it) === rm.key);
         if (!list.length) return '';
         return `
           <div class="tl-row">
-            <div class="tl-badge" style="background:${t.color}">
-              <strong>${esc(t.rank)}</strong>
-              <small>${esc(t.label)}</small>
+            <div class="tl-badge" style="background:${rm.color}">
+              <strong>${esc(rm.key)}</strong>
+              <small>${esc(rm.label)}</small>
             </div>
             <div class="tl-grid">
               ${list.map(it => `
-                <button type="button" class="tl-card" data-jump="${esc(it.pid)}">
+                <div class="tl-card" ${editMode ? '' : `role="button" tabindex="0" data-jump="${esc(it.pid)}"`}>
                   <div class="tl-card-head">
-                    <strong>${esc(it.name)}</strong>
+                    <strong ${editMode ? `style="cursor:pointer" data-jump="${esc(it.pid)}"` : ''}>${esc(it.name)}</strong>
                     <span class="badge ${it.tier === 'SSS' ? 'badge-milestone' : it.tier === 'SS' ? 'badge-edited' : 'badge-note'}">${esc(it.tier)}</span>
                   </div>
                   <span>${esc(it.note)}</span>
-                </button>`).join('')}
+                  <div class="tl-meta-tags">
+                    ${it.syn ? `<span class="tl-tag syn">🤝 ${esc(it.syn)}</span>` : ''}
+                    ${it.ctr ? `<span class="tl-tag ctr">⚡ ${esc(it.ctr)}</span>` : ''}
+                  </div>
+                  ${editMode ? `
+                    <label class="tl-edit-row">
+                      <span>Hạng:</span>
+                      <select class="tl-rank-sel" data-tlid="${esc(it.id)}">
+                        ${RANK_META.map(opt => `<option value="${opt.key}" ${opt.key === rm.key ? 'selected' : ''}>${opt.key}</option>`).join('')}
+                      </select>
+                    </label>` : ''}
+                </div>`).join('')}
             </div>
           </div>`;
       }).join('');
@@ -2422,18 +2702,21 @@
                 <span>›</span><span>${esc(page.title)}</span>
               </div>
               <h2>🏆 ${esc(page.title)}</h2>
-              <p class="bg-lead">Bảng xếp hạng tham khảo tổng hợp từ bộ kỹ năng/thiên phú thực tế và hướng dẫn trong Wiki. Bấm vào từng đồng hành để mở bài phân tích chi tiết.</p>
+              <p class="bg-lead">Chia thành <strong>3 bảng riêng (PvP / Đánh Boss / Early–Mid)</strong> kèm tag <em>phối hợp tốt</em> &amp; <em>khắc chế</em>. Bấm <strong>Chỉnh hạng</strong> để tự đổi thứ bậc theo meta server của bạn (lưu local).</p>
               <div class="bg-quick-actions">
-                <button type="button" class="btn btn-sm btn-primary" data-jump="${esc(duoId)}">🛠️ Tính Build &amp; Ghép cặp</button>
+                <button type="button" class="btn btn-sm btn-primary" data-jump="${esc(duoId)}">🛠️ Duo Builder</button>
                 <button type="button" class="btn btn-sm btn-ghost" data-jump="${esc(buildId)}">⚔️ Build Đồng hành</button>
+                <button type="button" class="btn btn-sm btn-ghost" data-jump="p10b">🗺️ Lộ trình Level</button>
+                <button type="button" class="btn btn-sm ${editMode ? 'btn-primary' : 'btn-ghost'}" id="tlEditToggle">${editMode ? '✓ Xong chỉnh hạng' : '✏️ Chỉnh hạng (local)'}</button>
+                ${hasCustom ? `<button type="button" class="btn btn-sm btn-ghost" id="tlResetBtn">↺ Đặt lại mặc định</button>` : ''}
               </div>
             </header>
 
             <div class="filter-chips" style="margin:12px 0 16px">
-              ${filters.map(f => `<button type="button" class="chip tl-filter ${active === f.id ? 'active' : ''}" data-tlf="${esc(f.id)}">${esc(f.label)}</button>`).join('')}
+              ${modes.map(m => `<button type="button" class="chip tl-mode ${mode === m.id ? 'active' : ''}" data-tlm="${esc(m.id)}">${esc(m.label)}</button>`).join('')}
             </div>
 
-            <div class="tl-list">${rowsHtml || '<p class="field-hint">Không có mục nào trong bộ lọc này.</p>'}</div>
+            <div class="tl-list">${rowsHtml}</div>
 
             <div class="wiki-pager">
               ${prev ? `<button type="button" class="btn btn-ghost" data-jump="${esc(prev.id)}">← ${esc(prev.title)}</button>` : '<span></span>'}
@@ -2443,8 +2726,23 @@
         </div>`;
 
       art.querySelectorAll('[data-jump]').forEach(btn => btn.addEventListener('click', () => selectPage(btn.dataset.jump)));
-      art.querySelectorAll('.tl-filter').forEach(btn => btn.addEventListener('click', () => {
-        active = btn.dataset.tlf;
+      art.querySelectorAll('.tl-mode').forEach(btn => btn.addEventListener('click', () => {
+        mode = btn.dataset.tlm;
+        draw();
+      }));
+      document.getElementById('tlEditToggle')?.addEventListener('click', () => {
+        editMode = !editMode;
+        draw();
+      });
+      document.getElementById('tlResetBtn')?.addEventListener('click', () => {
+        localStorage.removeItem(LS_TL_KEY);
+        showToast('Đã đặt lại Tier List về mặc định.');
+        draw();
+      });
+      art.querySelectorAll('.tl-rank-sel').forEach(sel => sel.addEventListener('change', () => {
+        const ov = loadOverrides();
+        ov[`${mode}:${sel.dataset.tlid}`] = sel.value;
+        saveOverrides(ov);
         draw();
       }));
     };
@@ -2475,6 +2773,12 @@
     if (page.slug === 'phân-tích-đồng-hành/tier-list-đồng-hành') {
       if (tocObserver) tocObserver.disconnect();
       renderTierListPage(art, page, prev, next, cat, catHubPage);
+      return;
+    }
+
+    if (page.slug === 'thông-tin-cơ-bản/lộ-trình-theo-mốc-level') {
+      if (tocObserver) tocObserver.disconnect();
+      renderLevelTimelinePage(art, page, prev, next, cat, catHubPage);
       return;
     }
 
