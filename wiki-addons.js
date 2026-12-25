@@ -1,0 +1,499 @@
+(() => {
+  'use strict';
+
+  const GOLD_EVENTS = [
+    { name: 'Điểm Đấu trường', windows: [[0, 0, 23, 55]], timeText: '00:00 – 23:55', reward: 'Danh vọng (tối đa 36.000/ngày + 3.000 khi hạ hết bảng)' },
+    { name: 'Đại Chiến Làng Lá', windows: [[1, 0, 1, 30], [14, 0, 14, 30], [17, 0, 17, 30]], timeText: '01:00 · 14:00 · 17:00', reward: 'Konoha vs Akatsuki (bảng Lv.30–49 & Lv.50+)' },
+    { name: 'Boss Akatsuki (Konan / Pain)', windows: [[6, 0, 6, 30]], timeText: '06:00', reward: 'EXP + Danh vọng theo sát thương gây ra' },
+    { name: 'Boss Akatsuki (Itachi / Kisame)', windows: [[8, 0, 8, 30], [21, 0, 21, 30]], timeText: '08:00 · 21:00', reward: 'EXP + Danh vọng theo sát thương gây ra' },
+    { name: 'Hoang mạc Lục Đạo', windows: [[10, 0, 10, 30], [13, 0, 13, 30], [16, 0, 16, 30], [22, 0, 22, 30]], timeText: '10:00 · 13:00 · 16:00 · 22:00', reward: 'Điểm biến thân, Điểm kỹ năng, Danh vọng, Thiên địa ngọc bài' },
+    { name: 'Nhẫn Giới Đại Chiến (x5)', windows: [[10, 0, 12, 0], [15, 0, 17, 0]], timeText: '10:00–12:00 · 15:00–17:00', reward: 'Tinh túy lục đạo, Tinh túy vĩ thú, Quyển nâng cấp, Điểm kỹ năng' },
+    { name: 'Boss Akatsuki (Deidara / Sasori)', windows: [[11, 0, 11, 30]], timeText: '11:00', reward: 'EXP + Danh vọng theo sát thương gây ra' },
+    { name: 'Uchiha Phản Tộc', windows: [[12, 0, 12, 30], [18, 30, 19, 0]], timeText: '12:00–12:30 · 18:30–19:00', reward: 'Thưởng sự kiện theo đợt' },
+    { name: 'Thuyền kho báu (x3)', windows: [[15, 0, 16, 0], [21, 0, 22, 0]], timeText: '15:00–16:00 · 21:00–22:00', reward: 'Bạc & Danh vọng x3 (Vàng đi route 4, Tím đi route 5)' },
+    { name: 'Boss Akatsuki (Kakuzu / Hidan)', windows: [[18, 0, 18, 30]], timeText: '18:00', reward: 'EXP + Danh vọng theo sát thương gây ra' },
+    { name: 'Boss Bang hội', windows: [[19, 0, 20, 30]], timeText: '19:00–20:30', reward: 'EXP, Danh vọng & Quà bang' },
+    { name: 'Nhẫn Giới Đại Chiến (x8)', windows: [[20, 0, 22, 0]], timeText: '20:00–22:00', reward: 'Quà chiếm Nhẫn giới x8 (tối đa 4 tiếng/lần)' },
+    { name: 'Boss Akatsuki (Zetsu / Tobi)', windows: [[23, 0, 23, 30]], timeText: '23:00', reward: 'EXP + Danh vọng theo sát thương gây ra' }
+  ];
+
+  const DAILY_TASKS = [
+    { id: 'cd', label: 'Đánh ải Chiến dịch (EXP)' },
+    { id: 'bt', label: 'Đánh Phó bản Tinh Anh / Biến thân (Điểm biến thân)' },
+    { id: 'thap', label: 'Leo Tháp Thất Lạc (Mảnh khế, TTLĐ, TTVT, Tsukuyomi)' },
+    { id: 'arena', label: 'Đánh Đấu trường (36.000 DV/ngày + hạ hết bảng +3.000)' },
+    { id: 'boat', label: 'Đi Thuyền kho báu giờ vàng (15h–16h / 21h–22h)' },
+    { id: 'ng', label: 'Chiếm Nhẫn Giới Đại Chiến giờ x5 / x8' },
+    { id: 'boss', label: 'Cắn Buff EXP (xanh/vàng) trước khi ăn Boss Akatsuki' },
+    { id: 'farm', label: 'Thu hoạch Nông trại (300/300 Sức sống) & quay Mèo may mắn' }
+  ];
+
+  const ASHIKASE_SETS = [
+    { page: 1, name: 'Tiên Nhân Huyền Thoại', ninjas: ['Jiraiya', 'Orochimaru', 'Tsunade'], bonus: 'Công hệ phái +3.000, Tốc độ +500', cat: 'atk,spd' },
+    { page: 1, name: 'Bất tử', ninjas: ['Hidan', 'Kakuzu'], bonus: 'Công kỹ năng +2.000, Phòng kỹ năng +3.000', cat: 'atk,def' },
+    { page: 2, name: 'Akatsuki Huyền Thoại', ninjas: ['Itachi', 'Kisame'], bonus: 'Công kỹ năng +2.000, Chống đỡ +500', cat: 'atk,def' },
+    { page: 2, name: 'Sapphire', ninjas: ['Sasori', 'Deidara'], bonus: 'Bạo kích +1.000, Tất sát +500', cat: 'crit' },
+    { page: 3, name: 'Sự Cô Đơn của Làng Mưa', ninjas: ['Pain', 'Konan'], bonus: 'Dẻo dai +1.500, Kháng Cấm Thuật +1.500', cat: 'def' },
+    { page: 3, name: 'Sức mạnh tình bạn', ninjas: ['Pain', 'Naruto Chakra Cửu Vĩ'], bonus: 'Công hệ phái +3.000, Tất sát +1.000', cat: 'atk,crit' },
+    { page: 4, name: 'Tình cảm của cha', ninjas: ['Minato Namikaze', 'Naruto Chakra Cửu Vĩ'], bonus: 'Tốc độ +2.000, Né tránh +1.000', cat: 'spd' },
+    { page: 4, name: 'Mối liên kết vĩnh cửu', ninjas: ['Naruto Chakra Cửu Vĩ', 'Sasuke Lưu Vong'], bonus: 'Bạo kích +1.000, Né tránh +1.000', cat: 'crit,spd' },
+    { page: 5, name: 'Ý Chí Hỏa', ninjas: ['Hashirama Senju', 'Tobirama Senju', 'Sarutobi Hiruzen', 'Minato Namikaze', 'Tsunade'], bonus: 'Máu +50.000, Bạo kích +2.000', cat: 'def,crit' },
+    { page: 5, name: 'Bậc thầy Ninjutsu', ninjas: ['Jiraiya', 'Naruto Chakra Cửu Vĩ', 'Kazekage Gaara', 'Tsuchikage Onoki', 'Sarutobi Hiruzen'], bonus: 'Chính xác +2.000, Tất sát +1.000', cat: 'crit' },
+    { page: 6, name: 'Bậc thầy Genjutsu', ninjas: ['Orochimaru', 'Sasuke Lưu Vong', 'Itachi', 'Tobirama Senju', 'Uchiha Obito'], bonus: 'Dẻo dai +3.000, Tốc độ +1.500', cat: 'def,spd' },
+    { page: 6, name: 'Sức mạnh Hiền nhân', ninjas: ['Obito Thập Vĩ', 'Madara Lục Đạo'], bonus: 'Bạo kích +3.000, Tất sát +1.500', cat: 'crit' },
+    { page: 7, name: 'Con Đường Kazekage', ninjas: ['Gaara', 'Kazekage Gaara', 'Gaara Jinchuriki Nhất Vĩ'], bonus: 'Phòng kỹ năng +5.000, Chống đỡ +2.000', cat: 'def' },
+    { page: 7, name: 'Nhẫn giả mạnh nhất', ninjas: ['Naruto Jinchuriki Cửu Vĩ', 'Madara Lục Đạo'], bonus: 'Máu +150.000, Phòng kỹ năng +15.000', cat: 'def' },
+    { page: 8, name: 'Gia tộc Uchiha', ninjas: ['Itachi', 'Sasuke Lưu Vong', 'Uchiha Obito', 'Madara'], bonus: 'Né tránh +3.000, Chính xác +3.000', cat: 'spd' },
+    { page: 8, name: 'Chakra Vĩ Thú', ninjas: ['Hashirama Senju', 'Naruto Chakra Cửu Vĩ', 'Kisame', 'Kinkaku và Ginkaku'], bonus: 'Chakra +200, Phòng kỹ năng +5.000', cat: 'cc,def' },
+    { page: 9, name: 'Âm và Dương', ninjas: ['Sasuke', 'Naruto'], bonus: 'Phòng hệ phái +2.000, Dẻo dai +500', cat: 'def' },
+    { page: 9, name: 'Kiếm Sống', ninjas: ['Zabuza', 'Haku'], bonus: 'Công TT +2.000, Kháng Khống Chế +1.500', cat: 'atk,cc' },
+    { page: 10, name: 'Tương lai của Konoha', ninjas: ['Rock Lee', 'Hyuga Hinata', 'Shikamaru', 'Aburame Shino', 'Sakura'], bonus: 'Công kỹ năng +2.000, Máu +10.000', cat: 'atk,def' },
+    { page: 10, name: 'Sức mạnh tuổi trẻ', ninjas: ['Gai', 'Rock Lee'], bonus: 'Chính xác +1.000, Tốc độ +500', cat: 'spd' },
+    { page: 11, name: 'Đội 7', ninjas: ['Kakashi', 'Naruto', 'Sasuke', 'Sakura'], bonus: 'Công hệ phái +3.000, Bạo kích +500', cat: 'atk,crit' },
+    { page: 11, name: 'Câu đố', ninjas: ['Zetsu', 'Tobi'], bonus: 'Né tránh +1.000, Chính xác Câm lặng +2.000', cat: 'spd,cc' },
+    { page: 12, name: 'Đối thủ vĩnh cửu', ninjas: ['Gai', 'Kakashi'], bonus: 'Công hệ phái +2.000, Công kỹ năng +1.000', cat: 'atk' },
+    { page: 12, name: 'Anh em Uchiha', ninjas: ['Itachi', 'Sasuke'], bonus: 'Công hệ phái +4.000, Chính xác Khống chế +1.500', cat: 'atk,cc' },
+    { page: 13, name: 'Ngũ Kage', ninjas: ['Mizukage Terumi Mei', 'Kazekage Gaara', 'Raikage Ay', 'Tsuchikage Onoki', 'Hokage Tsunade'], bonus: 'Công kỹ năng +5.000, Phòng kỹ năng +5.000', cat: 'atk,def' },
+    { page: 13, name: 'Bậc thầy Taijutsu', ninjas: ['Gai', 'Minato Namikaze', 'Hokage Tsunade', 'Hashirama Senju', 'Obito Thập Vĩ'], bonus: 'Chính xác +2.000, Chống đỡ +1.000', cat: 'def' },
+    { page: 14, name: 'Phòng Thủ của Nagato', ninjas: ['Súc Sinh Đạo', 'Địa Ngục Đạo', 'Ngạ Quỷ Đạo'], bonus: 'Máu +25.000, Phòng kỹ năng +2.500', cat: 'def' },
+    { page: 14, name: 'Tấn công của Nagato', ninjas: ['Pain', 'Súc Sinh Đạo', 'Nhân Gian Đạo', 'Tu La Đạo'], bonus: 'Chakra +75, Bạo kích +1.000', cat: 'cc,crit' },
+    { page: 15, name: 'Sức mạnh Rinnegan', ninjas: ['Súc Sinh Đạo', 'Địa Ngục Đạo', 'Ngạ Quỷ Đạo', 'Nhân Gian Đạo', 'Tu La Đạo'], bonus: 'Né tránh +1.500, Chống đỡ +1.500', cat: 'spd,def' },
+    { page: 15, name: 'Anh Em Sấm Sét', ninjas: ['Raikage Ay', 'Killer Bee Jinchuriki Bát Vĩ'], bonus: 'Chakra +150, Tốc độ +3.000', cat: 'cc,spd' },
+    { page: 16, name: 'Edo-Jinchuriki', ninjas: ['Yagura Jinchuriki Tam Vĩ', 'Roshi Jinchuriki Tứ Vĩ', 'Han Jinchuriki Ngũ Vĩ', 'Utakata Jinchuriki Lục Vĩ', 'Fuu Jinchuriki Thất Vĩ'], bonus: 'Công kỹ năng +10.000, Phòng kỹ năng +10.000', cat: 'atk,def' },
+    { page: 16, name: 'Sức Mạnh Con Rối', ninjas: ['Kankuro', 'Sasori', 'Bà Chiyo'], bonus: 'Máu +25.000, Chính xác Khống chế +2.500', cat: 'def,cc' },
+    { page: 17, name: 'Tứ Diện Obito', ninjas: ['Obito Niên Thiếu', 'Tobi', 'Uchiha Obito', 'Obito Thập Vĩ'], bonus: 'Công kỹ năng +8.000, Tất sát +2.000', cat: 'atk,crit' },
+    { page: 17, name: 'Đồng Đội Năm Xưa', ninjas: ['Obito Niên Thiếu', 'Kakashi'], bonus: 'Chính xác +1.500, Công kỹ năng +1.500', cat: 'atk' },
+    { page: 18, name: 'Đội Minato', ninjas: ['Minato Namikaze', 'Kakashi', 'Obito Niên Thiếu'], bonus: 'Tốc độ +2.000, Né tránh +2.000', cat: 'spd' },
+    { page: 18, name: 'Mộc Độn Ký Sinh', ninjas: ['Obito Niên Thiếu', 'Hashirama Senju', 'Zetsu'], bonus: 'Phòng kỹ năng +6.000, Chống đỡ +2.500', cat: 'def' },
+    { page: 19, name: 'Kế Hoạch Nguyệt Nhãn', ninjas: ['Obito Niên Thiếu', 'Madara', 'Zetsu'], bonus: 'Kháng Khống Chế +3.000, Dẻo dai +2.000', cat: 'cc,def' }
+  ];
+
+  const SHOP_TABS = [
+    {
+      id: 'thiendia',
+      label: 'Thiên Địa (9)',
+      currency: 'Thiên địa ngọc bài',
+      items: [
+        ['Thẻ [Naruto Tiên Nhân]', '100 Thiên địa ngọc bài', 'Đổi đồng hành S đặc biệt'],
+        ['Thẻ [Sasuke Nguyền Ấn]', '100 Thiên địa ngọc bài', 'Đổi đồng hành S đặc biệt'],
+        ['Thẻ [Gaara Quái Thú]', '100 Thiên địa ngọc bài', 'Đổi đồng hành S đặc biệt'],
+        ['Cuộn (SS)', '20 Thiên địa ngọc bài', 'Nguyên liệu nâng bậc SS'],
+        ['Cuộn (S)', '4 Thiên địa ngọc bài', 'Nguyên liệu nâng bậc S'],
+        ['Mảnh khế ước SS', '3 Thiên địa ngọc bài', 'Ghép khế ước SS'],
+        ['Mảnh khế ước S', '2 Thiên địa ngọc bài', 'Ghép khế ước S'],
+        ['Ngọc vận mệnh', '2 Thiên địa ngọc bài', 'Vật phẩm bổ trợ'],
+        ['Hồn triệu hồi A', '1 Thiên địa ngọc bài', 'Triệu hồi A']
+      ]
+    },
+    {
+      id: 'nguyenlieu',
+      label: 'Nguyên liệu (37)',
+      currency: 'Ngọc Bảo / Bạc / Quy đổi',
+      items: [
+        ['Lệnh - Xanh lá', '3 Lệnh - Trắng', 'Quy đổi lệnh 3:1'],
+        ['Lệnh - Xanh dương', '3 Lệnh - Xanh lá', 'Quy đổi lệnh 3:1'],
+        ['Lệnh - Tím', '3 Lệnh - Xanh dương', 'Quy đổi lệnh 3:1'],
+        ['Lệnh - Vàng', '3 Lệnh - Tím', 'Quy đổi lệnh 3:1'],
+        ['Lệnh Trắng / Xanh lá / Xanh dương / Tím / Vàng', '20 / 60 / 180 / 540 / 1.620 NB', 'Mua trực tiếp bằng Ngọc Bảo'],
+        ['Tinh túy lục đạo', '20 Ngọc Bảo', 'Hoặc 100 Quyển chiêu mộ ĐH / 1 Tsukuyomi'],
+        ['Tinh túy vĩ thú', '40 Ngọc Bảo', 'Hoặc quy đổi 2 Tinh túy lục đạo'],
+        ['Sách Đổi tên', '300 Ngọc Bảo', 'Đổi tên nhân vật'],
+        ['Linh thú quả', '15 Ngọc Bảo', 'Nuôi Thông linh thú'],
+        ['Ramen: 50 tinh thần', '25 Ngọc Bảo', 'Hồi thể lực quét map'],
+        ['Lệnh Mỹ thực / Triệu hồi Hòa bình / Lệnh tấn công', '5 Ngọc Bảo', 'Vật phẩm tác vụ'],
+        ['Triệu hồi Chiến tranh', '25 Ngọc Bảo', 'Chiến tranh Nhẫn giới'],
+        ['Phong Ấn Câu Ngọc', '20 Ngọc Bảo', 'Cường hóa / ghép ngọc'],
+        ['Cuộn (B)', '55 Ngọc Bảo', 'Nâng bậc đồng hành B'],
+        ['Cuộn Phong ấn Kinjutsu', '1.500 Ngọc Bảo', 'Hoặc 15.000 Điểm Nhẫn Giả'],
+        ['Đu đủ / Bánh gạo / Bánh quy / Thẻ / Ấn / Cuộn EXP', '50 / 100 / 250 / 500 / 1.000 / 2.000 NB', 'Thức ăn tăng EXP đồng hành'],
+        ['Hộp May Mắn 1 / 2 / 3 / 4', '1.000 / 1.000 / 1.000 / 1.500 NB', 'Mở quà ngẫu nhiên'],
+        ['Gói biến hình A / S / SS', '250.000 / 500.000 / 2.000.000 Bạc', 'Mua trực tiếp bằng Bạc']
+      ]
+    },
+    {
+      id: 'trangbi',
+      label: 'Trang bị (18)',
+      currency: 'Điểm Nhẫn Giả',
+      items: [
+        ['Kiếm Kusanagi C', '5.000 Điểm Nhẫn Giả', 'Vũ khí khởi đầu'],
+        ['Kiếm Lửa', '15.000 Điểm Nhẫn Giả', 'Vũ khí bậc trung'],
+        ['Kiếm Hoàng Gia', '25.000 Điểm Nhẫn Giả', 'Vũ khí bậc cao'],
+        ['Cuộn Phong ấn Kinjutsu', '15.000 Điểm Nhẫn Giả', 'Giới hạn SL: 1'],
+        ['Vĩ thú triệu hồi', '1.000 Điểm Nhẫn Giả', 'SL: 100'],
+        ['Ki Bán Hồn', '328 Điểm Nhẫn Giả', 'SL: 100'],
+        ['Túi thức ăn ngẫu nhiên', '100 Điểm Nhẫn Giả', 'SL: 100'],
+        ['Cuộn Ninja 1 / 2 / 3', '15 Điểm Nhẫn Giả', 'SL: 2.000 mỗi loại'],
+        ['Bình vũ khí hệ Đất / Gió / Nước / Sét / Lửa / Băng', '5 / 10 / 20 / 35 / 50 / 65 Điểm Nhẫn Giả', 'SL: 1.000 mỗi hệ'],
+        ['Bình vũ khí / Bình vũ khí huyền bí', '80 Điểm Nhẫn Giả', 'SL: 1.000 mỗi loại']
+      ]
+    },
+    {
+      id: 'botro',
+      label: 'Bổ trợ (45)',
+      currency: '5.000 Lễ Kim / món',
+      items: [
+        ['Cánh, Trí Tuệ Lục Đạo (VIP), Tuyết Sớm, Đầu bí ngô 1 & 2, Ông già Noel', '5.000 Lễ Kim', 'Huy hiệu / Ngoại trang'],
+        ['12 Cung Hoàng Đạo (Chuột, Trâu, Hổ, Mão, Rồng, Rắn, Ngựa, Dê, Khỉ, Gà, Chó, Hợi)', '5.000 Lễ Kim', 'Đồng giá 5.000 LK'],
+        ['Huy hiệu Chiến thắng, Lễ hội, World Cup, Hy Lạp, Độc lập, Ấm áp, Năm mới, Kỷ niệm', '5.000 Lễ Kim', 'Đồng giá 5.000 LK'],
+        ['Socola, Bánh Trung thu, Sinh nhật, Kỷ niệm, Tài Phú, Tiểu thiên tài, Trăng tròn, Đường trăng, Hồn Shinobi, Sức mạnh và Danh dự, Hiền nhân', '5.000 Lễ Kim', 'Tổng cộng 45 món đồng giá 5.000 LK']
+      ]
+    },
+    {
+      id: 'sukien',
+      label: 'Sự kiện (Nổi bật)',
+      currency: 'Chuông năm mới & Quy đổi đặc biệt',
+      items: [
+        ['Huy hiệu Năm mới (VIP)', '15.000 Chuông năm mới', 'SL: 10'],
+        ['Thẻ [Naruto Jinchuriki Cửu Vĩ] / [Kabuto Tiên Nhân] / [Madara]', '2.500 Chuông năm mới', 'SL: 5 mỗi loại'],
+        ['Thẻ [Killer Bee Jinchuriki Bát Vĩ]', '2.000 Chuông năm mới', 'SL: 5'],
+        ['Thẻ Jinchuriki Nhất Vĩ → Thất Vĩ', '1.500 Chuông năm mới', 'SL: 5 mỗi loại'],
+        ['Thẻ [Naruto TN] / [Sasuke NA] / [Gaara QT]', '3.000 Chuông năm mới', 'SL: 1 mỗi loại'],
+        ['Tinh túy lục đạo / Tinh túy vĩ thú', '25 / 50 Chuông năm mới', 'SL: 2.000 / 1.000'],
+        ['Tài phú / Uy tín / Tri thức', '2.000 NL Bát Môn / 20.000 DV / 2.000 Điểm KN', 'SL: 100 mỗi loại'],
+        ['Hyuga / Uchiha / Senju', '500 / 2.000 / 4.000 Ngọc Bảo', 'SL: 100 mỗi loại'],
+        ['Khế ước Nhất Vĩ → Lục Vĩ / Thất Vĩ / Cửu Vĩ', '2 Khế ước SS / 3 Khế ước SS / 2 Khế ước Bát Vĩ', 'Quy đổi khế ước Vĩ Thú']
+      ]
+    },
+    {
+      id: 'synthesis',
+      label: 'Tiền tệ & Hợp thành',
+      currency: 'Quy tắc chung',
+      items: [
+        ['Hợp thành (Trang bị, Đá quý, Nguyên liệu, Thần khí)', '5 món cùng phẩm chất → 1 món bậc cao hơn', 'Tỷ lệ cơ bản 80% · Đạt VIP 4 lên 100%'],
+        ['Lệnh 5 cấp (Trắng → Xanh lá → Dương → Tím → Vàng)', 'Tỷ lệ ghép 3:1', '3 Trắng = 1 Xanh lá ... 3 Tím = 1 Vàng'],
+        ['Tinh túy Lục Đạo ↔ Tinh túy Vĩ Thú', '2 TTLĐ = 1 TTVT', 'Hoặc 100 Quyển chiêu mộ ĐH / 1 Tsukuyomi = 1 TTLĐ'],
+        ['Đổi Thiên Địa Ngọc Bài', 'Farm Hoang mạc Lục Đạo + Nhiệm vụ', 'Ưu tiên Cuộn SS (20) hoặc Thẻ S đặc biệt (100)'],
+        ['Điểm Nhẫn Giả', 'Bán Lệnh Mỹ thực (1.000 điểm/quả) / nhiệm vụ', 'Dùng mua Trứng linh thú, Cuộn Ninja, Bình vũ khí']
+      ]
+    }
+  ];
+
+  function getVnNow() {
+    const now = new Date();
+    const utcMs = now.getTime() + now.getTimezoneOffset() * 60000;
+    return new Date(utcMs + 7 * 3600000);
+  }
+
+  function getEventState(ev, vnDate) {
+    const curMin = vnDate.getHours() * 60 + vnDate.getMinutes();
+    let active = false;
+    let nextIn = Infinity;
+    for (const [sh, sm, eh, em] of ev.windows) {
+      const s = sh * 60 + sm;
+      const e = eh * 60 + em;
+      if (curMin >= s && curMin <= e) { active = true; break; }
+      if (s > curMin && s - curMin < nextIn) nextIn = s - curMin;
+    }
+    if (active) return { cls: 'badge-guided', text: '🔥 Đang mở' };
+    if (nextIn <= 60) return { cls: 'badge-edited', text: `⏳ Mở sau ${nextIn}p` };
+    return { cls: 'badge-note', text: 'Theo khung giờ' };
+  }
+
+  function renderPageAddon(page, h) {
+    const slug = page?.slug || '';
+    const { esc, linkifyPartnerNamesHtml } = h;
+
+    if (slug === 'thông-tin-cơ-bản/tips-chơi-game') {
+      const vn = getVnNow();
+      const pad = n => String(n).padStart(2, '0');
+      const dateKey = `${vn.getFullYear()}-${pad(vn.getMonth() + 1)}-${pad(vn.getDate())}`;
+      const timeStr = `${pad(vn.getHours())}:${pad(vn.getMinutes())} (UTC+7)`;
+      let doneSet = new Set();
+      try {
+        const raw = JSON.parse(localStorage.getItem('naruto_daily_check_v1') || '{}');
+        if (raw.date === dateKey && Array.isArray(raw.ids)) doneSet = new Set(raw.ids);
+      } catch {}
+
+      return `
+        <section class="wiki-sec-card" id="addon-gold-hours">
+          <div class="wiki-sec-card-head">
+            <h3><span class="wiki-sec-num">⏰</span><span>Lịch Giờ Vàng &amp; Sự Kiện Hằng Ngày (Giờ máy chủ: ${esc(timeStr)})</span></h3>
+            <span class="badge badge-guided">${doneSet.size}/${DAILY_TASKS.length} việc hôm nay</span>
+          </div>
+          <div class="wiki-sec-body">
+            <div class="bg-table-wrap">
+              <table class="summary-table bg-table">
+                <thead>
+                  <tr><th>Hoạt động / Sự kiện</th><th>Khung giờ (UTC+7)</th><th>Trạng thái</th><th>Phần thưởng &amp; Ghi chú</th></tr>
+                </thead>
+                <tbody>
+                  ${GOLD_EVENTS.map(ev => {
+                    const st = getEventState(ev, vn);
+                    return `<tr>
+                      <td><strong>${linkifyPartnerNamesHtml(esc(ev.name))}</strong></td>
+                      <td><code>${esc(ev.timeText)}</code></td>
+                      <td><span class="badge ${st.cls}">${esc(st.text)}</span></td>
+                      <td>${esc(ev.reward)}</td>
+                    </tr>`;
+                  }).join('')}
+                </tbody>
+              </table>
+            </div>
+            <div style="margin-top:10px">
+              <div style="font-weight:700;font-size:13.5px;margin-bottom:8px">✅ Checklist việc cần làm hôm nay (${esc(dateKey)})</div>
+              <div class="tl-mistakes-grid">
+                ${DAILY_TASKS.map(t => `
+                  <label class="duo-tp-item ${doneSet.has(t.id) ? 'is-checked' : ''}" style="padding:8px 10px">
+                    <input type="checkbox" class="addon-daily-cb" data-did="${esc(t.id)}" data-ddate="${esc(dateKey)}" ${doneSet.has(t.id) ? 'checked' : ''} />
+                    <span style="font-size:13px">${esc(t.label)}</span>
+                  </label>`).join('')}
+              </div>
+            </div>
+          </div>
+        </section>`;
+    }
+
+    if (slug === 'thông-tin-cơ-bản/ashi') {
+      return `
+        <section class="wiki-sec-card" id="addon-ashikase">
+          <div class="wiki-sec-card-head">
+            <h3><span class="wiki-sec-num">🔗</span><span>Bảng Tra Cứu 37 Bộ Liên Kết Ashikase (19 Trang)</span></h3>
+            <span class="badge badge-milestone" id="ashiCountBadge">37/37 bộ</span>
+          </div>
+          <div class="wiki-sec-body">
+            <div class="char-filter-bar" style="margin-bottom:10px">
+              <div class="char-filter-top">
+                <input type="search" class="char-filter-input" id="ashiSearchInput" placeholder="Tìm tên bộ liên kết, tên nhẫn giả hoặc chỉ số (VD: Obito, Minato, Tốc độ, Máu)..." autocomplete="off" />
+              </div>
+              <div class="char-filter-chips" id="ashiCatChips">
+                <span class="char-filter-label">Nhóm chỉ số:</span>
+                <button type="button" class="chip active" data-acat="all">Tất cả</button>
+                <button type="button" class="chip" data-acat="atk">Công</button>
+                <button type="button" class="chip" data-acat="def">Phòng / Máu</button>
+                <button type="button" class="chip" data-acat="spd">Tốc độ / Né / CX</button>
+                <button type="button" class="chip" data-acat="crit">Bạo / Tất sát</button>
+                <button type="button" class="chip" data-acat="cc">Chakra / Khống chế</button>
+              </div>
+            </div>
+            <div class="bg-table-wrap">
+              <table class="summary-table bg-table" id="ashiTable">
+                <thead><tr><th>Trang</th><th>Tên bộ liên kết</th><th>Nhẫn giả yêu cầu</th><th>Chỉ số cộng thêm</th></tr></thead>
+                <tbody>
+                  ${ASHIKASE_SETS.map(s => `
+                    <tr data-ashi-row="1" data-acat="${esc(s.cat)}" data-atext="${esc(h.norm(`${s.name} ${s.ninjas.join(' ')} ${s.bonus}`))}">
+                      <td>${s.page}/19</td>
+                      <td><strong>${esc(s.name)}</strong></td>
+                      <td>${s.ninjas.map(n => linkifyPartnerNamesHtml(esc(n))).join(' · ')}</td>
+                      <td><span style="color:var(--gold,#facc15);font-weight:600">${esc(s.bonus)}</span></td>
+                    </tr>`).join('')}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>`;
+    }
+
+    if (slug === 'shop') {
+      return `
+        <section class="wiki-sec-card" id="addon-shop-guide">
+          <div class="wiki-sec-card-head">
+            <h3><span class="wiki-sec-num">🏪</span><span>Tra Cứu Cửa Hàng (8 Tab), Tiền Tệ &amp; Công Thức Hợp Thành</span></h3>
+          </div>
+          <div class="wiki-sec-body">
+            <div class="char-filter-chips" id="shopTabChips" style="margin-bottom:10px">
+              ${SHOP_TABS.map((t, i) => `<button type="button" class="chip ${i === 0 ? 'active' : ''}" data-shoptab="${esc(t.id)}">${esc(t.label)}</button>`).join('')}
+            </div>
+            <input type="search" class="char-filter-input" id="shopSearchInput" placeholder="Lọc nhanh vật phẩm trong tab đang xem (VD: Cuộn SS, Lệnh, Bình vũ khí, Hợp thành)..." style="margin-bottom:10px" autocomplete="off" />
+            <div id="shopTabBody"></div>
+          </div>
+        </section>`;
+    }
+
+    if (slug === 'thông-tin-cơ-bản/8-môn') {
+      return `
+        <section class="wiki-sec-card" id="addon-bat-mon">
+          <div class="wiki-sec-card-head">
+            <h3><span class="wiki-sec-num">⚡</span><span>Bảng 8 Cổng Bát Môn &amp; Công Thức Nâng Cấp</span></h3>
+          </div>
+          <div class="wiki-sec-body">
+            <div class="w-callout"><strong>Cơ chế:</strong> Mở riêng cho từng nhẫn giả. Dùng <strong>Năng lượng</strong> &amp; <strong>Mảnh Bát môn</strong> (<code>1.000 Năng lượng = 1.000 EXP</code>). Ví dụ Cổng Mở Bậc 1 (EXP 0/2.000) cộng +500 Phòng kỹ năng, bậc kế +1.000.</div>
+            <div class="bg-table-wrap">
+              <table class="summary-table bg-table">
+                <thead><tr><th>STT</th><th>Tên cổng Bát Môn</th><th>Chỉ số tăng chuyên biệt</th></tr></thead>
+                <tbody>
+                  <tr><td>1</td><td><strong>Khai Mở</strong></td><td>Phòng thủ / Phòng kỹ năng</td></tr>
+                  <tr><td>2</td><td><strong>Thương Môn</strong></td><td>Kháng</td></tr>
+                  <tr><td>3</td><td><strong>Sinh Mệnh</strong></td><td>Né tránh (ưu tiên cho Hanzo đánh Boss)</td></tr>
+                  <tr><td>4</td><td><strong>Đau Khổ</strong></td><td>Bạo kích</td></tr>
+                  <tr><td>5</td><td><strong>Giới Hạn</strong></td><td>Kháng</td></tr>
+                  <tr><td>6</td><td><strong>Cảnh Môn</strong></td><td>Chính xác (ưu tiên cho DPS &amp; Hanzo)</td></tr>
+                  <tr><td>7</td><td><strong>Kỳ Tích</strong></td><td>Phá kích</td></tr>
+                  <tr><td>8</td><td><strong>Tử</strong></td><td>Chakra</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>`;
+    }
+
+    if (slug === 'thông-tin-cơ-bản/kenkei') {
+      return `
+        <section class="wiki-sec-card" id="addon-kenkei-struct">
+          <div class="wiki-sec-card-head">
+            <h3><span class="wiki-sec-num">🧬</span><span>Cấu Trúc 9 Nút Huyết Kế (Tối đa Lv.179)</span></h3>
+          </div>
+          <div class="wiki-sec-body">
+            <ul class="w-list">
+              <li>Tăng cấp bằng <strong>Bí thuật + EXP</strong>, tối đa <strong>Lv.179</strong> (nhận 179 điểm Huyết Kế, có chức năng Tẩy/Reset để phân bổ lại).</li>
+              <li>Gồm <strong>9 nút Huyết Kế</strong>: nút trung tâm <strong>Hồn Kiên Cường</strong> (tối đa <code>0/99</code>) và 8 nhánh phụ (tối đa <code>0/9</code> mỗi nhánh): <em>Mộc Linh, Lực Tinh Thần, Hỏa Nộ, Tinh Túy Đồng Thuật, Luân Hồi Mới, Bão Lực, Kamui Tĩnh Lặn</em>...</li>
+              <li>Xem bảng chi phí Bí thuật &amp; EXP từng cấp 1–179 ở mục bên dưới hoặc tính tự động trong <button type="button" class="wiki-inline-partner" data-jump="p40b">Duo Builder</button>.</li>
+            </ul>
+          </div>
+        </section>`;
+    }
+
+    if (slug === 'thông-tin-cơ-bản/cấm-thuật') {
+      return `
+        <section class="wiki-sec-card" id="addon-cam-thuat">
+          <div class="wiki-sec-card-head">
+            <h3><span class="wiki-sec-num">🌀</span><span>Cơ Chế Kỹ Năng, Cấm Thuật, Thiên Phú &amp; Biến Thân</span></h3>
+          </div>
+          <div class="wiki-sec-body">
+            <ul class="w-list">
+              <li><strong>Kỹ năng (1–4):</strong> Dùng <em>Điểm kỹ năng + Bí thuật</em> thắp sáng các ngọc thuộc tính để nâng cấp (VD: Hổ Quyền cấp 1: Nhẫn thuật +5, kích hoạt cần 50 bí thuật).</li>
+              <li><strong>Cấm thuật:</strong> Thắp sáng toàn bộ ngọc thuộc tính để kích hoạt rồi kéo biểu tượng vào ô chiến đấu (VD: Bát Môn Độn Giáp: Máu +100, kích hoạt cần 625 bí thuật).</li>
+              <li><strong>Thiên phú (Bồi dưỡng):</strong> Học các nhánh như <em>Cường hóa</em> (% Thể/Nhẫn/Ảo), <em>Cuồng Nộ</em> (% Thiên phú/Sinh lực/Chakra). Đủ <strong>1.200 điểm</strong> sẽ lên bậc kế (<code>C → B → A → S → SS</code>).</li>
+              <li><strong>Biến thân:</strong> Chỉ cộng chỉ số cho <strong>nhân vật chính</strong>, dùng <em>Điểm biến thân</em> kiếm từ Phó bản Tinh Anh / Hoang mạc Lục Đạo.</li>
+            </ul>
+          </div>
+        </section>`;
+    }
+
+    if (slug === 'thông-tin-cơ-bản/how-to-cày') {
+      return `
+        <section class="wiki-sec-card" id="addon-farm-guide">
+          <div class="wiki-sec-card-head">
+            <h3><span class="wiki-sec-num">🌾</span><span>Cẩm Nang Đấu Trường, Nông Trại, Mèo May Mắn &amp; Kế Hoạch Phát Triển</span></h3>
+          </div>
+          <div class="wiki-sec-body">
+            <div class="tl-mistakes-grid">
+              <div class="tl-mistake-card is-tip">
+                <h4>⚔️ Đấu trường &amp; Nông trại</h4>
+                <ul>
+                  <li><strong>Đấu trường:</strong> Giới hạn nhận <strong>36.000 Danh vọng/ngày</strong>. Hạ hết toàn bộ danh sách đối thủ được thưởng thêm <strong>3.000 Danh vọng</strong>; Top 10 nhận thêm <em>Huy hiệu Vĩ Thú + Rương Vàng</em>.</li>
+                  <li><strong>Nông trại (Xã hội):</strong> Có thanh <strong>300/300 Sức sống</strong> dùng sản xuất Lễ Kim &amp; Bạc hằng ngày, rất quan trọng cho dân cày chay.</li>
+                </ul>
+              </div>
+              <div class="tl-mistake-card">
+                <h4>🐱 Mèo May Mắn &amp; Kế Hoạch Phát Triển</h4>
+                <ul>
+                  <li><strong>Mèo may mắn:</strong> Số lượt quay tăng theo cấp VIP, là nguồn thu Bạc số lượng lớn để cường hóa &amp; mua gói biến hình.</li>
+                  <li><strong>Kế hoạch phát triển:</strong> Gồm 2 gói đầu tư <strong>1.888 NB</strong> và <strong>5.888 NB</strong>, hoàn trả <strong>250%–300%</strong> giá trị theo các mốc cấp từ <strong>Lv.30 đến Lv.65</strong>.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>`;
+    }
+
+    return '';
+  }
+
+  function wirePageAddon(art, page, h) {
+    const slug = page?.slug || '';
+    const { esc, alignNumericTableCells, matchesQueryWithAliases } = h;
+
+    if (slug === 'thông-tin-cơ-bản/tips-chơi-game') {
+      art.querySelectorAll('.addon-daily-cb').forEach(cb => {
+        cb.addEventListener('change', () => {
+          const dateKey = cb.dataset.ddate;
+          let raw = { date: dateKey, ids: [] };
+          try {
+            const parsed = JSON.parse(localStorage.getItem('naruto_daily_check_v1') || '{}');
+            if (parsed.date === dateKey && Array.isArray(parsed.ids)) raw = parsed;
+          } catch {}
+          const set = new Set(raw.ids);
+          if (cb.checked) set.add(cb.dataset.did);
+          else set.delete(cb.dataset.did);
+          localStorage.setItem('naruto_daily_check_v1', JSON.stringify({ date: dateKey, ids: [...set] }));
+          cb.closest('.duo-tp-item')?.classList.toggle('is-checked', cb.checked);
+        });
+      });
+    }
+
+    if (slug === 'thông-tin-cơ-bản/ashi') {
+      let curCat = 'all';
+      let curQ = '';
+      const filterAshi = () => {
+        const rows = [...art.querySelectorAll('[data-ashi-row="1"]')];
+        let vis = 0;
+        for (const r of rows) {
+          const okCat = curCat === 'all' || (r.dataset.acat || '').split(',').includes(curCat);
+          const okQ = !curQ.trim() || matchesQueryWithAliases(r.dataset.atext || '', curQ);
+          const show = okCat && okQ;
+          r.style.display = show ? '' : 'none';
+          if (show) vis++;
+        }
+        const b = art.querySelector('#ashiCountBadge');
+        if (b) b.textContent = `${vis}/${rows.length} bộ`;
+      };
+      art.querySelector('#ashiSearchInput')?.addEventListener('input', e => { curQ = e.target.value; filterAshi(); });
+      art.querySelector('#ashiCatChips')?.addEventListener('click', e => {
+        const btn = e.target.closest('[data-acat]');
+        if (!btn) return;
+        curCat = btn.dataset.acat;
+        art.querySelectorAll('#ashiCatChips .chip').forEach(c => c.classList.toggle('active', c === btn));
+        filterAshi();
+      });
+    }
+
+    if (slug === 'shop') {
+      let activeTab = SHOP_TABS[0].id;
+      let shopQ = '';
+      const drawShopTab = () => {
+        const tab = SHOP_TABS.find(t => t.id === activeTab) || SHOP_TABS[0];
+        const box = art.querySelector('#shopTabBody');
+        if (!box) return;
+        const rows = tab.items.filter(it => !shopQ.trim() || matchesQueryWithAliases(h.norm(it.join(' ')), shopQ));
+        box.innerHTML = `
+          <div class="field-hint" style="margin-bottom:8px">Đơn vị chính: <strong>${esc(tab.currency)}</strong> · Hiển thị ${rows.length}/${tab.items.length} mục</div>
+          <div class="bg-table-wrap">
+            <table class="summary-table bg-table">
+              <thead><tr><th>Vật phẩm / Cơ chế</th><th>Giá / Công thức</th><th>Ghi chú</th></tr></thead>
+              <tbody>
+                ${rows.length
+                  ? rows.map(r => `<tr><td><strong>${esc(r[0])}</strong></td><td><span style="color:var(--gold,#facc15);font-weight:600">${esc(r[1])}</span></td><td>${esc(r[2])}</td></tr>`).join('')
+                  : '<tr><td colspan="3" style="text-align:center;color:var(--text-3)">Không có vật phẩm khớp từ khóa.</td></tr>'}
+              </tbody>
+            </table>
+          </div>`;
+        alignNumericTableCells(box);
+      };
+      art.querySelector('#shopTabChips')?.addEventListener('click', e => {
+        const btn = e.target.closest('[data-shoptab]');
+        if (!btn) return;
+        activeTab = btn.dataset.shoptab;
+        art.querySelectorAll('#shopTabChips .chip').forEach(c => c.classList.toggle('active', c === btn));
+        drawShopTab();
+      });
+      art.querySelector('#shopSearchInput')?.addEventListener('input', e => {
+        shopQ = e.target.value;
+        drawShopTab();
+      });
+      drawShopTab();
+    }
+
+    alignNumericTableCells(art);
+  }
+
+  function getSearchText(slug) {
+    if (slug === 'thông-tin-cơ-bản/ashi') {
+      return ASHIKASE_SETS.map(s => `${s.name} ${s.ninjas.join(' ')} ${s.bonus}`).join(' ');
+    }
+    if (slug === 'shop') {
+      return SHOP_TABS.map(t => `${t.label} ${t.currency} ${t.items.map(i => i.join(' ')).join(' ')}`).join(' ');
+    }
+    if (slug === 'thông-tin-cơ-bản/tips-chơi-game') {
+      return GOLD_EVENTS.map(e => `${e.name} ${e.timeText} ${e.reward}`).join(' ');
+    }
+    if (slug === 'thông-tin-cơ-bản/8-môn') {
+      return 'Bat mon 8 cong Khai Mo Thuong Mon Sinh Menh Dau Kho Gioi Han Canh Mon Ky Tich Tu 1000 nang luong exp';
+    }
+    if (slug === 'thông-tin-cơ-bản/how-to-cày') {
+      return 'Dau truong 36000 danh vong nong trai 300 suc song meo may man ke hoach phat trien 1888 5888 nb';
+    }
+    return '';
+  }
+
+  window.WIKI_ADDONS = { renderPageAddon, wirePageAddon, getSearchText };
+})();

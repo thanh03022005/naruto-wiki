@@ -719,8 +719,9 @@
     const q = norm(state.search.trim());
     if (!q) return PAGES;
     return PAGES.filter(p => {
+      const addonText = window.WIKI_ADDONS?.getSearchText(p.slug) || '';
       const hay = norm([
-        p.title, p.slug, p.bodyText,
+        p.title, p.slug, p.bodyText, addonText,
         (p.contentLinks || []).map(l => `${l.text} ${l.href}`).join(' '),
         (p.iframes || []).map(f => f.title || '').join(' ')
       ].join(' '));
@@ -3429,6 +3430,10 @@
       </div>
       <div class="fb-empty" id="cfEmptyState" hidden>Không tìm thấy đồng hành nào khớp bộ lọc — bấm <b>Đặt lại</b> để xem lại tất cả.</div>` : '';
 
+    const addonHtml = (!isHome && window.WIKI_ADDONS && state.mediaTab === 'all')
+      ? window.WIKI_ADDONS.renderPageAddon(page, { esc, norm, fmtNum, linkifyPartnerNamesHtml })
+      : '';
+
     art.innerHTML = `
       <div class="wiki-doc-layout ${showRail ? '' : 'no-rail'}">
         <div class="wiki-doc-body">
@@ -3444,6 +3449,7 @@
 
           ${isHome ? renderHomePortal() : ''}
           ${tabsHtml}
+          ${addonHtml}
           ${childrenHtml}
           ${quickJumpHtml}
           ${mobileTocHtml}
@@ -3627,6 +3633,9 @@
         }
       }, { rootMargin: '-95px 0px -70% 0px' });
       art.querySelectorAll('.wiki-sec-card[id]').forEach(sec => tocObserver.observe(sec));
+    }
+    if (addonHtml && window.WIKI_ADDONS) {
+      window.WIKI_ADDONS.wirePageAddon(art, page, { esc, norm, fmtNum, alignNumericTableCells, matchesQueryWithAliases });
     }
     alignNumericTableCells(art);
   }
