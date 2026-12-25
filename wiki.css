@@ -186,6 +186,16 @@
   color: var(--text-3);
   flex-shrink: 0;
 }
+.wiki-nav-subhead {
+  padding: 7px 8px 3px;
+  margin-top: 4px;
+  font-size: 10.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--gold);
+  border-top: 1px dashed var(--border);
+}
 
 /* ==================== MODERN 2-COL READER + RIGHT TOC ==================== */
 .wiki-main {

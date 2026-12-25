@@ -636,6 +636,34 @@
     return out;
   }
 
+  function getAnalysisSortKey(p) {
+    const m = String(p.slug || '').match(/jin(\d+)/);
+    if (m) return `0_${String(Number(m[1])).padStart(3, '0')}`;
+    return `1_${p.title || p.slug}`;
+  }
+
+  function groupAnalysisPages(items) {
+    const tools = [];
+    const tierS = [];
+    const tierSS = [];
+    const tierSSS = [];
+    for (const p of items) {
+      const info = ANALYSIS_CHAR_MAP[p.slug];
+      if (!info) tools.push(p);
+      else if (info.tier === 'S') tierS.push(p);
+      else if (info.tier === 'SS') tierSS.push(p);
+      else if (info.tier === 'SSS') tierSSS.push(p);
+      else tools.push(p);
+    }
+    tierSSS.sort((a, b) => getAnalysisSortKey(a).localeCompare(getAnalysisSortKey(b)));
+    return [
+      { key: 'tools', label: null, pages: tools },
+      { key: 'S', label: '🏅 Hạng S', pages: tierS },
+      { key: 'SS', label: '🔥 Hạng SS / SSP', pages: tierSS },
+      { key: 'SSS', label: '👑 Hạng SSS', pages: tierSSS }
+    ].filter(g => g.pages.length > 0);
+  }
+
   function renderSidebar() {
     const qRaw = state.search.trim();
     const searching = !!qRaw;
@@ -663,10 +691,33 @@
         </div>
       </div>` : '';
 
+    const renderNavBtn = p => {
+      const isHub = HUB_SLUGS.has(p.slug) || SUBGROUP_SLUGS.has(p.slug);
+      const dClass = p.depth >= 3 ? 'depth-3' : '';
+      const isPin = bookmarks.has(p.id);
+      const meta = [];
+      if (p.iframes?.length) meta.push(`🎬${p.iframes.length}`);
+      if (p.imgs?.length) meta.push(`🖼${p.imgs.length}`);
+      return `
+        <div class="wiki-nav-row">
+          <button type="button" class="wiki-nav-item ${dClass} ${isHub ? 'is-hub' : ''} ${p.id === state.activeId ? 'active' : ''}" data-pid="${esc(p.id)}" style="flex:1;min-width:0">
+            <span class="wiki-nav-label">${highlightTitle(p.title, qRaw)}</span>
+            ${meta.length ? `<span class="wiki-nav-meta">${meta.join(' ')}</span>` : ''}
+          </button>
+          <button type="button" class="wiki-pin-btn ${isPin ? 'is-pinned' : ''}" data-pin="${esc(p.id)}" title="${isPin ? 'Bỏ ghim' : 'Ghim trang này'}" aria-label="Ghim trang">${isPin ? '★' : '☆'}</button>
+        </div>`;
+    };
+
     const html = pinnedHtml + CATS.map(cat => {
       const items = list.filter(p => p.category === cat.id);
       if (!items.length) return '';
       const isOpen = searching || state.openCats.has(cat.id);
+      const itemsHtml = cat.id === 'analysis'
+        ? groupAnalysisPages(items).map(g =>
+            (g.label ? `<div class="wiki-nav-subhead">${g.label} (${g.pages.length})</div>` : '') +
+            g.pages.map(renderNavBtn).join('')
+          ).join('')
+        : items.map(renderNavBtn).join('');
       return `
         <div class="wiki-cat-group ${isOpen ? 'open' : ''}" data-catgroup="${esc(cat.id)}">
           <button type="button" class="wiki-cat-btn" data-cattoggle="${esc(cat.id)}">
@@ -676,24 +727,7 @@
             </span>
             <span class="wiki-cat-count">${items.length}</span>
           </button>
-          <div class="wiki-cat-items">
-            ${items.map(p => {
-              const isHub = HUB_SLUGS.has(p.slug) || SUBGROUP_SLUGS.has(p.slug);
-              const dClass = p.depth >= 3 ? 'depth-3' : '';
-              const isPin = bookmarks.has(p.id);
-              const meta = [];
-              if (p.iframes?.length) meta.push(`🎬${p.iframes.length}`);
-              if (p.imgs?.length) meta.push(`🖼${p.imgs.length}`);
-              return `
-                <div class="wiki-nav-row">
-                  <button type="button" class="wiki-nav-item ${dClass} ${isHub ? 'is-hub' : ''} ${p.id === state.activeId ? 'active' : ''}" data-pid="${esc(p.id)}" style="flex:1;min-width:0">
-                    <span class="wiki-nav-label">${highlightTitle(p.title, qRaw)}</span>
-                    ${meta.length ? `<span class="wiki-nav-meta">${meta.join(' ')}</span>` : ''}
-                  </button>
-                  <button type="button" class="wiki-pin-btn ${isPin ? 'is-pinned' : ''}" data-pin="${esc(p.id)}" title="${isPin ? 'Bỏ ghim' : 'Ghim trang này'}" aria-label="Ghim trang">${isPin ? '★' : '☆'}</button>
-                </div>`;
-            }).join('')}
-          </div>
+          <div class="wiki-cat-items">${itemsHtml}</div>
         </div>`;
     }).join('');
 
@@ -2941,7 +2975,13 @@
     let childrenHtml = '';
     if (isHub) {
       const children = getCategoryPages(page.category).filter(p => p.id !== page.id);
-      childrenHtml = renderDirectoryCards(children, `📚 Các trang trong mục ${esc(page.title)}`);
+      if (page.category === 'analysis') {
+        childrenHtml = groupAnalysisPages(children).map(g =>
+          renderDirectoryCards(g.pages, g.label ? `${g.label} (${g.pages.length})` : `🛠️ Công cụ &amp; Hướng dẫn Build (${g.pages.length})`)
+        ).join('');
+      } else {
+        childrenHtml = renderDirectoryCards(children, `📚 Các trang trong mục ${esc(page.title)}`);
+      }
     } else if (isSubHub) {
       const prefix = `${page.slug}/`;
       const children = PAGES.filter(p => p.slug.startsWith(prefix));
