@@ -508,29 +508,59 @@
     }
 
     if (slug === 'thông-tin-cơ-bản/đá-quý') {
-      const gems = [
-        ['1', 'Đá quý Tấn công', 'Tăng Công hệ phái (Thể / Nhẫn / Ảo)'],
-        ['2', 'Đá quý Choáng', 'Tăng chỉ số Choáng / Bạo kích (tùy vị trí ngọc)'],
-        ['3', 'Đá quý Phòng thủ Nhẫn thuật', 'Tăng Phòng thủ Nhẫn thuật / Kỹ năng'],
-        ['4', 'Đá quý Phòng thủ Vật lý', 'Tăng Phòng thủ Thể thuật / Vật lý'],
-        ['5', 'Đá quý Sinh lực', 'Tăng Máu tối đa (HP) — ưu tiên cho Tank'],
-        ['6', 'Đá quý Dẻo dai', 'Giảm tỷ lệ dính Bạo kích của đối thủ'],
-        ['7', 'Đá quý Chính xác', 'Tăng độ chính xác đòn đánh & kỹ năng (ưu tiên DPS / Hanzo)'],
-        ['8', 'Đá Phá kích', 'Xuyên Chống đỡ của mục tiêu'],
-        ['9', 'Đá quý Chakra', 'Tăng lượng Chakra khởi đầu / tối đa']
+      const tamLucTuPhong = [
+        ['Cấp 1', 'Lv.1', '+20', '+11'],
+        ['Cấp 2', 'Lv.20', '+30', '+16'],
+        ['Cấp 3', 'Lv.35', '+40', '+25'],
+        ['Cấp 4', 'Lv.45', '+55', '+37'],
+        ['Cấp 5', 'Lv.55', '+75', '+52'],
+        ['Cấp 6', 'Lv.60', '+100', '+71'],
+        ['Cấp 7', 'Lv.65', '+130', '+92'],
+        ['Cấp 8', 'Lv.70', '+165', '+117'],
+        ['Cấp 9', 'Lv.75', '+200', '+146'],
+        ['Cấp 10', 'Lv.80', '+245', '+177'],
+        ['Cấp 11', 'Lv.85', '+295', '+212'],
+        ['Cấp 12', 'Lv.90', '+350', '+250']
+      ];
+      const otherGems = [
+        ['Đá công hệ phái', 'Công hệ phái', '+50 (Lv.1)', '+400 (Lv.60)', '+1.200 (Lv.80)', '+2.000 (Lv.90)'],
+        ['Đá công kỹ năng', 'Công kỹ năng', '+15 (Lv.30)', '+120 (Lv.60)', '+360 (Lv.80)', '+600 (Lv.90)'],
+        ['Đá phòng hệ phái', 'Phòng hệ phái', '+30 (Lv.1)', '+240 (Lv.60)', '+720 (Lv.80)', '+1.200 (Lv.90)'],
+        ['Đá phòng kỹ năng', 'Phòng kỹ năng', '+45 (Lv.35)', '+360 (Lv.60)', '+1.080 (Lv.80)', '+1.800 (Lv.90)'],
+        ['Đá máu', 'Máu (HP)', '+1.000 (Lv.50)', '+6.000 (Lv.60)', '+12.500 (Lv.80)', '+20.000 (Lv.90)'],
+        ['Đá dẻo', 'Dẻo dai', '+50 (Lv.1)', '+300 (Lv.60)', '+500 (Lv.80)', '+600 (Lv.90)'],
+        ['Đá chính xác', 'Chính xác', '+50 (Lv.1)', '+300 (Lv.60)', '+500 (Lv.80)', '+600 (Lv.90)'],
+        ['Đá phá kích', 'Phá kích', '+50 (Lv.1)', '+300 (Lv.60)', '+500 (Lv.80)', '+600 (Lv.90)'],
+        ['Đá chakra', 'Chakra', '+1 (Lv.1)', '+6 (Lv.60)', '+12 (Lv.80)', '+16 (Lv.90)'],
+        ['Đá tốc', 'Tốc độ', '+100 (Lv.1)', '+500 (Lv.60)', '+1.090 (Lv.80)', '+1.500 (Lv.90)'],
+        ['Đá né', 'Né tránh', '+25 (Lv.1)', '+105 (Lv.60)', '+255 (Lv.80)', '+360 (Lv.90)'],
+        ['Đá bạo kích', 'Bạo kích', '+50 (Lv.1)', '+225 (Lv.60)', '+425 (Lv.80)', '+555 (Lv.90)'],
+        ['Đá chống đỡ', 'Chống đỡ', '+50 (Lv.1)', '+225 (Lv.60)', '+425 (Lv.80)', '+555 (Lv.90)'],
+        ['Đá quý Kháng', 'Kháng khống chế', '+100 (Lv.1)', '+250 (Lv.50)', '+600 (Lv.70)', '+1.000 (Lv.80)'],
+        ['Đá bị động', 'Tỷ lệ KN bị động', '+0,5% (Lv.1)', '+2,25% (Lv.50)', '+4% (Lv.70)', '+5% (Lv.80)']
       ];
       return `
         <section class="wiki-sec-card" id="addon-gems-list">
           <div class="wiki-sec-card-head">
-            <h3><span class="wiki-sec-num">💎</span><span>9 Loại Đá Quý Trong Game (Cấp 1 – Cấp 12)</span></h3>
+            <h3><span class="wiki-sec-num">💎</span><span>Bảng Chỉ Số Đầy Đủ 17 Dòng Đá Quý (Cấp 1 – Cấp 12)</span></h3>
           </div>
           <div class="wiki-sec-body">
-            <div class="w-callout"><strong>Hợp thành Đá quý (mở Cấp 34):</strong> Mỗi món trang bị <strong>không gắn được 2 đá cùng loại</strong>; đá cấp cao đòi cấp nhân vật cao hơn. Ghép 5 viên cùng cấp lên 1 viên cấp cao hơn (VIP 1–3 tỷ lệ 80%, <strong>VIP 4+ đạt 100%</strong>; VIP 6+ mở <strong>Ghép ngọc nhanh</strong>).</div>
+            <div class="w-callout"><strong>Hợp thành Đá quý (mở Cấp 34):</strong> Mỗi món trang bị <strong>không gắn được 2 đá cùng loại</strong>. Ghép 5 viên cùng cấp lên 1 viên cấp cao hơn (VIP 1–3 tỷ lệ 80%, <strong>VIP 4+ đạt 100%</strong>; VIP 6+ mở <strong>Ghép ngọc nhanh</strong>).</div>
+            <div style="font-weight:700;font-size:13.5px;margin:10px 0 6px">🔥 Đá quý Tam Lực (Tất sát) &amp; Đá quý Tứ Phong Ấn (Giảm sát thương phải nhận)</div>
             <div class="bg-table-wrap">
               <table class="summary-table bg-table">
-                <thead><tr><th>STT</th><th>Tên Đá Quý</th><th>Công dụng chính</th></tr></thead>
+                <thead><tr><th>Cấp đá</th><th>Lv yêu cầu</th><th>Đá Tam Lực (Tất sát)</th><th>Đá Tứ Phong Ấn (Giảm ST nhận)</th></tr></thead>
                 <tbody>
-                  ${gems.map(g => `<tr><td>${g[0]}</td><td><strong>${esc(g[1])}</strong></td><td>${esc(g[2])}</td></tr>`).join('')}
+                  ${tamLucTuPhong.map(r => `<tr><td><strong>${esc(r[0])}</strong></td><td>${esc(r[1])}</td><td><span style="color:var(--gold,#facc15);font-weight:600">${esc(r[2])}</span></td><td><span style="color:var(--gold,#facc15);font-weight:600">${esc(r[3])}</span></td></tr>`).join('')}
+                </tbody>
+              </table>
+            </div>
+            <div style="font-weight:700;font-size:13.5px;margin:12px 0 6px">💠 Toàn bộ 15 dòng Đá quý còn lại (Mốc Cấp 1 · Cấp 6 · Cấp 10 · Cấp 12)</div>
+            <div class="bg-table-wrap">
+              <table class="summary-table bg-table">
+                <thead><tr><th>Loại Đá Quý</th><th>Thuộc tính</th><th>Cấp 1</th><th>Cấp 6</th><th>Cấp 10</th><th>Cấp 12</th></tr></thead>
+                <tbody>
+                  ${otherGems.map(g => `<tr><td><strong>${esc(g[0])}</strong></td><td>${esc(g[1])}</td><td>${esc(g[2])}</td><td>${esc(g[3])}</td><td>${esc(g[4])}</td><td><span style="color:var(--gold,#facc15);font-weight:600">${esc(g[5])}</span></td></tr>`).join('')}
                 </tbody>
               </table>
             </div>
@@ -858,7 +888,7 @@
       return 'VIP 1 VIP 2 VIP 3 VIP 4 VIP 5 VIP 6 VIP 7 VIP 8 VIP 9 VIP 10 VIP 11 VIP 12 Hop thanh 100% Chuyen giao hoan hao Meo chieu tai';
     }
     if (slug === 'thông-tin-cơ-bản/đá-quý') {
-      return 'Da quy tan cong choang phong thu nhan thuat vat ly sinh luc deo dai chinh xac pha kich chakra cap 12';
+      return 'Da quy Tam Luc tat sat Tu Phong An giam sat thuong Da cong he phai cong ky nang phong he phai phong ky nang mau deo chinh xac pha kich chakra toc ne bao kich chong do khang khong che bi dong cap 12';
     }
     if (slug === 'thông-tin-cơ-bản/how-to-cày') {
       return 'Dau truong 36000 danh vong lien tram nong trai 300 suc song 12 o dat meo may man ke hoach phat trien 1888 5888 nb Thap That Lac 100 tang Dai Hai Trinh Dao Rua Bang hoi 48h Hanh trinh Nhan gia 500 sao SSS Tan Thu Bi canh Luc Dao Mua chung Bang hoa Dau lien may chu Dai chien Nhan gia 9 khu vuc 20 lenh';
