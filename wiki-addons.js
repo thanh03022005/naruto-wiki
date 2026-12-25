@@ -179,7 +179,8 @@
         ['Lệnh 5 cấp (Trắng → Xanh lá → Dương → Tím → Vàng)', 'Tỷ lệ ghép 3:1', '3 Trắng = 1 Xanh lá ... 3 Tím = 1 Vàng'],
         ['Tinh túy Lục Đạo ↔ Tinh túy Vĩ Thú', '2 TTLĐ = 1 TTVT', 'Hoặc 100 Quyển chiêu mộ ĐH / 1 Tsukuyomi = 1 TTLĐ'],
         ['Đổi Thiên Địa Ngọc Bài', 'Farm Hoang mạc Lục Đạo + Nhiệm vụ', 'Ưu tiên Cuộn SS (20) hoặc Thẻ S đặc biệt (100)'],
-        ['Điểm Nhẫn Giả', 'Bán Lệnh Mỹ thực (1.000 điểm/quả) / nhiệm vụ', 'Dùng mua Trứng linh thú, Cuộn Ninja, Bình vũ khí']
+        ['Điểm Nhẫn Giả', 'Bán Lệnh Mỹ thực (1.000 điểm/quả) / nhiệm vụ', 'Dùng mua Trứng linh thú, Cuộn Ninja, Bình vũ khí'],
+        ['Tab Mua lại & Hạn mức Sự kiện/VIP', 'Chuộc đồ lỡ bán ở tab Mua lại', 'Tab Sự kiện & VIP làm mới hạn mức mỗi nửa tháng']
       ]
     }
   ];
@@ -408,7 +409,7 @@
             <h3><span class="wiki-sec-num">👑</span><span>Bảng Quyền Lợi &amp; Mốc Điểm VIP 1–12 (1 Ngọc Bảo = 1 điểm VIP)</span></h3>
           </div>
           <div class="wiki-sec-body">
-            <div class="w-callout"><strong>Mốc VIP đáng giá:</strong> <strong>VIP 3</strong> (Cường hóa 100%, Tự đánh Tháp), <strong>VIP 4</strong> (Hợp thành 100%, Săn kho báu tức thì), <strong>VIP 6</strong> (Ghép ngọc nhanh), <strong>VIP 9</strong> (Chuyển Giao Hoàn Hảo 100% chi phí nâng đồng đội).</div>
+            <div class="w-callout"><strong>Mốc VIP đáng giá:</strong> <strong>VIP 3</strong> (Cường hóa 100%, Tự đánh Tháp), <strong>VIP 4</strong> (Hợp thành 100%, Săn kho báu tức thì), <strong>VIP 6</strong> (Ghép ngọc nhanh), <strong>VIP 9</strong> (Chuyển Giao Hoàn Hảo 100% chi phí nâng đồng đội). <em>Lưu ý: VIP tính riêng cho từng nhân vật; Quà VIP cấp cao vẫn nhận được gói các cấp thấp hơn; Quà nạp đầu tặng thẻ Uzumaki Naruto.</em></div>
             <div class="bg-table-wrap">
               <table class="summary-table bg-table">
                 <thead>
@@ -431,7 +432,7 @@
           </div>
           <div class="wiki-sec-body">
             <ul class="w-list">
-              <li><strong>Kỹ năng (1–4):</strong> Dùng <em>Điểm kỹ năng + Bí thuật</em> thắp sáng các ngọc thuộc tính để nâng cấp (VD: Hổ Quyền cấp 1: Nhẫn thuật +5, kích hoạt cần 50 bí thuật).</li>
+              <li><strong>Kỹ năng (1–4, mở Lv.20):</strong> Dùng <em>Điểm kỹ năng + Bí thuật</em> thắp sáng các ngọc thuộc tính để nâng cấp; các nút nhỏ cộng chỉ số cho <strong>cả nhân vật chính lẫn mọi đồng hành</strong>. <em>Thẻ Ấn chú</em> cho thêm lượt Kết ấn.</li>
               <li><strong>Cấm thuật:</strong> Thắp sáng toàn bộ ngọc thuộc tính để kích hoạt rồi kéo biểu tượng vào ô chiến đấu (VD: Bát Môn Độn Giáp: Máu +100, kích hoạt cần 625 bí thuật).</li>
               <li><strong>Thiên phú (Bồi dưỡng):</strong> Học các nhánh như <em>Cường hóa</em> (% Thể/Nhẫn/Ảo), <em>Cuồng Nộ</em> (% Thiên phú/Sinh lực/Chakra). Đủ <strong>1.200 điểm</strong> sẽ lên bậc kế (<code>C → B → A → S → SS</code>).</li>
               <li><strong>Biến thân:</strong> Chỉ cộng chỉ số cho <strong>nhân vật chính</strong>, dùng <em>Điểm biến thân</em> kiếm từ Phó bản Tinh Anh / Hoang mạc Lục Đạo.</li>
@@ -451,7 +452,7 @@
               <div class="tl-mistake-card is-tip">
                 <h4>⚔️ Đấu trường &amp; Nông trại</h4>
                 <ul>
-                  <li><strong>Đấu trường:</strong> Giới hạn nhận <strong>36.000 Danh vọng/ngày</strong>. Hạ hết 6 đối thủ được thưởng thêm <strong>3.000 Danh vọng</strong>; Hạng 1 ngày nhận <code>120.000 DV + 3,6 tr EXP + 1 Huy hiệu Vĩ Thú + 1 Rương Vàng</code>. Máu giữ qua trận (<code>&gt;80%</code> tính đầy, thua còn <code>20%</code>).</li>
+                  <li><strong>Đấu trường (Lv.22):</strong> Tự làm mới danh sách <strong>mỗi giờ</strong>, chốt hạng <strong>00:00</strong>; thắng đối thủ <strong>Truy nã</strong> giúp hồi đầy máu đội. Giới hạn <strong>36.000 DV/ngày</strong> (+3.000 khi hạ hết 6 đối thủ); Hạng 1 ngày nhận <code>120.000 DV + 3,6 tr EXP + 1 Huy hiệu Vĩ Thú + 1 Rương Vàng</code>.</li>
                   <li><strong>Liên trảm Đấu trường:</strong> Mốc chuỗi hạ gục <code>3 / 5 / 10 / 15 / 20 / 30 / 50 / 99</code> thưởng EXP (360k → 12,96 tr), Cuộn (B) và 1–30 Điểm Đấu trường (mốc 99 nhận danh hiệu).</li>
                   <li><strong>Nông trại (Lv.13, Xã hội):</strong> <strong>300/300 Sức sống</strong>, tối đa <strong>12 ô đất</strong>. Cây chín sau <code>08:00:00</code> (quá 24h sẽ thối), thu 5 quả = <code>2.500 Bạc + 2 Linh thú quả</code>; <strong>Cây kinh nghiệm</strong> cho <code>24.000 EXP</code>.</li>
                   <li><strong>Bang hội (Lv.28):</strong> Phí lập <code>1.000.000 Bạc</code>. <strong>Boss Bang hội</strong> (Lv.30, 19:00–20:30) cần ở bang <strong>đủ 48 giờ</strong> mới nhận thưởng; <strong>Đại chiến Bang hội</strong> (Lv.35) mở 00:15–00:45.</li>
@@ -463,7 +464,7 @@
                   <li><strong>Mèo may mắn &amp; Kế hoạch phát triển:</strong> Mèo quay 2 → 200 lượt theo VIP; 2 gói đầu tư <strong>1.888 NB</strong> &amp; <strong>5.888 NB</strong> hoàn <strong>250%–300%</strong> từ Lv.30–65.</li>
                   <li><strong>Đại Hải Trình / Săn kho báu (Lv.41):</strong> 5 đảo (<em>Đảo Rùa, Đảo Ruru, Căn cứ, Đảo Lốc, Đảo Quặng</em>). Bị cướp tối đa <strong>2 lần/chuyến</strong> (mất <strong>20%</strong> thưởng/lần); bạn hộ tống nhận <strong>10% DV</strong> nếu thuyền không bị cướp.</li>
                   <li><strong>Hành trình Nhẫn giả (Lv.25, 500 sao):</strong> 8 mốc rương sao (<code>30 / 60 / 100 / 150 / 210 / 280 / 380 / 500</code>) nhận Bạc &amp; Lễ Kim, reset 0:00.</li>
-                  <li><strong>Đua Top Vượt Ải (45 sao/chương):</strong> Top 10 vượt 5★ toàn chương nhận ngẫu nhiên đồ <strong>SSS Tân Thủ</strong> (Trang phục / Đai lưng / Dây chuyền Tân Thủ); mốc 20 sao Chương 1 nhận <code>10.000 Bạc + Đai lưng Tân Thủ</code>.</li>
+                  <li><strong>Đua Top Vượt Ải &amp; Tinh Anh &amp; Tsunade:</strong> Top 10 vượt 5★ toàn chương (45 sao) nhận đồ <strong>SSS Tân Thủ</strong>; <em>Phó bản Tinh Anh (Lv.24)</em> gồm <strong>11 chương</strong> (quét nhanh cần VIP 3); <em>Tsunade</em> chơi <strong>3 ván/ngày</strong>, lưu chuỗi miễn phí 3 lần/ngày, mốc quà <code>10 → 100</code>.</li>
                 </ul>
               </div>
             </div>
@@ -597,7 +598,7 @@
             <div style="margin-top:12px">
               <div style="font-weight:700;font-size:13.5px;margin-bottom:6px">🔓 Bảng Mốc Mở Tính Năng Chính Xác &amp; Thời Hạn Quan Trọng</div>
               <div class="w-callout" style="margin-bottom:8px">
-                <strong>Quy tắc ẩn hay nhầm:</strong> Hộp thư giữ quà tối đa <strong>30 ngày</strong> (quá hạn mất) · <em>Kế hoạch phát triển</em> &amp; <em>Lễ kim lễ hội</em> chỉ bán <strong>30 ngày đầu mở server</strong> · <em>Quà 7 ngày theo kỳ</em> (ngày 1 &amp; 16) bỏ ngày là mất, còn <em>Quà 7 ngày tân thủ</em> Ngày 1 tặng <strong>Sách Đổi tên</strong> · <em>Biến thân</em> đã Tiến hóa sẽ <strong>vĩnh viễn</strong> · <em>Chiến dịch (Lv.40)</em> ít người ngã càng tốn ít Tinh huyết &amp; hạng cao.
+                <strong>Quy tắc ẩn hay nhầm:</strong> Hộp thư giữ quà tối đa <strong>30 ngày</strong> · <em>Điểm danh (Lv.1)</em> bù tốn <strong>10 LK</strong> · <em>Bạn bè (Lv.11)</em> tối đa <strong>50 bạn &amp; 50 chặn</strong> cùng server · <em>Kế hoạch phát triển</em> &amp; <em>Lễ kim lễ hội</em> chỉ bán <strong>30 ngày đầu mở server</strong> · <em>Quà 7 ngày theo kỳ</em> (ngày 1 &amp; 16) bỏ ngày là mất, còn <em>Quà 7 ngày tân thủ</em> Ngày 1 tặng <strong>Sách Đổi tên</strong> · <em>Biến thân</em> đã Tiến hóa sẽ <strong>vĩnh viễn</strong>.
               </div>
               <div class="bg-table-wrap">
                 <table class="summary-table bg-table">
@@ -906,5 +907,211 @@
     return '';
   }
 
-  window.WIKI_ADDONS = { renderPageAddon, wirePageAddon, getSearchText };
+  function parseArenaShopBlocks(page, safeUrl) {
+    const sets = [];
+    let curSet = null;
+    let curItem = null;
+    let mode = '';
+    const lbImages = (page.imgs || []).map((im, i) => ({
+      src: safeUrl(typeof im === 'string' ? im : im.src),
+      alt: (typeof im === 'object' && im.alt) ? im.alt : `${page.title} — ảnh ${i + 1}`
+    })).filter(x => x.src);
+    const srcToLb = new Map(lbImages.map((im, i) => [im.src, i]));
+
+    const ensureSet = (title) => {
+      const s = { id: `aset-${sets.length + 1}`, title: title || page.title, items: [] };
+      sets.push(s);
+      curSet = s;
+      return s;
+    };
+
+    for (const b of (page.blocks || [])) {
+      if (!b) continue;
+      if (b.type === 'img') {
+        const src = safeUrl(b.src);
+        if (src && curItem) {
+          curItem.imgs.push({ src, lbIdx: srcToLb.has(src) ? srcToLb.get(src) : 0 });
+        }
+        continue;
+      }
+      const line = String(b.text || '').replace(/\u00a0/g, ' ').trim();
+      if (!line || /^-+$/.test(line)) continue;
+      const low = line.toLowerCase();
+      if (low === 'naruto wiki' || low === 'trang chủ' || low === 'more' || low === page.title.toLowerCase()) continue;
+
+      if (/^(ĐỒ\s+.+|THẤT KIẾM SƯƠNG MÙ)/i.test(line) || (line.startsWith('SHOP ĐẤU TRƯỜNG') && !curSet)) {
+        if (line.startsWith('SHOP ĐẤU TRƯỜNG')) continue;
+        ensureSet(line);
+        curItem = null;
+        mode = '';
+        continue;
+      }
+
+      const tm = line.match(/^Tên\s*:\s*(.+)$/i);
+      if (tm) {
+        if (!curSet) ensureSet(page.title);
+        curItem = { name: tm[1].trim(), price: '', stats: [], materials: [], imgs: [] };
+        curSet.items.push(curItem);
+        mode = '';
+        continue;
+      }
+
+      if (!curItem) continue;
+      const pm = line.match(/^Giá\s*:\s*(.+)$/i);
+      if (pm) { curItem.price = pm[1].trim(); mode = ''; continue; }
+
+      const sm = line.match(/^Công dụng\s*:\s*(.*)$/i);
+      if (sm) {
+        mode = 'stats';
+        if (sm[1].trim()) curItem.stats.push(sm[1].trim());
+        continue;
+      }
+
+      const mm = line.match(/^NGUYÊN LIỆU\s*:\s*(.*)$/i);
+      if (mm) {
+        mode = 'materials';
+        if (mm[1].trim()) curItem.materials.push(mm[1].trim());
+        continue;
+      }
+
+      if (mode === 'stats') curItem.stats.push(line);
+      else if (mode === 'materials') curItem.materials.push(line.replace(/-+$/, '').trim());
+    }
+
+    return { sets: sets.filter(s => s.items.length > 0), lbImages };
+  }
+
+  function renderArenaShopPage(art, page, prev, next, cat, catHubPage, h) {
+    const { PAGES, esc, norm, safeUrl, selectPage, openLightbox, findPageIdBySlug, setLbImages, setMediaTab } = h;
+    const { sets, lbImages } = parseArenaShopBlocks(page, safeUrl);
+    setLbImages(lbImages);
+
+    const s50 = findPageIdBySlug('shop-lvl-50-đồ-lục-đạo');
+    const s90 = findPageIdBySlug('shop-lvl-90-đồ-lục-đạo');
+    const s100 = findPageIdBySlug('shop-lvl-100-thất-kiếm');
+    const buildId = findPageIdBySlug('build-đồng-hành') || 'p40';
+    const duoId = findPageIdBySlug('tính-build-cặp-đồng-hành') || 'p40b';
+
+    let activeSetId = 'all';
+    let q = '';
+
+    const draw = () => {
+      const qNorm = norm(q.trim());
+      const visibleSets = activeSetId === 'all' ? sets : sets.filter(s => s.id === activeSetId);
+
+      const setsHtml = visibleSets.map(s => {
+        const filteredItems = s.items.filter(it => {
+          if (!qNorm) return true;
+          const hay = norm(`${s.title} ${it.name} ${it.price} ${it.stats.join(' ')} ${it.materials.join(' ')}`);
+          return qNorm.split(/\s+/).every(t => hay.includes(t));
+        });
+        if (!filteredItems.length) return '';
+        return `
+          <div class="ashop-set-banner">
+            <h3>⚔️ ${esc(s.title)}</h3>
+            <span class="badge badge-milestone">${filteredItems.length} món</span>
+          </div>
+          <div class="ashop-grid">
+            ${filteredItems.map(it => {
+              const thumb = it.imgs[0];
+              return `
+                <article class="ashop-card">
+                  <div class="ashop-head">
+                    ${thumb ? `<img class="ashop-thumb" src="${esc(thumb.src)}" alt="${esc(it.name)}" data-lbidx="${thumb.lbIdx}" loading="lazy" title="Bấm để phóng to" />` : ''}
+                    <div class="ashop-title-wrap">
+                      <h4>${esc(it.name)}</h4>
+                      <div class="ashop-meta">
+                        ${it.price ? `<span class="badge badge-edited">💰 ${esc(it.price)}</span>` : ''}
+                        ${it.imgs.length > 1 ? `<button type="button" class="btn btn-sm btn-ghost" data-lbidx="${it.imgs[1].lbIdx}">🖼 Xem thêm ảnh</button>` : ''}
+                      </div>
+                    </div>
+                  </div>
+                  ${it.stats.length ? `
+                    <div class="ashop-stats">
+                      ${it.stats.map(st => `<div>• ${esc(st)}</div>`).join('')}
+                    </div>` : ''}
+                  ${it.materials.length ? `
+                    <div>
+                      <div class="ashop-mats-title">Nguyên liệu chế tạo</div>
+                      <div class="ashop-mats">
+                        ${it.materials.map(m => `<span class="ashop-mat-chip">${esc(m)}</span>`).join('')}
+                      </div>
+                    </div>` : ''}
+                </article>`;
+            }).join('')}
+          </div>`;
+      }).join('');
+
+      art.innerHTML = `
+        <div class="wiki-doc-layout no-rail">
+          <div class="wiki-doc-body">
+            <header class="wiki-art-head">
+              <div class="wiki-breadcrumb">
+                <button type="button" class="wiki-bc-btn" data-jump="${esc(PAGES[0].id)}">Trang chủ</button>
+                ${cat ? `<span>›</span>${catHubPage && catHubPage.id !== page.id ? `<button type="button" class="wiki-bc-btn" data-jump="${esc(catHubPage.id)}">${esc(cat.title)}</button>` : `<span>${esc(cat.title)}</span>`}` : ''}
+                <span>›</span><span>${esc(page.title)}</span>
+              </div>
+              <h2>🏟️ ${esc(page.title)}</h2>
+              <div class="bg-quick-actions">
+                ${s50 ? `<button type="button" class="btn btn-sm ${page.id === s50 ? 'btn-primary' : 'btn-ghost'}" data-jump="${esc(s50)}">Shop Lv.50</button>` : ''}
+                ${s90 ? `<button type="button" class="btn btn-sm ${page.id === s90 ? 'btn-primary' : 'btn-ghost'}" data-jump="${esc(s90)}">Shop Lv.90</button>` : ''}
+                ${s100 ? `<button type="button" class="btn btn-sm ${page.id === s100 ? 'btn-primary' : 'btn-ghost'}" data-jump="${esc(s100)}">Shop Lv.100 (Thất Kiếm)</button>` : ''}
+                <button type="button" class="btn btn-sm btn-ghost" data-jump="${esc(buildId)}">⚔️ Build Đồng hành</button>
+                <button type="button" class="btn btn-sm btn-ghost" data-jump="${esc(duoId)}">🛠️ Duo Builder</button>
+              </div>
+            </header>
+
+            <div class="wiki-media-tabs" id="wikiMediaTabs">
+              <button type="button" class="tab active" data-mtab="all">Giao diện Thẻ (Gọn)</button>
+              <button type="button" class="tab" data-mtab="text">Nguyên văn</button>
+              ${lbImages.length ? `<button type="button" class="tab" data-mtab="imgs">Thư viện ảnh <span class="tab-count">${lbImages.length}</span></button>` : ''}
+            </div>
+
+            <div class="char-filter-bar" style="margin-bottom:12px">
+              <div class="char-filter-top">
+                <input type="search" class="char-filter-input" id="ashopSearch" placeholder="Tìm nhanh tên trang bị, chỉ số hoặc nguyên liệu (VD: Vũ khí, Mũ, Gama, TTLĐ, Phóng lợn)..." value="${esc(q)}" autocomplete="off" />
+              </div>
+              ${sets.length > 1 ? `
+                <div class="char-filter-chips" id="ashopSetChips">
+                  <span class="char-filter-label">Bộ trang bị:</span>
+                  <button type="button" class="chip ${activeSetId === 'all' ? 'active' : ''}" data-aset="all">Tất cả (${sets.length})</button>
+                  ${sets.map(s => `<button type="button" class="chip ${activeSetId === s.id ? 'active' : ''}" data-aset="${esc(s.id)}">${esc(s.title.split('(')[0].trim())}</button>`).join('')}
+                </div>` : ''}
+            </div>
+
+            ${setsHtml || '<div class="fb-empty">Không tìm thấy trang bị nào khớp từ khóa.</div>'}
+
+            <div class="wiki-pager">
+              ${prev ? `<button type="button" class="btn btn-ghost" data-jump="${esc(prev.id)}">← ${esc(prev.title)}</button>` : '<span></span>'}
+              ${next ? `<button type="button" class="btn btn-primary" data-jump="${esc(next.id)}">${esc(next.title)} →</button>` : '<span></span>'}
+            </div>
+          </div>
+        </div>`;
+
+      art.querySelectorAll('[data-jump]').forEach(btn => btn.addEventListener('click', () => selectPage(btn.dataset.jump)));
+      art.querySelectorAll('[data-lbidx]').forEach(el => el.addEventListener('click', () => openLightbox(Number(el.dataset.lbidx))));
+      art.querySelector('#wikiMediaTabs')?.addEventListener('click', e => {
+        const btn = e.target.closest('[data-mtab]');
+        if (!btn) return;
+        setMediaTab(btn.dataset.mtab);
+      });
+      art.querySelector('#ashopSetChips')?.addEventListener('click', e => {
+        const btn = e.target.closest('[data-aset]');
+        if (!btn) return;
+        activeSetId = btn.dataset.aset;
+        draw();
+      });
+      art.querySelector('#ashopSearch')?.addEventListener('input', e => {
+        q = e.target.value;
+        const pos = e.target.selectionStart;
+        draw();
+        const inp = art.querySelector('#ashopSearch');
+        if (inp) { inp.focus(); inp.setSelectionRange(pos, pos); }
+      });
+    };
+
+    draw();
+  }
+
+  window.WIKI_ADDONS = { renderPageAddon, wirePageAddon, getSearchText, renderArenaShopPage };
 })();

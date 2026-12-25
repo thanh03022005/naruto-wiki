@@ -3256,6 +3256,21 @@
       return;
     }
 
+    const ARENA_SHOP_SLUGS = new Set([
+      'shop/đấu-trường-đồ-lục-đạo/shop-lvl-50-đồ-lục-đạo',
+      'shop/đấu-trường-đồ-lục-đạo/shop-lvl-90-đồ-lục-đạo',
+      'shop/đấu-trường-đồ-lục-đạo/shop-lvl-100-thất-kiếm'
+    ]);
+    if (ARENA_SHOP_SLUGS.has(page.slug) && state.mediaTab === 'all' && window.WIKI_ADDONS?.renderArenaShopPage) {
+      if (tocObserver) tocObserver.disconnect();
+      window.WIKI_ADDONS.renderArenaShopPage(art, page, prev, next, cat, catHubPage, {
+        PAGES, esc, norm, safeUrl, selectPage, openLightbox, findPageIdBySlug,
+        setLbImages: (imgs) => { state.lbImages = imgs; },
+        setMediaTab: (mtab) => { state.mediaTab = mtab; renderArticle(); }
+      });
+      return;
+    }
+
     if (page.slug === 'phân-tích-đồng-hành/build-đồng-hành' && state.mediaTab === 'all') {
       renderBuildGuidePage(art, page, prev, next, cat, catHubPage);
       return;
