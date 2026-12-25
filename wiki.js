@@ -474,7 +474,7 @@
 
       const flushBullets = () => {
         if (bulletBuf.length) {
-          bodyParts.push(`<ul class="w-list">${bulletBuf.map(x => `<li>${esc(x)}</li>`).join('')}</ul>`);
+          bodyParts.push(`<ul class="w-list">${bulletBuf.map(x => `<li>${linkifyPartnerNamesHtml(esc(x))}</li>`).join('')}</ul>`);
           bulletBuf = [];
         }
       };
@@ -562,14 +562,14 @@
 
         const sm = line.match(/^(Bước\s+\d+)\s*:\s*(.+)$/i);
         if (sm) {
-          bodyParts.push(`<div class="w-step"><strong>${esc(sm[1])}:</strong> ${esc(sm[2])}</div>`);
+          bodyParts.push(`<div class="w-step"><strong>${esc(sm[1])}:</strong> ${linkifyPartnerNamesHtml(esc(sm[2]))}</div>`);
           continue;
         }
         if (/^(Lưu ý|Mẹo|Chú ý|Quan trọng)\s*[:\-]/i.test(line)) {
-          bodyParts.push(`<div class="w-callout">${esc(line)}</div>`);
+          bodyParts.push(`<div class="w-callout">${linkifyPartnerNamesHtml(esc(line))}</div>`);
           continue;
         }
-        bodyParts.push(`<p>${esc(line)}</p>`);
+        bodyParts.push(`<p>${linkifyPartnerNamesHtml(esc(line))}</p>`);
       }
       flushImgs();
       flushVids();
@@ -615,6 +615,100 @@
     return { html: cardsHtml.join(''), toc };
   }
 
+  const SEARCH_ALIASES = {
+    jin1: ['jinchuriki nhat vi', 'gaara'],
+    jin2: ['jinchuriki nhi vi', 'yugito'],
+    jin3: ['jinchuriki tam vi', 'yagura'],
+    jin4: ['jinchuriki tu vi', 'roshi'],
+    jin5: ['jinchuriki ngu vi', 'han'],
+    jin6: ['jinchuriki luc vi', 'utakata'],
+    jin7: ['jinchuriki that vi', 'fuu'],
+    jin8: ['jinchuriki bat vi', 'killer bee'],
+    jin9: ['jinchuriki cuu vi', 'naruto cuu vi', 'naruto jinchuriki'],
+    jin10: ['jinchuriki thap vi', 'obito luc dao'],
+    obcn: ['obito cuong no'],
+    ob9: ['obito cuong no'],
+    'obito cn': ['obito cuong no'],
+    'de nhat': ['hashirama'],
+    'de nhi': ['tobirama'],
+    'de tam': ['hiruzen'],
+    'de tu': ['minato'],
+    d4: ['minato'],
+    'naruto tn': ['naruto tien nhan'],
+    'sasuke nr': ['sasuke nguyen rua'],
+    ttld: ['tinh tuy luc dao'],
+    ttvt: ['tinh tuy vi thu'],
+    ltq: ['linh thu qua'],
+    lk: ['le kim'],
+    bm: ['bat mon'],
+    kk: ['kenkei', 'huyet ke'],
+    hk: ['kenkei', 'huyet ke']
+  };
+
+  function matchesQueryWithAliases(hayNorm, qRaw) {
+    const qNorm = norm(String(qRaw || '').trim());
+    if (!qNorm) return true;
+    const phraseAlts = SEARCH_ALIASES[qNorm];
+    if (phraseAlts && phraseAlts.some(a => hayNorm.includes(a))) return true;
+    const toks = qNorm.split(/\s+/).filter(Boolean);
+    return toks.every(tok => {
+      if (hayNorm.includes(tok)) return true;
+      const alts = SEARCH_ALIASES[tok];
+      return alts ? alts.some(a => hayNorm.includes(a)) : false;
+    });
+  }
+
+  let _partnerLinkCache = null;
+  function getPartnerLinkMatchers() {
+    if (_partnerLinkCache) return _partnerLinkCache;
+    if (typeof getAllPartnerTalentsIndex !== 'function') return [];
+    const seen = new Set();
+    const list = [];
+    for (const c of getAllPartnerTalentsIndex()) {
+      const name = String(c.name || '').trim();
+      if (!name || name.length < 4) continue;
+      const key = name.toUpperCase();
+      if (seen.has(key)) continue;
+      seen.add(key);
+      const safe = name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      list.push({
+        name,
+        tier: c.tier,
+        re: new RegExp(`(?<![\\p{L}\\p{N}])(${safe})(?![\\p{L}\\p{N}])`, 'giu')
+      });
+    }
+    list.sort((a, b) => b.name.length - a.name.length);
+    _partnerLinkCache = list;
+    return list;
+  }
+
+  function linkifyPartnerNamesHtml(escapedHtml) {
+    if (!escapedHtml) return '';
+    const matchers = getPartnerLinkMatchers();
+    if (!matchers.length) return escapedHtml;
+    const placeholders = [];
+    let out = escapedHtml;
+    for (const m of matchers) {
+      out = out.replace(m.re, (matched) => {
+        const idx = placeholders.length;
+        placeholders.push(
+          `<button type="button" class="wiki-inline-partner" data-charcost="${esc(m.name)}" data-chartier="${esc(m.tier)}" title="Bấm xem Thiên phú &amp; Giá nâng bậc (${esc(m.tier)})">${matched}</button>`
+        );
+        return `\u0000PL${idx}\u0000`;
+      });
+    }
+    return out.replace(/\u0000PL(\d+)\u0000/g, (_, i) => placeholders[Number(i)] || '');
+  }
+
+  function alignNumericTableCells(container) {
+    if (!container) return;
+    container.querySelectorAll('table td').forEach(td => {
+      if (td.classList.contains('num-cell') || td.classList.contains('num')) return;
+      const txt = td.textContent.trim();
+      if (/^[+\-−]?\d[\d.,]*%?$/.test(txt)) td.classList.add('num-cell');
+    });
+  }
+
   function findPageIdBySlug(end) {
     return PAGES.find(p => p.slug.endsWith(end))?.id || '';
   }
@@ -630,7 +724,7 @@
         (p.contentLinks || []).map(l => `${l.text} ${l.href}`).join(' '),
         (p.iframes || []).map(f => f.title || '').join(' ')
       ].join(' '));
-      return q.split(/\s+/).every(tok => hay.includes(tok));
+      return matchesQueryWithAliases(hay, state.search);
     });
   }
 
@@ -2032,6 +2126,11 @@
 
           ${tabsHtml}
 
+          <nav class="wiki-quick-jump" aria-label="Nhảy nhanh mục lục">
+            <span class="wiki-qj-label">Nhảy nhanh:</span>
+            ${toc.map(t => `<button type="button" class="wiki-toc-chip" data-toc="${esc(t.id)}">${esc(t.label)}</button>`).join('')}
+          </nav>
+
           <details class="wiki-toc-mobile">
             <summary>Mục lục nhanh (${toc.length} phần)</summary>
             <div class="wiki-toc-list">
@@ -2584,6 +2683,10 @@
           ${tabsHtml}
 
           ${showRail ? `
+            <nav class="wiki-quick-jump" aria-label="Nhảy nhanh mục lục">
+              <span class="wiki-qj-label">Nhảy nhanh:</span>
+              ${toc.map(t => `<button type="button" class="wiki-toc-chip" data-toc="${esc(t.id)}">${esc(t.label)}</button>`).join('')}
+            </nav>
             <details class="wiki-toc-mobile">
               <summary>Mục lục nhanh (${toc.length} phần)</summary>
               <div class="wiki-toc-list">
@@ -2854,6 +2957,7 @@
             <div class="tl-nav-strip">
               <button type="button" class="chip tl-ms-tab ${selectedId === 'all' ? 'active' : ''}" data-ms="all">Tất cả</button>
               ${milestones.map(m => `<button type="button" class="chip tl-ms-tab ${selectedId === m.id ? 'active' : ''} ${done.has(m.id) ? 'is-done' : ''}" data-ms="${esc(m.id)}">${done.has(m.id) ? '✓ ' : ''}${esc(m.lv)}</button>`).join('')}
+              <button type="button" class="chip" id="tlJumpMistakesBtn">🛡️ Chống sai lầm &amp; Dừng cấp</button>
             </div>
 
             <div class="tm-list">
@@ -2877,7 +2981,7 @@
                       </label>
                     </div>
                     <p class="tm-summary">${esc(m.summary)}</p>
-                    <ul class="w-list">${m.tasks.map(t => `<li>${esc(t).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')}</li>`).join('')}</ul>
+                    <ul class="w-list">${m.tasks.map(t => `<li>${linkifyPartnerNamesHtml(esc(t)).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')}</li>`).join('')}</ul>
                     <div class="bg-quick-actions" style="margin-top:8px">
                       ${m.partners.map(p => `<button type="button" class="bg-partner-chip is-link" data-jump="${esc(p.pid)}">${esc(p.label)} ↗</button>`).join('')}
                       ${m.links.map(l => l.href
@@ -2889,6 +2993,53 @@
               }).join('')}
             </div>
 
+            <section class="tl-guide-section" id="tlMistakesSection">
+              <h3 style="margin:4px 0 0;font-size:17px">🛡️ Hướng dẫn thực chiến &amp; Chống sai lầm cho tân thủ</h3>
+              <div class="tl-mistakes-grid">
+                <div class="tl-mistake-card">
+                  <h4>⚠️ Các lỗi hay làm mất Lễ kim &amp; Tài nguyên oan</h4>
+                  <ul>
+                    <li><strong>Chơi Cừu béo không báo Thế giới:</strong> Luôn chat Thế giới trước khi bấm Cừu béo để tránh 2 người cùng bấm một lúc, làm tốn Lễ kim gấp đôi.</li>
+                    <li><strong>Kết ấn tự động / mua bình HP bằng Lễ kim:</strong> Kiểm tra kỹ số cuộn trước khi bật auto kết ấn và tắt mua bình HP tự động bằng Lễ kim.</li>
+                    <li><strong>Bung trứng Linh Thú quá sớm:</strong> Trữ trứng &amp; khế tới <strong>Lv 80</strong> mới mở để tỉ lệ ra khế S / SS cao hơn hẳn.</li>
+                    <li><strong>Nuôi Linh Thú sai thứ tự sao:</strong> Luôn nuôi từ <strong>1★ lên Lv 10 rồi mới tẩy lên 4★–5★</strong> (nuôi khi đã lên sao cao tốn Linh Thú Quả gấp nhiều lần).</li>
+                    <li><strong>Tiêu Danh vọng sớm ở server mới:</strong> Hạn chế mua gói Danh vọng/đồ không cần thiết vì giai đoạn <strong>Lv 80–100</strong> cực kỳ thiếu Danh vọng để nâng bậc SS/SSS.</li>
+                    <li><strong>Ghép nhầm đồ Lục Đạo:</strong> Xem kỹ bảng Build Đồng hành trước khi đúc đồ Lv 50 (<button type="button" class="wiki-inline-partner" data-charcost="HANZO" data-chartier="S">Hanzo</button> cần Manda; các tướng thường ưu tiên Gama).</li>
+                  </ul>
+                </div>
+                <div class="tl-mistake-card is-tip">
+                  <h4>⏸️ Mốc dừng cấp &amp; Mẹo dùng Bánh EXP chuẩn</h4>
+                  <ul>
+                    <li><strong>Dừng/chậm ở Lv 50:</strong> Đúc đủ bộ Lục Đạo 50 (Gama, Manda cho Hanzo, Katsuyu) rồi mới đẩy cấp tiếp.</li>
+                    <li><strong>Dừng ở Lv 90 – 95:</strong> Tích đủ Danh vọng + Tinh túy lục đạo để lên set Lục Đạo 9x và mở <strong>Huyết kế 66 (KK 3)</strong>.</li>
+                    <li><strong>Dừng trọng điểm Lv 100:</strong> Hoàn thiện 1 trong 7 thanh <strong>Thất Kiếm</strong>, nâng <strong>Huyết kế 106 (KK 5)</strong> và chuẩn bị tài nguyên lên SSS.</li>
+                    <li><strong>Mẹo tối ưu Bánh EXP &amp; Buff EXP:</strong> Từ Lv 60, luôn mua và cắn <strong>Buff EXP</strong> (viên xanh trước khi đánh Boss, viên vàng trước khi nhận quà Boss / ăn Bánh EXP / đánh ải chiến dịch) để không lãng phí EXP.</li>
+                    <li><strong>Giờ vàng không thể bỏ qua:</strong> Đi thuyền x3 Bạc &amp; Danh vọng (15h–16h, 21h–22h), Nhẫn giới x8 (0h04–2h04, 15h04–17h04, 20h04–22h04).</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="bg-table-wrap">
+                <table class="summary-table bg-table">
+                  <thead>
+                    <tr>
+                      <th>Mốc cấp</th>
+                      <th>Mục tiêu trọng tâm</th>
+                      <th>Huyết kế nên đạt</th>
+                      <th>Ưu tiên tài nguyên</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr><td><strong>Lv 50</strong></td><td>Hoàn thành set Lục Đạo 50 (Gama / Manda / Katsuyu)</td><td>16</td><td>Trữ Trứng + Khế Linh Thú</td></tr>
+                    <tr><td><strong>Lv 80</strong></td><td>Bung trứng Linh Thú lấy 1 Vĩ / 7 Vĩ / 3 Vĩ</td><td>52</td><td>Giữ Danh vọng, farm Chiến dịch</td></tr>
+                    <tr><td><strong>Lv 90</strong></td><td>Đúc set Lục Đạo 9x (Nhẫn / Thể / Ảo)</td><td>66</td><td>Danh vọng + Tinh túy lục đạo</td></tr>
+                    <tr><td><strong>Lv 100</strong></td><td>Sắm Thất Kiếm Sương Mù phù hợp vai trò</td><td>106</td><td>Danh vọng + Tinh túy vĩ thú</td></tr>
+                    <tr><td><strong>Lv 110+</strong></td><td>Kích Thiên phú 2–4 cho chủ lực SSS</td><td>146</td><td>Bí thuật + EXP + Thẻ S ngẫu nhiên</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="tl-footer-note">📅 Nội dung thực chiến được tổng hợp &amp; đối chiếu theo dữ liệu server hiện hành (v2026).</div>
+            </section>
+
             <div class="wiki-pager">
               ${prev ? `<button type="button" class="btn btn-ghost" data-jump="${esc(prev.id)}">← ${esc(prev.title)}</button>` : '<span></span>'}
               ${next ? `<button type="button" class="btn btn-primary" data-jump="${esc(next.id)}">${esc(next.title)} →</button>` : '<span></span>'}
@@ -2897,6 +3048,10 @@
         </div>`;
 
       art.querySelectorAll('[data-jump]').forEach(btn => btn.addEventListener('click', () => selectPage(btn.dataset.jump)));
+      art.querySelectorAll('[data-charcost]').forEach(btn => btn.addEventListener('click', () => openPartnerModal(btn.dataset.chartier, btn.dataset.charcost, 'view')));
+      art.querySelector('#tlJumpMistakesBtn')?.addEventListener('click', () => {
+        document.getElementById('tlMistakesSection')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
       art.querySelectorAll('.tl-ms-tab').forEach(btn => btn.addEventListener('click', () => {
         selectedId = btn.dataset.ms;
         draw();
@@ -2908,6 +3063,7 @@
         saveDone(s);
         draw();
       }));
+      alignNumericTableCells(art);
     };
     draw();
   }
@@ -3167,6 +3323,11 @@
     }
 
     const showRail = parsed.toc.length >= 3 && showTextMode;
+    const quickJumpHtml = showRail ? `
+      <nav class="wiki-quick-jump" aria-label="Nhảy nhanh mục lục">
+        <span class="wiki-qj-label">Nhảy nhanh:</span>
+        ${parsed.toc.map(t => `<button type="button" class="wiki-toc-chip" data-toc="${esc(t.id)}">${esc(t.label)}</button>`).join('')}
+      </nav>` : '';
     const mobileTocHtml = showRail ? `
       <details class="wiki-toc-mobile">
         <summary>Mục lục nhanh (${parsed.toc.length} phần)</summary>
@@ -3248,7 +3409,7 @@
     const charFilterHtml = showCharFilter ? `
       <div class="char-filter-bar" id="charFilterBar">
         <div class="char-filter-top">
-          <input type="search" class="char-filter-input" id="cfSearchInput" placeholder="Lọc nhanh tên đồng hành, kỹ năng, hiệu ứng (VD: Obito, choáng, chakra, boss)..." value="${esc(state.charFilter.q)}" autocomplete="off" />
+          <input type="search" class="char-filter-input" id="cfSearchInput" placeholder="Lọc nhanh tên đồng hành, biệt danh, kỹ năng (VD: Jin9, Obito CN, choáng, boss)..." value="${esc(state.charFilter.q)}" autocomplete="off" />
           <span class="char-filter-count" id="cfCountLabel"></span>
           <button type="button" class="btn btn-sm btn-ghost" id="cfResetBtn">Đặt lại</button>
         </div>
@@ -3284,6 +3445,7 @@
           ${isHome ? renderHomePortal() : ''}
           ${tabsHtml}
           ${childrenHtml}
+          ${quickJumpHtml}
           ${mobileTocHtml}
           ${charFilterHtml}
           ${showTextMode && parsed.html ? `<div class="wiki-prose">${parsed.html}</div>` : ''}
@@ -3411,7 +3573,7 @@
           for (const reqT of state.charFilter.traits) {
             if (!cardTraits.has(reqT)) { okTraits = false; break; }
           }
-          const okText = !toks.length || toks.every(tok => (c.dataset.chartext || '').includes(tok));
+          const okText = !state.charFilter.q.trim() || matchesQueryWithAliases(c.dataset.chartext || '', state.charFilter.q);
           const show = okGroup && okTraits && okText;
           c.classList.toggle('cf-hidden', !show);
           if (show) visible++;
@@ -3466,6 +3628,7 @@
       }, { rootMargin: '-95px 0px -70% 0px' });
       art.querySelectorAll('.wiki-sec-card[id]').forEach(sec => tocObserver.observe(sec));
     }
+    alignNumericTableCells(art);
   }
 
   // ==================== PARTNER UPGRADE COST MODAL ====================

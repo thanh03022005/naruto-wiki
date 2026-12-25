@@ -1692,4 +1692,110 @@ mark.wiki-hl {
   padding: 0 1px;
 }
 
+/* Horizontal Quick-Jump Bar */
+.wiki-quick-jump {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 12px;
+  margin: 0 0 14px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+}
+.wiki-qj-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--gold, var(--accent));
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-right: 4px;
+}
+
+/* Inline Companion Deep-link */
+.wiki-inline-partner {
+  display: inline;
+  padding: 0 4px;
+  margin: 0;
+  border: none;
+  border-bottom: 1px dashed var(--gold, #eab308);
+  border-radius: 4px;
+  background: rgba(234, 179, 8, 0.09);
+  color: var(--gold, #facc15);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.14s, color 0.14s;
+}
+.wiki-inline-partner:hover {
+  background: rgba(234, 179, 8, 0.22);
+  color: var(--text);
+}
+
+/* Clean Minimalist Tables & Numeric Right-Alignment */
+.summary-table th,
+.summary-table td,
+.bg-table th,
+.bg-table td,
+.wiki-prose table th,
+.wiki-prose table td {
+  border-left: 0;
+  border-right: 0;
+}
+.summary-table th,
+.bg-table th {
+  border-bottom: 2px solid var(--border);
+  color: var(--gold, var(--text-2));
+}
+.summary-table td.num-cell,
+.bg-table td.num-cell,
+.wiki-prose td.num-cell {
+  text-align: right;
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* Newbie Practical Mistakes & Stop-Level Cards */
+.tl-guide-section {
+  margin-top: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.tl-mistakes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 12px;
+}
+.tl-mistake-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 3px solid #f59e0b;
+  border-radius: var(--radius-sm);
+  padding: 12px 14px;
+}
+.tl-mistake-card.is-tip {
+  border-left-color: #22c55e;
+}
+.tl-mistake-card h4 {
+  margin: 0 0 8px;
+  font-size: 14px;
+  color: var(--text);
+}
+.tl-mistake-card ul {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--text-2);
+}
+.tl-footer-note {
+  margin-top: 12px;
+  font-size: 12px;
+  color: var(--text-3);
+  font-style: italic;
+}
+
 
