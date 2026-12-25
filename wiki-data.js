@@ -92,10 +92,6 @@ window.WIKI_PAGES = [
         "alt": null
       },
       {
-        "src": "images/wiki/donate/img-01.webp",
-        "alt": null
-      },
-      {
         "src": "images/wiki/donate/img-02.webp",
         "alt": null
       },
@@ -112,7 +108,7 @@ window.WIKI_PAGES = [
         "alt": null
       }
     ],
-    "imgsCount": 6,
+    "imgsCount": 5,
     "iframes": [],
     "expanded": false,
     "blocks": [
@@ -140,11 +136,6 @@ window.WIKI_PAGES = [
       {
         "type": "text",
         "text": "HP + 30000Chakra + 5025% loại bỏ trạng thái tiêu cực ở mỗi vòngRút 5% máu tối đa của đối thủ"
-      },
-      {
-        "type": "img",
-        "src": "images/wiki/donate/img-01.webp",
-        "alt": null
       },
       {
         "type": "img",

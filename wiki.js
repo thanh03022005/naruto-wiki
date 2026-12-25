@@ -576,6 +576,8 @@
       flushBullets();
       flushCodes();
 
+      if (!bodyParts.length && !sec.isChar) return '';
+
       if (sec.title) {
         toc.push({
           id: sec.id,
@@ -608,7 +610,7 @@
       return `
         <section class="wiki-sec-card ${sec.isChar ? 'is-character' : ''}" id="${esc(sec.id)}" ${charAttrs}>
           ${headHtml}
-          <div class="wiki-sec-body">${bodyParts.join('') || '<p style="color:var(--text-3);font-style:italic">(Xem tiếp mục bên dưới)</p>'}</div>
+          ${bodyParts.length ? `<div class="wiki-sec-body">${bodyParts.join('')}</div>` : ''}
         </section>`;
     });
 
@@ -2617,7 +2619,7 @@
       flushSkill();
       flushImgs();
       flushVids();
-      return parts.join('') || '<p style="color:var(--text-3);font-style:italic">(Xem tiếp mục bên dưới)</p>';
+      return parts.join('');
     };
 
     const toc = sections.filter(s => s.title).map(s => ({
