@@ -10,7 +10,7 @@
     { name: 'Hoang mạc Lục Đạo', windows: [[10, 0, 10, 30], [13, 0, 13, 30], [16, 0, 16, 30], [22, 0, 22, 30]], timeText: '10:00 · 13:00 · 16:00 · 22:00', reward: 'Điểm biến thân, Điểm kỹ năng, Danh vọng, Thiên địa ngọc bài' },
     { name: 'Nhẫn Giới Đại Chiến (x5)', windows: [[10, 0, 12, 0], [15, 0, 17, 0]], timeText: '10:00–12:00 · 15:00–17:00', reward: 'Tinh túy lục đạo, Tinh túy vĩ thú, Quyển nâng cấp, Điểm kỹ năng' },
     { name: 'Boss Akatsuki (Deidara / Sasori)', windows: [[11, 0, 11, 30]], timeText: '11:00', reward: 'EXP + Danh vọng theo sát thương gây ra' },
-    { name: 'Uchiha Phản Tộc', windows: [[12, 0, 12, 30], [18, 30, 19, 0]], timeText: '12:00–12:30 · 18:30–19:00', reward: 'Thưởng sự kiện theo đợt' },
+    { name: 'Uchiha Phản Tộc', windows: [[12, 0, 12, 30], [18, 30, 19, 0]], timeText: '12:00–12:30 · 18:30–19:00', reward: 'Mảnh Susanoo, Tinh Thể Susanoo, TTLĐ, TTVT (cả khi thua)' },
     { name: 'Thuyền kho báu (x3)', windows: [[15, 0, 16, 0], [21, 0, 22, 0]], timeText: '15:00–16:00 · 21:00–22:00', reward: 'Bạc & Danh vọng x3 (Vàng đi route 4, Tím đi route 5)' },
     { name: 'Boss Akatsuki (Kakuzu / Hidan)', windows: [[18, 0, 18, 30]], timeText: '18:00', reward: 'EXP + Danh vọng theo sát thương gây ra' },
     { name: 'Boss Bang hội (Lv.30+)', windows: [[19, 0, 20, 30]], timeText: '19:00–20:30', reward: 'Dấu ấn hiến tế, Bạc, Bí thuật, DV (cần ở bang ≥ 48h)' },
@@ -255,6 +255,12 @@
                   </label>`).join('')}
               </div>
             </div>
+            <div class="w-callout" style="margin-top:12px">
+              <strong>⚔️ Chi tiết Event Uchiha Phản Tộc (Cấp 30+ · 12:00–12:30 &amp; 18:30–19:00 · 30 phút/đợt):</strong><br/>
+              • Cả máy chủ giữ <strong>3 cổng làng</strong> (bảng 3 cổng ở góc phải có nút <em>Đến</em>). Hạ quái đánh cổng (1 đấu 1) rồi hạ lần lượt 3 boss: <strong>Obito → Madara → Madara Lục Đạo</strong> trước phút 30. <strong>1 cổng sập là cả máy chủ thua.</strong><br/>
+              • Thua trận cá nhân bị suy yếu một lúc hoặc hồi sinh ngay. Sau mỗi trận nhận Bạc, Bí thuật, Danh vọng theo sát thương gây ra; cuối đợt (kể cả khi thua) nhận Hộp quà gồm <strong>Mảnh Susanoo, Tinh Thể Susanoo, Tinh túy lục đạo, Tinh túy vĩ thú</strong>.<br/>
+              • <strong>Mẹo:</strong> Gom đủ mảnh <strong>Susanoo Itachi</strong> hoặc <strong>Indra</strong> sẽ tự ghép thành <em>Thức tỉnh Susanoo</em>, mở ra pet Susanoo.
+            </div>
           </div>
         </section>`;
     }
@@ -267,6 +273,7 @@
             <span class="badge badge-milestone" id="ashiCountBadge">37/37 bộ</span>
           </div>
           <div class="wiki-sec-body">
+            <div class="w-callout" style="margin-bottom:10px"><strong>Cơ chế (mở Cấp 40):</strong> Mỗi nhẫn giả có <strong>3 ô Ashikase</strong> (ô đầu mở sẵn; ô 2 &amp; 3 mở bằng <em>Mảnh Ashikase</em> nhận khi kích hoạt liên kết). Mỗi bộ liên kết chỉ <strong>1 người đeo tại một lúc</strong>.</div>
             <div class="char-filter-bar" style="margin-bottom:10px">
               <div class="char-filter-top">
                 <input type="search" class="char-filter-input" id="ashiSearchInput" placeholder="Tìm tên bộ liên kết, tên nhẫn giả hoặc chỉ số (VD: Obito, Minato, Tốc độ, Máu)..." autocomplete="off" />
@@ -322,7 +329,7 @@
             <h3><span class="wiki-sec-num">⚡</span><span>Bảng 8 Cổng Bát Môn &amp; Công Thức Nâng Cấp</span></h3>
           </div>
           <div class="wiki-sec-body">
-            <div class="w-callout"><strong>Cơ chế:</strong> Mở riêng cho từng nhẫn giả. Dùng <strong>Năng lượng</strong> &amp; <strong>Mảnh Bát môn</strong> (<code>1.000 Năng lượng = 1.000 EXP</code>). Ví dụ Cổng Mở Bậc 1 (EXP 0/2.000) cộng +500 Phòng kỹ năng, bậc kế +1.000.</div>
+            <div class="w-callout"><strong>Cơ chế:</strong> Mở từ <strong>Cấp 36</strong>, riêng cho từng nhẫn giả. Dùng <strong>Năng lượng</strong> &amp; <strong>Mảnh Bát môn</strong> (<code>1.000 Năng lượng = 1.000 EXP</code>). Có <strong>Truyền thừa Bát môn</strong> giúp chuyển bậc sang cổng khác của <em>cùng 1 nhân vật</em>.</div>
             <div class="bg-table-wrap">
               <table class="summary-table bg-table">
                 <thead><tr><th>STT</th><th>Tên cổng Bát Môn</th><th>Chỉ số tăng chuyên biệt</th></tr></thead>
@@ -476,6 +483,26 @@
                 </table>
               </div>
             </div>
+            <div style="margin-top:14px">
+              <div style="font-weight:700;font-size:13.5px;margin-bottom:8px">🔥 5 Hoạt Động Lớn &amp; Sự Kiện Định Kỳ</div>
+              <div class="tl-mistakes-grid">
+                <div class="tl-mistake-card is-tip">
+                  <h4>🎡 Bí Cảnh Lục Đạo &amp; Mua Chung &amp; Bảng Hoa</h4>
+                  <ul>
+                    <li><strong>Bí cảnh Lục Đạo (ngày 1 &amp; 16 hàng tháng):</strong> Vòng quay 18 ô (4 ô góc hiếm) dùng <em>Hắc Ám Câu Ngọc</em> hoặc NB. Quay trượt tích <em>Điểm phúc</em>; nút <em>Phúc lành</em> tốn <code>100 NB/LK</code> tăng tỷ lệ ra ô hiếm.</li>
+                    <li><strong>Mua chung:</strong> Đăng ký <strong>Thứ 2–Thứ 5</strong> (chỉ cần đủ số dư, chưa trừ NB), mua giá sàn <strong>Thứ 6–Chủ nhật</strong> (đủ 100 người giảm tới giá sàn, VD <code>300 NB → 100 NB</code>).</li>
+                    <li><strong>Bảng hoa:</strong> Đua tuần từ <code>0:00 Thứ 2</code> (2 bảng: Hoa tặng &amp; Hoa nhận), 4 mức tặng <code>1 / 9 / 99 / 999</code> bông.</li>
+                  </ul>
+                </div>
+                <div class="tl-mistake-card">
+                  <h4>⚔️ Đại Chiến Nhẫn Giả &amp; Đấu Liên Máy Chủ</h4>
+                  <ul>
+                    <li><strong>Đại chiến Nhẫn giả (Lv.60+):</strong> 9 khu vực, tối đa <strong>20/20 Lệnh tấn công</strong>, <strong>5 ô mỏ</strong>. Chiếm mỏ giữ tối đa <strong>4 giờ</strong> (bảo vệ 15 phút đầu), phát quà <code>0:00</code> (giờ vàng x5/x8).</li>
+                    <li><strong>Đấu liên máy chủ (Lv.50+):</strong> Vòng loại tự động (thua 3 trận bị loại); Top 32 đánh <strong>BO5</strong> (có thể điều khiển tay nếu vào phòng trước khi trận bắt đầu). Thưởng <em>Thiên địa ngọc bài, DV, Điểm biến thân, Bạc</em>.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
           </div>
         </section>`;
     }
@@ -498,7 +525,7 @@
             <h3><span class="wiki-sec-num">💎</span><span>9 Loại Đá Quý Trong Game (Cấp 1 – Cấp 12)</span></h3>
           </div>
           <div class="wiki-sec-body">
-            <div class="w-callout"><strong>Hợp thành Đá quý:</strong> 5 viên cùng cấp ghép lên 1 viên cấp cao hơn (VIP 1–3 tỷ lệ 80%, <strong>VIP 4+ đạt 100%</strong>; VIP 6+ mở <strong>Ghép ngọc nhanh</strong>).</div>
+            <div class="w-callout"><strong>Hợp thành Đá quý (mở Cấp 34):</strong> Mỗi món trang bị <strong>không gắn được 2 đá cùng loại</strong>; đá cấp cao đòi cấp nhân vật cao hơn. Ghép 5 viên cùng cấp lên 1 viên cấp cao hơn (VIP 1–3 tỷ lệ 80%, <strong>VIP 4+ đạt 100%</strong>; VIP 6+ mở <strong>Ghép ngọc nhanh</strong>).</div>
             <div class="bg-table-wrap">
               <table class="summary-table bg-table">
                 <thead><tr><th>STT</th><th>Tên Đá Quý</th><th>Công dụng chính</th></tr></thead>
@@ -537,6 +564,40 @@
                 </ul>
               </div>
             </div>
+            <div style="margin-top:12px">
+              <div style="font-weight:700;font-size:13.5px;margin-bottom:6px">🔓 Bảng Mốc Mở Tính Năng Chính Xác &amp; Thời Hạn Quan Trọng</div>
+              <div class="w-callout" style="margin-bottom:8px">
+                <strong>Quy tắc ẩn hay nhầm:</strong> Hộp thư giữ quà tối đa <strong>30 ngày</strong> (quá hạn mất) · <em>Kế hoạch phát triển</em> &amp; <em>Lễ kim lễ hội</em> chỉ bán <strong>30 ngày đầu mở server</strong> · <em>Quà 7 ngày theo kỳ</em> (ngày 1 &amp; 16) bỏ ngày là mất, còn <em>Quà 7 ngày tân thủ</em> Ngày 1 tặng <strong>Sách Đổi tên</strong> · <em>Biến thân</em> đã Tiến hóa sẽ <strong>vĩnh viễn</strong> · <em>Chiến dịch (Lv.40)</em> ít người ngã càng tốn ít Tinh huyết &amp; hạng cao.
+              </div>
+              <div class="bg-table-wrap">
+                <table class="summary-table bg-table">
+                  <thead><tr><th>Cấp mở</th><th>Tính năng mở khóa</th><th>Cấp mở</th><th>Tính năng mở khóa</th></tr></thead>
+                  <tbody>
+                    <tr><td><strong>Lv.6</strong></td><td>Bố trận (3 vị trí)</td><td><strong>Lv.36</strong></td><td>Bát môn (có Truyền thừa cùng người)</td></tr>
+                    <tr><td><strong>Lv.13</strong></td><td>Nông trại (300/300 Sức sống)</td><td><strong>Lv.40</strong></td><td>Chiến dịch · Ashikase · Thuyền · Sách A</td></tr>
+                    <tr><td><strong>Lv.25</strong></td><td>Hành trình Nhẫn giả (500 sao)</td><td><strong>Lv.41</strong></td><td>Săn kho báu (Đại Hải Trình)</td></tr>
+                    <tr><td><strong>Lv.28</strong></td><td>Bang hội (1.000.000 Bạc)</td><td><strong>Lv.50</strong></td><td>Thông linh thú · Sách S · Đấu liên SV</td></tr>
+                    <tr><td><strong>Lv.30</strong></td><td>Boss Bang · Uchiha · Chiến trường phe · Sách B</td><td><strong>Lv.60</strong></td><td>Đại chiến Nhẫn giả (9 khu vực)</td></tr>
+                    <tr><td><strong>Lv.31–35</strong></td><td>Phó bản cốt truyện (31) · Đá quý (34) · Đại chiến Bang (35)</td><td><strong>Lv.70</strong></td><td>Huyết kế (mở theo Hồn Kiên Cường)</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </section>`;
+    }
+
+    if (slug === 'thông-tin-cơ-bản/pet-linh-thú') {
+      return `
+        <section class="wiki-sec-card" id="addon-pet-rules">
+          <div class="wiki-sec-card-head">
+            <h3><span class="wiki-sec-num">🐾</span><span>Quy Tắc Quan Trọng Về Thông Linh Thú (Mở Cấp 50)</span></h3>
+          </div>
+          <div class="wiki-sec-body">
+            <ul class="w-list">
+              <li><strong>Hạ cấp Thông linh thú:</strong> Có thể hạ cấp thú để <strong>thu hồi lại một phần Linh thú quả</strong> đã nuôi.</li>
+              <li><strong>Cẩn thận khi Tẩy luyện:</strong> Tẩy luyện sao có thể ra <strong>ít sao hơn</strong> hiện tại, nên kiểm tra kỹ kết quả trước khi bấm <strong>Lưu</strong>.</li>
+            </ul>
           </div>
         </section>`;
     }
@@ -639,7 +700,7 @@
       return SHOP_TABS.map(t => `${t.label} ${t.currency} ${t.items.map(i => i.join(' ')).join(' ')}`).join(' ');
     }
     if (slug === 'thông-tin-cơ-bản/tips-chơi-game') {
-      return GOLD_EVENTS.map(e => `${e.name} ${e.timeText} ${e.reward}`).join(' ');
+      return `${GOLD_EVENTS.map(e => `${e.name} ${e.timeText} ${e.reward}`).join(' ')} Manh Susanoo Itachi Indra Thuc tinh Susanoo 3 cong lang`;
     }
     if (slug === 'thông-tin-cơ-bản/8-môn') {
       return 'Bat mon 8 cong Khai Mo Thuong Mon Sinh Menh Dau Kho Gioi Han Canh Mon Ky Tich Tu 1000 nang luong exp';
@@ -654,10 +715,13 @@
       return 'Da quy tan cong choang phong thu nhan thuat vat ly sinh luc deo dai chinh xac pha kich chakra cap 12';
     }
     if (slug === 'thông-tin-cơ-bản/how-to-cày') {
-      return 'Dau truong 36000 danh vong lien tram nong trai 300 suc song 12 o dat meo may man ke hoach phat trien 1888 5888 nb Thap That Lac 100 tang Dai Hai Trinh Dao Rua Bang hoi 48h Hanh trinh Nhan gia 500 sao SSS Tan Thu';
+      return 'Dau truong 36000 danh vong lien tram nong trai 300 suc song 12 o dat meo may man ke hoach phat trien 1888 5888 nb Thap That Lac 100 tang Dai Hai Trinh Dao Rua Bang hoi 48h Hanh trinh Nhan gia 500 sao SSS Tan Thu Bi canh Luc Dao Mua chung Bang hoa Dau lien may chu Dai chien Nhan gia 9 khu vuc 20 lenh';
     }
     if (slug === 'thông-tin-cơ-bản/item-cơ-bản-tác-vụ-cơ-bản-của-game') {
-      return 'Boi duong Phong An Cau Ngoc Truyen thua 2000000 Bac hoan my VIP 9 Chat luong trang bi B 5% A 8% S 12% SS 15% SSS 20% Hop thanh Than khi cap 50 80';
+      return 'Boi duong Phong An Cau Ngoc Truyen thua 2000000 Bac hoan my VIP 9 Chat luong trang bi B 5% A 8% S 12% SS 15% SSS 20% Hop thanh Than khi cap 50 80 Moc mo tinh nang Lv.6 Lv.70 Hop thu 30 ngay';
+    }
+    if (slug === 'thông-tin-cơ-bản/pet-linh-thú') {
+      return 'Thong linh thu cap 50 ha cap tra lai linh thu qua tay luyen sao';
     }
 
     return '';
