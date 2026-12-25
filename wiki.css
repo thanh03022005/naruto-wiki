@@ -1647,4 +1647,39 @@
   }
 }
 
+.wiki-nav-row {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+.wiki-pin-btn {
+  flex-shrink: 0;
+  width: 24px;
+  height: 26px;
+  border: none;
+  background: transparent;
+  color: var(--text-3);
+  cursor: pointer;
+  border-radius: 6px;
+  font-size: 13px;
+  opacity: 0.45;
+  transition: opacity 0.14s, color 0.14s, background 0.14s;
+}
+.wiki-nav-row:hover .wiki-pin-btn,
+.wiki-pin-btn.is-pinned {
+  opacity: 1;
+}
+.wiki-pin-btn.is-pinned {
+  color: #f59e0b;
+}
+.wiki-pin-btn:hover {
+  background: var(--bg);
+}
+mark.wiki-hl {
+  background: rgba(250, 204, 21, 0.35);
+  color: inherit;
+  border-radius: 3px;
+  padding: 0 1px;
+}
+
 

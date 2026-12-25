@@ -130,6 +130,29 @@
   </datalist>
   <datalist id="partnerNameSuggestions"></datalist>
 
+  <!-- Wiki Feedback Modal -->
+  <div class="modal-overlay" id="wikiFeedbackModal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="wfbTitle" style="max-width:460px">
+      <div class="modal-header">
+        <h2 id="wfbTitle">🚩 Báo lỗi / Góp ý trang Wiki</h2>
+        <button class="icon-btn" id="wfbCloseBtn" aria-label="Đóng">&times;</button>
+      </div>
+      <div class="modal-body" style="display:flex;flex-direction:column;gap:10px">
+        <div class="field-hint">Trang hiện tại: <strong id="wfbPageLabel">—</strong></div>
+        <label class="duo-field">Tên của bạn (tùy chọn)
+          <input type="text" id="wfbSender" placeholder="Ví dụ: Nam / Admin" />
+        </label>
+        <label class="duo-field">Nội dung báo lỗi / góp ý
+          <textarea id="wfbMessage" rows="4" placeholder="Mô tả chỉ số sai, link hỏng hoặc nội dung muốn bổ sung..." style="width:100%;background:var(--bg);color:var(--text);border:1px solid var(--border);border-radius:7px;padding:8px 10px;font-family:inherit;font-size:13px"></textarea>
+        </label>
+        <div style="display:flex;justify-content:flex-end;gap:8px">
+          <button type="button" class="btn btn-sm btn-ghost" id="wfbCancelBtn">Hủy</button>
+          <button type="button" class="btn btn-sm btn-primary" id="wfbSubmitBtn">Gửi góp ý</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <div class="toast" id="wikiToast" hidden></div>
 
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>

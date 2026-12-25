@@ -260,6 +260,8 @@
     document.getElementById('vCountAll').textContent = allItems.length;
     document.getElementById('vCountP1').textContent = allItems.filter(i => i.phaseId === 'p1').length;
     document.getElementById('vCountP2').textContent = allItems.filter(i => i.phaseId === 'p2').length;
+    const vCountP3El = document.getElementById('vCountP3');
+    if (vCountP3El) vCountP3El.textContent = allItems.filter(i => i.phaseId === 'p3').length;
 
     const container = document.getElementById('videosContainer');
     const emptyEl = document.getElementById('videosEmpty');
@@ -278,6 +280,12 @@
     }
     emptyEl.hidden = true;
 
+    const loadWatched = () => {
+      try { return new Set(JSON.parse(localStorage.getItem('naruto_watched_videos_v1') || '[]')); } catch { return new Set(); }
+    };
+    const watched = loadWatched();
+    const vidKey = (it) => `${it.questId}::${it.parsed?.openUrl || it.title}`;
+
     if (state.view === 'table') {
       container.innerHTML = `
         <div class="vtable-wrap">
@@ -292,9 +300,12 @@
               </tr>
             </thead>
             <tbody>
-              ${filtered.map(item => `
-                <tr>
-                  <td><strong>🎬 ${escHtml(item.title)}</strong></td>
+              ${filtered.map(item => {
+                const wk = vidKey(item);
+                const isW = watched.has(wk);
+                return `
+                <tr style="${isW ? 'opacity:0.7' : ''}">
+                  <td><strong>🎬 ${escHtml(item.title)}</strong>${isW ? ' <span class="badge badge-guided">✓ Đã xem</span>' : ''}</td>
                   <td>
                     <a class="quest-code-pill" href="${escHtml(questHref(item.questId))}" style="text-decoration:none">${escHtml(item.questId)}</a>
                     <span style="margin-left:6px;color:var(--text-2)">${escHtml(item.questTitle)}</span>
@@ -302,17 +313,28 @@
                   <td><span class="badge badge-video">${escHtml(item.parsed.provider)}</span></td>
                   <td style="color:var(--text-3)">${escHtml(item.updatedBy || '—')}${item.updatedAt ? `<br><small>${escHtml(fmtTimeAgo(item.updatedAt))}</small>` : ''}</td>
                   <td style="text-align:right;white-space:nowrap">
-                    <a class="btn btn-sm btn-ghost" href="${escHtml(questHref(item.questId))}">Tới nhiệm vụ →</a>
-                    <a class="btn btn-sm btn-primary" href="${escHtml(item.parsed.openUrl)}" target="_blank" rel="noopener noreferrer" style="margin-left:4px">Mở video ↗</a>
+                    <button type="button" class="btn btn-sm btn-ghost v-watch-btn" data-wkey="${escHtml(wk)}">${isW ? '✓ Đã xem' : '○ Đánh dấu xem'}</button>
+                    <a class="btn btn-sm btn-ghost" href="${escHtml(questHref(item.questId))}" style="margin-left:4px">Tới NV →</a>
+                    <a class="btn btn-sm btn-primary" href="${escHtml(item.parsed.openUrl)}" target="_blank" rel="noopener noreferrer" style="margin-left:4px">Mở ↗</a>
                   </td>
-                </tr>`).join('')}
+                </tr>`;
+              }).join('')}
             </tbody>
           </table>
         </div>`;
+      container.querySelectorAll('.v-watch-btn').forEach(btn => btn.addEventListener('click', () => {
+        const s = loadWatched();
+        if (s.has(btn.dataset.wkey)) s.delete(btn.dataset.wkey);
+        else s.add(btn.dataset.wkey);
+        localStorage.setItem('naruto_watched_videos_v1', JSON.stringify([...s]));
+        render();
+      }));
       return;
     }
 
     container.innerHTML = `<div class="videos-grid">${filtered.map(item => {
+      const wk = vidKey(item);
+      const isW = watched.has(wk);
       let mediaHtml = '';
       if (item.parsed.type === 'iframe') {
         mediaHtml = `
@@ -337,12 +359,13 @@
       if (item.updatedAt) metaBits.push(escHtml(fmtTimeAgo(item.updatedAt)));
 
       return `
-        <article class="vpage-card">
+        <article class="vpage-card" style="${isW ? 'opacity:0.78' : ''}">
           ${mediaHtml}
           <div class="vpage-card-body">
             <div class="vpage-badges">
               <a class="quest-code-pill" href="${escHtml(questHref(item.questId))}" style="text-decoration:none">${escHtml(item.questId)}</a>
               <span class="badge badge-video">${escHtml(item.parsed.provider)}</span>
+              <button type="button" class="badge ${isW ? 'badge-guided' : 'badge-note'} v-watch-btn" data-wkey="${escHtml(wk)}" style="cursor:pointer;border:none">${isW ? '✓ Đã xem' : '○ Đánh dấu xem'}</button>
               <span class="badge badge-edited">${escHtml(item.groupTitle)}</span>
             </div>
             <h3 class="vpage-title">${escHtml(item.title)}</h3>
@@ -355,6 +378,13 @@
           </div>
         </article>`;
     }).join('')}</div>`;
+    container.querySelectorAll('.v-watch-btn').forEach(btn => btn.addEventListener('click', () => {
+      const s = loadWatched();
+      if (s.has(btn.dataset.wkey)) s.delete(btn.dataset.wkey);
+      else s.add(btn.dataset.wkey);
+      localStorage.setItem('naruto_watched_videos_v1', JSON.stringify([...s]));
+      render();
+    }));
   }
 
   // ==================== EVENTS ====================

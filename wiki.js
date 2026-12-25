@@ -618,12 +618,52 @@
   }
 
   // ==================== SIDEBAR ====================
+  function loadBookmarks() {
+    try {
+      const arr = JSON.parse(localStorage.getItem('naruto_wiki_bookmarks_v1') || '[]');
+      return new Set(Array.isArray(arr) ? arr : []);
+    } catch { return new Set(); }
+  }
+  function highlightTitle(title, qRaw) {
+    const q = String(qRaw || '').trim();
+    if (!q) return esc(title);
+    const tokens = q.split(/\s+/).filter(Boolean).slice(0, 4);
+    let out = esc(title);
+    for (const tok of tokens) {
+      const safe = tok.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      out = out.replace(new RegExp(`(${safe})`, 'ig'), '<mark class="wiki-hl">$1</mark>');
+    }
+    return out;
+  }
+
   function renderSidebar() {
-    const searching = !!state.search.trim();
+    const qRaw = state.search.trim();
+    const searching = !!qRaw;
     const list = visiblePages();
     const nav = document.getElementById('wikiNavTree');
+    const bookmarks = loadBookmarks();
 
-    const html = CATS.map(cat => {
+    const pinnedItems = !searching
+      ? [...bookmarks].map(id => PAGES.find(p => p.id === id)).filter(Boolean)
+      : [];
+    const pinnedHtml = pinnedItems.length ? `
+      <div class="wiki-cat-group open" data-catgroup="_pinned">
+        <div class="wiki-cat-btn" style="cursor:default">
+          <span class="wiki-cat-btn-left"><span>⭐ Đã ghim</span></span>
+          <span class="wiki-cat-count">${pinnedItems.length}</span>
+        </div>
+        <div class="wiki-cat-items">
+          ${pinnedItems.map(p => `
+            <div class="wiki-nav-row">
+              <button type="button" class="wiki-nav-item ${p.id === state.activeId ? 'active' : ''}" data-pid="${esc(p.id)}" style="flex:1;min-width:0">
+                <span class="wiki-nav-label">${esc(p.title)}</span>
+              </button>
+              <button type="button" class="wiki-pin-btn is-pinned" data-pin="${esc(p.id)}" title="Bỏ ghim" aria-label="Bỏ ghim">★</button>
+            </div>`).join('')}
+        </div>
+      </div>` : '';
+
+    const html = pinnedHtml + CATS.map(cat => {
       const items = list.filter(p => p.category === cat.id);
       if (!items.length) return '';
       const isOpen = searching || state.openCats.has(cat.id);
@@ -640,14 +680,18 @@
             ${items.map(p => {
               const isHub = HUB_SLUGS.has(p.slug) || SUBGROUP_SLUGS.has(p.slug);
               const dClass = p.depth >= 3 ? 'depth-3' : '';
+              const isPin = bookmarks.has(p.id);
               const meta = [];
               if (p.iframes?.length) meta.push(`🎬${p.iframes.length}`);
               if (p.imgs?.length) meta.push(`🖼${p.imgs.length}`);
               return `
-                <button type="button" class="wiki-nav-item ${dClass} ${isHub ? 'is-hub' : ''} ${p.id === state.activeId ? 'active' : ''}" data-pid="${esc(p.id)}">
-                  <span class="wiki-nav-label">${esc(p.title)}</span>
-                  ${meta.length ? `<span class="wiki-nav-meta">${meta.join(' ')}</span>` : ''}
-                </button>`;
+                <div class="wiki-nav-row">
+                  <button type="button" class="wiki-nav-item ${dClass} ${isHub ? 'is-hub' : ''} ${p.id === state.activeId ? 'active' : ''}" data-pid="${esc(p.id)}" style="flex:1;min-width:0">
+                    <span class="wiki-nav-label">${highlightTitle(p.title, qRaw)}</span>
+                    ${meta.length ? `<span class="wiki-nav-meta">${meta.join(' ')}</span>` : ''}
+                  </button>
+                  <button type="button" class="wiki-pin-btn ${isPin ? 'is-pinned' : ''}" data-pin="${esc(p.id)}" title="${isPin ? 'Bỏ ghim' : 'Ghim trang này'}" aria-label="Ghim trang">${isPin ? '★' : '☆'}</button>
+                </div>`;
             }).join('')}
           </div>
         </div>`;
@@ -4101,6 +4145,17 @@
   });
 
   document.getElementById('wikiNavTree').addEventListener('click', e => {
+    const pinBtn = e.target.closest('[data-pin]');
+    if (pinBtn) {
+      e.stopPropagation();
+      const pid = pinBtn.dataset.pin;
+      const bm = loadBookmarks();
+      if (bm.has(pid)) { bm.delete(pid); showToast('Đã bỏ ghim trang.'); }
+      else { bm.add(pid); showToast('Đã ghim trang lên đầu danh mục!'); }
+      try { localStorage.setItem('naruto_wiki_bookmarks_v1', JSON.stringify([...bm])); } catch {}
+      renderSidebar();
+      return;
+    }
     const catBtn = e.target.closest('[data-cattoggle]');
     if (catBtn) {
       const cid = catBtn.dataset.cattoggle;
@@ -4158,8 +4213,20 @@
       searchInput.focus();
       return;
     }
+    if (!typing && (e.key === '[' || e.key === ']')) {
+      const idx = PAGES.findIndex(p => p.id === state.activeId);
+      if (idx >= 0) {
+        const nextIdx = e.key === '[' ? idx - 1 : idx + 1;
+        if (nextIdx >= 0 && nextIdx < PAGES.length) {
+          selectPage(PAGES[nextIdx].id);
+        }
+      }
+      return;
+    }
     if (e.key === 'Escape') {
       document.getElementById('lightbox').hidden = true;
+      const wfb = document.getElementById('wikiFeedbackModal');
+      if (wfb) wfb.hidden = true;
       closePartnerModal();
     }
     else if (e.key === 'ArrowLeft') stepLightbox(-1);
@@ -4211,6 +4278,47 @@
   const fab = document.getElementById('wikiScrollTopBtn');
   window.addEventListener('scroll', () => { fab.hidden = window.scrollY < 450; }, { passive: true });
   fab.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+  // Wiki Feedback modal (#6)
+  const wfbModal = document.getElementById('wikiFeedbackModal');
+  const wfbLabel = document.getElementById('wfbPageLabel');
+  const wfbSender = document.getElementById('wfbSender');
+  const wfbMsg = document.getElementById('wfbMessage');
+  document.getElementById('openWikiFeedbackBtn')?.addEventListener('click', () => {
+    const cur = PAGES.find(p => p.id === state.activeId);
+    if (wfbLabel) wfbLabel.textContent = cur ? `${cur.title} (${cur.id})` : 'Trang chủ';
+    if (wfbSender && !wfbSender.value) {
+      wfbSender.value = localStorage.getItem('ninja_quest_author_v1') || '';
+    }
+    if (wfbModal) wfbModal.hidden = false;
+  });
+  const closeWfb = () => { if (wfbModal) wfbModal.hidden = true; };
+  document.getElementById('wfbCloseBtn')?.addEventListener('click', closeWfb);
+  document.getElementById('wfbCancelBtn')?.addEventListener('click', closeWfb);
+  wfbModal?.addEventListener('click', e => { if (e.target === wfbModal) closeWfb(); });
+  document.getElementById('wfbSubmitBtn')?.addEventListener('click', async () => {
+    const msg = (wfbMsg?.value || '').trim();
+    if (!msg) { showToast('Vui lòng nhập nội dung góp ý.'); return; }
+    const sender = (wfbSender?.value || '').trim() || 'Ẩn danh';
+    const cur = PAGES.find(p => p.id === state.activeId);
+    const questId = cur ? `wiki:${cur.id}` : 'wiki:home';
+    try {
+      if (window.GuideSync?.isConfigured?.() && typeof window.GuideSync.submitFeedback === 'function') {
+        await window.GuideSync.submitFeedback({ questId, category: 'wiki', message: msg, sender });
+        showToast('Đã gửi góp ý lên hệ thống! Cảm ơn bạn.');
+      } else {
+        let local = [];
+        try { local = JSON.parse(localStorage.getItem('ninja_quest_feedback_v1') || '[]'); } catch {}
+        local.unshift({ questId, category: 'wiki', message: msg, sender, createdAt: new Date().toISOString() });
+        localStorage.setItem('ninja_quest_feedback_v1', JSON.stringify(local.slice(0, 50)));
+        showToast('Đã lưu góp ý cục bộ (chế độ offline).');
+      }
+      if (wfbMsg) wfbMsg.value = '';
+      closeWfb();
+    } catch {
+      showToast('Chưa gửi được góp ý, vui lòng thử lại.');
+    }
+  });
 
   loadLocalPartnerCosts();
   applyHashRoute();
