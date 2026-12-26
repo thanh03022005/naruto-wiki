@@ -2264,10 +2264,175 @@
     });
   }
 
+  function renderNewbieJourneyPage(art, page, prev, next, cat, catHubPage, h) {
+    const { PAGES, esc, safeUrl, selectPage, openLightbox, setLbImages, setMediaTab } = h;
+    const NEWBIE_SHOTS = [
+      { src: 'images/wiki/tan-thu/10-lv26-bien-than.png', title: 'Lv.26 · Mở Biến Thân (Tăng vọt lực chiến)' },
+      { src: 'images/wiki/tan-thu/13-lv30-status.png', title: 'Lv.30 · Trạng thái Làng Lá & Mở Khóa Tính Năng' },
+      { src: 'images/wiki/tan-thu/11-lv30-uchiha_phan_toc.png'.replace(/uchiha_phan_toc/, 'uchiha-phan-toc'), title: 'Lv.30 · Tham gia Uchiha Phản Tộc (18:30)' },
+      { src: 'images/wiki/tan-thu/12-lv30-tong-ket.png', title: 'Lv.30 · Tổng kết đạt 63.847 Lực chiến' }
+    ];
+
+    const stages = [
+      {
+        title: 'Chặng 1 (Lv.1 → Lv.5): Tạo Nhân Vật & Chọn Hệ Main',
+        badge: 'Khởi đầu · 300/300 Thể lực',
+        lines: [
+          'Chọn giới tính → vào Làng Lá (Lv.1: 0 NB, 100 Bạc, 500 LK). Bấm "Gặp Hokage" để tự chạy tới Đệ Tam.',
+          'Lv.2: Mở chọn hệ Main — Tân thủ / cày chay nên chọn Main Thể (nếu xác định lên VIP 9 có thể chơi Main Ảo). Lưu ý: tên mặc định dễ bị trùng (409), hãy nhập tên riêng.',
+          'Lv.4: Đánh ải đầu "Túp lều" (5 thể lực) gặp Mizuki Lv.1, rơi Shuriken & Dây chuyền Tân Thủ + rương 45.000 Bạc.'
+        ]
+      },
+      {
+        title: 'Chặng 2 (Lv.6 → Lv.12): Đồng Hành Đầu & Boss Akatsuki',
+        badge: 'Mở Bày trận (Lv.6) · Cường hóa (Lv.9) · Bạn bè (Lv.11)',
+        lines: [
+          'Lv.6: Mở Đội hình / Bày trận (Ô I là Main, Ô II đặt đồng hành đầu tiên Mizuki (C) miễn phí → ~45.6k lực chiến).',
+          'Lv.9: Mở Cường hóa trang bị — đeo Dây chuyền + Đai lưng Tân Thủ, mở Túi đồ nhận thẻ Ebisu, cường hóa Shuriken [C].',
+          'Lv.12 (Giờ Boss): Nếu đúng khung giờ Boss Akatsuki (mở từ Lv.1), vào Lịch → Đi tới, đợi hết 30s suy yếu rồi đánh ít nhất 1 hit lấy điểm danh (cố gây tối đa dame nếu ở server mới).'
+        ]
+      },
+      {
+        title: 'Chặng 3 (Lv.13 → Lv.19): Nông Trại, Mèo May Mắn & Điểm Danh',
+        badge: 'Nông trại (Lv.13) · Mèo may mắn (Lv.18) · Hoạt động (Lv.19)',
+        lines: [
+          'Lv.13: Mở Nông trại (12 ô đất trồng cây 8h thu Bạc & Linh thú quả). Nhớ nhận Quà đăng nhập 7 ngày (Day 1 cho +20 LK, Ramen +30 thể lực).',
+          'Lv.17: Ở Chương 1 (Thử thách rừng), kéo ngang bản đồ ải để thấy ải 8–9 (Bãi tập 3 & Boss Rừng rậm).',
+          'Lv.18: Mở Mèo may mắn (quay 10 NB/LK ra ~155.000 Bạc). Nhiệm vụ phụ "Món quà đầu tiên" yêu cầu nạp 100 NB — cày chay có thể bỏ qua và nhận Quà trực tuyến.'
+        ]
+      },
+      {
+        title: 'Chặng 4 (Lv.20 → Lv.24): Hợp Thành, Kết Ấn, Đấu Trường & Chiêu Mộ',
+        badge: 'Hợp thành / Kỹ năng (Lv.20) · Đấu trường (Lv.22) · Tinh Anh (Lv.24)',
+        lines: [
+          'Lv.20: Mở Hợp thành (ghép 5 món) và Kỹ năng Bí thuật + Kết ấn (5 lượt rút ấn miễn phí/ngày; thắp đủ 7 ngọc để nâng Hổ Quyền Lv.1).',
+          'Lv.22: Mở Đấu trường (bắt đầu Hạ nhẫn, giới hạn 6.600 DV/ngày). Đánh người chơi thua vẫn được +20 DV.',
+          'Lv.23: Mở Sách nhẫn giả — chiêu mộ Ebisu (C) bằng 1.000 Bạc và lật thẻ miễn phí (B/ngày, A/2 ngày, S/3 ngày).',
+          'Lv.24: Hiện biểu tượng Phó bản Tinh Anh (Kabuto) — lưu ý UI ghi nhầm Lv.10 nhưng thực tế Lv.25 mới bấm "Bắt đầu đánh" được.'
+        ]
+      },
+      {
+        title: 'Chặng 5 (Lv.25 → Lv.30+): Con Đường Hokage, Biến Thân & Phản Tộc',
+        badge: 'Hokage (Lv.25) · Biến thân (Lv.26) · Bang (Lv.28) · Phản tộc (Lv.30)',
+        lines: [
+          'Lv.25: Mở Con đường Hokage & đánh sạch 6/6 trận Phó bản Tinh Anh: Kabuto để gom ~6.800 Điểm biến thân + thẻ Kabuto (B).',
+          'Lv.26: Mở Biến thân! Đập hết Điểm biến thân vừa farm lên Lv.7 + biến hình Konohamaru giúp lực chiến nhảy vọt (58.462 → 63.847).',
+          'Lv.28: Mở Bang hội. Lv.30: Hoàn thành Chương 2 (Haku & Zabuza), mở Sách Shinobi [Hạng B], Đại chiến & Uchiha Phản Tộc (12:00 / 18:30 — đợi 30s suy yếu rồi đánh lấy quà mốc 5% HP Boss).',
+          'Mốc tiếp theo (Lv.31 → Lv.40): Phó bản cốt truyện (Lv.31) → Bảo thạch (Lv.34) → Đại chiến Bang (Lv.35) → Bát môn (Lv.36) → Chiến dịch, Ashikase & Thuyền kho báu (Lv.40).'
+        ]
+      }
+    ];
+
+    const pitfalls = [
+      'Bỏ qua cốt truyện vs Bỏ qua trận đấu: Bấm "Bỏ qua cốt truyện" để qua thoại NPC miễn phí; còn nút "Bỏ qua" trong trận đấu yêu cầu Nạp đầu (VIP).',
+      'Luôn ưu tiên Event giờ vàng khi đang cày cấp: Thấy Boss Akatsuki, Hoang mạc Lục Đạo (10h/13h/16h/22h) hoặc Uchiha Phản Tộc (12h/18h30) mở là vào đánh ngay để điểm danh (sv cũ) hoặc tối đa dame (sv mới).',
+      'Phó bản Tinh Anh (Kabuto): Phần thưởng viên ngọc xanh dương là Điểm biến thân (không phải Điểm kỹ năng) — giữ để đập mạnh ở mốc Lv.26.'
+    ];
+
+    const lbImages = (page.imgs || []).map((im, i) => ({
+      src: safeUrl(typeof im === 'string' ? im : im.src),
+      alt: (typeof im === 'object' && im.alt) ? im.alt : `${page.title} — ảnh ${i + 1}`
+    })).filter(x => x.src);
+    const shotEntries = NEWBIE_SHOTS.map(s => {
+      const idx = lbImages.length;
+      lbImages.push({ src: s.src, alt: s.title });
+      return { ...s, lbIdx: idx };
+    });
+    setLbImages(lbImages);
+
+    const roadmapId = PAGES.find(p => p.slug === 'thông-tin-cơ-bản/lộ-trình-theo-mốc-level')?.id || '';
+    const farmId = PAGES.find(p => p.slug === 'thông-tin-cơ-bản/how-to-cày')?.id || '';
+
+    art.innerHTML = `
+      <div class="wiki-doc-layout no-rail">
+        <div class="wiki-doc-body">
+          <header class="wiki-art-head">
+            <div class="wiki-breadcrumb">
+              <button type="button" class="wiki-bc-btn" data-jump="${esc(PAGES[0].id)}">Trang chủ</button>
+              ${cat ? `<span>›</span>${catHubPage && catHubPage.id !== page.id ? `<button type="button" class="wiki-bc-btn" data-jump="${esc(catHubPage.id)}">${esc(cat.title)}</button>` : `<span>${esc(cat.title)}</span>`}` : ''}
+              <span>›</span><span>${esc(page.title)}</span>
+            </div>
+            <h2>🧭 Hành Trình Tân Thủ (Test Thực Tế Lv.1 → Lv.30 → Lv.40)</h2>
+            <p class="wiki-art-sub">Ghi chép thực tế từ acc mới tạo (Main Thể · S1 Senju) — đúng từng nhiệm vụ, mốc mở &amp; bẫy cần tránh</p>
+            <div class="bg-quick-actions">
+              ${roadmapId ? `<button type="button" class="btn btn-sm btn-primary" data-jump="${esc(roadmapId)}">🗺️ Lộ Trình Theo Mốc Level</button>` : ''}
+              ${farmId ? `<button type="button" class="btn btn-sm btn-ghost" data-jump="${esc(farmId)}">⏰ Lịch Hoạt Động &amp; How to Cày</button>` : ''}
+            </div>
+          </header>
+
+          <div class="wiki-media-tabs" id="wikiMediaTabs">
+            <button type="button" class="tab active" data-mtab="all">Giao diện Thẻ &amp; Chi tiết</button>
+            <button type="button" class="tab" data-mtab="text">Nguyên văn cũ</button>
+            ${lbImages.length ? `<button type="button" class="tab" data-mtab="imgs">Thư viện ảnh <span class="tab-count">${lbImages.length}</span></button>` : ''}
+          </div>
+
+          <section class="wiki-sec-card">
+            <div class="wiki-sec-card-head"><h3><span class="wiki-sec-num">📸</span><span>Ảnh Thực Tế Các Mốc Quan Trọng (Lv.26 → Lv.30)</span></h3></div>
+            <div class="wiki-sec-body">
+              <div class="ashop-set-gallery-row">
+                ${shotEntries.map(s => `
+                  <div class="ashop-img-box" data-lbidx="${s.lbIdx}" title="Bấm để phóng to">
+                    <span>${esc(s.title)}</span>
+                    <img src="${esc(s.src)}" alt="${esc(s.title)}" loading="lazy" />
+                  </div>`).join('')}
+              </div>
+            </div>
+          </section>
+
+          <section class="wiki-sec-card" style="margin-top:14px">
+            <div class="wiki-sec-card-head"><h3><span class="wiki-sec-num">🚀</span><span>Chi Tiết Từng Chặng Tân Thủ (Lv.1 → Lv.30 → Lv.40)</span></h3></div>
+            <div class="wiki-sec-body">
+              <div class="ashop-grid">
+                ${stages.map(st => `
+                  <article class="ashop-card">
+                    <div class="ashop-title-wrap">
+                      <h4>${esc(st.title)}</h4>
+                      <div class="ashop-meta"><span class="badge badge-edited">${esc(st.badge)}</span></div>
+                    </div>
+                    <div class="ashop-stats">${st.lines.map(l => `<div>• ${esc(l)}</div>`).join('')}</div>
+                  </article>`).join('')}
+              </div>
+              <div class="w-callout" style="margin-top:12px">
+                <strong>⚠️ Lưu ý &amp; Bẫy Tân Thủ Cần Tránh:</strong><br/>
+                ${pitfalls.map(p => `• ${esc(p)}`).join('<br/>')}
+              </div>
+            </div>
+          </section>
+
+          ${lbImages.length > NEWBIE_SHOTS.length ? `
+            <section class="wiki-sec-card" style="margin-top:14px">
+              <div class="wiki-sec-card-head"><h3><span class="wiki-sec-num">🖼️</span><span>Ảnh Minh Họa Cũ (${lbImages.length - NEWBIE_SHOTS.length})</span></h3></div>
+              <div class="wiki-sec-body">
+                <div class="ashop-set-gallery-row">
+                  ${lbImages.slice(0, lbImages.length - NEWBIE_SHOTS.length).map((im, i) => `
+                    <div class="ashop-img-box" data-lbidx="${i}" title="Bấm để phóng to">
+                      <span>Ảnh #${i + 1}</span>
+                      <img src="${esc(im.src)}" alt="${esc(im.alt)}" loading="lazy" />
+                    </div>`).join('')}
+                </div>
+              </div>
+            </section>` : ''}
+
+          <div class="wiki-pager">
+            ${prev ? `<button type="button" class="btn btn-ghost" data-jump="${esc(prev.id)}">← ${esc(prev.title)}</button>` : '<span></span>'}
+            ${next ? `<button type="button" class="btn btn-primary" data-jump="${esc(next.id)}">${esc(next.title)} →</button>` : '<span></span>'}
+          </div>
+        </div>
+      </div>`;
+
+    art.querySelectorAll('[data-jump]').forEach(btn => btn.addEventListener('click', () => selectPage(btn.dataset.jump)));
+    art.querySelectorAll('[data-lbidx]').forEach(el => el.addEventListener('click', () => openLightbox(Number(el.dataset.lbidx))));
+    art.querySelector('#wikiMediaTabs')?.addEventListener('click', e => {
+      const btn = e.target.closest('[data-mtab]');
+      if (!btn) return;
+      setMediaTab(btn.dataset.mtab);
+    });
+  }
+
   window.WIKI_ADDONS = {
     renderPageAddon, wirePageAddon, getSearchText,
     renderArenaShopPage, renderGeneralShopPage, renderGemsPage, renderBuffsPage,
     renderPetPage, renderSkillsKinjutsuPage, renderKenkeiPage, renderEightGatesPage,
-    renderGearCraftPage, renderHowToFarmPage, renderAshiTransformPage
+    renderGearCraftPage, renderHowToFarmPage, renderAshiTransformPage, renderNewbieJourneyPage
   };
 })();
