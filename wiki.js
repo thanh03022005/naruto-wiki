@@ -3304,6 +3304,26 @@
       return;
     }
 
+    if (page.slug === 'thông-tin-cơ-bản/đá-quý' && state.mediaTab === 'all' && window.WIKI_ADDONS?.renderGemsPage) {
+      if (tocObserver) tocObserver.disconnect();
+      window.WIKI_ADDONS.renderGemsPage(art, page, prev, next, cat, catHubPage, {
+        PAGES, esc, norm, safeUrl, selectPage, openLightbox, alignNumericTableCells,
+        setLbImages: (imgs) => { state.lbImages = imgs; },
+        setMediaTab: (mtab) => { state.mediaTab = mtab; renderArticle(); }
+      });
+      return;
+    }
+
+    if (page.slug === 'thông-tin-cơ-bản/buffs-huy-hiệu' && state.mediaTab === 'all' && window.WIKI_ADDONS?.renderBuffsPage) {
+      if (tocObserver) tocObserver.disconnect();
+      window.WIKI_ADDONS.renderBuffsPage(art, page, prev, next, cat, catHubPage, {
+        PAGES, esc, norm, safeUrl, selectPage, openLightbox,
+        setLbImages: (imgs) => { state.lbImages = imgs; },
+        setMediaTab: (mtab) => { state.mediaTab = mtab; renderArticle(); }
+      });
+      return;
+    }
+
     if (page.slug === 'phân-tích-đồng-hành/build-đồng-hành' && state.mediaTab === 'all') {
       renderBuildGuidePage(art, page, prev, next, cat, catHubPage);
       return;

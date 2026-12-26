@@ -1437,5 +1437,282 @@
     draw();
   }
 
-  window.WIKI_ADDONS = { renderPageAddon, wirePageAddon, getSearchText, renderArenaShopPage, renderGeneralShopPage };
+  function renderGemsPage(art, page, prev, next, cat, catHubPage, h) {
+    const { PAGES, esc, norm, safeUrl, selectPage, openLightbox, setLbImages, setMediaTab, alignNumericTableCells } = h;
+    const lbImages = (page.imgs || []).map((im, i) => ({
+      src: safeUrl(typeof im === 'string' ? im : im.src),
+      alt: (typeof im === 'object' && im.alt) ? im.alt : `${page.title} — ảnh ${i + 1}`
+    })).filter(x => x.src);
+    setLbImages(lbImages);
+    const srcToLb = new Map(lbImages.map((im, i) => [im.src, i]));
+
+    // Parse gem items where each IMG precedes its gem title
+    const gemCards = [];
+    let pendingImg = null;
+    let cur = null;
+    const extraTips = [];
+    let inTips = false;
+    for (const b of (page.blocks || [])) {
+      if (!b) continue;
+      if (b.type === 'img') {
+        const src = safeUrl(b.src);
+        if (src) {
+          const imObj = { src, lbIdx: srcToLb.has(src) ? srcToLb.get(src) : 0 };
+          if (inTips) extraTips.push({ type: 'img', ...imObj });
+          else pendingImg = imObj;
+        }
+        continue;
+      }
+      const line = String(b.text || '').replace(/\u00a0/g, ' ').trim();
+      if (!line || line.toUpperCase() === 'GEMS') continue;
+      if (/^(Ghép đá|Khi nào nên|Tại sao phải)/i.test(line)) {
+        inTips = true;
+        extraTips.push({ type: 'text', text: line });
+        continue;
+      }
+      if (inTips) {
+        extraTips.push({ type: 'text', text: line });
+        continue;
+      }
+      const gm = line.match(/^Giá\s*:\s*(.+)$/i);
+      if (gm && cur) { cur.price = gm[1].trim(); continue; }
+      const dm = line.match(/^Công dụng\s*:\s*(.*)$/i);
+      if (dm && cur) {
+        let desc = dm[1].trim();
+        if (cur.name === 'ĐÁ CHAKRA' && /dẻo dai/i.test(desc)) desc = 'Tăng Chakra (+1 ở Lv.1 → +16 ở Cấp 12)';
+        if (cur.name === 'ĐÁ CỤI' && /^lỗi$/i.test(desc)) desc = 'Đá quý Kháng (Kháng khống chế: +100 ở Lv.1 → +1.000 ở Cấp 12)';
+        if (desc) cur.desc.push(desc);
+        continue;
+      }
+      if (pendingImg || /^ĐÁ\s+|^BUFF\s+BANG/i.test(line)) {
+        cur = { name: line, price: '', desc: [], img: pendingImg };
+        pendingImg = null;
+        gemCards.push(cur);
+      } else if (cur) {
+        cur.desc.push(line);
+      }
+    }
+
+    const addonTableHtml = renderPageAddon(page, { esc, norm, linkifyPartnerNamesHtml: s => s });
+
+    art.innerHTML = `
+      <div class="wiki-doc-layout no-rail">
+        <div class="wiki-doc-body">
+          <header class="wiki-art-head">
+            <div class="wiki-breadcrumb">
+              <button type="button" class="wiki-bc-btn" data-jump="${esc(PAGES[0].id)}">Trang chủ</button>
+              ${cat ? `<span>›</span>${catHubPage && catHubPage.id !== page.id ? `<button type="button" class="wiki-bc-btn" data-jump="${esc(catHubPage.id)}">${esc(cat.title)}</button>` : `<span>${esc(cat.title)}</span>`}` : ''}
+              <span>›</span><span>${esc(page.title)}</span>
+            </div>
+            <h2>💎 ${esc(page.title)}</h2>
+          </header>
+
+          <div class="wiki-media-tabs" id="wikiMediaTabs">
+            <button type="button" class="tab active" data-mtab="all">Giao diện Thẻ &amp; Bảng chỉ số</button>
+            <button type="button" class="tab" data-mtab="text">Nguyên văn cũ</button>
+            ${lbImages.length ? `<button type="button" class="tab" data-mtab="imgs">Thư viện ảnh <span class="tab-count">${lbImages.length}</span></button>` : ''}
+          </div>
+
+          ${addonTableHtml}
+
+          <section class="wiki-sec-card" style="margin-top:14px">
+            <div class="wiki-sec-card-head">
+              <h3><span class="wiki-sec-num">🏛️</span><span>Đá Quý Trong Cửa Hàng Bang Hội (${gemCards.length} mục — Ảnh đúng 1-1)</span></h3>
+            </div>
+            <div class="wiki-sec-body">
+              <div class="ashop-grid">
+                ${gemCards.map(g => `
+                  <article class="ashop-card">
+                    <div class="ashop-head">
+                      ${g.img ? `<img class="ashop-thumb" src="${esc(g.img.src)}" alt="${esc(g.name)}" data-lbidx="${g.img.lbIdx}" loading="lazy" title="Bấm để phóng to" />` : ''}
+                      <div class="ashop-title-wrap">
+                        <h4>${esc(g.name)}</h4>
+                        <div class="ashop-meta">${g.price ? `<span class="badge badge-edited">💰 ${esc(g.price)}</span>` : ''}</div>
+                      </div>
+                    </div>
+                    ${g.desc.length ? `<div class="ashop-stats">${g.desc.map(d => `<div>• ${esc(d)}</div>`).join('')}</div>` : ''}
+                  </article>`).join('')}
+              </div>
+            </div>
+          </section>
+
+          ${extraTips.length ? `
+            <section class="wiki-sec-card" style="margin-top:14px">
+              <div class="wiki-sec-card-head">
+                <h3><span class="wiki-sec-num">💡</span><span>Mẹo Tối Ưu &amp; Ghép Đá Cân Bằng</span></h3>
+              </div>
+              <div class="wiki-sec-body">
+                ${extraTips.map(x => x.type === 'img'
+                  ? `<figure class="wiki-inline-img"><img src="${esc(x.src)}" data-lbidx="${x.lbIdx}" loading="lazy" title="Bấm để phóng to" /><span class="wiki-inline-img-cap">Ảnh #${x.lbIdx + 1} · Bấm để phóng to</span></figure>`
+                  : `<p>${esc(x.text)}</p>`).join('')}
+              </div>
+            </section>` : ''}
+
+          <div class="wiki-pager">
+            ${prev ? `<button type="button" class="btn btn-ghost" data-jump="${esc(prev.id)}">← ${esc(prev.title)}</button>` : '<span></span>'}
+            ${next ? `<button type="button" class="btn btn-primary" data-jump="${esc(next.id)}">${esc(next.title)} →</button>` : '<span></span>'}
+          </div>
+        </div>
+      </div>`;
+
+    art.querySelectorAll('[data-jump]').forEach(btn => btn.addEventListener('click', () => selectPage(btn.dataset.jump)));
+    art.querySelectorAll('[data-lbidx]').forEach(el => el.addEventListener('click', () => openLightbox(Number(el.dataset.lbidx))));
+    art.querySelector('#wikiMediaTabs')?.addEventListener('click', e => {
+      const btn = e.target.closest('[data-mtab]');
+      if (!btn) return;
+      setMediaTab(btn.dataset.mtab);
+    });
+    alignNumericTableCells(art);
+  }
+
+  function renderBuffsPage(art, page, prev, next, cat, catHubPage, h) {
+    const { PAGES, esc, safeUrl, selectPage, openLightbox, setLbImages, setMediaTab } = h;
+    const lbImages = (page.imgs || []).map((im, i) => ({
+      src: safeUrl(typeof im === 'string' ? im : im.src),
+      alt: (typeof im === 'object' && im.alt) ? im.alt : `${page.title} — ảnh ${i + 1}`
+    })).filter(x => x.src);
+    setLbImages(lbImages);
+    const srcToLb = new Map(lbImages.map((im, i) => [im.src, i]));
+
+    // Parse blocks: section 1 = Buff Nạp/Đỉnh cao (0..13), section 2 = Buff Cày chay & Bang & Đỉnh phong (14..33), section 3 = Buffs Ẩn (34..53, each IMG precedes its Buff title!)
+    const blocks = page.blocks || [];
+    const hiddenBuffs = [];
+    let hiddenGuide = [];
+    let pendingImg = null;
+    let curHidden = null;
+    let inHidden = false;
+    const topItems = [];
+    const freeItems = [];
+    let inFree = false;
+
+    for (const b of blocks) {
+      if (!b) continue;
+      if (b.type === 'img') {
+        const src = safeUrl(b.src);
+        if (!src) continue;
+        const imObj = { src, lbIdx: srcToLb.has(src) ? srcToLb.get(src) : 0 };
+        if (inHidden) pendingImg = imObj;
+        else if (inFree) freeItems.push({ type: 'img', ...imObj });
+        else topItems.push({ type: 'img', ...imObj });
+        continue;
+      }
+      const line = String(b.text || '').replace(/\u00a0/g, ' ').trim();
+      if (!line) continue;
+      if (/^BUFFS\s+Ẩn/i.test(line)) { inHidden = true; continue; }
+      if (!inHidden && /^BUFF CÀY CHAY/i.test(line)) { inFree = true; }
+
+      if (inHidden) {
+        if (/^\[Cách cày buff ẩn/i.test(line)) {
+          curHidden = null;
+          hiddenGuide = line.split(/\n+/).map(s => s.trim()).filter(Boolean);
+          continue;
+        }
+        if (hiddenGuide.length) {
+          hiddenGuide.push(line);
+          continue;
+        }
+        if (pendingImg) {
+          const lines = line.split(/\n+/).map(s => s.trim()).filter(Boolean);
+          curHidden = { title: lines[0] || line, details: lines.slice(1), img: pendingImg };
+          pendingImg = null;
+          hiddenBuffs.push(curHidden);
+        } else if (curHidden) {
+          curHidden.details.push(...line.split(/\n+/).map(s => s.trim()).filter(Boolean));
+        }
+      } else if (inFree) {
+        freeItems.push({ type: 'text', text: line });
+      } else {
+        topItems.push({ type: 'text', text: line });
+      }
+    }
+
+    const renderMixed = (arr) => {
+      const out = [];
+      let imgBuf = [];
+      const flushImgs = () => {
+        if (!imgBuf.length) return;
+        out.push(`<div class="ashop-set-gallery-row" style="margin:8px 0">${imgBuf.map(im => `
+          <div class="ashop-img-box" data-lbidx="${im.lbIdx}" title="Bấm để phóng to">
+            <span>Ảnh #${im.lbIdx + 1}</span>
+            <img src="${esc(im.src)}" alt="Buff #${im.lbIdx + 1}" loading="lazy" />
+          </div>`).join('')}</div>`);
+        imgBuf = [];
+      };
+      for (const x of arr) {
+        if (x.type === 'img') imgBuf.push(x);
+        else {
+          flushImgs();
+          const lines = x.text.split(/\n+/).map(s => s.trim()).filter(Boolean);
+          if (/^Lưu ý/i.test(x.text)) out.push(`<div class="w-callout">${lines.map(esc).join('<br/>')}</div>`);
+          else out.push(`<p style="margin:6px 0">${lines.map(esc).join('<br/>')}</p>`);
+        }
+      }
+      flushImgs();
+      return out.join('');
+    };
+
+    art.innerHTML = `
+      <div class="wiki-doc-layout no-rail">
+        <div class="wiki-doc-body">
+          <header class="wiki-art-head">
+            <div class="wiki-breadcrumb">
+              <button type="button" class="wiki-bc-btn" data-jump="${esc(PAGES[0].id)}">Trang chủ</button>
+              ${cat ? `<span>›</span>${catHubPage && catHubPage.id !== page.id ? `<button type="button" class="wiki-bc-btn" data-jump="${esc(catHubPage.id)}">${esc(cat.title)}</button>` : `<span>${esc(cat.title)}</span>`}` : ''}
+              <span>›</span><span>${esc(page.title)}</span>
+            </div>
+            <h2>🎖️ ${esc(page.title)}</h2>
+          </header>
+
+          <div class="wiki-media-tabs" id="wikiMediaTabs">
+            <button type="button" class="tab active" data-mtab="all">Giao diện Thẻ (Đúng ảnh)</button>
+            <button type="button" class="tab" data-mtab="text">Nguyên văn cũ</button>
+            ${lbImages.length ? `<button type="button" class="tab" data-mtab="imgs">Thư viện ảnh <span class="tab-count">${lbImages.length}</span></button>` : ''}
+          </div>
+
+          <section class="wiki-sec-card">
+            <div class="wiki-sec-card-head"><h3><span class="wiki-sec-num">💎</span><span>Buff Nạp &amp; Buff Chỉ Số Cao</span></h3></div>
+            <div class="wiki-sec-body">${renderMixed(topItems)}</div>
+          </section>
+
+          <section class="wiki-sec-card" style="margin-top:14px">
+            <div class="wiki-sec-card-head"><h3><span class="wiki-sec-num">🌾</span><span>Buff Cày Chay, Buff Bang &amp; Buff Đỉnh Phong</span></h3></div>
+            <div class="wiki-sec-body">${renderMixed(freeItems)}</div>
+          </section>
+
+          <section class="wiki-sec-card" style="margin-top:14px">
+            <div class="wiki-sec-card-head"><h3><span class="wiki-sec-num">🔥</span><span>9 Buff Ẩn (Buff Hoạt Động Tuần — Ảnh đúng 1-1)</span></h3></div>
+            <div class="wiki-sec-body">
+              <div class="ashop-grid">
+                ${hiddenBuffs.map(hb => `
+                  <article class="ashop-card">
+                    <div class="ashop-head">
+                      ${hb.img ? `<img class="ashop-thumb" src="${esc(hb.img.src)}" alt="${esc(hb.title)}" data-lbidx="${hb.img.lbIdx}" loading="lazy" title="Bấm để phóng to" />` : ''}
+                      <div class="ashop-title-wrap">
+                        <h4>${esc(hb.title)}</h4>
+                      </div>
+                    </div>
+                    ${hb.details.length ? `<div class="ashop-stats">${hb.details.map(d => `<div>• ${esc(d)}</div>`).join('')}</div>` : ''}
+                  </article>`).join('')}
+              </div>
+              ${hiddenGuide.length ? `<div class="w-callout" style="margin-top:12px">${hiddenGuide.map(esc).join('<br/>')}</div>` : ''}
+            </div>
+          </section>
+
+          <div class="wiki-pager">
+            ${prev ? `<button type="button" class="btn btn-ghost" data-jump="${esc(prev.id)}">← ${esc(prev.title)}</button>` : '<span></span>'}
+            ${next ? `<button type="button" class="btn btn-primary" data-jump="${esc(next.id)}">${esc(next.title)} →</button>` : '<span></span>'}
+          </div>
+        </div>
+      </div>`;
+
+    art.querySelectorAll('[data-jump]').forEach(btn => btn.addEventListener('click', () => selectPage(btn.dataset.jump)));
+    art.querySelectorAll('[data-lbidx]').forEach(el => el.addEventListener('click', () => openLightbox(Number(el.dataset.lbidx))));
+    art.querySelector('#wikiMediaTabs')?.addEventListener('click', e => {
+      const btn = e.target.closest('[data-mtab]');
+      if (!btn) return;
+      setMediaTab(btn.dataset.mtab);
+    });
+  }
+
+  window.WIKI_ADDONS = { renderPageAddon, wirePageAddon, getSearchText, renderArenaShopPage, renderGeneralShopPage, renderGemsPage, renderBuffsPage };
 })();
