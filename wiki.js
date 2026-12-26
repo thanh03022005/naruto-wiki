@@ -533,7 +533,7 @@
           <div class="wiki-inline-video">
             <div class="wiki-vid-head">
               <span>🎬 ${esc(v.title || 'Video hướng dẫn')}</span>
-              <a href="${esc(v.embSrc.replace('/embed/', '/watch?v='))}" target="_blank" rel="noopener noreferrer">Mở ↗</a>
+              <a href="${esc(v.embSrc.replace('/embed/', '/watch?v=').replace('?rel=0', ''))}" target="_blank" rel="noopener noreferrer">Mở ↗</a>
             </div>
             <div class="video-frame"><iframe src="${esc(v.embSrc)}" title="${esc(v.title || 'Video')}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
           </div>`;
@@ -1377,7 +1377,7 @@
 
           <div class="duo-subbox">
             <div class="duo-subbox-title">
-              <span>💰 Tài nguyên nâng lên ${esc(sum.char.tier)}+${sum.toLv}</span>
+              <span>💰 Tài nguyên nâng lên ${esc(sum.rule && sum.rule.label && sum.rule.label.includes('SSP') ? 'SSP' : sum.char.tier)}+${sum.toLv}</span>
               ${slotNeedCharLv > 0 ? `<span class="badge badge-milestone">Cần cấp ≥ ${slotNeedCharLv}</span>` : ''}
             </div>
             ${sum.hasPriceData
@@ -2560,7 +2560,7 @@
             <div class="wiki-inline-video">
               <div class="wiki-vid-head">
                 <span>🎬 ${esc(v.title || 'Video tham khảo')}</span>
-                <a href="${esc(v.embSrc.replace('/embed/', '/watch?v='))}" target="_blank" rel="noopener noreferrer">Mở ↗</a>
+                <a href="${esc(v.embSrc.replace('/embed/', '/watch?v=').replace('?rel=0', ''))}" target="_blank" rel="noopener noreferrer">Mở ↗</a>
               </div>
               <div class="video-frame"><iframe src="${esc(v.embSrc)}" title="${esc(v.title || 'Video')}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
             </div>`);
@@ -3368,9 +3368,12 @@
       metaBadges.push(`<button type="button" class="wiki-char-cost-btn ${sp ? 'is-special' : ''}" data-charcost="${esc(analysisChar.name)}" data-chartier="${esc(analysisChar.tier)}">${sp ? '⭐ Giá nâng bậc riêng' : `💰 Xem giá nâng bậc (${analysisChar.tier})`}</button>`);
     }
 
+    const hasCustomCardView = ARENA_SHOP_SLUGS.has(page.slug) || GENERAL_SHOP_SLUGS.has(page.slug)
+      || page.slug === 'thông-tin-cơ-bản/đá-quý' || page.slug === 'thông-tin-cơ-bản/buffs-huy-hiệu'
+      || page.slug === 'phân-tích-đồng-hành/build-đồng-hành' || Boolean(analysisCharForPage);
     const tabsHtml = hasMediaTabs ? `
       <div class="wiki-media-tabs" id="wikiMediaTabs">
-        <button type="button" class="tab ${state.mediaTab === 'all' ? 'active' : ''}" data-mtab="all">Bài viết đầy đủ</button>
+        <button type="button" class="tab ${state.mediaTab === 'all' ? 'active' : ''}" data-mtab="all">${hasCustomCardView ? 'Giao diện Thẻ &amp; Chi tiết' : 'Bài viết đầy đủ'}</button>
         ${textOnlyBlocks.length ? `<button type="button" class="tab ${state.mediaTab === 'text' ? 'active' : ''}" data-mtab="text">Chỉ chữ</button>` : ''}
         ${vidCount ? `<button type="button" class="tab ${state.mediaTab === 'vids' ? 'active' : ''}" data-mtab="vids">Video <span class="tab-count">${vidCount}</span></button>` : ''}
         ${imgCount ? `<button type="button" class="tab ${state.mediaTab === 'imgs' ? 'active' : ''}" data-mtab="imgs">Thư viện ảnh <span class="tab-count">${imgCount}</span></button>` : ''}
@@ -3428,7 +3431,7 @@
               <div class="wiki-vid-card">
                 <div class="wiki-vid-head">
                   <span>${esc(title)}</span>
-                  <a href="${esc(src.replace('/embed/', '/watch?v='))}" target="_blank" rel="noopener noreferrer">Mở ↗</a>
+                  <a href="${esc(src.replace('/embed/', '/watch?v=').replace('?rel=0', ''))}" target="_blank" rel="noopener noreferrer">Mở ↗</a>
                 </div>
                 <div class="video-frame"><iframe src="${esc(src)}" title="${esc(title)}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
               </div>`;
@@ -3772,10 +3775,11 @@
   function getEaseInfo(tier, charName) {
     const t = String(tier || 'S').toUpperCase();
     const up = String(charName || '').trim().toUpperCase();
+    const SSP_BEAST = new Set(['MINATO- HOKAGE', 'MINATO NAMIKAZE', 'HIRUZEN- HOKAGE', 'SARUTOBI HIRUZEN', 'TOBIRARA- HOKAGE', 'TOBIRAMA SENJU', 'HASHIRAMA- HOKAGE', 'HASHIRAMA SENJU', 'UCHIHA OBITO']);
     if (t === 'A') return { score: 5, label: 'Rất dễ kích', cls: 'badge-guided' };
     if (t === 'S') return { score: 4, label: 'Dễ kích (Cuộn S)', cls: 'badge-guided' };
     if (t === 'SS' && AKATSUKI_SS.has(up)) return { score: 3, label: 'Trung bình (50 Tinh túy Lục đạo/bậc)', cls: 'badge-edited' };
-    if (t === 'SS' && (up.includes('CỬU VĨ') || up.includes('VĨ'))) return { score: 2, label: 'Khó (Tinh túy vĩ thú)', cls: 'badge-note' };
+    if (t === 'SS' && (SSP_BEAST.has(up) || up.includes('CỬU VĨ') || up.includes('VĨ'))) return { score: 2, label: 'Khó (SS+ · Tinh túy vĩ thú)', cls: 'badge-note' };
     if (t === 'SS') return { score: 3, label: 'Trung bình (Tinh túy Lục đạo)', cls: 'badge-edited' };
     if (t === 'SSS' && up.includes('KABUTO')) return { score: 1, label: 'Rất khó (Lục đạo + Vĩ thú)', cls: 'badge-video' };
     return { score: 2, label: 'Khó (Tinh túy vĩ thú)', cls: 'badge-note' };

@@ -661,7 +661,7 @@
               <a href="${escHtml(parsed.openUrl)}" target="_blank" rel="noopener noreferrer">Tải / mở ↗</a>
             </div>
             <div class="video-frame">
-              <video controls preload="metadata" src="${escHtml(parsed.src)}"></video>
+              <video controls preload="none" src="${escHtml(parsed.src)}"></video>
             </div>
           </div>`;
       }

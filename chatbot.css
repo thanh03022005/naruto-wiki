@@ -37,10 +37,11 @@
   position: fixed;
   right: 22px;
   bottom: 82px;
-  z-index: 950;
+  z-index: 1200;
   width: min(390px, calc(100vw - 24px));
   height: min(560px, calc(100vh - 110px));
-  background: var(--surface, #161922);
+  background: var(--bg, #110f0d);
+  background-color: var(--surface, #1f1b17);
   border: 1px solid var(--border-strong, var(--border, #2b3142));
   border-radius: 16px;
   box-shadow: 0 22px 54px rgba(0, 0, 0, 0.5);

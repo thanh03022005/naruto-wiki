@@ -142,6 +142,24 @@ body.readonly .edit-only { display: none !important; }
   gap: 14px;
 }
 
+input[type="search"]::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+@media (max-width: 1280px) {
+  .topbar-inner {
+    padding: 0 12px;
+    gap: 10px;
+  }
+  .topbar-actions .btn-label {
+    display: none;
+  }
+  .topbar-actions .btn {
+    padding: 0 9px;
+  }
+}
+
 .brand {
   display: flex;
   align-items: center;

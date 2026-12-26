@@ -1191,7 +1191,7 @@
                 </div>` : ''}
             </div>
 
-            ${setsHtml || '<div class="fb-empty">Không tìm thấy trang bị nào khớp từ khóa.</div>'}
+            <div id="ashopSetsWrap">${setsHtml || '<div class="fb-empty">Không tìm thấy trang bị nào khớp từ khóa.</div>'}</div>
 
             <div class="wiki-pager">
               ${prev ? `<button type="button" class="btn btn-ghost" data-jump="${esc(prev.id)}">← ${esc(prev.title)}</button>` : '<span></span>'}
@@ -1215,10 +1215,65 @@
       });
       art.querySelector('#ashopSearch')?.addEventListener('input', e => {
         q = e.target.value;
-        const pos = e.target.selectionStart;
-        draw();
-        const inp = art.querySelector('#ashopSearch');
-        if (inp) { inp.focus(); inp.setSelectionRange(pos, pos); }
+        const wrap = art.querySelector('#ashopSetsWrap');
+        if (!wrap) { draw(); return; }
+        const qNorm2 = norm(q);
+        const visibleSets2 = (activeSetId === 'all' ? sets : sets.filter(s => s.id === activeSetId));
+        const filteredHtml = visibleSets2.map(s => {
+          const items = s.items.filter(it => {
+            if (!qNorm2) return true;
+            const hay = norm(`${it.name} ${it.price} ${it.stats.join(' ')} ${it.materials.join(' ')} ${s.title}`);
+            return hay.includes(qNorm2);
+          });
+          if (!items.length) return '';
+          return `
+            <div class="ashop-set-head">
+              <h3>${esc(s.title)}</h3>
+              <span class="badge badge-guided">${items.length} món</span>
+            </div>
+            <div class="ashop-grid">
+              ${items.map(it => {
+                const imgs = it.imgs || [];
+                const isSingle = imgs.length === 1;
+                return `
+                  <article class="ashop-card">
+                    <div class="ashop-card-top">
+                      <div class="ashop-title-wrap">
+                        <h4>${esc(it.name)}</h4>
+                        <div class="ashop-meta">${it.price ? `<span class="badge badge-edited">💰 ${esc(it.price)}</span>` : ''}</div>
+                      </div>
+                    </div>
+                    ${imgs.length ? `
+                      <div class="ashop-imgs-row ${isSingle ? 'is-single' : ''}">
+                        ${imgs.map((im, idx) => `
+                          <div class="ashop-img-box" data-lbidx="${im.lbIdx}" title="Bấm để phóng to">
+                            <span>${imgs.length > 1 ? (idx === 0 ? '🛒 Đồ trong Đấu trường' : '🔨 Sản phẩm sau khi ghép') : '🛒 Đồ trong Đấu trường'}</span>
+                            <img src="${esc(im.src)}" alt="${esc(it.name)}" loading="lazy" />
+                          </div>`).join('')}
+                      </div>` : ''}
+                    ${it.stats.length ? `<div class="ashop-stats">${it.stats.map(st => `<div>• ${esc(st)}</div>`).join('')}</div>` : ''}
+                    ${it.materials.length ? `
+                      <div class="ashop-mats">
+                        <div class="ashop-mats-lbl">Nguyên liệu chế tạo</div>
+                        <div class="ashop-mats-list">${it.materials.map(m => `<span class="ashop-mat-chip">${esc(m)}</span>`).join('')}</div>
+                      </div>` : ''}
+                  </article>`;
+              }).join('')}
+            </div>
+            ${(!qNorm2 && s.extraCraftImgs.length) ? `
+              <div class="ashop-set-gallery">
+                <div class="ashop-set-gallery-title">🔨 Ảnh sản phẩm sau khi ghép thêm của ${esc(s.title.split('(')[0].trim())} (${s.extraCraftImgs.length})</div>
+                <div class="ashop-set-gallery-row">
+                  ${s.extraCraftImgs.map((im, idx) => `
+                    <div class="ashop-img-box" data-lbidx="${im.lbIdx}" title="Bấm để phóng to">
+                      <span>Sản phẩm #${idx + 1}</span>
+                      <img src="${esc(im.src)}" alt="Sản phẩm sau khi ghép" loading="lazy" />
+                    </div>`).join('')}
+                </div>
+              </div>` : ''}`;
+        }).join('');
+        wrap.innerHTML = filteredHtml || '<div class="fb-empty">Không tìm thấy trang bị nào khớp từ khóa.</div>';
+        wrap.querySelectorAll('[data-lbidx]').forEach(el => el.addEventListener('click', () => openLightbox(Number(el.dataset.lbidx))));
       });
     };
 
@@ -1666,8 +1721,18 @@
           continue;
         }
         if (pendingImg) {
-          const lines = line.split(/\n+/).map(s => s.trim()).filter(Boolean);
-          curHidden = { title: lines[0] || line, details: lines.slice(1), img: pendingImg };
+          const splitBuffText = (txt) => String(txt || '')
+            .replace(/Charka/gi, 'Chakra')
+            .replace(/(Top\s*1\s+(?:biến thân|exp|điểm đi chiến dịch|Nạp Thẻ|dame boss))/gi, '$1\n')
+            .replace(/([^\n\s])(Công\s*(?:Hệ\s*Phái|TK)|Phòng\s*(?:HP|TK)|HP\s*\+|Hp\s*\+|Né\s*\+|Chakra\s*\+|Tốc độ|Chỉ cho main|Cho all đồng hành|Hạn\s*3\s*ngày)/gi, '$1\n$2')
+            .replace(/(\d\s*%)\s*(?=[A-ZÀ-Ỹ])/g, '$1\n')
+            .split(/\n+/).map(s => s.trim()).filter(Boolean);
+          const lines = splitBuffText(line);
+          let title = lines[0] || line;
+          if (/^Thăng cấp cuồng nhân$/i.test(title) && hiddenBuffs.some(x => /^Thăng cấp cuồng nhân$/i.test(x.title))) {
+            title = 'Thăng Cấp Cuồng Nhân (Tuần)';
+          }
+          curHidden = { title, details: lines.slice(1), img: pendingImg };
           pendingImg = null;
           hiddenBuffs.push(curHidden);
         } else if (curHidden) {

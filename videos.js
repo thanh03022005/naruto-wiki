@@ -344,7 +344,7 @@
       } else if (item.parsed.type === 'video') {
         mediaHtml = `
           <div class="video-frame">
-            <video controls preload="metadata" src="${escHtml(item.parsed.src)}"></video>
+            <video controls preload="none" src="${escHtml(item.parsed.src)}"></video>
           </div>`;
       } else {
         mediaHtml = `
