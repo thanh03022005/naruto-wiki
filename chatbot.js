@@ -52,8 +52,90 @@
       .replace(/\b(dv)\b/g, 'danh vong')
       .replace(/\b(lk)\b/g, 'le kim')
       .replace(/\b(dh|tuong)\b/g, 'dong hanh')
+      .replace(/\b(ren|duc|ep|che|up)\b/g, 'nang')
+      .replace(/\b(trang bi|gear)\b/g, 'trang bi')
+      .replace(/\b(ngoc)\b/g, 'da quy')
+      .replace(/\b(giam sat thuong|giam st)\b/g, 'giam st nhan')
+      .replace(/\b(san|lay|thieu|het|tim|rot|roi)\b/g, 'kiem')
+      .replace(/\b(le|toc hanh|mau le)\b/g, 'nhanh')
       .replace(/\s+/g, ' ')
       .trim();
+  }
+
+  function bigrams(str) {
+    const s = String(str || '');
+    const out = [];
+    for (let i = 0; i < s.length - 1; i++) out.push(s.slice(i, i + 2));
+    return out;
+  }
+
+  function fuzzyWordMatch(a, b) {
+    if (a === b) return 1;
+    if (a.length < 3 || b.length < 3) return 0;
+    if (a.includes(b) || b.includes(a)) return 0.85;
+    const ba = bigrams(a);
+    const bb = bigrams(b);
+    if (!ba.length || !bb.length) return 0;
+    const map = new Map();
+    for (const x of ba) map.set(x, (map.get(x) || 0) + 1);
+    let hits = 0;
+    for (const x of bb) {
+      const c = map.get(x) || 0;
+      if (c > 0) { hits++; map.set(x, c - 1); }
+    }
+    const sim = (2 * hits) / (ba.length + bb.length);
+    return sim >= 0.72 ? sim : 0;
+  }
+
+  const STOP_WORDS = new Set([
+    'la', 'gi', 'nao', 'sao', 'the', 'kieu', 'o', 'dau', 'cho', 'hoi', 've', 'co', 'khong',
+    'duoc', 'can', 'nen', 'muon', 'lam', 'cach', 'voi', 'va', 'hay', 'hoac', 'nhu', 'nay',
+    'kia', 'minh', 'toi', 'ban', 'ae', 'anh', 'em', 'nha', 'nhe', 'a', 'ah', 'uh', 'voi',
+    'thi', 'ma', 'de', 'khi', 'tu', 'den', 'trong', 'ngoai', 'truoc', 'sau', 'bi', 'ai'
+  ]);
+
+  function findBestFaqSemantic(qNorm, qIntent) {
+    const qTokens = [...new Set(
+      `${qNorm} ${qIntent}`.split(' ').filter(t => (t.length >= 2 || /\d/.test(t)) && !STOP_WORDS.has(t))
+    )];
+    if (!qTokens.length) return null;
+
+    let bestFaq = null;
+    let bestScore = 0;
+    for (let idx = 1; idx < QUICK_FAQS.length; idx++) {
+      const faq = QUICK_FAQS[idx];
+      if (faq.isJoke) continue;
+      if (!faq._vocab) {
+        const rawText = `${faq.text} ${(faq.links || []).map(l => l.label).join(' ')}`;
+        const words = norm(rawText).split(' ').filter(w => (w.length >= 2 || /\d/.test(w)) && !STOP_WORDS.has(w));
+        faq._normText = norm(rawText);
+        faq._words = [...new Set(words)];
+      }
+      let score = 0;
+      let matchedDistinct = 0;
+      for (const qt of qTokens) {
+        if (faq._normText.includes(qt)) {
+          score += qt.length >= 4 ? 5 : 3;
+          matchedDistinct++;
+          continue;
+        }
+        let bestSim = 0;
+        for (const fw of faq._words) {
+          const sim = fuzzyWordMatch(qt, fw);
+          if (sim > bestSim) bestSim = sim;
+        }
+        if (bestSim > 0) {
+          score += bestSim * 3.5;
+          matchedDistinct++;
+        }
+      }
+      // Require at least 2 distinct topic hits (or 1 strong long hit >= 5 chars)
+      if ((matchedDistinct >= 2 || score >= 8) && score > bestScore) {
+        bestScore = score;
+        bestFaq = faq;
+      }
+    }
+    return bestScore >= 9 ? bestFaq : null;
   }
 
   function norm(str) {
@@ -305,7 +387,7 @@
       ]
     },
     {
-      re: /(main.*(he|gi|nao)|choi main|chon he|tan thu.*(choi|lam|ngay 1)|ngay dau|moi choi|doi hinh.*(early|mid|tan thu)|early|mid game|kaze|chiyo)/,
+      re: /(main.*(he|gi|nao)|choi main|chon he|tan thu|dau game|ngay dau|moi choi|doi hinh.*(early|mid|tan thu)|early|mid game|kaze|chiyo)/,
       text: '🥷 **Hướng Dẫn Tân Thủ, Chọn Hệ Main & Đội Hình Early–Mid:**\n• **Chọn hệ Main:** Tân thủ / cày chay nên chơi **Main Thể**; nếu xác định lên **VIP 9** có thể chơi **Main Ảo**.\n• **Đội hình Early & Mid (Lv.50–95):** Dùng **Hanzo (S)** + 1 đồng hành bất kỳ, ưu tiên **Gaara Kazekage** hoặc **Bà Chiyo** (*Hanzo* để ăn Boss, *Kaze / Chiyo* để đi map & farm).\n• **Ngày đầu cần làm:** Đánh Phó bản Tinh Anh / Cốt truyện, làm Hành trình Nhẫn giả lấy LK, tích Danh vọng & không tiêu phung phí trước Lv.80–100.',
       links: [
         { label: '🗺️ Lộ Trình & Chống Sai Lầm', href: wikiHref('p10b') },
@@ -323,7 +405,7 @@
       ]
     },
     {
-      re: /(than khi|than binh|bang deo|dai lung|day chuyen|giap.*50|do vang)/,
+      re: /(than khi|than binh|bang deo|dai lung|day chuyen|giap.*50|bua 50|bua 90|do vang)/,
       text: '⚒️ **Ưu Tiên Nâng Thần Khí & Đồ Vàng (Lv.50 / Lv.90):**\n• **Ở Lv.50:** Ưu tiên lên Thần khí cho **Giáp, Đai lưng và Dây chuyền**.\n• **Ở Lv.90:** Hoàn thiện 2 món **Băng đeo và Bùa** (nên dùng **Băng đeo & Bùa Lv.90** thay vì Lv.50).\n• **Lưu ý Hợp thành:** Đồ đang khảm đá không ghép được (phải tháo đá trước), giữ nguyên Chất lượng khi lên bậc màu.',
       links: [
         { label: '⚒️ Trang bị & Thần khí', href: wikiHref('p15') },
@@ -364,6 +446,7 @@
       ]
     },
     {
+      isJoke: true,
       re: /(daddy|bo cua sv|bo cua sever|bo cua server|ca sv goi|ca sever goi|ca server goi|lam bo|bo nguoi ta|bo thien ha|trum sv|trum sever|trum server|goi la bo|goi bang bo|kabuking)/,
       text: '😎 Câu này thì **bố *éo biết**! Nhưng có một chân lý bất biến: **bố của server chỉ có 1, đó là Kabuking** 👑',
       links: [
@@ -372,6 +455,7 @@
       ]
     },
     {
+      isJoke: true,
       re: /(con gai|em gai|ban gai|chi gai|xinh gai|nu nhi).*(uu dai|quyen loi|qua|giup|duoc gi|co gi)|(uu dai.*con gai)|(tim nguoi yeu|tim ny|co ny|ket hon|yeu ad|yeu bot)/,
       text: '💁‍♀️ **Ưu đãi cho con gái hả?** Bố *éo biết đâu — server này bình đẳng hết nha! Muốn được cưng chiều thì thử hỏi **bố Kabuking** xem có lì xì không 👑',
       links: [
@@ -380,6 +464,7 @@
       ]
     },
     {
+      isJoke: true,
       re: /(xin acc|cho acc|xin vip|cho vip|hack game|hack ngoc|bug ngoc|buff ban|bot ngu|may ngu)/,
       text: '🤨 Định lách luật hay cà khịa bot hả? **Bố *éo biết** vụ này đâu — cứ cày chuẩn theo lộ trình hoặc hỏi mình về tướng/đá/shop mình chỉ tận răng cho!',
       links: [
@@ -494,6 +579,12 @@
       if (faq.re.test(qIntent) || faq.re.test(qNorm)) {
         return { text: faq.text, links: faq.links };
       }
+    }
+
+    // 1b. Semantic + fuzzy typo match across all FAQ topics
+    const semanticFaq = findBestFaqSemantic(qNorm, qIntent);
+    if (semanticFaq) {
+      return { text: semanticFaq.text, links: semanticFaq.links };
     }
 
     const tokens = expandTokens(qNorm);
