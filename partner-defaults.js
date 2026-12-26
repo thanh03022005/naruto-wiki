@@ -5151,10 +5151,10 @@ window.DEFAULT_PARTNER_BONDS = {
     ],
     "updatedBy": "Sách nhẫn giả (beta.naruto-konoha.online)"
   },
-  "bonds:SS:BÀ GIÀ CHIYO": {
-    "costKey": "bonds:SS:BÀ GIÀ CHIYO",
+  "bonds:S:BÀ GIÀ CHIYO": {
+    "costKey": "bonds:S:BÀ GIÀ CHIYO",
     "kind": "bonds",
-    "tier": "SS",
+    "tier": "S",
     "gameRank": "S",
     "gameName": "Bà Chiyo",
     "characterName": "BÀ GIÀ CHIYO",

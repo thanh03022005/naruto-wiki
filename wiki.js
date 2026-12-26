@@ -35,7 +35,7 @@
     'phân-tích-đồng-hành/phân-tích-d4': { name: 'D4', tier: 'SS' },
     'phân-tích-đồng-hành/phân-tích-naruto-cửu-vĩ': { name: 'NARUTO CỬU VĨ', tier: 'SS' },
     'phân-tích-đồng-hành/phân-tích-kinkaku-ginkaku': { name: 'KINKAKU- GINKAKU', tier: 'SS' },
-    'phân-tích-đồng-hành/phân-tích-bà-già-chiyo': { name: 'BÀ GIÀ CHIYO', tier: 'SS' },
+    'phân-tích-đồng-hành/phân-tích-bà-già-chiyo': { name: 'BÀ GIÀ CHIYO', tier: 'S' },
     'phân-tích-đồng-hành/phân-tích-hashirama-d1': { name: 'HASHIRAMA- HOKAGE', tier: 'SS' },
     'phân-tích-đồng-hành/phân-tích-tobirama-d2': { name: 'TOBIRARA- HOKAGE', tier: 'SS' },
     'phân-tích-đồng-hành/phân-tích-hiruzen-d3': { name: 'HIRUZEN- HOKAGE', tier: 'SS' },
@@ -53,7 +53,7 @@
     'phân-tích-đồng-hành/phân-tích-uchiha-itachi': { name: 'UCHIHA ITACHI', tier: 'SS' },
     'phân-tích-đồng-hành/phân-tích-zetsu': { name: 'ZETSU', tier: 'SS' },
     'phân-tích-đồng-hành/phân-tích-sasori': { name: 'SASORI', tier: 'SS' },
-    'phân-tích-đồng-hành/phân-tích-pain-lục-đạo': { name: 'PAIN LỤC ĐẠO', tier: 'SS' }
+    'phân-tích-đồng-hành/phân-tích-pain-lục-đạo': { name: 'PAIN LỤC ĐẠO', tier: 'S' }
   };
   const NON_CHAR_HEADINGS = new Set([
     'ĐỒNG HÀNH A', 'ĐỒNG HÀNH S', 'ĐỒNG HÀNH SS', 'ĐỒNG HÀNH SSS',
@@ -62,7 +62,7 @@
   ]);
   const AKATSUKI_SS = new Set([
     'PAIN YAHIKO', 'KAKUZU', 'DEIDARA', 'TOBI', 'HIDAN',
-    'KONAN', 'KISAME', 'UCHIHA ITACHI', 'ZETSU', 'SASORI', 'PAIN LỤC ĐẠO'
+    'KONAN', 'KISAME', 'UCHIHA ITACHI', 'ZETSU', 'SASORI'
   ]);
 
   function getPartnerRuleProfile(tier, charName) {
