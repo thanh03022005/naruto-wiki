@@ -592,7 +592,7 @@
 
       if (!bodyParts.length && !sec.isChar) return '';
 
-      if (sec.title) {
+      if (sec.title && (!pageTier || sec.isChar)) {
         toc.push({
           id: sec.id,
           label: sec.title.length > 48 ? `${sec.title.slice(0, 46)}…` : sec.title
@@ -3530,7 +3530,16 @@
     });
     art.querySelectorAll('[data-toc]').forEach(btn => {
       btn.addEventListener('click', () => {
-        document.getElementById(btn.dataset.toc)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        const targetId = btn.dataset.toc;
+        let el = document.getElementById(targetId);
+        if (el && el.classList.contains('cf-hidden')) {
+          art.querySelector('#cfResetBtn')?.click();
+          el = document.getElementById(targetId);
+        }
+        if (el) {
+          el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          art.querySelectorAll('.wiki-toc-link, .wiki-toc-chip').forEach(x => x.classList.toggle('active', x.dataset.toc === targetId));
+        }
       });
     });
     art.querySelectorAll('[data-copycode]').forEach(btn => {
