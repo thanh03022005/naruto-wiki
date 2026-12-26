@@ -23292,7 +23292,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "text",
-        "text": "Bà Già Chiyo (SS) thuộc hướng build gợi ý: Tank Dame / Cân bằng có CC."
+        "text": "Bà Già Chiyo (S) thuộc hướng build gợi ý: Tank Dame / Cân bằng có CC."
       },
       {
         "type": "text",
@@ -27438,7 +27438,7 @@ window.WIKI_PAGES = [
       },
       {
         "type": "text",
-        "text": "Pain Lục Đạo (SS · nhóm Akatsuki) thuộc hướng build gợi ý: Tank Dame / Cân bằng có CC."
+        "text": "Pain Lục Đạo (S) thuộc hướng build gợi ý: Tank Dame / Cân bằng có CC."
       },
       {
         "type": "text",
