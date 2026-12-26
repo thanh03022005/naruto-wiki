@@ -1986,21 +1986,16 @@ window.DEFAULT_PARTNER_BONDS = {
         ],
         "partners": [
           "Konan",
-          "Zabuza",
-          "Haku"
+          "Pain"
         ],
         "partnerReqs": [
           {
             "name": "Konan",
-            "req": "SS+15"
+            "req": "SS+20"
           },
           {
-            "name": "Zabuza",
-            "req": "B+10"
-          },
-          {
-            "name": "Haku",
-            "req": "B+10"
+            "name": "Pain",
+            "req": "SS+10"
           }
         ],
         "huyetKe": 50
@@ -2107,21 +2102,16 @@ window.DEFAULT_PARTNER_BONDS = {
         ],
         "partners": [
           "Pain",
-          "Hanzo",
-          "Jiraiya"
+          "Konan"
         ],
         "partnerReqs": [
           {
             "name": "Pain",
+            "req": "SS+20"
+          },
+          {
+            "name": "Konan",
             "req": "SS+10"
-          },
-          {
-            "name": "Hanzo",
-            "req": "S+5"
-          },
-          {
-            "name": "Jiraiya",
-            "req": "S+5"
           }
         ],
         "huyetKe": 50
@@ -5128,6 +5118,296 @@ window.DEFAULT_PARTNER_BONDS = {
           }
         ],
         "huyetKe": 115
+      }
+    ],
+    "updatedBy": "Sách nhẫn giả (beta.naruto-konoha.online)"
+  },
+  "bonds:S:HANZO": {
+    "costKey": "bonds:S:HANZO",
+    "kind": "bonds",
+    "tier": "S",
+    "gameRank": "S",
+    "gameName": "Hanzo",
+    "characterName": "HANZO",
+    "tiers": [
+      {
+        "num": 3,
+        "name": "Né Độc",
+        "active": false,
+        "effects": ["Hiệu ứng đảo ngược giảm HP (Hiệu ứng mất HP sẽ hồi phục HP)"],
+        "partners": ["Hanzo", "Temari"],
+        "partnerReqs": [{ "name": "Hanzo", "req": "S+5" }, { "name": "Temari", "req": "A+5" }],
+        "huyetKe": 15
+      },
+      {
+        "num": 4,
+        "name": "Chakra Độc",
+        "active": false,
+        "effects": ["Khi đối thủ sử dụng kỹ năng, tiêu hao 30 chakra sẽ khiến mất 1% HP"],
+        "partners": ["Hanzo", "Gaara", "Yamato"],
+        "partnerReqs": [{ "name": "Hanzo", "req": "S+10" }, { "name": "Gaara", "req": "A+10" }, { "name": "Yamato", "req": "AA+10" }],
+        "huyetKe": 25
+      }
+    ],
+    "updatedBy": "Sách nhẫn giả (beta.naruto-konoha.online)"
+  },
+  "bonds:SS:BÀ GIÀ CHIYO": {
+    "costKey": "bonds:SS:BÀ GIÀ CHIYO",
+    "kind": "bonds",
+    "tier": "SS",
+    "gameRank": "S",
+    "gameName": "Bà Chiyo",
+    "characterName": "BÀ GIÀ CHIYO",
+    "tiers": [
+      {
+        "num": 3,
+        "name": "Độc Búp Bê",
+        "active": false,
+        "effects": ["Kẻ địch mất 3% HP (tối đa 150.000) và 5 Chakra mỗi lượt."],
+        "partners": ["Sasori", "Sakura"],
+        "partnerReqs": [{ "name": "Sasori", "req": "SS+5" }, { "name": "Sakura", "req": "B+10" }],
+        "huyetKe": 30
+      },
+      {
+        "num": 4,
+        "name": "Tấn công ẩn",
+        "active": false,
+        "effects": ["Có tỉ lệ làm suy yếu kẻ địch trong mỗi đòn tấn công, bằng cách đầu độc chúng bằng một loại độc đặc biệt, giảm 60% sát thương kỹ năng trong 2 lượt."],
+        "partners": ["Sasori", "Gaara Quái Thú"],
+        "partnerReqs": [{ "name": "Sasori", "req": "SS+15" }, { "name": "Gaara Quái Thú", "req": "S+15" }],
+        "huyetKe": 75
+      }
+    ],
+    "updatedBy": "Sách nhẫn giả (beta.naruto-konoha.online)"
+  },
+  "bonds:S:JIRAIYA": {
+    "costKey": "bonds:S:JIRAIYA",
+    "kind": "bonds",
+    "tier": "S",
+    "gameRank": "S",
+    "gameName": "Jiraiya",
+    "characterName": "JIRAIYA",
+    "tiers": [
+      {
+        "num": 3,
+        "name": "Thiên phú Bạo kích S",
+        "active": false,
+        "effects": ["Tỷ lệ bạo kích +250 mỗi khi kỹ năng kích hoạt, tối đa 2500", "Thuộc tính có hiệu lực cho tất cả đồng đội chiến đấu"],
+        "partners": [],
+        "partnerReqs": [],
+        "huyetKe": null
+      },
+      {
+        "num": 4,
+        "name": "Thiên đường hãy đến",
+        "active": false,
+        "effects": ["Nếu Bạo kích > Kháng của kẻ địch, đòn tấn công đầu tiên sẽ gây sát thương Bạo kích"],
+        "partners": ["Jiraiya", "Kakashi"],
+        "partnerReqs": [{ "name": "Jiraiya", "req": "S+10" }, { "name": "Kakashi", "req": "A+10" }],
+        "huyetKe": 30
+      }
+    ],
+    "updatedBy": "Sách nhẫn giả (beta.naruto-konoha.online)"
+  },
+  "bonds:S:OROCHIMARU": {
+    "costKey": "bonds:S:OROCHIMARU",
+    "kind": "bonds",
+    "tier": "S",
+    "gameRank": "S",
+    "gameName": "Orochimaru",
+    "characterName": "OROCHIMARU",
+    "tiers": [
+      {
+        "num": 3,
+        "name": "Thiên phú Né tránh S",
+        "active": false,
+        "effects": ["Né tránh +150 mỗi khi kỹ năng kích hoạt, tối đa 1500", "Thuộc tính có hiệu lực với tất cả đồng đội chiến đấu"],
+        "partners": [],
+        "partnerReqs": [],
+        "huyetKe": null
+      },
+      {
+        "num": 4,
+        "name": "Uế Thổ Chuyển Sinh",
+        "active": false,
+        "effects": ["Nếu Chakra >= 85, thì khi nhận sát thương có cơ hội né tránh mọi sát thương"],
+        "partners": ["Orochimaru", "Kimimaro"],
+        "partnerReqs": [{ "name": "Orochimaru", "req": "S+10" }, { "name": "Kimimaro", "req": "AA+10" }],
+        "huyetKe": 40
+      }
+    ],
+    "updatedBy": "Sách nhẫn giả (beta.naruto-konoha.online)"
+  },
+  "bonds:S:TSUNADE": {
+    "costKey": "bonds:S:TSUNADE",
+    "kind": "bonds",
+    "tier": "S",
+    "gameRank": "S",
+    "gameName": "Tsunade",
+    "characterName": "TSUNADE",
+    "tiers": [
+      {
+        "num": 3,
+        "name": "Thiên phú Chống Đỡ S",
+        "active": false,
+        "effects": ["Chống đỡ +250 mỗi khi kỹ năng kích hoạt, tối đa 2500", "Thuộc tính có hiệu lực cho tất cả đồng đội chiến đấu"],
+        "partners": [],
+        "partnerReqs": [],
+        "huyetKe": null
+      },
+      {
+        "num": 4,
+        "name": "Linh hồn sáng tạo",
+        "active": false,
+        "effects": ["HP tối đa +10%, +25% HP khi hồi sinh"],
+        "partners": ["Tsunade", "Yamato", "Sakura"],
+        "partnerReqs": [{ "name": "Tsunade", "req": "S+10" }, { "name": "Yamato", "req": "AA+5" }, { "name": "Sakura", "req": "B+10" }],
+        "huyetKe": 35
+      }
+    ],
+    "updatedBy": "Sách nhẫn giả (beta.naruto-konoha.online)"
+  },
+  "bonds:S:ĐỊA NGỤC ĐẠO": {
+    "costKey": "bonds:S:ĐỊA NGỤC ĐẠO",
+    "kind": "bonds",
+    "tier": "S",
+    "gameRank": "S",
+    "gameName": "Địa Ngục Đạo",
+    "characterName": "ĐỊA NGỤC ĐẠO",
+    "tiers": [
+      {
+        "num": 3,
+        "name": "Sức Mạnh Tín Ngưỡng",
+        "active": false,
+        "effects": ["HP +50% mỗi khi Bất Tử kích hoạt."],
+        "partners": ["Địa Ngục Đạo", "Hidan"],
+        "partnerReqs": [{ "name": "Địa Ngục Đạo", "req": "S+10" }, { "name": "Hidan", "req": "SS+10" }],
+        "huyetKe": 25
+      },
+      {
+        "num": 4,
+        "name": "Sức Mạnh Luân Hồi",
+        "active": false,
+        "effects": ["HP +50% mỗi khi Bất Tử kích hoạt."],
+        "partners": ["Địa Ngục Đạo", "Zetsu"],
+        "partnerReqs": [{ "name": "Địa Ngục Đạo", "req": "S+15" }, { "name": "Zetsu", "req": "SS+15" }],
+        "huyetKe": 65
+      }
+    ],
+    "updatedBy": "Sách nhẫn giả (beta.naruto-konoha.online)"
+  },
+  "bonds:S:NGẠ QUỶ ĐẠO": {
+    "costKey": "bonds:S:NGẠ QUỶ ĐẠO",
+    "kind": "bonds",
+    "tier": "S",
+    "gameRank": "S",
+    "gameName": "Ngạ Quỷ Đạo",
+    "characterName": "NGẠ QUỶ ĐẠO",
+    "tiers": [
+      {
+        "num": 3,
+        "name": "Sức mạnh Chakra",
+        "active": false,
+        "effects": ["Hút 25% chakra của kẻ địch khi bắt đầu trận chiến, nếu chakra của bạn nhiều hơn chakra của kẻ địch, có 15% cơ hội giảm sát thương nhận vào từ kỹ năng xuống 1, kéo dài 5 lượt."],
+        "partners": ["Ngạ Quỷ Đạo", "Konan", "Pain"],
+        "partnerReqs": [{ "name": "Ngạ Quỷ Đạo", "req": "S+10" }, { "name": "Konan", "req": "SS+10" }, { "name": "Pain", "req": "SS+5" }],
+        "huyetKe": 45
+      },
+      {
+        "num": 4,
+        "name": "Phong ấn Chakra",
+        "active": false,
+        "effects": ["Nếu chakra của bạn lớn hơn chakra của địch, thì mỗi khi tấn công có 15% cơ hội gây hiệu ứng phong ấn trong 1 lượt", "chỉ trong PvP"],
+        "partners": ["Ngạ Quỷ Đạo", "Hidan", "Pain"],
+        "partnerReqs": [{ "name": "Ngạ Quỷ Đạo", "req": "S+15" }, { "name": "Hidan", "req": "SS+10" }, { "name": "Pain", "req": "SS+10" }],
+        "huyetKe": 70
+      }
+    ],
+    "updatedBy": "Sách nhẫn giả (beta.naruto-konoha.online)"
+  },
+  "bonds:S:NHÂN GIAN ĐẠO": {
+    "costKey": "bonds:S:NHÂN GIAN ĐẠO",
+    "kind": "bonds",
+    "tier": "S",
+    "gameRank": "S",
+    "gameName": "Nhân Gian Đạo",
+    "characterName": "NHÂN GIAN ĐẠO",
+    "tiers": [
+      {
+        "num": 3,
+        "name": "Rút Linh Hồn",
+        "active": false,
+        "effects": ["Đánh đối thủ đang bị Câm lặng: hút 50% sát thương gây ra (tối đa 50.000 mỗi đòn)."],
+        "partners": ["Nhân Gian Đạo", "Deidara"],
+        "partnerReqs": [{ "name": "Nhân Gian Đạo", "req": "S+10" }, { "name": "Deidara", "req": "SS+10" }],
+        "huyetKe": 25
+      },
+      {
+        "num": 4,
+        "name": "Đại Đạo Nhân Gian",
+        "active": false,
+        "effects": ["HP +50% mỗi khi Bất Tử kích hoạt."],
+        "partners": ["Nhân Gian Đạo", "Konan"],
+        "partnerReqs": [{ "name": "Nhân Gian Đạo", "req": "S+15" }, { "name": "Konan", "req": "SS+10" }],
+        "huyetKe": 65
+      }
+    ],
+    "updatedBy": "Sách nhẫn giả (beta.naruto-konoha.online)"
+  },
+  "bonds:S:SÚC SINH ĐẠO": {
+    "costKey": "bonds:S:SÚC SINH ĐẠO",
+    "kind": "bonds",
+    "tier": "S",
+    "gameRank": "S",
+    "gameName": "Súc Sinh Đạo",
+    "characterName": "SÚC SINH ĐẠO",
+    "tiers": [
+      {
+        "num": 3,
+        "name": "Tăng Sinh",
+        "active": false,
+        "effects": ["Tấn công kỹ năng +10% trong 6 lượt đầu. Trong 4 lượt đầu, mỗi đòn trúng hồi 5% HP tối đa (tối đa 50.000)."],
+        "partners": ["Súc Sinh Đạo", "Hidan"],
+        "partnerReqs": [{ "name": "Súc Sinh Đạo", "req": "S+10" }, { "name": "Hidan", "req": "SS+10" }],
+        "huyetKe": 25
+      },
+      {
+        "num": 4,
+        "name": "Lục Đạo Sinh Linh",
+        "active": false,
+        "effects": ["Chỉ PvP: HP tối đa +10%, Tấn công kỹ năng +5%."],
+        "partners": ["Súc Sinh Đạo", "Kinkaku và Ginkaku"],
+        "partnerReqs": [{ "name": "Súc Sinh Đạo", "req": "S+15" }, { "name": "Kinkaku và Ginkaku", "req": "SS+10" }],
+        "huyetKe": 65
+      }
+    ],
+    "updatedBy": "Sách nhẫn giả (beta.naruto-konoha.online)"
+  },
+  "bonds:S:TU LA ĐẠO": {
+    "costKey": "bonds:S:TU LA ĐẠO",
+    "kind": "bonds",
+    "tier": "S",
+    "gameRank": "S",
+    "gameName": "Tu La Đạo",
+    "characterName": "TU LA ĐẠO",
+    "tiers": [
+      {
+        "num": 3,
+        "name": "Kiếm Tu La",
+        "active": false,
+        "effects": ["Sát thương +15% lên đối thủ đang mất máu theo lượt (chảy máu, độc, bỏng)."],
+        "partners": ["Tu La Đạo", "Tobi"],
+        "partnerReqs": [{ "name": "Tu La Đạo", "req": "S+10" }, { "name": "Tobi", "req": "SS+10" }],
+        "huyetKe": 25
+      },
+      {
+        "num": 4,
+        "name": "Phán Xét Vận Mệnh",
+        "active": false,
+        "effects": ["HP +50% mỗi khi Bất Tử kích hoạt."],
+        "partners": ["Tu La Đạo", "Deidara"],
+        "partnerReqs": [{ "name": "Tu La Đạo", "req": "S+15" }, { "name": "Deidara", "req": "SS+15" }],
+        "huyetKe": 65
       }
     ],
     "updatedBy": "Sách nhẫn giả (beta.naruto-konoha.online)"
