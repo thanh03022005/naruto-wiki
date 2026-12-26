@@ -222,6 +222,55 @@
       ]
     },
     {
+      re: /(cap may|lv may|level may|bao nhieu cap|mo tinh nang|mo khoa|cap mo)/,
+      text: '🔓 **Mốc Cấp Mở Tính Năng Chính Xác:**\n• `Lv.6`: Bố trận (3 ô) · `Lv.11`: Bạn bè · `Lv.13`: Nông trại · `Lv.18`: Mèo thần tài · `Lv.20`: Kỹ năng, Hoang mạc Lục Đạo\n• `Lv.22`: Đấu trường · `Lv.24`: Phó bản Tinh Anh · `Lv.25`: Hành trình Nhẫn giả · `Lv.28`: Bang hội\n• `Lv.30`: Boss Bang, Uchiha Phản Tộc, Đại Chiến Làng Lá, Sách B · `Lv.31`: Phó bản cốt truyện · `Lv.34`: Bảo thạch\n• `Lv.35`: Đại chiến Bang · `Lv.36`: Bát môn · `Lv.40`: Chiến dịch, Ashikase, Thuyền kho báu, Sách A\n• `Lv.41`: Săn kho báu · `Lv.50`: Thông linh thú, Sách S, Đấu liên SV · `Lv.60`: Đại chiến Nhẫn giả · `Lv.70`: Huyết kế',
+      links: [
+        { label: '⚒️ Bảng Mốc Mở & Quy Tắc Ẩn', href: wikiHref('p15') },
+        { label: '🗺️ Lộ Trình Theo Mốc Level', href: wikiHref('p10b') }
+      ]
+    },
+    {
+      re: /(\bvip\b|hop thanh|truyen thua|chat luong|meo may man|meo chieu tai|meo than tai|chuyen giao)/,
+      text: '👑 **VIP, Hợp Thành, Truyền Thừa & Chất Lượng Trang Bị:**\n• **Mốc VIP quan trọng:** **VIP 3** (Cường hóa 100%, Tự đánh Tháp), **VIP 4** (Hợp thành 100%, Săn kho báu tức thì), **VIP 6** (Ghép ngọc nhanh), **VIP 9** (Truyền thừa hoàn mỹ 100%). *VIP tính riêng từng nhân vật.*\n• **Mèo chiêu tài (lượt/ngày theo VIP 1→12):** `2 / 4 / 6 / 8 / 15 / 30 / 50 / 80 / 100 / 120 / 150 / 200`.\n• **Hợp thành:** 5 món cùng màu (`80%` thường, **VIP 4 = 100%**); hoàn lại Bạc cường hóa; thất bại chỉ mất 4 món phụ; đồ khảm đá không ghép được.\n• **Truyền thừa (Lv.50, B+):** Đổi chỗ Huyết kế 2 ĐH. Thường (`2M Bạc`) giữ **80%**; Hoàn mỹ (`2.000 LK/NB + VIP 9`) giữ **100%**.\n• **Chất lượng trang bị:** `B +5%` · `A +8%` · `S +12%` · `SS +15%` · `SSS +20%`.',
+      links: [
+        { label: '👑 Bảng VIP 1–12', href: wikiHref('p4') },
+        { label: '⚒️ Bồi dưỡng & Hợp thành', href: wikiHref('p15') }
+      ]
+    },
+    {
+      re: /(thap that lac|cau mau|nong trai|cay kinh nghiem|bang hoi|boss bang|dai chien bang|bi canh luc dao|mua chung|bang hoa)/,
+      text: '🎯 **Cơ Chế Các Hoạt Động Chính:**\n• **Tháp Thất Lạc (Lv.50+, 100 tầng):** Cầu máu = `50% + ĐH (C 2%, B 5%, A 10%, S 25%)`, thua `-20%`. Cụm `81–100` rơi Mảnh Lục Đạo, Vĩ Thú, Susanoo.\n• **Nông trại (Lv.13+):** `300/300` Sức sống, 12 ô đất, chín sau `8h` (quá `24h` thối), 5 quả = `2.500 Bạc + 2 Linh thú quả`; Cây kinh nghiệm `+24.000 EXP`.\n• **Bang hội (Lv.28+):** Lập bang `1M Bạc`. Boss Bang (`19:00–20:30`) cần ở bang **≥ 48 giờ** mới nhận thưởng; Đại chiến Bang (`00:15–00:45`).\n• **Bí cảnh Lục Đạo (ngày 1 & 16):** 18 ô quay, Phúc lành `100 NB/LK`.\n• **Mua chung:** Đăng ký `T2–T5` (chưa trừ NB), mua giá sàn `T6–CN` (vd `300 → 100 NB`).',
+      links: [
+        { label: '🌾 How to Cày', href: wikiHref('p12') },
+        { label: '⏰ Lịch Giờ Vàng', href: wikiHref('p11') }
+      ]
+    },
+    {
+      re: /(da quy|tam luc|tu phong an|da toc|da mau|da khang|da bi dong|kham ngoc|lap da)/,
+      text: '💎 **Bảng Đá Quý (Cấp 1 – Cấp 12 · Không gắn 2 đá cùng loại/món):**\n• **Đá Tam Lực (Tất sát):** `+20` (Lv.1) → `+100` (Cấp 6) → `+245` (Cấp 10) → **`+350`** (Cấp 12, Lv.90).\n• **Đá Tứ Phong Ấn (Giảm ST nhận):** `+11` (Lv.1) → `+71` (Cấp 6) → `+177` (Cấp 10) → **`+250`** (Cấp 12, Lv.90).\n• **Mốc Cấp 12 phổ biến:** Công hệ `+2.000`, Công KN `+600`, Phòng hệ `+1.200`, Phòng KN `+1.800`, Máu `+20.000`, Tốc `+1.500`, Né `+360`, Bạo/Chống đỡ `+555`, Dẻo/CX/Phá kích `+600`, Chakra `+16`, Kháng `+1.000` (Lv.80), Bị động `+5%` (Lv.80).',
+      links: [
+        { label: '💎 Xem Full 17 Dòng Đá Quý', href: wikiHref('p16') },
+        { label: '⚔️ Đá Quý theo Build ĐH', href: wikiHref('p40') }
+      ]
+    },
+    {
+      re: /(hop may man|hop 1|hop 2|hop 3|hop 4|shop thien dia)/,
+      text: '🎁 **Hộp May Mắn 1–4 & Shop Thiên Địa:**\n• **Hộp May Mắn 1 (1.000 NB):** Lục Đạo Pain (Thiên/Tu La/Nhân Gian/Ngạ Quỷ/Súc Sanh/Địa Ngục).\n• **Hộp May Mắn 2 (1.000 NB):** Tobirama, Hashirama, Uchiha Obito, Obito Thập Vĩ.\n• **Hộp May Mắn 3 (1.000 NB):** 9 Jinchuriki (Nhất Vĩ → Cửu Vĩ).\n• **Hộp May Mắn 4 (1.500 NB):** Kabuto Bạch Xà, Uế thổ Madara, Madara Lục Đạo.\n• **Shop Thiên Địa:** Thẻ Naruto TN / Sasuke NA / Gaara QT (`100`), Cuộn SS (`20`), Cuộn S (`4`), Mảnh khế SS (`3`), Mảnh khế S (`2`), Ngọc vận mệnh (`2`).',
+      links: [
+        { label: '🏪 Shop Nguyên liệu', href: wikiHref('p28') },
+        { label: '🏪 Shop Thiên Địa', href: wikiHref('p27') }
+      ]
+    },
+    {
+      re: /(tier list|top tuong|tuong manh|an boss|nen nang|con nao manh|pvp|obito cuong no|kabuto|jin8|ashikase|lien ket)/,
+      text: '🏆 **Gợi Ý Đồng Hành Theo Giai Đoạn & Liên Kết Ashikase:**\n• **Ăn Boss (PvE):** **Hanzo (S)** + Manda Lv.50; End game có **Jin4 (Tứ Vĩ)** đốt 3% HP tối đa.\n• **Early–Mid:** Nhóm **Akatsuki SS** (Hidan, Deidara, Zetsu, Tobi), **Obito Cuồng Nộ**, **Hebi Sasuke**.\n• **End Game PvP:** **Jin9** (buff all +10% & phản dame), **Kabuto Tiên Nhân** (hồi 7% HP & hồi sinh), **Ōtsutsuki Madara** (miễn 100% đòn thường), **Jin8** (+20% HP & khóa chakra), **Jin10** (né 3 hiệp đầu).\n• **Ashikase:** Có đủ **37 bộ liên kết (19 trang)** tại mục `Ashi` để tra cứu theo tên nhẫn giả.',
+      links: [
+        { label: '🏆 Tier List Đồng Hành', href: wikiHref('p40c') },
+        { label: '🛠️ Duo Builder (Ghép cặp)', href: wikiHref('p40b') },
+        { label: '🔗 Tra cứu 37 Bộ Ashikase', href: wikiHref('p20') }
+      ]
+    },
+    {
       re: /(huyet ke|kenkei|\bkk\b|bi thuat)/,
       text: 'Trong **Duo Builder**, bạn nhập **cấp KK hiện tại (0–179)** của từng đồng hành để tự tính số **Bí thuật & EXP** cần thêm, kèm bảng tra cứu chuẩn KK 1 → 179.',
       links: [
