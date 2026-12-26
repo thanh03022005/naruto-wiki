@@ -341,6 +341,7 @@
     const up = title.trim().toUpperCase();
     if (NON_CHAR_HEADINGS.has(up)) return false;
     if (pageTier === 'A' && up === 'TEMARI') return true;
+    if (pageTier === 'S' && up === 'OROCHIMARU') return true;
     const isUpper = title.length >= 2 && title.length <= 45 && /^[A-ZÀ-ỸŌ0-9\s\-+()./]+$/.test(title) && /[A-ZÀ-ỸŌ]/.test(title);
     return isUpper && hasNextImg;
   }
@@ -461,6 +462,19 @@
     }
     if (current.title !== null || current.items.length > 0) {
       sections.push(current);
+    }
+
+    if (pageTier) {
+      let ownerSec = null;
+      for (const sec of sections) {
+        if (sec.isChar) {
+          ownerSec = sec;
+          sec.subTextParts = [];
+        } else if (ownerSec && sec.title) {
+          sec.charOwnerId = ownerSec.id;
+          ownerSec.subTextParts.push(sec.title, ...sec.items.filter(x => x.type === 'text').map(x => x.text));
+        }
+      }
     }
 
     const toc = [];
@@ -592,9 +606,11 @@
         const groupKind = pageTier === 'SS'
           ? (AKATSUKI_SS.has(upName) ? 'akatsuki' : ((upName.includes('CỬU VĨ') || upName.includes('VĨ')) ? 'special' : 'normal'))
           : (pageTier === 'SSS' && upName.includes('KABUTO') ? 'special' : 'normal');
-        const fullSecText = [sec.title, ...sec.items.filter(x => x.type === 'text').map(x => x.text)].join(' ');
+        const fullSecText = [sec.title, ...sec.items.filter(x => x.type === 'text').map(x => x.text), ...(sec.subTextParts || [])].join(' ');
         const matchedFactions = FACTION_RULES.filter(r => r.re.test(fullSecText)).map(r => r.id).join(',');
         charAttrs = `data-charcard="1" data-charname="${esc(norm(sec.title))}" data-chargroup="${groupKind}" data-chartraits="${esc(matchedFactions)}" data-chartext="${esc(norm(fullSecText))}"`;
+      } else if (sec.charOwnerId) {
+        charAttrs = `data-charowner="${esc(sec.charOwnerId)}"`;
       }
       const headHtml = sec.title ? `
         <div class="wiki-sec-card-head">
@@ -618,7 +634,8 @@
   }
 
   const SEARCH_ALIASES = {
-    jin1: ['jinchuriki nhat vi', 'gaara'],
+    jin1: ['jinchuriki nhat vi', 'gaara', 'garra'],
+    gaara: ['garra'],
     jin2: ['jinchuriki nhi vi', 'yugito'],
     jin3: ['jinchuriki tam vi', 'yagura'],
     jin4: ['jinchuriki tu vi', 'roshi'],
@@ -3599,6 +3616,7 @@
           const okText = !state.charFilter.q.trim() || matchesQueryWithAliases(c.dataset.chartext || '', state.charFilter.q);
           const show = okGroup && okTraits && okText;
           c.classList.toggle('cf-hidden', !show);
+          art.querySelectorAll(`[data-charowner="${c.id}"]`).forEach(sub => sub.classList.toggle('cf-hidden', !show));
           if (show) visible++;
         }
         const lbl = art.querySelector('#cfCountLabel');
