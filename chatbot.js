@@ -528,6 +528,7 @@
     const top = results.slice(0, 3);
 
     if (top.length) {
+      if (top[0].score < 16) logQuestionToSupabase(query, 'weak_search');
       const lines = top.map((r, i) => `${i + 1}. **${r.title}**\n   ${r.snippet || 'Mở trang để xem chi tiết.'}`);
       return {
         text: `Mình tìm được ${results.length} mục liên quan tới "${query}":\n\n${lines.join('\n\n')}`,
@@ -539,6 +540,7 @@
     }
 
     // 4. Friendly fallback
+    logQuestionToSupabase(query, 'unanswered');
     const fallbackLinks = [
       { label: '⚔️ Build Đồng hành', href: wikiHref('p40') },
       { label: '🛠️ Duo Builder', href: wikiHref('p40b') },
@@ -551,6 +553,37 @@
       text: `Mình chưa tìm thấy thông tin khớp rõ cho **"${query}"**.\n${hint}`,
       links: fallbackLinks
     };
+  }
+
+  function logQuestionToSupabase(query, matchType) {
+    try {
+      const cfg = window.APP_CONFIG;
+      if (!cfg || !cfg.SUPABASE_URL || !cfg.SUPABASE_ANON_KEY) return;
+      const clean = String(query || '').trim().slice(0, 240);
+      if (clean.length < 3) return;
+      const logKey = 'naruto_wiki_logged_q_v1';
+      let seen = [];
+      try { seen = JSON.parse(sessionStorage.getItem(logKey) || '[]'); } catch {}
+      const dedupKey = `${matchType}:${clean.toLowerCase()}`;
+      if (seen.includes(dedupKey)) return;
+      seen.push(dedupKey);
+      try { sessionStorage.setItem(logKey, JSON.stringify(seen.slice(-30))); } catch {}
+      fetch(`${cfg.SUPABASE_URL}/rest/v1/chatbot_questions`, {
+        method: 'POST',
+        keepalive: true,
+        headers: {
+          apikey: cfg.SUPABASE_ANON_KEY,
+          Authorization: `Bearer ${cfg.SUPABASE_ANON_KEY}`,
+          'Content-Type': 'application/json',
+          Prefer: 'return=minimal'
+        },
+        body: JSON.stringify({
+          question: clean,
+          match_type: matchType || 'unanswered',
+          page_path: window.location.pathname || ''
+        })
+      }).catch(() => {});
+    } catch {}
   }
 
   function formatBotHtml(text) {

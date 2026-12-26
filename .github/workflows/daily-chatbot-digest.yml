@@ -1,0 +1,20 @@
+name: Daily Chatbot Questions Digest
+
+on:
+  schedule:
+    # 14:00 UTC = 21:00 giờ Việt Nam (UTC+7) mỗi ngày
+    - cron: '0 14 * * *'
+  workflow_dispatch:
+
+jobs:
+  send-digest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Send daily unanswered chatbot questions to Discord
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: node scripts/send-chatbot-digest.mjs
