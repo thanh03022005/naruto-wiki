@@ -5,12 +5,12 @@
   const OPEN_KEY = 'naruto_wiki_chatbot_open_v1';
 
   const SUGGESTIONS = [
+    'Kiếm bạc ở đâu?',
+    'Điểm kỹ năng ở đâu?',
+    'Điểm biến thân ở đâu?',
     'Build đồng hành',
-    'Thất Kiếm là gì?',
-    'Jin9 build sao?',
-    'Huyết kế (KK)',
-    'Đá quý nên lắp gì?',
-    'Giftcode / Donate'
+    'Jin9 +15 tốn gì?',
+    'Lịch giờ vàng'
   ];
 
   const SYNONYMS = {
@@ -139,6 +139,86 @@
       links: [
         { label: '⚔️ Mở Build Đồng hành', href: wikiHref('p40') },
         { label: '🗡️ Thất Kiếm (Lv 100)', href: wikiHref('p32') }
+      ]
+    },
+    {
+      re: /(kiem|cay|farm|o dau|lay).*(bac\b)|(\bbac o dau\b)/,
+      text: '💰 **Cách kiếm Bạc nhanh mỗi ngày:**\n• **Mèo thần tài / Mèo may mắn** (Lv.18+): quay 2 → 200 lượt/ngày theo VIP — nguồn thu Bạc lớn nhất.\n• **Đi Thuyền kho báu** (Lv.40+): đi giờ vàng **x3** (`15:00–16:00` & `21:00–22:00`), Vàng đi route 4, Tím đi route 5.\n• **Nông trại** (Lv.13+): trồng cây 8h thu 5 quả = `2.500 Bạc + 2 Linh thú quả`/ô (tối đa 12 ô).\n• **Hoạt động khác:** Chiến dịch, Phó bản cốt truyện, Quà trực tuyến (9 mốc/ngày), Boss Bang hội, Đại chiến Làng Lá, bán đồ/thẻ đồng hành thừa.',
+      links: [
+        { label: '🌾 Xem How to Cày', href: wikiHref('p12') },
+        { label: '⏰ Lịch Giờ Vàng', href: wikiHref('p11') }
+      ]
+    },
+    {
+      re: /(diem ky nang|diem ki nang|\bdkn\b)|((kiem|cay|farm|o dau|lay).*bi thuat)/,
+      text: '📘 **Cách kiếm Điểm Kỹ Năng / Bí Thuật:**\n• **Hoang mạc Lục Đạo** (`10:00, 13:00, 16:00, 22:00`): nhặt ngọc xanh trên map & farm quái/boss Shukaku.\n• **Nhẫn Giới Đại Chiến** (Lv.60+): chiếm mỏ quái cho rất nhiều Điểm kỹ năng & Quyển nâng cấp (giờ vàng **x5**: `10–12h, 15–17h`; **x8**: `20–22h`).\n• **Tháp Thất Lạc** (Lv.50+, mỗi tầng +50 Bí kỹ), **Boss Bang hội** (`19:00–20:30`), **Đại chiến Bang hội** (`00:15–00:45`), **Uchiha Phản Tộc** (`12:00, 18:30`).\n• **Quà & Shop:** Quà trực tuyến (9 mốc/ngày), Bí cảnh Lục Đạo (`+1.000`), Quà VIP 1 (`+10.000`).',
+      links: [
+        { label: '🌾 Xem How to Cày', href: wikiHref('p12') },
+        { label: '🧬 Tính Huyết kế (KK)', href: wikiHref('p40b') }
+      ]
+    },
+    {
+      re: /(diem bien than|bien than o dau|mat na bien than|the bien than)/,
+      text: '🎭 **Cách kiếm Điểm Biến Thân & Mặt Nạ Biến Thân:**\n• **Phó bản Tinh Anh / Ải Biến Thân** (Lv.24+, 11 chương, reset mỗi ngày): nguồn cày chính — nhớ cắn Buff EXP xanh + vàng khi quét.\n• **Hoang mạc Lục Đạo** (`10:00, 13:00, 16:00, 22:00`): hạ boss chung **Shukaku** & farm quái.\n• **Đấu liên máy chủ** (Lv.50+), **Gói Trăng non** (`799 Chuông` = 10.000 điểm) & **Gói biến hình A / S / SS** trong `Shop Nguyên liệu` (`250k / 500k / 2M Bạc`).\n• **Mặt nạ biến thân** (đổi 42 Thẻ biến thân): rơi khi hạ thủ lĩnh **Akatsuki** hoặc mua ở `Shop Sự Kiện`.',
+      links: [
+        { label: '🌾 Xem How to Cày', href: wikiHref('p12') },
+        { label: '🏪 Shop Nguyên liệu / SK', href: wikiHref('p28') }
+      ]
+    },
+    {
+      re: /(danh vong|\bdv o dau\b|uy tin)/,
+      text: '🏅 **Cách kiếm Danh Vọng nhanh:**\n• **Đấu trường** (Lv.22+): tối đa **36.000 DV/ngày**, hạ hết 6 đối thủ thưởng thêm **+3.000 DV**, Hạng 1 ngày nhận **120.000 DV**.\n• **Thuyền kho báu** (Lv.40+): đi giờ vàng **x3** (`15:00–16:00` & `21:00–22:00`, Vàng route 4, Tím route 5).\n• **Boss & Chiến trường:** Boss Akatsuki, Hoang mạc Lục Đạo, Uchiha Phản Tộc (`12:00, 18:30`), Đại chiến Làng Lá (`01:00, 14:00, 17:00`), Boss Bang hội (`19:00–20:30`).\n• **Mẹo:** Đừng tiêu Danh vọng phung phí ở sv mới trước mốc Lv.80–100 vì nâng bậc SS/SSS cần cực nhiều DV!',
+      links: [
+        { label: '🌾 Xem How to Cày', href: wikiHref('p12') },
+        { label: '⏰ Lịch Giờ Vàng', href: wikiHref('p11') }
+      ]
+    },
+    {
+      re: /(le kim|\blk\b|kiem lk)/,
+      text: '💎 **Cách kiếm Lễ Kim (LK) miễn phí:**\n• **Giftcode:** Nhập hết mã ở trang **DONATE (code)**.\n• **Hành trình Nhẫn giả / Con đường Hokage** (Lv.25+): 8 mốc rương sao (`30 → 500` sao) thưởng rất nhiều Lễ Kim.\n• **Hằng ngày & Sự kiện:** Quà trực tuyến (9 mốc/ngày), Quà đăng nhập 7 ngày, Lễ kim lễ hội, Cừu béo, Tiệc bang, Quà nạp đầu.\n• **Chống mất LK oan:** Tắt tự mua bình HP bằng LK, kiểm tra cuộn trước khi auto kết ấn, và chat Thế giới khi chơi Cừu béo!',
+      links: [
+        { label: '🎁 DONATE (code)', href: wikiHref('p4') },
+        { label: '🗺️ Lộ Trình & Chống Sai Lầm', href: wikiHref('p10b') }
+      ]
+    },
+    {
+      re: /(exp|len cap|up lv|banh exp|len level)/,
+      text: '⚡ **Cách cày EXP & Lên cấp nhanh:**\n• **Đánh liên 99 Đấu trường** + **Ải Chiến dịch** (Lv.40+, dùng Tinh huyết) + **Phó bản Tinh Anh / Cốt truyện**.\n• **Boss Akatsuki** (`06:00, 08:00, 11:00, 18:00, 21:00, 23:00`): dùng **Hanzo (S) + Manda Lv.50** và cắn **Buff EXP** (viên xanh trước khi đánh, viên vàng trước khi nhận quà Boss / ăn Bánh EXP).\n• **Nông trại:** Thu hoạch **Cây kinh nghiệm** (`+24.000 EXP`).\n• **Shop Nguyên liệu:** Mua **Bánh EXP** theo cấp (`Đu đủ Lv.40`, `Bánh gạo Lv.60`, `Bánh quy Lv.80`, `Thẻ Lv.90`, `Ấn Lv.100`, `Cuộn Lv.110`).',
+      links: [
+        { label: '⏰ Lịch Giờ Vàng & Tips', href: wikiHref('p11') },
+        { label: '🗺️ Lộ Trình & Mốc Dừng Cấp', href: wikiHref('p10b') }
+      ]
+    },
+    {
+      re: /(tinh tuy|ttld|ttvt|tsukuyomi|thien dia ngoc bai|ngoc bai)/,
+      text: '🔮 **Cách kiếm Tinh túy Lục Đạo (TTLĐ), Vĩ Thú (TTVT), Tsukuyomi & Thiên Địa Ngọc Bài:**\n• **Tháp Thất Lạc** (Lv.50+, 100 tầng — cụm `81–100` rơi mảnh Lục Đạo / Vĩ Thú / Tsukuyomi).\n• **Nhẫn Giới Đại Chiến** (Lv.60+): chiếm mỏ Boss (giờ vàng **x5 / x8**).\n• **Uchiha Phản Tộc** (`12:00, 18:30`): nhận TTLĐ, TTVT, Mảnh Susanoo **kể cả khi thua**.\n• **Hoang mạc Lục Đạo** (rơi Thiên địa ngọc bài, Cuộn), **Bí cảnh Lục Đạo**, **Đấu liên máy chủ** (Thiên địa ngọc bài).\n• **Quy đổi ở Shop Nguyên liệu:** `20 NB = 1 TTLĐ`, `40 NB = 1 TTVT`, `2 TTLĐ = 1 TTVT`, `1 Tsukuyomi = 1 TTLĐ`.',
+      links: [
+        { label: '🏪 Shop Nguyên liệu', href: wikiHref('p28') },
+        { label: '🏪 Shop Thiên Địa', href: wikiHref('p27') }
+      ]
+    },
+    {
+      re: /(linh thu qua|trung linh thu|khe uoc|manh bat mon|bat mon)/,
+      text: '🐾 **Cách kiếm Linh Thú Quả, Trứng Linh Thú & Mảnh Bát Môn:**\n• **Linh Thú Quả & Khế ước:** Tháp Thất Lạc (mốc rương tầng 5, 10... 100), Nông trại (`2 quả`/ô), Bí cảnh Lục Đạo, Shop Nguyên liệu (`15 NB/quả`), Shop Trang bị (`Vĩ thú triệu hồi` `1.000 Điểm Nhẫn Giả`).\n• **Trứng Linh Thú:** Mở gói **Điểm kỹ năng + Điểm bát môn** (tối đa 10 gói/ngày → 20 trứng/ngày), hoặc mua bằng **Điểm Nhẫn Giả** (`1.000 điểm/quả` từ bán Lệnh Mỹ thực). *Mẹo: Trữ trứng tới Lv.80 mới mở!*\n• **Mảnh Bát Môn:** Hoạt động Bát Môn (Lv.36+), Quà VIP, Gói Trăng non (`799 Chuông`).',
+      links: [
+        { label: '🐾 Pet (Linh Thú) & Bug Quả', href: wikiHref('p14') },
+        { label: '⚡ Bảng 8 Cổng Bát Môn', href: wikiHref('p21') }
+      ]
+    },
+    {
+      re: /(diem nhan gia|diem my thuc|lenh my thuc|diem chieu mo|ki ban hon)/,
+      text: '🎟️ **Cách kiếm Điểm Nhẫn Giả (Mỹ Thực) & Điểm Chiêu Mộ:**\n• **Điểm Nhẫn Giả:** Bán **Lệnh Mỹ thực** (`1.000 điểm/quả`), làm nhiệm vụ hằng ngày, Bí cảnh Lục Đạo (`+1.000`). Dùng mua Kiếm Kusanagi/Lửa/Hoàng Gia, Cuộn Ninja 1–3, Vĩ thú triệu hồi, Ki Bán Hồn, Bình vũ khí ở `Shop Mỹ Thực`.\n• **Điểm Chiêu Mộ:** Mở **Ki Bán Hồn** (`10–50 điểm`/lần, có x2/x5 + Cuộn B/A), lật thẻ Chiêu mộ (1 lượt miễn phí/ngày mỗi bậc), hoặc mở thẻ đồng hành trùng.',
+      links: [
+        { label: '🏪 Shop Điểm Mỹ Thực', href: wikiHref('p29') },
+        { label: '🎴 Shop Chiêu Mộ', href: wikiHref('p35') }
+      ]
+    },
+    {
+      re: /(gio vang|lich su kien|boss akat|hoang mac|thuyen kho bau|uchiha phan toc|dai chien)/,
+      text: '⏰ **Lịch Giờ Vàng hằng ngày (UTC+7):**\n• `00:15–00:45`: Đại chiến Bang hội (Lv.35+)\n• `01:00 · 14:00 · 17:00`: Đại Chiến Làng Lá (Lv.30+)\n• `06:00 · 08:00 · 11:00 · 18:00 · 21:00 · 23:00`: Boss Akatsuki\n• `10:00 · 13:00 · 16:00 · 22:00`: Hoang mạc Lục Đạo\n• `12:00–12:30 · 18:30–19:00`: Uchiha Phản Tộc (rơi Mảnh Susanoo)\n• `15:00–16:00 · 21:00–22:00`: Thuyền kho báu **x3** (Bạc & DV)\n• `19:00–20:30`: Boss Bang hội (cần ở bang ≥48h)\n• `10–12h · 15–17h (x5)` & `20–22h (x8)`: Nhẫn Giới Đại Chiến',
+      links: [
+        { label: '⏰ Xem Đồng Hồ Giờ Vàng Trực Tiếp', href: wikiHref('p11') },
+        { label: '🌾 How to Cày', href: wikiHref('p12') }
       ]
     },
     {
