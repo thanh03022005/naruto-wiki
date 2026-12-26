@@ -1925,6 +1925,15 @@ mark.wiki-hl {
   color: var(--text-3);
   margin-right: 4px;
 }
+.nw-bot-inline-link {
+  color: var(--gold, #facc15);
+  text-decoration: underline;
+  text-decoration-style: dashed;
+  font-weight: 600;
+}
+.nw-bot-inline-link:hover {
+  color: var(--text);
+}
 .ashop-title-wrap {
   flex: 1;
   min-width: 0;

@@ -419,9 +419,49 @@
   }
 
   function formatBotHtml(text) {
-    return esc(text)
+    let html = esc(text)
       .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
       .replace(/`(.+?)`/g, '<code>$1</code>');
+
+    const EVENT_LINKS = [
+      ['Uchiha Phản Tộc', 'p11'],
+      ['Boss Akatsuki', 'p11'],
+      ['Hoang mạc Lục Đạo', 'p11'],
+      ['Đại chiến Làng Lá', 'p11'],
+      ['Đại Chiến Làng Lá', 'p11'],
+      ['Boss Bang hội', 'p11'],
+      ['Đại chiến Bang hội', 'p11'],
+      ['Thuyền kho báu', 'p12'],
+      ['Đại Hải Trình', 'p12'],
+      ['Nhẫn Giới Đại Chiến', 'p12'],
+      ['Đại chiến Nhẫn giả', 'p12'],
+      ['Tháp Thất Lạc', 'p12'],
+      ['Nông trại', 'p12'],
+      ['Mèo thần tài', 'p12'],
+      ['Mèo may mắn', 'p12'],
+      ['Bí cảnh Lục Đạo', 'p12'],
+      ['Hành trình Nhẫn giả', 'p12'],
+      ['Con đường Hokage', 'p12'],
+      ['Đấu liên máy chủ', 'p12'],
+      ['Đấu trường', 'p12'],
+      ['Shop Sự Kiện', 'p26'],
+      ['Shop Thiên Địa', 'p27'],
+      ['Shop Nguyên liệu', 'p28'],
+      ['Shop Mỹ Thực', 'p29'],
+      ['Shop Chiêu Mộ', 'p35'],
+      ['Duo Builder', 'p40b']
+    ];
+    const placeholders = [];
+    for (const [label, pid] of EVENT_LINKS) {
+      const safe = label.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      const re = new RegExp(`(?<![\\p{L}\\p{N}])(${safe})(?![\\p{L}\\p{N}])`, 'giu');
+      html = html.replace(re, (m) => {
+        const idx = placeholders.length;
+        placeholders.push(`<a class="nw-bot-inline-link" href="${esc(wikiHref(pid))}" title="Mở trang hướng dẫn">${m} ↗</a>`);
+        return `\u0000BL${idx}\u0000`;
+      });
+    }
+    return html.replace(/\u0000BL(\d+)\u0000/g, (_, i) => placeholders[Number(i)] || '');
   }
 
   function loadHistory() {

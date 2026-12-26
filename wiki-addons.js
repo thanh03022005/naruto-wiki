@@ -2,20 +2,20 @@
   'use strict';
 
   const GOLD_EVENTS = [
-    { name: 'Điểm Đấu trường', windows: [[0, 0, 23, 55]], timeText: '00:00 – 23:55', reward: 'Danh vọng (tối đa 36.000/ngày + 3.000 khi hạ hết bảng)' },
-    { name: 'Đại chiến Bang hội (Lv.35+)', windows: [[0, 15, 0, 45]], timeText: '00:15 – 00:45', reward: 'Hộp quà (Bạc, Bí thuật, Danh vọng) + BXH tuần' },
-    { name: 'Đại Chiến Làng Lá', windows: [[1, 0, 1, 30], [14, 0, 14, 30], [17, 0, 17, 30]], timeText: '01:00 · 14:00 · 17:00', reward: 'Konoha vs Akatsuki (bảng Lv.30–49 & Lv.50+)' },
-    { name: 'Boss Akatsuki (Konan / Pain)', windows: [[6, 0, 6, 30]], timeText: '06:00', reward: 'EXP + Danh vọng theo sát thương gây ra' },
-    { name: 'Boss Akatsuki (Itachi / Kisame)', windows: [[8, 0, 8, 30], [21, 0, 21, 30]], timeText: '08:00 · 21:00', reward: 'EXP + Danh vọng theo sát thương gây ra' },
-    { name: 'Hoang mạc Lục Đạo', windows: [[10, 0, 10, 30], [13, 0, 13, 30], [16, 0, 16, 30], [22, 0, 22, 30]], timeText: '10:00 · 13:00 · 16:00 · 22:00', reward: 'Điểm biến thân, Điểm kỹ năng, Danh vọng, Thiên địa ngọc bài' },
-    { name: 'Nhẫn Giới Đại Chiến (x5)', windows: [[10, 0, 12, 0], [15, 0, 17, 0]], timeText: '10:00–12:00 · 15:00–17:00', reward: 'Tinh túy lục đạo, Tinh túy vĩ thú, Quyển nâng cấp, Điểm kỹ năng' },
-    { name: 'Boss Akatsuki (Deidara / Sasori)', windows: [[11, 0, 11, 30]], timeText: '11:00', reward: 'EXP + Danh vọng theo sát thương gây ra' },
-    { name: 'Uchiha Phản Tộc', windows: [[12, 0, 12, 30], [18, 30, 19, 0]], timeText: '12:00–12:30 · 18:30–19:00', reward: 'Mảnh Susanoo, Tinh Thể Susanoo, TTLĐ, TTVT (cả khi thua)' },
-    { name: 'Thuyền kho báu (x3)', windows: [[15, 0, 16, 0], [21, 0, 22, 0]], timeText: '15:00–16:00 · 21:00–22:00', reward: 'Bạc & Danh vọng x3 (Vàng đi route 4, Tím đi route 5)' },
-    { name: 'Boss Akatsuki (Kakuzu / Hidan)', windows: [[18, 0, 18, 30]], timeText: '18:00', reward: 'EXP + Danh vọng theo sát thương gây ra' },
-    { name: 'Boss Bang hội (Lv.30+)', windows: [[19, 0, 20, 30]], timeText: '19:00–20:30', reward: 'Dấu ấn hiến tế, Bạc, Bí thuật, DV (cần ở bang ≥ 48h)' },
-    { name: 'Nhẫn Giới Đại Chiến (x8)', windows: [[20, 0, 22, 0]], timeText: '20:00–22:00', reward: 'Quà chiếm Nhẫn giới x8 (tối đa 4 tiếng/lần)' },
-    { name: 'Boss Akatsuki (Zetsu / Tobi)', windows: [[23, 0, 23, 30]], timeText: '23:00', reward: 'EXP + Danh vọng theo sát thương gây ra' }
+    { name: 'Điểm Đấu trường', windows: [[0, 0, 23, 55]], timeText: '00:00 – 23:55', reward: 'Danh vọng (tối đa 36.000/ngày + 3.000 khi hạ hết bảng)', pid: 'p12' },
+    { name: 'Đại chiến Bang hội (Lv.35+)', windows: [[0, 15, 0, 45]], timeText: '00:15 – 00:45', reward: 'Hộp quà (Bạc, Bí thuật, Danh vọng) + BXH tuần', pid: 'p12' },
+    { name: 'Đại Chiến Làng Lá', windows: [[1, 0, 1, 30], [14, 0, 14, 30], [17, 0, 17, 30]], timeText: '01:00 · 14:00 · 17:00', reward: 'Konoha vs Akatsuki (bảng Lv.30–49 & Lv.50+)', pid: 'p10b' },
+    { name: 'Boss Akatsuki (Konan / Pain)', windows: [[6, 0, 6, 30]], timeText: '06:00', reward: 'EXP + Danh vọng theo sát thương gây ra', pid: 'p12' },
+    { name: 'Boss Akatsuki (Itachi / Kisame)', windows: [[8, 0, 8, 30], [21, 0, 21, 30]], timeText: '08:00 · 21:00', reward: 'EXP + Danh vọng theo sát thương gây ra', pid: 'p12' },
+    { name: 'Hoang mạc Lục Đạo', windows: [[10, 0, 10, 30], [13, 0, 13, 30], [16, 0, 16, 30], [22, 0, 22, 30]], timeText: '10:00 · 13:00 · 16:00 · 22:00', reward: 'Điểm biến thân, Điểm kỹ năng, Danh vọng, Thiên địa ngọc bài', pid: 'p12' },
+    { name: 'Nhẫn Giới Đại Chiến (x5)', windows: [[10, 0, 12, 0], [15, 0, 17, 0]], timeText: '10:00–12:00 · 15:00–17:00', reward: 'Tinh túy lục đạo, Tinh túy vĩ thú, Quyển nâng cấp, Điểm kỹ năng', pid: 'p12' },
+    { name: 'Boss Akatsuki (Deidara / Sasori)', windows: [[11, 0, 11, 30]], timeText: '11:00', reward: 'EXP + Danh vọng theo sát thương gây ra', pid: 'p12' },
+    { name: 'Uchiha Phản Tộc', windows: [[12, 0, 12, 30], [18, 30, 19, 0]], timeText: '12:00–12:30 · 18:30–19:00', reward: 'Mảnh Susanoo, Tinh Thể Susanoo, TTLĐ, TTVT (cả khi thua)', anchor: 'addon-uchiha-detail' },
+    { name: 'Thuyền kho báu (x3)', windows: [[15, 0, 16, 0], [21, 0, 22, 0]], timeText: '15:00–16:00 · 21:00–22:00', reward: 'Bạc & Danh vọng x3 (Vàng đi route 4, Tím đi route 5)', pid: 'p12' },
+    { name: 'Boss Akatsuki (Kakuzu / Hidan)', windows: [[18, 0, 18, 30]], timeText: '18:00', reward: 'EXP + Danh vọng theo sát thương gây ra', pid: 'p12' },
+    { name: 'Boss Bang hội (Lv.30+)', windows: [[19, 0, 20, 30]], timeText: '19:00–20:30', reward: 'Dấu ấn hiến tế, Bạc, Bí thuật, DV (cần ở bang ≥ 48h)', pid: 'p12' },
+    { name: 'Nhẫn Giới Đại Chiến (x8)', windows: [[20, 0, 22, 0]], timeText: '20:00–22:00', reward: 'Quà chiếm Nhẫn giới x8 (tối đa 4 tiếng/lần)', pid: 'p12' },
+    { name: 'Boss Akatsuki (Zetsu / Tobi)', windows: [[23, 0, 23, 30]], timeText: '23:00', reward: 'EXP + Danh vọng theo sát thương gây ra', pid: 'p12' }
   ];
 
   const DAILY_TASKS = [
@@ -236,8 +236,11 @@
                 <tbody>
                   ${GOLD_EVENTS.map(ev => {
                     const st = getEventState(ev, vn);
+                    const navBtn = ev.anchor
+                      ? `<button type="button" class="wiki-inline-partner" data-scroll="${esc(ev.anchor)}">${esc(ev.name)} ↓</button>`
+                      : (ev.pid ? `<button type="button" class="wiki-inline-partner" data-jump="${esc(ev.pid)}">${esc(ev.name)} ↗</button>` : `<strong>${linkifyPartnerNamesHtml(esc(ev.name))}</strong>`);
                     return `<tr>
-                      <td><strong>${linkifyPartnerNamesHtml(esc(ev.name))}</strong></td>
+                      <td>${navBtn}</td>
                       <td><code>${esc(ev.timeText)}</code></td>
                       <td><span class="badge ${st.cls}">${esc(st.text)}</span></td>
                       <td>${esc(ev.reward)}</td>
@@ -256,7 +259,7 @@
                   </label>`).join('')}
               </div>
             </div>
-            <div class="w-callout" style="margin-top:12px">
+            <div class="w-callout" id="addon-uchiha-detail" style="margin-top:12px">
               <strong>⚔️ Chi tiết Event Uchiha Phản Tộc (Cấp 30+ · 12:00–12:30 &amp; 18:30–19:00 · 30 phút/đợt):</strong><br/>
               • Cả máy chủ giữ <strong>3 cổng làng</strong> (bảng 3 cổng ở góc phải có nút <em>Đến</em>). Hạ quái đánh cổng (1 đấu 1) rồi hạ lần lượt 3 boss: <strong>Obito → Madara → Madara Lục Đạo</strong> trước phút 30. <strong>1 cổng sập là cả máy chủ thua.</strong><br/>
               • Thua trận cá nhân bị suy yếu một lúc hoặc hồi sinh ngay. Sau mỗi trận nhận Bạc, Bí thuật, Danh vọng theo sát thương gây ra; cuối đợt (kể cả khi thua) nhận Hộp quà gồm <strong>Mảnh Susanoo, Tinh Thể Susanoo, Tinh túy lục đạo, Tinh túy vĩ thú</strong>.<br/>
@@ -708,6 +711,11 @@
     const { esc, alignNumericTableCells, matchesQueryWithAliases } = h;
 
     if (slug === 'thông-tin-cơ-bản/tips-chơi-game') {
+      art.querySelectorAll('[data-scroll]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.getElementById(btn.dataset.scroll)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+      });
       art.querySelectorAll('.addon-daily-cb').forEach(cb => {
         cb.addEventListener('change', () => {
           const dateKey = cb.dataset.ddate;
