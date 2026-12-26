@@ -134,7 +134,7 @@
       ]
     },
     {
-      re: /(build dong hanh|mix do|luc dao|gama|manda|katsuyu|set do)/,
+      re: /(build dong hanh|mix do|gama|manda|katsuyu|set do)|((?!.*tinh tuy).*luc dao)/,
       text: 'Tóm tắt nhanh **Trang bị Lục Đạo** (đeo 1 món là kích hiệu ứng):\n• **Lv 50:** Gama (+15% ST kỹ năng), Manda (rút 2% máu hiện tại — hợp boss), Katsuyu (+15% ST chí mạng).\n• **Lv 90:** Thể 9x (+15% choáng), Nhẫn 9x (+15% ST gây ra), Ảo 9x (hút máu theo liên kích).\n• **Lv 100:** 7 thanh Thất Kiếm.',
       links: [
         { label: '⚔️ Mở Build Đồng hành', href: wikiHref('p40') },
