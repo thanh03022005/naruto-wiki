@@ -1,5 +1,5 @@
 /* Service Worker cho Naruto Wiki — hỗ trợ mở nhanh & offline cơ bản */
-const CACHE_NAME = 'naruto-wiki-v3';
+const CACHE_NAME = 'naruto-wiki-v5';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -11,6 +11,8 @@ const CORE_ASSETS = [
   './config.js',
   './guides.js',
   './quests-data.js',
+  './wiki-shops-data.js',
+  './wiki-addons.js',
   './sync.js',
   './app.js',
   './videos.js',
@@ -44,13 +46,18 @@ self.addEventListener('fetch', (event) => {
   // Chỉ cache tài nguyên cùng origin (không can thiệp Supabase / YouTube / Google Fonts)
   if (url.origin !== self.location.origin) return;
 
-  // HTML: ưu tiên mạng (để nhận bản cập nhật mới), fallback cache khi offline
-  if (req.mode === 'navigate' || req.headers.get('accept')?.includes('text/html')) {
+  // HTML, JS, CSS: ưu tiên mạng (để nhận bản cập nhật mới ngay), fallback cache khi offline
+  const isCodeOrDoc = req.mode === 'navigate'
+    || req.headers.get('accept')?.includes('text/html')
+    || /\.(js|css)(\?|$)/i.test(url.pathname);
+  if (isCodeOrDoc) {
     event.respondWith(
       fetch(req)
         .then((res) => {
-          const clone = res.clone();
-          caches.open(CACHE_NAME).then((cache) => cache.put(req, clone));
+          if (res && res.ok) {
+            const clone = res.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put(req, clone));
+          }
           return res;
         })
         .catch(() => caches.match(req).then((hit) => hit || caches.match('./index.html')))
@@ -58,7 +65,7 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Tài nguyên tĩnh (CSS/JS/ảnh): trả từ cache trước, cập nhật ngầm ở background
+  // Hình ảnh & tài nguyên tĩnh khác: trả từ cache trước, cập nhật ngầm ở background
   event.respondWith(
     caches.match(req).then((cached) => {
       const fetchPromise = fetch(req)
