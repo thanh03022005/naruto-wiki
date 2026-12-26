@@ -1890,14 +1890,40 @@ mark.wiki-hl {
   gap: 8px;
 }
 .ashop-thumb {
-  width: 58px;
-  height: 58px;
-  border-radius: 8px;
+  width: 64px;
+  height: 64px;
+  border-radius: 9px;
   border: 1px solid var(--border);
-  object-fit: cover;
+  object-fit: contain;
+  padding: 4px;
   background: var(--bg);
   flex-shrink: 0;
   cursor: zoom-in;
+  transition: transform 0.15s, border-color 0.15s;
+}
+.ashop-thumb:hover {
+  transform: scale(1.08);
+  border-color: var(--gold, #eab308);
+}
+.ashop-thumb-empty {
+  width: 64px;
+  height: 64px;
+  border-radius: 9px;
+  border: 1px dashed var(--border);
+  background: var(--bg);
+  color: var(--text-3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 18px;
+  flex-shrink: 0;
+}
+.ashop-idx {
+  font-size: 11px;
+  font-family: var(--font-mono);
+  color: var(--text-3);
+  margin-right: 4px;
 }
 .ashop-title-wrap {
   flex: 1;

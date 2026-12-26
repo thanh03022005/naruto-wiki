@@ -876,6 +876,17 @@
     if (slug === 'shop') {
       return SHOP_TABS.map(t => `${t.label} ${t.currency} ${t.items.map(i => i.join(' ')).join(' ')}`).join(' ');
     }
+    if (slug === 'shop/shop-sự-kiện' || slug === 'shop/shop-thiên-địa-ngọc-bài' || slug === 'shop/shop-nb-lễ-kim' || slug === 'shop/shop-điểm-mỹ-thực') {
+      const live = window.WIKI_SHOPS_LIVE || {};
+      const pool = slug === 'shop/shop-sự-kiện'
+        ? [...(live.suKien || []), ...(live.vip6 || [])]
+        : slug === 'shop/shop-thiên-địa-ngọc-bài'
+          ? (live.thienDia || [])
+          : slug === 'shop/shop-nb-lễ-kim'
+            ? [...(live.nguyenLieu || []), ...(live.boTro || []), ...(live.boTroVip || [])]
+            : (live.trangBi || []);
+      return pool.map(it => `${it.name} ${it.price} ${it.desc || ''}`).join(' ');
+    }
     if (slug === 'thông-tin-cơ-bản/tips-chơi-game') {
       return `${GOLD_EVENTS.map(e => `${e.name} ${e.timeText} ${e.reward}`).join(' ')} Manh Susanoo Itachi Indra Thuc tinh Susanoo 3 cong lang`;
     }
@@ -1263,11 +1274,7 @@
   function renderGeneralShopPage(art, page, prev, next, cat, catHubPage, h) {
     const { PAGES, esc, norm, safeUrl, selectPage, openLightbox, findPageIdBySlug, setLbImages, setMediaTab } = h;
     const slug = page.slug;
-    const lbImages = (page.imgs || []).map((im, i) => ({
-      src: safeUrl(typeof im === 'string' ? im : im.src),
-      alt: (typeof im === 'object' && im.alt) ? im.alt : `${page.title} — ảnh ${i + 1}`
-    })).filter(x => x.src);
-    setLbImages(lbImages);
+    const live = window.WIKI_SHOPS_LIVE || {};
 
     const sSk = findPageIdBySlug('shop-sự-kiện');
     const sTd = findPageIdBySlug('shop-thiên-địa-ngọc-bài');
@@ -1276,59 +1283,59 @@
     const s50 = findPageIdBySlug('shop-lvl-50-đồ-lục-đạo');
     const sCm = findPageIdBySlug('shop-chiêu-mộ');
 
-    let items = [];
-    let cats = [];
-    if (slug === 'shop/shop-sự-kiện' || slug === 'shop/shop-thiên-địa-ngọc-bài') {
-      items = parseSimpleShopBlocks(page, safeUrl).items;
-      if (slug === 'shop/shop-sự-kiện') {
-        cats = [
-          { id: 'all', label: `Tất cả (${items.length})` },
-          { id: 'pack', label: 'Xu / Gói SK / Buff' },
-          { id: 'mat', label: 'Nguyên liệu / Cuộn / Ngọc' },
-          { id: 'exp', label: 'EXP / Bồi dưỡng / Đá' },
-          { id: 'partner', label: 'Thẻ ĐH / Khế ước / Pet' }
-        ];
-      }
-    } else if (slug === 'shop/shop-nb-lễ-kim') {
-      const nlTab = SHOP_TABS.find(t => t.id === 'nguyenlieu');
-      const btTab = SHOP_TABS.find(t => t.id === 'botro');
-      items = [
-        ...(nlTab?.items || []).map(r => ({ name: r[0], price: r[1], desc: [r[2]], img: null, cat: 'nl' })),
-        ...(btTab?.items || []).map(r => ({ name: r[0], price: r[1], desc: [r[2]], img: null, cat: 'bt' }))
+    let tabDefs = [];
+    if (slug === 'shop/shop-sự-kiện') {
+      tabDefs = [
+        { id: 'suKien', label: `Sự kiện (${(live.suKien || []).length})`, items: live.suKien || [] },
+        { id: 'vip6', label: `VIP6 (${(live.vip6 || []).length})`, items: live.vip6 || [] }
       ];
-      cats = [
-        { id: 'all', label: `Tất cả (${items.length})` },
-        { id: 'nl', label: `Nguyên liệu (${nlTab?.items?.length || 0})` },
-        { id: 'bt', label: `Bổ trợ — 5.000 LK (${btTab?.items?.length || 0})` }
+    } else if (slug === 'shop/shop-thiên-địa-ngọc-bài') {
+      tabDefs = [
+        { id: 'thienDia', label: `Thiên Địa (${(live.thienDia || []).length})`, items: live.thienDia || [] }
+      ];
+    } else if (slug === 'shop/shop-nb-lễ-kim') {
+      tabDefs = [
+        { id: 'nguyenLieu', label: `Nguyên liệu (${(live.nguyenLieu || []).length})`, items: live.nguyenLieu || [] },
+        { id: 'boTro', label: `Bổ trợ — 5.000 LK (${(live.boTro || []).length})`, items: live.boTro || [] },
+        { id: 'boTroVip', label: `Bổ trợ VIP (${(live.boTroVip || []).length})`, items: live.boTroVip || [] }
       ];
     } else if (slug === 'shop/shop-điểm-mỹ-thực') {
-      const tbTab = SHOP_TABS.find(t => t.id === 'trangbi');
-      items = (tbTab?.items || []).map(r => ({ name: r[0], price: r[1], desc: [r[2]], img: null, cat: 'all' }));
+      const fame = live.arenaFame || {};
+      const fameAll = [...(fame['LV. 60'] || []), ...(fame['LV. 80'] || []), ...(fame['LV. 100'] || []), ...(fame['LV. 120'] || [])];
+      tabDefs = [
+        { id: 'trangBi', label: `Trang bị — Điểm Nhẫn Giả (${(live.trangBi || []).length})`, items: live.trangBi || [] },
+        { id: 'fame', label: `Đấu trường Danh vọng Lv.60–120 (${fameAll.length})`, items: fameAll }
+      ];
     }
 
-    let activeCat = 'all';
+    if (!tabDefs.length || !tabDefs.some(t => t.items.length)) {
+      tabDefs = [{ id: 'fallback', label: page.title, items: parseSimpleShopBlocks(page, safeUrl).items.map((it, i) => ({ index: i, name: it.name, price: it.price, icon: it.img?.src || null, desc: it.desc.join(' · ') })) }];
+    }
+
+    let activeTabId = tabDefs[0].id;
     let q = '';
 
     const draw = () => {
+      const curTab = tabDefs.find(t => t.id === activeTabId) || tabDefs[0];
       const qNorm = norm(q.trim());
-      const visible = items.filter(it => {
-        if (activeCat !== 'all' && it.cat !== activeCat) return false;
+      const visible = curTab.items.filter(it => {
         if (!qNorm) return true;
-        const hay = norm(`${it.name} ${it.price} ${it.desc.join(' ')}`);
+        const hay = norm(`${it.name} ${it.price} ${it.desc || ''}`);
         return qNorm.split(/\s+/).every(t => hay.includes(t));
       });
 
-      const refImgsHtml = ((slug === 'shop/shop-nb-lễ-kim' || slug === 'shop/shop-điểm-mỹ-thực') && lbImages.length) ? `
-        <div class="ashop-set-gallery" style="margin-bottom:12px">
-          <div class="ashop-set-gallery-title">🖼 Ảnh tham khảo trong game (${lbImages.length}) — bấm để phóng to</div>
-          <div class="ashop-set-gallery-row">
-            ${lbImages.map((im, i) => `
-              <div class="ashop-img-box" data-lbidx="${i}" title="Bấm để phóng to">
-                <span>Ảnh #${i + 1}</span>
-                <img src="${esc(im.src)}" alt="${esc(im.alt)}" loading="lazy" />
-              </div>`).join('')}
-          </div>
-        </div>` : '';
+      const lbList = [];
+      const idxToLb = new Map();
+      visible.forEach((it) => {
+        if (it.icon) {
+          const lbIdx = lbList.length;
+          lbList.push({ src: safeUrl(it.icon), alt: `#${(it.index ?? 0) + 1} ${it.name} — ${it.price}` });
+          idxToLb.set(it.index, lbIdx);
+        }
+      });
+      setLbImages(lbList);
+
+      const oldImgCount = (page.imgs || []).length;
 
       art.innerHTML = `
         <div class="wiki-doc-layout no-rail">
@@ -1351,40 +1358,43 @@
             </header>
 
             <div class="wiki-media-tabs" id="wikiMediaTabs">
-              <button type="button" class="tab active" data-mtab="all">Giao diện Thẻ (Gọn)</button>
-              <button type="button" class="tab" data-mtab="text">Nguyên văn</button>
-              ${lbImages.length ? `<button type="button" class="tab" data-mtab="imgs">Thư viện ảnh <span class="tab-count">${lbImages.length}</span></button>` : ''}
+              <button type="button" class="tab active" data-mtab="all">Dữ liệu &amp; Icon mới (Chuẩn game)</button>
+              <button type="button" class="tab" data-mtab="text">Nguyên văn cũ</button>
+              ${oldImgCount ? `<button type="button" class="tab" data-mtab="imgs">Ảnh cũ <span class="tab-count">${oldImgCount}</span></button>` : ''}
             </div>
-
-            ${refImgsHtml}
 
             <div class="char-filter-bar" style="margin-bottom:12px">
               <div class="char-filter-top">
-                <input type="search" class="char-filter-input" id="gshopSearch" placeholder="Tìm nhanh vật phẩm, giá hoặc công dụng (VD: Cuộn SS, Lệnh, Bình vũ khí, EXP)..." value="${esc(q)}" autocomplete="off" />
-                <span class="char-filter-count">${visible.length}/${items.length} món</span>
+                <input type="search" class="char-filter-input" id="gshopSearch" placeholder="Tìm nhanh tên vật phẩm, giá hoặc công dụng (VD: Cuộn SS, Lệnh, Bình vũ khí, EXP)..." value="${esc(q)}" autocomplete="off" />
+                <span class="char-filter-count">${visible.length}/${curTab.items.length} món · Thứ tự chuẩn trong game</span>
               </div>
-              ${cats.length > 1 ? `
+              ${tabDefs.length > 1 ? `
                 <div class="char-filter-chips" id="gshopCatChips">
-                  <span class="char-filter-label">Nhóm:</span>
-                  ${cats.map(c => `<button type="button" class="chip ${activeCat === c.id ? 'active' : ''}" data-gcat="${esc(c.id)}">${esc(c.label)}</button>`).join('')}
+                  <span class="char-filter-label">Tab Shop:</span>
+                  ${tabDefs.map(t => `<button type="button" class="chip ${activeTabId === t.id ? 'active' : ''}" data-gcat="${esc(t.id)}">${esc(t.label)}</button>`).join('')}
                 </div>` : ''}
             </div>
 
             ${visible.length ? `
               <div class="ashop-grid">
-                ${visible.map(it => `
+                ${visible.map(it => {
+                  const lbIdx = idxToLb.get(it.index);
+                  return `
                   <article class="ashop-card">
                     <div class="ashop-head">
-                      ${it.img ? `<img class="ashop-thumb" src="${esc(it.img.src)}" alt="${esc(it.name)}" data-lbidx="${it.img.lbIdx}" loading="lazy" title="Bấm để phóng to" />` : ''}
+                      ${it.icon
+                        ? `<img class="ashop-thumb" src="${esc(safeUrl(it.icon))}" alt="${esc(it.name)}" data-lbidx="${lbIdx}" loading="lazy" title="Bấm để phóng to" />`
+                        : `<div class="ashop-thumb-empty" title="Chưa có icon trên bản beta">?</div>`}
                       <div class="ashop-title-wrap">
-                        <h4>${esc(it.name)}</h4>
+                        <h4><span class="ashop-idx">#${(it.index ?? 0) + 1}</span>${esc(it.name)}</h4>
                         <div class="ashop-meta">
                           ${it.price ? `<span class="badge badge-edited">💰 ${esc(it.price)}</span>` : ''}
                         </div>
                       </div>
                     </div>
-                    ${it.desc.length ? `<div class="ashop-stats">${it.desc.map(d => `<div>• ${esc(d)}</div>`).join('')}</div>` : ''}
-                  </article>`).join('')}
+                    ${it.desc ? `<div class="ashop-stats">${esc(it.desc)}</div>` : ''}
+                  </article>`;
+                }).join('')}
               </div>` : '<div class="fb-empty">Không tìm thấy vật phẩm nào khớp từ khóa.</div>'}
 
             <div class="wiki-pager">
@@ -1404,7 +1414,7 @@
       art.querySelector('#gshopCatChips')?.addEventListener('click', e => {
         const btn = e.target.closest('[data-gcat]');
         if (!btn) return;
-        activeCat = btn.dataset.gcat;
+        activeTabId = btn.dataset.gcat;
         draw();
       });
       art.querySelector('#gshopSearch')?.addEventListener('input', e => {
