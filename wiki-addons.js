@@ -1439,12 +1439,41 @@
 
   function renderGemsPage(art, page, prev, next, cat, catHubPage, h) {
     const { PAGES, esc, norm, safeUrl, selectPage, openLightbox, setLbImages, setMediaTab, alignNumericTableCells } = h;
+    const NEW_GEM_ICONS = [
+      { id: '160000', name: 'Đá công hệ phái', tag: 'Công HP', note: 'Thể / Nhẫn / Ảo thuật (+11 → +300)' },
+      { id: '160100', name: 'Đá công kỹ năng', tag: 'Công KN', note: 'Công tuyệt kỹ (+25 → +300)' },
+      { id: '160200', name: 'Đá phòng hệ phái', tag: 'Phòng HP', note: 'Phòng Thể / Nhẫn / Ảo (+11 → +300)' },
+      { id: '160300', name: 'Đá phòng kỹ năng', tag: 'Phòng KN', note: 'Phòng tuyệt kỹ (+11 → +300)' },
+      { id: '160400', name: 'Đá máu', tag: 'Sinh lực', note: 'HP (+160 → +3.600)' },
+      { id: '160600', name: 'Đá dẻo', tag: 'Dẻo dai', note: 'Dẻo dai (+6 → +238)' },
+      { id: '160700', name: 'Đá chính xác', tag: 'Chính xác', note: 'Chính xác (+6 → +238)' },
+      { id: '160900', name: 'Đá phá kích', tag: 'Phá kích', note: 'Phá kích (+6 → +238)' },
+      { id: '161100', name: 'Đá chakra', tag: 'Chakra', note: 'Chakra (+1 → +16)' },
+      { id: '161200', name: 'Đá tốc', tag: 'Tốc độ', note: 'Tốc độ (+15 → +210)' },
+      { id: '161300', name: 'Đá né', tag: 'Né đòn', note: 'Né đòn (+6 → +238)' },
+      { id: '161400', name: 'Đá bạo kích', tag: 'Bạo kích', note: 'Bạo kích (+6 → +238)' },
+      { id: '161500', name: 'Đá chống đỡ', tag: 'Chống đỡ', note: 'Chống đỡ (+6 → +238)' },
+      { id: '161600', name: 'Đá quý Kháng', tag: 'Kháng KC', note: 'Kháng khống chế (+100 → +1.000)' },
+      { id: '161700', name: 'Đá bị động', tag: 'Bị động', note: 'Tăng sát thương bị động (+2% → +6%)' },
+      { id: '161800', name: 'Đá quý Tam Lực (Lv.1)', tag: 'Mới • Tất sát', note: 'Tăng Tất sát (+20 ở Lv.1)' },
+      { id: '161811', name: 'Đá quý Tam Lực (Lv.12)', tag: 'Mới • Lv.12', note: 'Phiên bản cấp 12' },
+      { id: '161900', name: 'Đá quý Tứ Phong Ấn (Lv.1)', tag: 'Mới • Giảm ST', note: 'Giảm sát thương phải nhận (+11 ở Lv.1)' },
+      { id: '161911', name: 'Đá quý Tứ Phong Ấn (Lv.12)', tag: 'Mới • Lv.12', note: 'Phiên bản cấp 12' }
+    ];
+
     const lbImages = (page.imgs || []).map((im, i) => ({
       src: safeUrl(typeof im === 'string' ? im : im.src),
       alt: (typeof im === 'object' && im.alt) ? im.alt : `${page.title} — ảnh ${i + 1}`
     })).filter(x => x.src);
-    setLbImages(lbImages);
     const srcToLb = new Map(lbImages.map((im, i) => [im.src, i]));
+    for (const g of NEW_GEM_ICONS) {
+      const src = `images/wiki/gem-icons/${g.id}.png`;
+      if (!srcToLb.has(src)) {
+        srcToLb.set(src, lbImages.length);
+        lbImages.push({ src, alt: `${g.name} — ${g.note}` });
+      }
+    }
+    setLbImages(lbImages);
 
     // Parse gem items where each IMG precedes its gem title
     const gemCards = [];
@@ -1514,6 +1543,31 @@
           </div>
 
           ${addonTableHtml}
+
+          <section class="wiki-sec-card" style="margin-top:14px">
+            <div class="wiki-sec-card-head">
+              <h3><span class="wiki-sec-num">💎</span><span>Icon Đá Quý Chuẩn Game (17 Dòng — Kèm Tam Lực &amp; Tứ Phong Ấn)</span></h3>
+            </div>
+            <div class="wiki-sec-body">
+              <div class="ashop-grid">
+                ${NEW_GEM_ICONS.map(g => {
+                  const src = `images/wiki/gem-icons/${g.id}.png`;
+                  const lbIdx = srcToLb.has(src) ? srcToLb.get(src) : 0;
+                  return `
+                  <article class="ashop-card">
+                    <div class="ashop-head">
+                      <img class="ashop-thumb" src="${esc(src)}" alt="${esc(g.name)}" data-lbidx="${lbIdx}" loading="lazy" title="Bấm để phóng to" />
+                      <div class="ashop-title-wrap">
+                        <h4>${esc(g.name)}</h4>
+                        <div class="ashop-meta"><span class="badge">${esc(g.tag)}</span></div>
+                      </div>
+                    </div>
+                    <div class="ashop-stats"><div>• ${esc(g.note)}</div></div>
+                  </article>`;
+                }).join('')}
+              </div>
+            </div>
+          </section>
 
           <section class="wiki-sec-card" style="margin-top:14px">
             <div class="wiki-sec-card-head">

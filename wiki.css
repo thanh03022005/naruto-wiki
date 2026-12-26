@@ -1867,7 +1867,7 @@ mark.wiki-hl {
 }
 .ashop-img-box img {
   width: 100%;
-  max-height: 92px;
+  max-height: 175px;
   object-fit: contain;
   border-radius: 5px;
 }
@@ -1886,12 +1886,12 @@ mark.wiki-hl {
 }
 .ashop-set-gallery-row {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(145px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(185px, 1fr));
   gap: 8px;
 }
 .ashop-thumb {
-  width: 64px;
-  height: 64px;
+  width: 80px;
+  height: 80px;
   border-radius: 9px;
   border: 1px solid var(--border);
   object-fit: contain;
@@ -1906,8 +1906,8 @@ mark.wiki-hl {
   border-color: var(--gold, #eab308);
 }
 .ashop-thumb-empty {
-  width: 64px;
-  height: 64px;
+  width: 80px;
+  height: 80px;
   border-radius: 9px;
   border: 1px dashed var(--border);
   background: var(--bg);
