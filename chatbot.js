@@ -102,6 +102,7 @@
 
     let bestFaq = null;
     let bestScore = 0;
+    let secondScore = 0;
     for (let idx = 1; idx < QUICK_FAQS.length; idx++) {
       const faq = QUICK_FAQS[idx];
       if (faq.isJoke) continue;
@@ -129,13 +130,15 @@
           matchedDistinct++;
         }
       }
-      // Require at least 2 distinct topic hits (or 1 strong long hit >= 5 chars)
-      if ((matchedDistinct >= 2 || score >= 8) && score > bestScore) {
+      if (matchedDistinct >= 2 && score > bestScore) {
+        secondScore = bestScore;
         bestScore = score;
         bestFaq = faq;
+      } else if (matchedDistinct >= 2 && score > secondScore) {
+        secondScore = score;
       }
     }
-    return bestScore >= 9 ? bestFaq : null;
+    return (bestScore >= 14 && (bestScore - secondScore) >= 3) ? bestFaq : null;
   }
 
   function norm(str) {
@@ -581,9 +584,10 @@
       }
     }
 
-    // 1b. Semantic + fuzzy typo match across all FAQ topics
+    // 1b. Semantic + fuzzy typo match across all FAQ topics (still logged as uncertain)
     const semanticFaq = findBestFaqSemantic(qNorm, qIntent);
     if (semanticFaq) {
+      logQuestionToSupabase(query, 'semantic_guess');
       return { text: semanticFaq.text, links: semanticFaq.links };
     }
 
@@ -643,7 +647,7 @@
     const top = results.slice(0, 3);
 
     if (top.length) {
-      if (top[0].score < 16) logQuestionToSupabase(query, 'weak_search');
+      if (top[0].score < 24) logQuestionToSupabase(query, 'weak_search');
       const lines = top.map((r, i) => `${i + 1}. **${r.title}**\n   ${r.snippet || 'Mở trang để xem chi tiết.'}`);
       return {
         text: `Mình tìm được ${results.length} mục liên quan tới "${query}":\n\n${lines.join('\n\n')}`,

@@ -38,8 +38,13 @@ async function main() {
     counts.get(key).count++;
   }
 
+  const TAGS = {
+    unanswered: '❌ Chưa trả lời được',
+    weak_search: '⚠️ Kết quả yếu',
+    semantic_guess: '🤔 Bot đoán'
+  };
   const lines = [...counts.values()].map((item, i) => {
-    const tag = item.type === 'unanswered' ? '❌ Chưa trả lời được' : '⚠️ Trả lời yếu';
+    const tag = TAGS[item.type] || '⚠️ Không chắc chắn';
     const rep = item.count > 1 ? ` **(×${item.count})**` : '';
     return `${i + 1}. \`${item.text}\`${rep} — *${tag}*`;
   });
