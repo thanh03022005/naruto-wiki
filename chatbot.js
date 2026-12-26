@@ -364,6 +364,14 @@
       ]
     },
     {
+      re: /(daddy|bo cua sv|bo cua sever|bo cua server|ca sv goi|ca sever goi|ca server goi|lam bo|kabuking)/,
+      text: '😎 Câu này thì **bố *éo biết**! Nhưng có một chân lý bất biến: **bố của server chỉ có 1, đó là Kabuking** 👑',
+      links: [
+        { label: '⚔️ Build Đồng hành', href: wikiHref('p40') },
+        { label: '🏆 Tier List', href: wikiHref('p40c') }
+      ]
+    },
+    {
       re: /(checklist|nhiem vu|phan thuong|chua lam|con thieu)/,
       text: 'Trên trang **Nhiệm vụ (quests.html)**, bạn có thể tick hoàn thành từng nhiệm vụ, xem % tiến độ, bấm **✓ Xong mục đang lọc**, và mở **Tổng hợp phần thưởng → Còn thiếu (chưa làm)**.',
       links: [
@@ -550,7 +558,7 @@
       ? 'Thử dùng từ khóa ngắn hơn (ví dụ: `jin9`, `đá quý`, `pet`, `manda`, `thất kiếm`, `code`).'
       : 'Gợi ý: ở trang **Wiki (`index.html`)**, mình có thể tra sâu toàn bộ 45 trang hướng dẫn!';
     return {
-      text: `Mình chưa tìm thấy thông tin khớp rõ cho **"${query}"**.\n${hint}`,
+      text: `🤔 Câu **"${query}"** này khó quá, **bố *éo biết** luôn á! (Nhớ là **bố của server chỉ có 1, đó là Kabuking** 😎).\n${hint}`,
       links: fallbackLinks
     };
   }
