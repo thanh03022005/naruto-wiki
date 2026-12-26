@@ -3324,6 +3324,26 @@
       return;
     }
 
+    const REMADE_INFO_MAP = {
+      'thông-tin-cơ-bản/pet-linh-thú': 'renderPetPage',
+      'thông-tin-cơ-bản/cấm-thuật': 'renderSkillsKinjutsuPage',
+      'thông-tin-cơ-bản/kenkei': 'renderKenkeiPage',
+      'thông-tin-cơ-bản/8-môn': 'renderEightGatesPage',
+      'thông-tin-cơ-bản/item-cơ-bản-tác-vụ-cơ-bản-của-game': 'renderGearCraftPage',
+      'thông-tin-cơ-bản/how-to-cày': 'renderHowToFarmPage',
+      'thông-tin-cơ-bản/ashi': 'renderAshiTransformPage'
+    };
+    const remadeFn = REMADE_INFO_MAP[page.slug];
+    if (remadeFn && state.mediaTab === 'all' && window.WIKI_ADDONS?.[remadeFn]) {
+      if (tocObserver) tocObserver.disconnect();
+      window.WIKI_ADDONS[remadeFn](art, page, prev, next, cat, catHubPage, {
+        PAGES, esc, norm, safeUrl, selectPage, openLightbox,
+        setLbImages: (imgs) => { state.lbImages = imgs; },
+        setMediaTab: (mtab) => { state.mediaTab = mtab; renderArticle(); }
+      });
+      return;
+    }
+
     if (page.slug === 'phân-tích-đồng-hành/build-đồng-hành' && state.mediaTab === 'all') {
       renderBuildGuidePage(art, page, prev, next, cat, catHubPage);
       return;
@@ -3370,6 +3390,7 @@
 
     const hasCustomCardView = ARENA_SHOP_SLUGS.has(page.slug) || GENERAL_SHOP_SLUGS.has(page.slug)
       || page.slug === 'thông-tin-cơ-bản/đá-quý' || page.slug === 'thông-tin-cơ-bản/buffs-huy-hiệu'
+      || Boolean(REMADE_INFO_MAP[page.slug])
       || page.slug === 'phân-tích-đồng-hành/build-đồng-hành' || Boolean(analysisCharForPage);
     const tabsHtml = hasMediaTabs ? `
       <div class="wiki-media-tabs" id="wikiMediaTabs">

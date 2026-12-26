@@ -1833,5 +1833,441 @@
     });
   }
 
-  window.WIKI_ADDONS = { renderPageAddon, wirePageAddon, getSearchText, renderArenaShopPage, renderGeneralShopPage, renderGemsPage, renderBuffsPage };
+  function renderRemadePageShell(art, page, prev, next, cat, catHubPage, h, opts) {
+    const { PAGES, esc, safeUrl, selectPage, openLightbox, setLbImages, setMediaTab } = h;
+    const lbImages = (page.imgs || []).map((im, i) => ({
+      src: safeUrl(typeof im === 'string' ? im : im.src),
+      alt: (typeof im === 'object' && im.alt) ? im.alt : `${page.title} — ảnh ${i + 1}`
+    })).filter(x => x.src);
+    setLbImages(lbImages);
+
+    const galleryHtml = (opts.includeOldGallery !== false && lbImages.length) ? `
+      <section class="wiki-sec-card" style="margin-top:14px">
+        <div class="wiki-sec-card-head">
+          <h3><span class="wiki-sec-num">🖼️</span><span>${esc(opts.galleryTitle || 'Ảnh hướng dẫn chi tiết cũ')} (${lbImages.length})</span></h3>
+        </div>
+        <div class="wiki-sec-body">
+          <div class="ashop-set-gallery-row">
+            ${lbImages.map((im, i) => `
+              <div class="ashop-img-box" data-lbidx="${i}" title="Bấm để phóng to">
+                <span>Ảnh #${i + 1}</span>
+                <img src="${esc(im.src)}" alt="${esc(im.alt)}" loading="lazy" />
+              </div>`).join('')}
+          </div>
+        </div>
+      </section>` : '';
+
+    art.innerHTML = `
+      <div class="wiki-doc-layout no-rail">
+        <div class="wiki-doc-body">
+          <header class="wiki-art-head">
+            <div class="wiki-breadcrumb">
+              <button type="button" class="wiki-bc-btn" data-jump="${esc(PAGES[0].id)}">Trang chủ</button>
+              ${cat ? `<span>›</span>${catHubPage && catHubPage.id !== page.id ? `<button type="button" class="wiki-bc-btn" data-jump="${esc(catHubPage.id)}">${esc(cat.title)}</button>` : `<span>${esc(cat.title)}</span>`}` : ''}
+              <span>›</span><span>${esc(page.title)}</span>
+            </div>
+            <h2>${opts.icon || '📘'} ${esc(opts.title || page.title)}</h2>
+            ${opts.subtitle ? `<p class="wiki-art-sub">${esc(opts.subtitle)}</p>` : ''}
+            ${opts.quickActionsHtml || ''}
+          </header>
+
+          <div class="wiki-media-tabs" id="wikiMediaTabs">
+            <button type="button" class="tab active" data-mtab="all">Giao diện Thẻ &amp; Chi tiết</button>
+            <button type="button" class="tab" data-mtab="text">Nguyên văn cũ</button>
+            ${lbImages.length ? `<button type="button" class="tab" data-mtab="imgs">Thư viện ảnh <span class="tab-count">${lbImages.length}</span></button>` : ''}
+          </div>
+
+          ${opts.sectionsHtml || ''}
+          ${galleryHtml}
+
+          <div class="wiki-pager">
+            ${prev ? `<button type="button" class="btn btn-ghost" data-jump="${esc(prev.id)}">← ${esc(prev.title)}</button>` : '<span></span>'}
+            ${next ? `<button type="button" class="btn btn-primary" data-jump="${esc(next.id)}">${esc(next.title)} →</button>` : '<span></span>'}
+          </div>
+        </div>
+      </div>`;
+
+    art.querySelectorAll('[data-jump]').forEach(btn => btn.addEventListener('click', () => selectPage(btn.dataset.jump)));
+    art.querySelectorAll('[data-lbidx]').forEach(el => el.addEventListener('click', () => openLightbox(Number(el.dataset.lbidx))));
+    art.querySelector('#wikiMediaTabs')?.addEventListener('click', e => {
+      const btn = e.target.closest('[data-mtab]');
+      if (!btn) return;
+      setMediaTab(btn.dataset.mtab);
+    });
+  }
+
+  function renderPetPage(art, page, prev, next, cat, catHubPage, h) {
+    const { esc } = h;
+    const pets = [
+      {
+        name: 'Susanoo Indra (4 sao)',
+        meta: 'Lv.1 · 0/13.997 EXP · Thiên công kích',
+        stats: ['Máu +10.625', 'Công hệ phái +5.100', 'Công kỹ năng +6.800', 'Phòng kỹ năng +1.700', 'Chakra +85'],
+        skills: ['Tinh Thông Nhẫn Thuật (Cấp 4)', 'Đồng Thuật Quan Sát (Cấp 4)', 'Ý Chí Khai Tổ (Cấp 4)', 'Susanoo: Tụ Lực (Cấp 4)']
+      },
+      {
+        name: 'Susanoo Itachi (2 sao)',
+        meta: 'Lv.1 · 0/6.300 EXP · Thiên phòng thủ',
+        stats: ['Máu +12.100', 'Phòng hệ phái +2.200', 'Phòng kỹ năng +6.600', 'Dẻo dai +633', 'Chakra +41'],
+        skills: ['Khiên Yata, Hộ Thể (Cấp 2)', 'Giáp Susanoo, Kiên Định (Cấp 2)', 'Kiếm Totsuka, Chấn Nhiếp (Cấp 2)', 'Yata, Phản Kích (Cấp 2)']
+      }
+    ];
+    const sectionsHtml = `
+      <section class="wiki-sec-card">
+        <div class="wiki-sec-card-head"><h3><span class="wiki-sec-num">🐾</span><span>Thông Linh Thú &amp; Cơ Chế Nâng Cấp (Mở Lv.50)</span></h3></div>
+        <div class="wiki-sec-body">
+          <div class="w-callout">
+            <strong>Vị trí:</strong> <code>Năng lực → Thông linh thú</code> (mỗi đồng hành trang bị tối đa <b>1/1</b> Thông linh thú).<br/>
+            <strong>Nuôi:</strong> Dùng <b>Linh thú quả</b> (farm ở <i>Tháp Thất Lạc</i>, <i>Nông trại</i>). Hạ cấp pet sẽ hoàn trả một phần Linh thú quả.<br/>
+            <strong>Tẩy luyện:</strong> Dùng <b>Khế ước</b> để roll lại số sao — <b>có thể tụt sao</b>, cần kiểm tra kỹ trước khi bấm <b>Lưu</b>.<br/>
+            <strong>Thức tỉnh:</strong> <i>Mảnh Susanoo Itachi / Indra</i> + <i>Tinh Thể Susanoo</i> rơi từ sự kiện <b>Uchiha Phản Tộc</b>.
+          </div>
+          <div class="ashop-grid" style="margin-top:12px">
+            ${pets.map(p => `
+              <article class="ashop-card">
+                <div class="ashop-title-wrap">
+                  <h4>${esc(p.name)}</h4>
+                  <div class="ashop-meta"><span class="badge badge-edited">${esc(p.meta)}</span></div>
+                </div>
+                <div class="ashop-stats">
+                  <div><strong>Chỉ số Lv.1:</strong> ${esc(p.stats.join(' · '))}</div>
+                  ${p.skills.map(s => `<div>• ${esc(s)}</div>`).join('')}
+                </div>
+              </article>`).join('')}
+          </div>
+        </div>
+      </section>
+      <section class="wiki-sec-card" style="margin-top:14px">
+        <div class="wiki-sec-card-head"><h3><span class="wiki-sec-num">🦊</span><span>Trạng Thái Hệ Thống Vĩ Thú Trong Game</span></h3></div>
+        <div class="wiki-sec-body">
+          <div class="w-callout">
+            Bản game hiện tại <b>chưa có menu nuôi Vĩ Thú / Đuôi vĩ thú riêng</b>. Các nội dung Vĩ Thú xuất hiện tại:<br/>
+            • <b>Tinh túy vĩ thú:</b> Rơi từ <i>Bí cảnh Lục Đạo</i> (×10), <i>Uchiha Phản Tộc</i> — dùng để nâng đồng hành SS+ &amp; SSS.<br/>
+            • <b>Boss &amp; Phần thưởng:</b> Boss <i>Shukaku</i> (Hoang mạc Lục Đạo), <i>Huy hiệu Vĩ Thú</i> (Top 1 Đấu trường), <i>Khế ước Cửu Vĩ</i> (Vô địch Đấu liên máy chủ).<br/>
+            • <b>Thẻ biến hình:</b> <i>Shukaku Nhất Vĩ</i> (50 Mặt nạ), <i>Obito Thập Vĩ</i> (100), và 9 Jinchuriki (150 Mặt nạ/thẻ).
+          </div>
+        </div>
+      </section>`;
+    renderRemadePageShell(art, page, prev, next, cat, catHubPage, h, {
+      icon: '🐾',
+      subtitle: 'Chuẩn hóa theo giao diện Năng lực → Thông linh thú & ghi chú Vĩ Thú bản hiện tại',
+      sectionsHtml
+    });
+  }
+
+  function renderSkillsKinjutsuPage(art, page, prev, next, cat, catHubPage, h) {
+    const branches = [
+      {
+        title: '1. Kỹ Năng Main (Mở Lv.20)',
+        badge: 'Điểm kỹ năng / Bí thuật',
+        lines: [
+          '4 chiêu chủ động: Hổ Quyền, Bão Phong Quyền, Ảnh Hống Chi Thuật, Bách Kích Quyền.',
+          'Mỗi chiêu cần thắp đủ 7 ô thuộc tính (Ngọc 1..7 — tăng Máu, Tốc độ, Phòng HP/KN cho Main & toàn đội) trước khi nâng cấp kỹ năng.'
+        ]
+      },
+      {
+        title: '2. Cấm Thuật (Kinjutsu)',
+        badge: '3 ô chiến đấu',
+        lines: [
+          'Gồm: Bát Môn Độn Giáp, Izanagi, Hồi Sinh, Rashomon Rung Chuyển, Bất Tử · Tiên Nhân, Sáng Tạo Tái Sinh.',
+          'Thắp 7 ngọc (VD: Ngọc 1 Máu+100 tốn 625 bí thuật) để mở khóa và kéo vào ô.',
+          'Ô 1 & Ô 2 mở sẵn; Ô 3 cần Cuộn Phong ấn Kinjutsu.'
+        ]
+      },
+      {
+        title: '3. Thiên Phú Main',
+        badge: '4 vị trí trang bị',
+        lines: [
+          'Chỉ số: Cường hóa, Cuồng Nộ — mỗi bậc C → B → A → S → SS tốn 1.200 điểm.',
+          'Hiệu ứng: Nhẫn thuật Sương mù sôi, Khiên Cát, Tấn công Sét, Sức Mạnh Bách, Chưởng khống Tiên thuật, Không gian Đồng thuật, Tia chớp Vàng, Khiên Gỗ, Ý Chí Cát...'
+        ]
+      },
+      {
+        title: '4. Kết Ấn (Bí Thuật)',
+        badge: '5 bậc D → S · Reset 00:00',
+        lines: [
+          '3 ô rút ấn mỗi lượt; có lượt miễn phí hàng ngày (VIP tăng lượt & VIP 3 mở Rút nhanh).',
+          'Có thể dùng thêm Thẻ Ấn chú farm từ Phó bản cốt truyện.'
+        ]
+      }
+    ];
+    const sectionsHtml = `
+      <section class="wiki-sec-card">
+        <div class="wiki-sec-card-head"><h3><span class="wiki-sec-num">⚡</span><span>Hệ Thống Kỹ Năng, Cấm Thuật, Thiên Phú &amp; Kết Ấn</span></h3></div>
+        <div class="wiki-sec-body">
+          <div class="ashop-grid">
+            ${branches.map(b => `
+              <article class="ashop-card">
+                <div class="ashop-title-wrap">
+                  <h4>${b.title}</h4>
+                  <div class="ashop-meta"><span class="badge badge-edited">${b.badge}</span></div>
+                </div>
+                <div class="ashop-stats">${b.lines.map(l => `<div>• ${l}</div>`).join('')}</div>
+              </article>`).join('')}
+          </div>
+        </div>
+      </section>`;
+    renderRemadePageShell(art, page, prev, next, cat, catHubPage, h, {
+      icon: '⚡',
+      subtitle: 'Phân tách rõ Kỹ năng, Cấm thuật, Thiên phú & Kết ấn theo giao diện game',
+      sectionsHtml
+    });
+  }
+
+  function renderKenkeiPage(art, page, prev, next, cat, catHubPage, h) {
+    const { PAGES, esc } = h;
+    const duoId = PAGES.find(p => p.slug === 'phân-tích-đồng-hành/tính-build-cặp-đồng-hành')?.id || '';
+    const eyes = [
+      'Mắt trung tâm (Máu)',
+      'Hồn Kiên Cường', 'Mộc Linh', 'Lực Tinh Thần', 'Hỏa Nộ',
+      'Tinh Túy Đồng Thuật', 'Luân Hồi Mới', 'Bão Lực', 'Kamui Tĩnh Lặng', 'Mê Cung Kim Cương'
+    ];
+    const sectionsHtml = `
+      <section class="wiki-sec-card">
+        <div class="wiki-sec-card-head"><h3><span class="wiki-sec-num">🧬</span><span>Huyết Kế (Kenkei) — Mở Lv.70 · Tối Đa Lv.179</span></h3></div>
+        <div class="wiki-sec-body">
+          <div class="w-callout">
+            • <b>Nguyên liệu nâng:</b> Kinh nghiệm nhân vật (EXP) + <b>Điểm kỹ năng (Bí thuật)</b>.<br/>
+            • <b>Lưu ý quan trọng:</b> Mỗi đồng hành có bảng Huyết kế nâng <b>riêng biệt</b> (không dùng chung), dùng để mở khóa <b>Thiên phú 3 &amp; 4</b>.<br/>
+            ${duoId ? `• Muốn tính chính xác EXP &amp; Bí thuật từng mốc (0→100+) cho cặp đồng hành: <button type="button" class="btn btn-sm btn-primary" data-jump="${esc(duoId)}" style="margin-left:6px">🛠️ Mở Tính Build &amp; Ghép Cặp</button>` : ''}
+          </div>
+          <div class="ashop-mats" style="margin-top:12px">
+            <div class="ashop-mats-lbl">Cấu trúc Mắt Trung Tâm &amp; Các Mắt Bị Động</div>
+            <div class="ashop-mats-list">${eyes.map(e => `<span class="ashop-mat-chip">${esc(e)}</span>`).join('')}</div>
+          </div>
+        </div>
+      </section>`;
+    renderRemadePageShell(art, page, prev, next, cat, catHubPage, h, {
+      icon: '🧬',
+      subtitle: 'Tổng hợp mắt Huyết kế & liên kết nhanh sang công cụ tính EXP / Bí thuật',
+      sectionsHtml
+    });
+  }
+
+  function renderEightGatesPage(art, page, prev, next, cat, catHubPage, h) {
+    const gates = [
+      '1. Khai Môn', '2. Hưu Môn', '3. Sinh Môn', '4. Thương Môn',
+      '5. Đỗ Môn', '6. Cảnh Môn', '7. Kinh Môn', '8. Tử Môn'
+    ];
+    const sectionsHtml = `
+      <section class="wiki-sec-card">
+        <div class="wiki-sec-card-head"><h3><span class="wiki-sec-num">🌀</span><span>Bát Môn Độn Giáp (Mở Lv.36)</span></h3></div>
+        <div class="wiki-sec-body">
+          <div class="w-callout">
+            • <b>Vị trí:</b> <code>Năng lực → Bát môn</code> — mỗi nhẫn giả có bảng 8 cửa riêng.<br/>
+            • <b>Nguyên liệu:</b> Tiêu hao <b>Năng lượng</b> và <b>Mảnh Bát môn</b> để kích hoạt &amp; đột phá chỉ số từng cửa.
+          </div>
+          <div class="ashop-mats" style="margin-top:12px">
+            <div class="ashop-mats-lbl">8 Cửa Bát Môn</div>
+            <div class="ashop-mats-list">${gates.map(g => `<span class="ashop-mat-chip">${g}</span>`).join('')}</div>
+          </div>
+        </div>
+      </section>`;
+    renderRemadePageShell(art, page, prev, next, cat, catHubPage, h, {
+      icon: '🌀',
+      subtitle: 'Mở khóa ở Lv.36 · Nâng chỉ số riêng từng nhẫn giả bằng Năng lượng & Mảnh Bát môn',
+      sectionsHtml
+    });
+  }
+
+  function renderGearCraftPage(art, page, prev, next, cat, catHubPage, h) {
+    const cards = [
+      {
+        title: '1. Cường Hóa (Mở Lv.9)',
+        badge: 'Năng lực → Cường hóa',
+        lines: [
+          'Tăng cấp trang bị bằng Bạc (giới hạn tối đa bằng cấp nhân vật hiện tại).',
+          'VIP tăng tỉ lệ cường hóa thành công.'
+        ]
+      },
+      {
+        title: '2. Chất Lượng / Tinh Luyện',
+        badge: 'Tab Chất lượng',
+        lines: [
+          'Roll lại phẩm chất trang bị từ C → SSS bằng Bạc / Ngọc (VD: Shuriken [C] tốn 20.000 Bạc/lượt).',
+          'Phải bấm Lưu sau khi roll để giữ chỉ số mới.'
+        ]
+      },
+      {
+        title: '3. Khảm Đá / Bảo Thạch (Lv.34)',
+        badge: 'Năng lực → Bảo thạch',
+        lines: [
+          'Khảm ngọc: Không được gắn 2 viên đá cùng loại chỉ số trên cùng 1 món đồ.',
+          'Ghép ngọc: 3 viên cùng loại & cùng cấp → 1 viên cấp cao hơn (cấp nhân vật càng cao mở giới hạn cấp đá càng cao).'
+        ]
+      },
+      {
+        title: '4. Hợp Thành Trang Bị',
+        badge: 'Hợp thành → Trang bị',
+        lines: [
+          'Ghép 5 món cùng màu (1 món chính + 4 món phụ) lên bậc màu kế tiếp.',
+          'Giữ nguyên Chất lượng; reset cấp cường hóa về 0 và hoàn Bạc. Nếu xịt sẽ mất 4 món phụ.',
+          'Đồ đang khảm đá không thể đưa vào hợp thành (phải tháo đá trước).'
+        ]
+      },
+      {
+        title: '5. Thần Khí (Thần Binh)',
+        badge: 'Hợp thành → Thần khí · Lv.50 & Lv.80',
+        lines: [
+          'Dành riêng cho trang bị Vàng Lv.50 và Lv.80.',
+          'Nâng cấp chỉ số gốc, mở/nâng thuộc tính tẩy luyện và chuyển cấp cường hóa bằng Công thức thần khí + nguyên liệu trong Túi đồ.'
+        ]
+      }
+    ];
+    const stats14 = [
+      'Công Thể', 'Công KN', 'Phòng KN', 'Phòng TT', 'Phòng NT', 'Phòng AT',
+      'Bạo kích', 'Chính xác', 'Phá kích', 'Tất sát', 'Dẻo dai', 'Né tránh', 'Chống đỡ', 'Tốc độ'
+    ];
+    const sectionsHtml = `
+      <section class="wiki-sec-card">
+        <div class="wiki-sec-card-head"><h3><span class="wiki-sec-num">⚒️</span><span>Trang Bị, Cường Hóa, Chất Lượng, Hợp Thành &amp; Thần Khí</span></h3></div>
+        <div class="wiki-sec-body">
+          <div class="ashop-grid">
+            ${cards.map(c => `
+              <article class="ashop-card">
+                <div class="ashop-title-wrap">
+                  <h4>${c.title}</h4>
+                  <div class="ashop-meta"><span class="badge badge-edited">${c.badge}</span></div>
+                </div>
+                <div class="ashop-stats">${c.lines.map(l => `<div>• ${l}</div>`).join('')}</div>
+              </article>`).join('')}
+          </div>
+          <div class="ashop-mats" style="margin-top:12px">
+            <div class="ashop-mats-lbl">14 Chỉ Số Trong Bảng Thông Tin Chi Tiết Nhân Vật (6 Ô Trang Bị)</div>
+            <div class="ashop-mats-list">${stats14.map(s => `<span class="ashop-mat-chip">${s}</span>`).join('')}</div>
+          </div>
+        </div>
+      </section>`;
+    renderRemadePageShell(art, page, prev, next, cat, catHubPage, h, {
+      icon: '⚒️',
+      subtitle: 'Phân biệt rõ Cường hóa, Chất lượng (Tinh luyện), Hợp thành & Thần khí (Lv.50/80)',
+      sectionsHtml
+    });
+  }
+
+  function renderHowToFarmPage(art, page, prev, next, cat, catHubPage, h) {
+    const { esc, norm } = h;
+    const events = [
+      { name: 'Akatsuki Tấn Công', lv: 'Lv.1', time: '6 khung/ngày (VD: 18:00, 21:00, 23:00)', desc: '2 Boss chung máu (30 phút, suy yếu sau 30s, 10 mức cổ vũ). Rơi EXP, Bí thuật, Danh vọng & Mặt nạ biến thân.' },
+      { name: 'Hoang Mạc Lục Đạo', lv: 'Lv.20', time: '10:00 · 13:00 · 16:00 · 22:00', desc: 'Quái map + Boss thế giới Shukaku. Rơi Cuộn, Thiên địa ngọc bài, Điểm biến thân, Bí thuật.' },
+      { name: 'Uchiha Phản Tộc', lv: 'Lv.30', time: '12:00 & 18:30', desc: 'Thủ 3 cổng + Obito → Madara → Madara Lục Đạo. Rơi Mảnh Susanoo, Tinh Thể Susanoo, Tinh túy Lục Đạo & Vĩ Thú.' },
+      { name: 'Đại Chiến Làng Lá', lv: 'Lv.30', time: '01:00 · 14:00 · 17:00', desc: 'PvP tự ghép 30 phút chia 2 bảng (30–49 & 50+), giữ nguyên HP giữa các trận. Thưởng Sách Danh vọng, Viên nang bồi bổ.' },
+      { name: 'Thuyền / Săn Kho Báu', lv: 'Lv.40–41', time: '15:00 & 21:00', desc: '5 tuyến đảo (Rùa, Ruru, Căn cứ, Lốc, Quặng). 3 lượt săn, 4 lượt cướp (tối đa 2 hit/-20%), 3 hộ tống (+10% DV).' },
+      { name: 'Boss Bang Hội', lv: 'Lv.30', time: '19:00 – 20:30', desc: 'Yêu cầu vào bang đủ 48 giờ để tham gia & nhận thưởng.' },
+      { name: 'Đại Chiến Bang Hội', lv: 'Lv.35', time: '00:15 – 00:45', desc: 'Tranh tài giữa các bang hội theo khung giờ cố định.' },
+      { name: 'Nhẫn Giả Đại Chiến', lv: 'Lv.60', time: 'x5 lúc 15:00 · x8 lúc 20:00', desc: 'Tối đa 4h tích lũy, khiên 15 phút, giới hạn 20 Lệnh tấn công.' }
+    ];
+    const dailies = [
+      { name: 'Phó Bản Cốt Truyện', lv: 'Lv.31', desc: '8 chương, 4 độ khó (Thường/Khó/Vực thẳm/Địa ngục), 5 thể lực/lượt. BXH Top 10 vượt ải thưởng đồ SSS; rơi Đồng xu Hoàng đạo, Cuộn, Thiên địa ngọc bài, TTLĐ.' },
+      { name: 'Phó Bản Tinh Anh', lv: 'Lv.24', desc: '11 chương. Farm chính Điểm biến thân, Bạc, EXP, Thẻ đồng hành (có mốc x3, VIP 3 quét nhanh).' },
+      { name: 'Tháp Thất Lạc', lv: 'Lv.50', desc: '100 tầng, 0 thể lực, thanh HP chung toàn đội, reset 00:00 (1 lượt reset free/ngày, VIP 3 tự vượt). Rơi Linh thú quả, Gói biến hình, TTLĐ, Thiên địa ngọc bài, Tsukuyomi.' },
+      { name: 'Chiến Dịch', lv: 'Lv.40', desc: '7 chiến dịch × 3 độ khó, tiêu hao Tinh huyết.' },
+      { name: 'Đấu Trường & Liên Server', lv: 'Lv.22 / Lv.50', desc: 'Đấu trường reset 00:00 (Top 1 hiện Huy hiệu Vĩ Thú, 120.000 DV, 3,6tr EXP, Rương Vàng; Shop DV giới hạn 36.000/ngày). Đấu liên server (Shinobi số 1) thưởng Khế ước Cửu Vĩ, Đá đặc biệt Lv.10, Huy hiệu Hokage.' },
+      { name: 'Nông Trại & Mèo Thần Tài', lv: 'Lv.13 / Lv.18', desc: 'Nông trại 12 ô (8h chín, 24h thối, Sức sống 300/300, Cây EXP) cho Bạc + Linh thú quả. Mèo thần tài đổi Lễ kim/Ngọc bảo ra Bạc.' },
+      { name: 'Bí Cảnh Lục Đạo', lv: 'Sự kiện', desc: 'Vòng quay/chúc phúc giới hạn rơi Tinh túy vĩ thú ×10, Tinh túy lục đạo ×20, Mảnh khế ước S/SS, Mảnh Ashikase, Tsukuyomi.' }
+    ];
+    const sectionsHtml = `
+      <div class="char-filter-bar" style="margin-bottom:12px">
+        <div class="char-filter-top">
+          <input type="search" class="char-filter-input" id="farmSearch" placeholder="Tìm nhanh hoạt động, boss, khung giờ, vật phẩm rơi (VD: 18:30, Shukaku, Susanoo, Linh thú quả)..." autocomplete="off" />
+        </div>
+      </div>
+      <div id="farmListWrap">
+        <section class="wiki-sec-card">
+          <div class="wiki-sec-card-head"><h3><span class="wiki-sec-num">⏰</span><span>Lịch Hoạt Động Theo Giờ &amp; Boss Thế Giới (${events.length})</span></h3></div>
+          <div class="wiki-sec-body">
+            <div class="ashop-grid">
+              ${events.map(ev => `
+                <article class="ashop-card farm-item">
+                  <div class="ashop-title-wrap">
+                    <h4>${esc(ev.name)}</h4>
+                    <div class="ashop-meta"><span class="badge">${esc(ev.lv)}</span> <span class="badge badge-edited">🕒 ${esc(ev.time)}</span></div>
+                  </div>
+                  <div class="ashop-stats"><div>• ${esc(ev.desc)}</div></div>
+                </article>`).join('')}
+            </div>
+          </div>
+        </section>
+        <section class="wiki-sec-card" style="margin-top:14px">
+          <div class="wiki-sec-card-head"><h3><span class="wiki-sec-num">🌾</span><span>Phó Bản, Đấu Trường &amp; Kinh Tế Hàng Ngày (${dailies.length})</span></h3></div>
+          <div class="wiki-sec-body">
+            <div class="ashop-grid">
+              ${dailies.map(d => `
+                <article class="ashop-card farm-item">
+                  <div class="ashop-title-wrap">
+                    <h4>${esc(d.name)}</h4>
+                    <div class="ashop-meta"><span class="badge badge-guided">${esc(d.lv)}</span></div>
+                  </div>
+                  <div class="ashop-stats"><div>• ${esc(d.desc)}</div></div>
+                </article>`).join('')}
+            </div>
+          </div>
+        </section>
+      </div>`;
+    renderRemadePageShell(art, page, prev, next, cat, catHubPage, h, {
+      icon: '⏰',
+      subtitle: 'Tổng hợp đầy đủ khung giờ Boss Thế Giới, Chiến trường, Phó bản & Cách cày tài nguyên',
+      sectionsHtml
+    });
+    art.querySelector('#farmSearch')?.addEventListener('input', e => {
+      const q = norm(e.target.value);
+      art.querySelectorAll('.farm-item').forEach(card => {
+        card.style.display = !q || norm(card.textContent).includes(q) ? '' : 'none';
+      });
+    });
+  }
+
+  function renderAshiTransformPage(art, page, prev, next, cat, catHubPage, h) {
+    const sectionsHtml = `
+      <section class="wiki-sec-card">
+        <div class="wiki-sec-card-head"><h3><span class="wiki-sec-num">🎭</span><span>Biến Thân, Thẻ Biến Hình, Danh Hiệu &amp; Ashikase</span></h3></div>
+        <div class="wiki-sec-body">
+          <div class="ashop-grid">
+            <article class="ashop-card">
+              <div class="ashop-title-wrap">
+                <h4>1. Biến Thân &amp; 42 Thẻ Biến Hình</h4>
+                <div class="ashop-meta"><span class="badge badge-edited">Phó bản Tinh Anh + Mặt nạ</span></div>
+              </div>
+              <div class="ashop-stats">
+                <div>• Game hiện <b>không có mục Thời trang, Cánh hay Hào quang riêng</b> — toàn bộ ngoại hình &amp; chỉ số nằm tại <b>Biến thân</b>.</div>
+                <div>• Nâng cấp bằng <b>Điểm biến thân</b> (farm từ Phó bản Tinh Anh); chỉ số cộng cho Main (VD Lv.2: Máu +1.040, Công TT/NT/AT +125, Công KN +58).</div>
+                <div>• <b>42 Thẻ biến hình</b> trong <code>Cửa hàng → Thẻ biến thân</code> mua bằng <b>10–250 Mặt nạ biến thân</b> (từ Boss Akatsuki).</div>
+              </div>
+            </article>
+            <article class="ashop-card">
+              <div class="ashop-title-wrap">
+                <h4>2. Ashikase (Liên Kết — Lv.40)</h4>
+                <div class="ashop-meta"><span class="badge badge-guided">19 trang liên kết · 3 ô/nhẫn giả</span></div>
+              </div>
+              <div class="ashop-stats">
+                <div>• Mở khóa ở Lv.40, gồm 19 trang liên kết khác nhau; mỗi nhẫn giả có 3 ô gắn Ashikase.</div>
+                <div>• Dùng <b>Mảnh Ashikase</b> để kích hoạt và nâng cấp chỉ số liên kết.</div>
+              </div>
+            </article>
+            <article class="ashop-card">
+              <div class="ashop-title-wrap">
+                <h4>3. Danh Hiệu Đấu Trường</h4>
+                <div class="ashop-meta"><span class="badge">Buff vĩnh viễn toàn đội</span></div>
+              </div>
+              <div class="ashop-stats">
+                <div>• Các bậc danh hiệu như <b>Hạ nhẫn</b>, <b>Trung nhẫn</b> (&gt;200 điểm)... mở khóa theo điểm Đấu trường.</div>
+                <div>• Cộng thẳng Công &amp; Máu vĩnh viễn cho toàn đội hình.</div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>`;
+    renderRemadePageShell(art, page, prev, next, cat, catHubPage, h, {
+      icon: '🎭',
+      subtitle: 'Biến thân (42 thẻ biến hình), Ashikase (19 trang liên kết) & Danh hiệu Đấu trường',
+      sectionsHtml
+    });
+  }
+
+  window.WIKI_ADDONS = {
+    renderPageAddon, wirePageAddon, getSearchText,
+    renderArenaShopPage, renderGeneralShopPage, renderGemsPage, renderBuffsPage,
+    renderPetPage, renderSkillsKinjutsuPage, renderKenkeiPage, renderEightGatesPage,
+    renderGearCraftPage, renderHowToFarmPage, renderAshiTransformPage
+  };
 })();
