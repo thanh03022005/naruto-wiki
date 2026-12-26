@@ -364,11 +364,27 @@
       ]
     },
     {
-      re: /(daddy|bo cua sv|bo cua sever|bo cua server|ca sv goi|ca sever goi|ca server goi|lam bo|kabuking)/,
+      re: /(daddy|bo cua sv|bo cua sever|bo cua server|ca sv goi|ca sever goi|ca server goi|lam bo|bo nguoi ta|bo thien ha|trum sv|trum sever|trum server|goi la bo|goi bang bo|kabuking)/,
       text: '😎 Câu này thì **bố *éo biết**! Nhưng có một chân lý bất biến: **bố của server chỉ có 1, đó là Kabuking** 👑',
       links: [
         { label: '⚔️ Build Đồng hành', href: wikiHref('p40') },
         { label: '🏆 Tier List', href: wikiHref('p40c') }
+      ]
+    },
+    {
+      re: /(con gai|em gai|ban gai|chi gai|xinh gai|nu nhi).*(uu dai|quyen loi|qua|giup|duoc gi|co gi)|(uu dai.*con gai)|(tim nguoi yeu|tim ny|co ny|ket hon|yeu ad|yeu bot)/,
+      text: '💁‍♀️ **Ưu đãi cho con gái hả?** Bố *éo biết đâu — server này bình đẳng hết nha! Muốn được cưng chiều thì thử hỏi **bố Kabuking** xem có lì xì không 👑',
+      links: [
+        { label: '🎁 DONATE (code)', href: wikiHref('p4') },
+        { label: '⚔️ Build Đồng hành', href: wikiHref('p40') }
+      ]
+    },
+    {
+      re: /(xin acc|cho acc|xin vip|cho vip|hack game|hack ngoc|bug ngoc|buff ban|bot ngu|may ngu)/,
+      text: '🤨 Định lách luật hay cà khịa bot hả? **Bố *éo biết** vụ này đâu — cứ cày chuẩn theo lộ trình hoặc hỏi mình về tướng/đá/shop mình chỉ tận răng cho!',
+      links: [
+        { label: '🗺️ Lộ Trình Chơi Game', href: wikiHref('p10b') },
+        { label: '⏰ Lịch Giờ Vàng', href: wikiHref('p11') }
       ]
     },
     {
