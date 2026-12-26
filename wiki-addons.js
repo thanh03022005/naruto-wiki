@@ -2338,14 +2338,6 @@
       }
     ];
 
-    const pitfalls = [
-      'Bẫy Túi đồ 18 ô hay đầy ở Lv.30+: Đầy 18 ô sẽ chặn cả đánh quái lẫn Quét nhanh (dù đã tích "Tự bán trang bị nhặt được"). Muốn cất vào Kho (16 ô miễn phí) phải kéo-thả từ Túi sang Kho (bấm đúp không vào), hoặc bấm Bán đồ.',
-      'Quét nhanh (Sweep) không tức thì: VIP 0 chạy bộ đếm 1 phút/lượt (VIP 1 mới tăng tốc) — đánh tay auto (~10–30s/trận) thường nhanh hơn.',
-      'Bỏ qua cốt truyện vs Bỏ qua trận đấu: Bấm "Bỏ qua cốt truyện" để qua thoại NPC miễn phí; còn nút "Bỏ qua" trong trận đấu yêu cầu Nạp đầu (VIP).',
-      'Luôn ưu tiên Event giờ vàng khi đang cày cấp: Thấy Boss Akatsuki, Hoang mạc Lục Đạo (10h/13h/16h/22h) hoặc Uchiha Phản Tộc (12h/18h30) mở là vào đánh ngay để điểm danh (sv cũ) hoặc tối đa dame (sv mới).',
-      'Đừng quên tiêu Điểm kỹ năng & Cường hóa: Ở Lv.35–39 nhớ nâng Hổ Quyền và cường hóa Shuriken lên +10 để đánh ải Trung bình mượt (~116k lực chiến).'
-    ];
-
     const lbImages = (page.imgs || []).map((im, i) => ({
       src: safeUrl(typeof im === 'string' ? im : im.src),
       alt: (typeof im === 'object' && im.alt) ? im.alt : `${page.title} — ảnh ${i + 1}`
@@ -2360,6 +2352,7 @@
     const roadmapId = PAGES.find(p => p.slug === 'thông-tin-cơ-bản/lộ-trình-theo-mốc-level')?.id || '';
     const farmId = PAGES.find(p => p.slug === 'thông-tin-cơ-bản/how-to-cày')?.id || '';
     const codeId = PAGES.find(p => p.slug === 'nạp-xèng-code')?.id || '';
+    const tipsNewbieId = PAGES.find(p => p.slug === 'thông-tin-cơ-bản/lưu-ý-và-mẹo-tân-thủ')?.id || '';
 
     art.innerHTML = `
       <div class="wiki-doc-layout no-rail">
@@ -2371,9 +2364,10 @@
               <span>›</span><span>${esc(page.title)}</span>
             </div>
             <h2>🧭 Hành Trình Tân Thủ (Test Thực Tế Lv.1 → Lv.40)</h2>
-            <p class="wiki-art-sub">Ghi chép thực tế từ acc mới tạo (Main Thể · S1 Senju) — đúng từng nhiệm vụ, nhập Giftcode, mốc mở &amp; bẫy cần tránh</p>
+            <p class="wiki-art-sub">Ghi chép thực tế từ acc mới tạo (Main Thể · S1 Senju) — đúng từng nhiệm vụ, nhập Giftcode &amp; mốc mở khóa</p>
             <div class="bg-quick-actions">
               ${codeId ? `<button type="button" class="btn btn-sm btn-primary" data-jump="${esc(codeId)}">🎁 Lấy Giftcode Tân Thủ</button>` : ''}
+              ${tipsNewbieId ? `<button type="button" class="btn btn-sm btn-ghost" data-jump="${esc(tipsNewbieId)}">⚠️ Lưu Ý &amp; Mẹo Tân Thủ</button>` : ''}
               ${roadmapId ? `<button type="button" class="btn btn-sm btn-ghost" data-jump="${esc(roadmapId)}">🗺️ Lộ Trình Theo Mốc Level</button>` : ''}
               ${farmId ? `<button type="button" class="btn btn-sm btn-ghost" data-jump="${esc(farmId)}">⏰ Lịch Hoạt Động &amp; How to Cày</button>` : ''}
             </div>
@@ -2411,10 +2405,7 @@
                     <div class="ashop-stats">${st.lines.map(l => `<div>• ${esc(l)}</div>`).join('')}</div>
                   </article>`).join('')}
               </div>
-              <div class="w-callout" style="margin-top:12px">
-                <strong>⚠️ Lưu ý &amp; Bẫy Tân Thủ Cần Tránh:</strong><br/>
-                ${pitfalls.map(p => `• ${esc(p)}`).join('<br/>')}
-              </div>
+              ${tipsNewbieId ? `<div class="w-callout" style="margin-top:12px">Muốn xem chi tiết các bẫy Túi đồ, Quét nhanh, mẹo farm EXP &amp; chống mất Lễ Kim oan? <button type="button" class="btn btn-sm btn-primary" data-jump="${esc(tipsNewbieId)}" style="margin-left:6px">⚠️ Mở Lưu Ý &amp; Mẹo Tân Thủ →</button></div>` : ''}
             </div>
           </section>
 
@@ -2448,10 +2439,83 @@
     });
   }
 
+  function renderNewbieTipsPage(art, page, prev, next, cat, catHubPage, h) {
+    const { PAGES, esc } = h;
+    const journeyId = PAGES.find(p => p.slug === 'thông-tin-cơ-bản/lộ-trình-chơi-game')?.id || '';
+    const codeId = PAGES.find(p => p.slug === 'nạp-xèng-code')?.id || '';
+    const tipCards = [
+      {
+        title: '1. Bẫy Túi Đồ 18 Ô & Kho Chứa Đồ (Lv.30+)',
+        badge: 'Rất hay gặp',
+        lines: [
+          'Khi đầy đủ 18 ô trong Túi đồ, game sẽ chặn cả đánh quái lẫn Quét nhanh (kể cả khi đã tích "Tự bán trang bị nhặt được").',
+          'Kho (16 ô miễn phí ở Trang 1) yêu cầu kéo-thả vật phẩm từ Túi sang Kho (bấm đúp sẽ không tự cất vào Kho).',
+          'Trang bị trùng hoặc cấp thấp nên bấm "Bán đồ" để thu thêm Bạc và giải phóng ô trống.'
+        ]
+      },
+      {
+        title: '2. Bỏ Qua Cốt Truyện, Bỏ Qua Trận & Quét Nhanh',
+        badge: 'Tối ưu tốc độ cày',
+        lines: [
+          'Nút "Bỏ qua cốt truyện" khi nói chuyện NPC là miễn phí — luôn bấm để qua thoại nhanh.',
+          'Nút "Bỏ qua" trong trận đấu yêu cầu Nạp đầu (VIP) — nếu chơi chay thì để tự đánh.',
+          'Quét nhanh (Sweep) ở VIP 0 chạy bộ đếm 1 phút/lượt (VIP 1 mới tăng tốc); đánh auto tay chỉ mất ~10–30s/trận nên nhanh hơn.'
+        ]
+      },
+      {
+        title: '3. Mẹo Vượt Tường EXP (Lv.39 → Lv.40) & Phó Bản Tinh Anh',
+        badge: 'Lên cấp nhanh',
+        lines: [
+          'Từ Lv.31+, Phó bản cốt truyện Chương 2 (Đội Gato - Trung bình) cho 7.900 → 9.700 EXP / 5 thể lực — cao gấp đôi đánh quái map thường (4.390 EXP).',
+          'Phó bản Tinh Anh (Kabuto / Konohamaru): Viên ngọc xanh dương thưởng là Điểm biến thân (không phải Điểm kỹ năng) — giữ để nâng Biến thân ở Lv.26 giúp lực chiến nhảy vọt.',
+          'Ở Lv.35–39 nhớ tiêu Điểm kỹ năng nâng Hổ Quyền và cường hóa Shuriken lên +10 để đánh ải Trung bình mượt.'
+        ]
+      },
+      {
+        title: '4. Event Giờ Vàng & Tránh Mất Lễ Kim Oan',
+        badge: 'Sống còn',
+        lines: [
+          'Khi đang cày cấp mà thấy Boss Akatsuki, Hoang mạc Lục Đạo (10h/13h/16h/22h) hoặc Uchiha Phản Tộc (12h/18h30) mở là vào đánh ngay để điểm danh (sv cũ) hoặc tối đa dame (sv mới). Lưu ý đợi hết 30s suy yếu khi vào map Boss.',
+          'Đúc đồ Lục Đạo ở Shop Đấu Trường: Nhớ ấn vào chữ trắng bên dưới món phổ thông để ghép thường, ấn nhầm nút bên kia dễ bay mất 5.000 Lễ Kim/click!',
+          'Nhập hết Giftcode tại thanh "Giftcode → Đổi mã" ngay cạnh Cẩm nang ở góc dưới màn hình; ở Chương 1 nhớ kéo ngang bản đồ ải để thấy ải 8–9.'
+        ]
+      }
+    ];
+
+    const sectionsHtml = `
+      <section class="wiki-sec-card">
+        <div class="wiki-sec-card-head"><h3><span class="wiki-sec-num">⚠️</span><span>Lưu Ý &amp; Mẹo Tân Thủ Cần Tránh (Test Thực Tế Lv.1 → Lv.40)</span></h3></div>
+        <div class="wiki-sec-body">
+          <div class="ashop-grid">
+            ${tipCards.map(c => `
+              <article class="ashop-card">
+                <div class="ashop-title-wrap">
+                  <h4>${esc(c.title)}</h4>
+                  <div class="ashop-meta"><span class="badge badge-edited">${esc(c.badge)}</span></div>
+                </div>
+                <div class="ashop-stats">${c.lines.map(l => `<div>• ${esc(l)}</div>`).join('')}</div>
+              </article>`).join('')}
+          </div>
+        </div>
+      </section>`;
+
+    renderRemadePageShell(art, page, prev, next, cat, catHubPage, h, {
+      icon: '⚠️',
+      subtitle: 'Tách riêng các lưu ý quan trọng, bẫy Túi đồ/Kho, mẹo farm EXP & chống mất Lễ Kim cho người mới',
+      quickActionsHtml: `
+        <div class="bg-quick-actions">
+          ${journeyId ? `<button type="button" class="btn btn-sm btn-primary" data-jump="${esc(journeyId)}">🧭 Về Lộ Trình Chơi Game</button>` : ''}
+          ${codeId ? `<button type="button" class="btn btn-sm btn-ghost" data-jump="${esc(codeId)}">🎁 Lấy Giftcode Tân Thủ</button>` : ''}
+        </div>`,
+      sectionsHtml,
+      includeOldGallery: false
+    });
+  }
+
   window.WIKI_ADDONS = {
     renderPageAddon, wirePageAddon, getSearchText,
     renderArenaShopPage, renderGeneralShopPage, renderGemsPage, renderBuffsPage,
     renderPetPage, renderSkillsKinjutsuPage, renderKenkeiPage, renderEightGatesPage,
-    renderGearCraftPage, renderHowToFarmPage, renderAshiTransformPage, renderNewbieJourneyPage
+    renderGearCraftPage, renderHowToFarmPage, renderAshiTransformPage, renderNewbieJourneyPage, renderNewbieTipsPage
   };
 })();

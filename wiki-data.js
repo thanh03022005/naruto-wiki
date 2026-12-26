@@ -2430,6 +2430,23 @@ window.WIKI_PAGES = [
     ]
   },
   {
+    "id": "p10c",
+    "slug": "thông-tin-cơ-bản/lưu-ý-và-mẹo-tân-thủ",
+    "category": "info",
+    "depth": 2,
+    "title": "Lưu Ý & Mẹo Tân Thủ",
+    "url": "",
+    "bodyText": "Tổng hợp các lưu ý quan trọng, mẹo cày cấp nhanh, mẹo tránh mất Lễ Kim oan, bẫy Túi đồ 18 ô, Kho kéo-thả, Quét nhanh 1 phút và ưu tiên Event giờ vàng cho tân thủ.",
+    "headings": [
+      "Lưu Ý & Mẹo Tân Thủ"
+    ],
+    "tables": [],
+    "contentLinks": [],
+    "imgs": [],
+    "iframes": [],
+    "blocks": []
+  },
+  {
     "id": "p10b",
     "slug": "thông-tin-cơ-bản/lộ-trình-theo-mốc-level",
     "category": "info",

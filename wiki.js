@@ -3326,6 +3326,7 @@
 
     const REMADE_INFO_MAP = {
       'thông-tin-cơ-bản/lộ-trình-chơi-game': 'renderNewbieJourneyPage',
+      'thông-tin-cơ-bản/lưu-ý-và-mẹo-tân-thủ': 'renderNewbieTipsPage',
       'thông-tin-cơ-bản/pet-linh-thú': 'renderPetPage',
       'thông-tin-cơ-bản/cấm-thuật': 'renderSkillsKinjutsuPage',
       'thông-tin-cơ-bản/kenkei': 'renderKenkeiPage',
