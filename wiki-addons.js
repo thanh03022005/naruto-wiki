@@ -2268,17 +2268,23 @@
     const { PAGES, esc, safeUrl, selectPage, openLightbox, setLbImages, setMediaTab } = h;
     const NEWBIE_SHOTS = [
       { src: 'images/wiki/tan-thu/10-lv26-bien-than.png', title: 'Lv.26 · Mở Biến Thân (Tăng vọt lực chiến)' },
-      { src: 'images/wiki/tan-thu/13-lv30-status.png', title: 'Lv.30 · Trạng thái Làng Lá & Mở Khóa Tính Năng' },
-      { src: 'images/wiki/tan-thu/11-lv30-uchiha_phan_toc.png'.replace(/uchiha_phan_toc/, 'uchiha-phan-toc'), title: 'Lv.30 · Tham gia Uchiha Phản Tộc (18:30)' },
-      { src: 'images/wiki/tan-thu/12-lv30-tong-ket.png', title: 'Lv.30 · Tổng kết đạt 63.847 Lực chiến' }
+      { src: 'images/wiki/tan-thu/13-lv30-status.png', title: 'Lv.30 · Trạng thái Làng Lá & Mở Khóa' },
+      { src: 'images/wiki/tan-thu/11-lv30-uchiha-phan-toc.png', title: 'Lv.30 · Uchiha Phản Tộc (18:30)' },
+      { src: 'images/wiki/tan-thu/12-lv30-tong-ket.png', title: 'Lv.30 · Tổng kết đạt 63.847 Lực chiến' },
+      { src: 'images/wiki/tan-thu/14-lv31-pb-cot-truyen.png', title: 'Lv.31 · Phó Bản Cốt Truyện (Đội Gato Trung bình)' },
+      { src: 'images/wiki/tan-thu/15-lv34-bao-thach.png', title: 'Lv.34 · Mở Khảm Đá / Bảo Thạch' },
+      { src: 'images/wiki/tan-thu/16-lv35-pb-tinh-anh-konohamaru.png', title: 'Lv.35 · Phó Bản Tinh Anh: Konohamaru (6/6)' },
+      { src: 'images/wiki/tan-thu/17-lv36-bat-mon.png', title: 'Lv.36 · Mở Bát Môn (Cổng Mở - Bậc 1)' },
+      { src: 'images/wiki/tan-thu/18-lv39-tui-do.png', title: 'Lv.39 · Túi Đồ 18 Ô, Kho & Bán Đồ' },
+      { src: 'images/wiki/tan-thu/19-lv39-lang-la-giftcode.png', title: 'Lv.39 · Thanh Giftcode & Preview Mở Khóa Lv.40' }
     ];
 
     const stages = [
       {
-        title: 'Chặng 1 (Lv.1 → Lv.5): Tạo Nhân Vật & Chọn Hệ Main',
+        title: 'Chặng 1 (Lv.1 → Lv.5): Tạo Nhân Vật, Chọn Hệ & Nhập Code',
         badge: 'Khởi đầu · 300/300 Thể lực',
         lines: [
-          'Chọn giới tính → vào Làng Lá (Lv.1: 0 NB, 100 Bạc, 500 LK). Bấm "Gặp Hokage" để tự chạy tới Đệ Tam.',
+          'Chọn giới tính → vào Làng Lá (Lv.1: 0 NB, 100 Bạc, 500 LK). Nhớ nhập hết Giftcode tân thủ tại thanh "Giftcode → Đổi mã" ngay cạnh mục Cẩm nang ở góc dưới (lấy mã tại trang DONATE (code)).',
           'Lv.2: Mở chọn hệ Main — Tân thủ / cày chay nên chọn Main Thể (nếu xác định lên VIP 9 có thể chơi Main Ảo). Lưu ý: tên mặc định dễ bị trùng (409), hãy nhập tên riêng.',
           'Lv.4: Đánh ải đầu "Túp lều" (5 thể lực) gặp Mizuki Lv.1, rơi Shuriken & Dây chuyền Tân Thủ + rương 45.000 Bạc.'
         ]
@@ -2312,21 +2318,32 @@
         ]
       },
       {
-        title: 'Chặng 5 (Lv.25 → Lv.30+): Con Đường Hokage, Biến Thân & Phản Tộc',
+        title: 'Chặng 5 (Lv.25 → Lv.30): Con Đường Hokage, Biến Thân & Phản Tộc',
         badge: 'Hokage (Lv.25) · Biến thân (Lv.26) · Bang (Lv.28) · Phản tộc (Lv.30)',
         lines: [
           'Lv.25: Mở Con đường Hokage & đánh sạch 6/6 trận Phó bản Tinh Anh: Kabuto để gom ~6.800 Điểm biến thân + thẻ Kabuto (B).',
           'Lv.26: Mở Biến thân! Đập hết Điểm biến thân vừa farm lên Lv.7 + biến hình Konohamaru giúp lực chiến nhảy vọt (58.462 → 63.847).',
-          'Lv.28: Mở Bang hội. Lv.30: Hoàn thành Chương 2 (Haku & Zabuza), mở Sách Shinobi [Hạng B], Đại chiến & Uchiha Phản Tộc (12:00 / 18:30 — đợi 30s suy yếu rồi đánh lấy quà mốc 5% HP Boss).',
-          'Mốc tiếp theo (Lv.31 → Lv.40): Phó bản cốt truyện (Lv.31) → Bảo thạch (Lv.34) → Đại chiến Bang (Lv.35) → Bát môn (Lv.36) → Chiến dịch, Ashikase & Thuyền kho báu (Lv.40).'
+          'Lv.28: Mở Bang hội. Lv.30: Hoàn thành Chương 2 (Haku & Zabuza), mở Sách Shinobi [Hạng B], Đại chiến & Uchiha Phản Tộc (12:00 / 18:30 — đợi 30s suy yếu rồi đánh lấy quà mốc 5% HP Boss).'
+        ]
+      },
+      {
+        title: 'Chặng 6 (Lv.31 → Lv.40): Phó Bản Cốt Truyện, Bảo Thạch & Bát Môn',
+        badge: 'PB Cốt truyện (Lv.31) · Đá (Lv.34) · Bát môn (Lv.36) · Chiến dịch (Lv.40)',
+        lines: [
+          'Lv.31: Mở Phó bản cốt truyện (Chương 1 Cuộn phong ấn, Chương 2 Đội Gato — mở rương 60/60 sao Dễ nhận 150.000 Bạc + Ramen + 30 Thẻ Ấn chú + 4 Thẻ chiêu mộ).',
+          'Lv.34: Mở Bảo thạch (khảm đá). Lv.35: Mở Phó bản Tinh Anh: Konohamaru (6/6 trận nhận thưởng qua chương 90.000 EXP, 410×3 Năng lượng Bát môn & thẻ Konohamaru B).',
+          'Lv.36: Mở Bát môn (Cổng Mở - Bậc 1: +500 Phòng KN). Lv.39: Chuỗi Kỳ thi Chūnin (Yoroi +160k, Shiba & Midori +165k, Gaara +200k, Baki +250k EXP); để vượt tường ~388k EXP lên Lv.40 nhanh nhất hãy đánh Phó bản cốt truyện Chương 2 Trung bình (7.900 → 9.700 EXP / 5 thể lực — gấp đôi quái map thường).',
+          'Lv.40: Mở khóa Sách Shinobi [Hạng A], Chiến dịch, Ashikase (Liên kết) & Thuyền kho báu (mốc Lv.50 sẽ mở thêm Túi linh thú & Cấm thuật; Lv.60 mở Thiên phú).'
         ]
       }
     ];
 
     const pitfalls = [
+      'Bẫy Túi đồ 18 ô hay đầy ở Lv.30+: Đầy 18 ô sẽ chặn cả đánh quái lẫn Quét nhanh (dù đã tích "Tự bán trang bị nhặt được"). Muốn cất vào Kho (16 ô miễn phí) phải kéo-thả từ Túi sang Kho (bấm đúp không vào), hoặc bấm Bán đồ.',
+      'Quét nhanh (Sweep) không tức thì: VIP 0 chạy bộ đếm 1 phút/lượt (VIP 1 mới tăng tốc) — đánh tay auto (~10–30s/trận) thường nhanh hơn.',
       'Bỏ qua cốt truyện vs Bỏ qua trận đấu: Bấm "Bỏ qua cốt truyện" để qua thoại NPC miễn phí; còn nút "Bỏ qua" trong trận đấu yêu cầu Nạp đầu (VIP).',
       'Luôn ưu tiên Event giờ vàng khi đang cày cấp: Thấy Boss Akatsuki, Hoang mạc Lục Đạo (10h/13h/16h/22h) hoặc Uchiha Phản Tộc (12h/18h30) mở là vào đánh ngay để điểm danh (sv cũ) hoặc tối đa dame (sv mới).',
-      'Phó bản Tinh Anh (Kabuto): Phần thưởng viên ngọc xanh dương là Điểm biến thân (không phải Điểm kỹ năng) — giữ để đập mạnh ở mốc Lv.26.'
+      'Đừng quên tiêu Điểm kỹ năng & Cường hóa: Ở Lv.35–39 nhớ nâng Hổ Quyền và cường hóa Shuriken lên +10 để đánh ải Trung bình mượt (~116k lực chiến).'
     ];
 
     const lbImages = (page.imgs || []).map((im, i) => ({
@@ -2342,6 +2359,7 @@
 
     const roadmapId = PAGES.find(p => p.slug === 'thông-tin-cơ-bản/lộ-trình-theo-mốc-level')?.id || '';
     const farmId = PAGES.find(p => p.slug === 'thông-tin-cơ-bản/how-to-cày')?.id || '';
+    const codeId = PAGES.find(p => p.slug === 'nạp-xèng-code')?.id || '';
 
     art.innerHTML = `
       <div class="wiki-doc-layout no-rail">
@@ -2352,10 +2370,11 @@
               ${cat ? `<span>›</span>${catHubPage && catHubPage.id !== page.id ? `<button type="button" class="wiki-bc-btn" data-jump="${esc(catHubPage.id)}">${esc(cat.title)}</button>` : `<span>${esc(cat.title)}</span>`}` : ''}
               <span>›</span><span>${esc(page.title)}</span>
             </div>
-            <h2>🧭 Hành Trình Tân Thủ (Test Thực Tế Lv.1 → Lv.30 → Lv.40)</h2>
-            <p class="wiki-art-sub">Ghi chép thực tế từ acc mới tạo (Main Thể · S1 Senju) — đúng từng nhiệm vụ, mốc mở &amp; bẫy cần tránh</p>
+            <h2>🧭 Hành Trình Tân Thủ (Test Thực Tế Lv.1 → Lv.40)</h2>
+            <p class="wiki-art-sub">Ghi chép thực tế từ acc mới tạo (Main Thể · S1 Senju) — đúng từng nhiệm vụ, nhập Giftcode, mốc mở &amp; bẫy cần tránh</p>
             <div class="bg-quick-actions">
-              ${roadmapId ? `<button type="button" class="btn btn-sm btn-primary" data-jump="${esc(roadmapId)}">🗺️ Lộ Trình Theo Mốc Level</button>` : ''}
+              ${codeId ? `<button type="button" class="btn btn-sm btn-primary" data-jump="${esc(codeId)}">🎁 Lấy Giftcode Tân Thủ</button>` : ''}
+              ${roadmapId ? `<button type="button" class="btn btn-sm btn-ghost" data-jump="${esc(roadmapId)}">🗺️ Lộ Trình Theo Mốc Level</button>` : ''}
               ${farmId ? `<button type="button" class="btn btn-sm btn-ghost" data-jump="${esc(farmId)}">⏰ Lịch Hoạt Động &amp; How to Cày</button>` : ''}
             </div>
           </header>
