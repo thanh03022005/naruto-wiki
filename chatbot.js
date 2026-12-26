@@ -5,12 +5,12 @@
   const OPEN_KEY = 'naruto_wiki_chatbot_open_v1';
 
   const SUGGESTIONS = [
+    'Tân thủ chơi hệ gì, đội hình nào?',
+    'Cấm thuật dùng combo nào?',
     'Kiếm bạc ở đâu?',
-    'Điểm kỹ năng ở đâu?',
-    'Điểm biến thân ở đâu?',
-    'Build đồng hành',
-    'Jin9 +15 tốn gì?',
-    'Lịch giờ vàng'
+    'Cày level nhanh thế nào?',
+    'Nên mua gói nạp nào?',
+    'Thần khí ưu tiên món nào?'
   ];
 
   const SYNONYMS = {
@@ -35,7 +35,10 @@
     pet: 'linh thu pet susanoo',
     susanoo: 'pet thong linh thu indra itachi',
     shop: 'shop dau truong luc dao',
-    duo: 'ghep cap tinh build cap dong hanh'
+    duo: 'ghep cap tinh build cap dong hanh',
+    kinjutsu: 'cam thuat cuon phong an o 3',
+    main: 'main he the ao nhan tan thu',
+    nap: 'nap vip goi 799 599 ngoc bao'
   };
 
   function canonicalizeIntentQuery(qNorm) {
@@ -299,6 +302,65 @@
       links: [
         { label: '🛠️ Tính Huyết kế (Duo Builder)', href: wikiHref('p40b') },
         { label: '🧬 Xem trang Kenkei', href: wikiHref('p18') }
+      ]
+    },
+    {
+      re: /(main.*(he|gi|nao)|choi main|chon he|tan thu.*(choi|lam|ngay 1)|ngay dau|moi choi|doi hinh.*(early|mid|tan thu)|early|mid game|kaze|chiyo)/,
+      text: '🥷 **Hướng Dẫn Tân Thủ, Chọn Hệ Main & Đội Hình Early–Mid:**\n• **Chọn hệ Main:** Tân thủ / cày chay nên chơi **Main Thể**; nếu xác định lên **VIP 9** có thể chơi **Main Ảo**.\n• **Đội hình Early & Mid (Lv.50–95):** Dùng **Hanzo (S)** + 1 đồng hành bất kỳ, ưu tiên **Gaara Kazekage** hoặc **Bà Chiyo** (*Hanzo* để ăn Boss, *Kaze / Chiyo* để đi map & farm).\n• **Ngày đầu cần làm:** Đánh Phó bản Tinh Anh / Cốt truyện, làm Hành trình Nhẫn giả lấy LK, tích Danh vọng & không tiêu phung phí trước Lv.80–100.',
+      links: [
+        { label: '🗺️ Lộ Trình & Chống Sai Lầm', href: wikiHref('p10b') },
+        { label: '⚔️ Build Đồng hành', href: wikiHref('p40') },
+        { label: '🏆 Tier List', href: wikiHref('p40c') }
+      ]
+    },
+    {
+      re: /(cam thuat|kinjutsu|o 3|o thu 3|phong an|bat mon don giap|izanagi|sang tao tai sinh)/,
+      text: '📜 **Cấm Thuật & Mở Ô Thứ 3 (Cuộn Phong Ấn Kinjutsu):**\n• **Cách kiếm Cuộn Phong ấn Kinjutsu (mở ô 3):** Mua ở **Shop Sự Kiện** (shop đầu tiên, giá **750 xu sự kiện**) hoặc **Shop Trang bị / Mỹ Thực** (**15.000 Điểm Nhẫn Giả**).\n• **Combo 3 Cấm thuật tối ưu (PvP & Boss):** **Bát Môn Độn Giáp** + **Izanagi** + **Sáng Tạo Tái Sinh**.',
+      links: [
+        { label: '⚡ Kỹ năng & Cấm thuật', href: wikiHref('p19') },
+        { label: '🏪 Shop Điểm Mỹ Thực', href: wikiHref('p28') },
+        { label: '🎪 Shop Sự Kiện', href: wikiHref('p25') }
+      ]
+    },
+    {
+      re: /(than khi|than binh|bang deo|dai lung|day chuyen|giap.*50|do vang)/,
+      text: '⚒️ **Ưu Tiên Nâng Thần Khí & Đồ Vàng (Lv.50 / Lv.90):**\n• **Ở Lv.50:** Ưu tiên lên Thần khí cho **Giáp, Đai lưng và Dây chuyền**.\n• **Ở Lv.90:** Hoàn thiện 2 món **Băng đeo và Bùa** (nên dùng **Băng đeo & Bùa Lv.90** thay vì Lv.50).\n• **Lưu ý Hợp thành:** Đồ đang khảm đá không ghép được (phải tháo đá trước), giữ nguyên Chất lượng khi lên bậc màu.',
+      links: [
+        { label: '⚒️ Trang bị & Thần khí', href: wikiHref('p15') },
+        { label: '🏟️ Shop Đấu trường 50/90', href: wikiHref('p30') }
+      ]
+    },
+    {
+      re: /(goi nap|nap nhe|nap it|799|599|tieu ngoc|tieu nb|ngoc bao|vip 4|vip 6)/,
+      text: '💳 **Tối Ưu Cho Người Nạp Nhẹ (VIP 1 → VIP 6):**\n• Giai đoạn đầu nên ưu tiên mua **gói 799 → 599** ở **2 Shop Sự Kiện**.\n• Hướng lên **VIP 6** để mở đủ tiện ích cực ngon: Cường hóa 100% (VIP 3), Tự đánh Tháp (VIP 3), Hợp thành 100% (VIP 4), Ghép ngọc nhanh (VIP 6) và tăng lượt quay Mèo thần tài.',
+      links: [
+        { label: '🎁 DONATE (code) & Bảng VIP', href: wikiHref('p4') },
+        { label: '🎪 Shop Sự Kiện', href: wikiHref('p25') }
+      ]
+    },
+    {
+      re: /(uu tien chi so|chi so nao|deo dai|mau hay|toc do hay|khang khong che|ep ngoc|kham da nao|chi so an)/,
+      text: '📊 **Ưu Tiên Chỉ Số & Khảm Đá (Mốc Lv.90–110):**\n• Nên ưu tiên các chỉ số dùng chung cho **tất cả đồng hành** trước như **Máu (HP)** và **Dẻo dai** (tránh bị one-shot), sau đó mới đắp thêm Tốc độ, Kháng khống chế, Phòng TK, Chống đỡ / Bạo kích tùy vai trò tướng.\n• Không thể gắn 2 viên đá cùng loại trên cùng 1 món đồ; ưu tiên **Tam Lực** (Tất sát) & **Tứ Phong Ấn** (Giảm ST nhận).',
+      links: [
+        { label: '💎 Bảng 17 Dòng Đá Quý', href: wikiHref('p16') },
+        { label: '⚔️ Đá theo Build ĐH', href: wikiHref('p40') }
+      ]
+    },
+    {
+      re: /(dung level|ham level|ham cap|dung o|moc level|moc dung)/,
+      text: '🛑 **Mốc Dừng Cấp (Hãm Level) Tham Khảo:**\n• **Lv.50:** Dừng nhẹ farm bộ Lục Đạo 50 (*Gama / Manda / Katsuyu*) & đi Tháp Thất Lạc.\n• **Lv.90–95:** Mốc dừng quan trọng để tích **Danh vọng + Tinh túy Lục Đạo**, đúc set Lục Đạo 9x (Thể/Nhẫn/Ảo 9x) và Băng đeo + Bùa 90.\n• **Lv.100+:** Mở **Thất Kiếm** & chuẩn bị tài nguyên lên **SSS**.',
+      links: [
+        { label: '🗺️ Lộ Trình Theo Mốc Level', href: wikiHref('p10b') },
+        { label: '🗡️ Thất Kiếm (Lv.100)', href: wikiHref('p32') }
+      ]
+    },
+    {
+      re: /(mua gi|shop nao|shop my thuc|shop dau truong|shop su kien)/,
+      text: '🛒 **Gợi Ý Mua Sắm Nhanh Theo Từng Shop:**\n• **Shop Sự Kiện:** Ưu tiên **gói 799 → 599**, **Cuộn Phong ấn Kinjutsu (750 xu)**, mặt nạ / nguyên liệu hiếm.\n• **Shop Mỹ Thực (Điểm Nhẫn Giả):** **Cuộn Phong ấn Kinjutsu (15.000)**, *Vĩ thú triệu hồi (1.000)*, *Ki Bán Hồn*, *Cuộn Ninja 1–3*, *Kiếm Kusanagi/Lửa/Hoàng Gia*.\n• **Shop Thiên Địa:** *Thẻ Naruto TN / Sasuke NA / Gaara QT (100)*, *Cuộn SS (20)*, *Mảnh khế SS (3)*.\n• **Shop Đấu Trường:** Set *Gama / Manda / Katsuyu (Lv.50)*, *Set 9x (Lv.90)*, *Thất Kiếm (Lv.100)*.',
+      links: [
+        { label: '🎪 Shop Sự Kiện', href: wikiHref('p25') },
+        { label: '🏪 Shop Mỹ Thực', href: wikiHref('p28') },
+        { label: '🏟️ Shop Đấu Trường', href: wikiHref('p30') }
       ]
     },
     {
