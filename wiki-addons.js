@@ -1887,6 +1887,18 @@
         </div>
       </div>`;
 
+    const srcToLb = new Map(lbImages.map((im, i) => [im.src, i]));
+    art.querySelectorAll('[data-lbsrc]').forEach(el => {
+      const src = safeUrl(el.dataset.lbsrc);
+      if (!src) return;
+      if (!srcToLb.has(src)) {
+        srcToLb.set(src, lbImages.length);
+        lbImages.push({ src, alt: el.dataset.lbalt || page.title });
+      }
+      el.dataset.lbidx = String(srcToLb.get(src));
+    });
+    setLbImages(lbImages);
+
     art.querySelectorAll('[data-jump]').forEach(btn => btn.addEventListener('click', () => selectPage(btn.dataset.jump)));
     art.querySelectorAll('[data-lbidx]').forEach(el => el.addEventListener('click', () => openLightbox(Number(el.dataset.lbidx))));
     art.querySelector('#wikiMediaTabs')?.addEventListener('click', e => {
@@ -1894,6 +1906,15 @@
       if (!btn) return;
       setMediaTab(btn.dataset.mtab);
     });
+  }
+
+  function inlineImgsHtml(imgs, esc) {
+    if (!imgs || !imgs.length) return '';
+    return `<div class="ashop-set-gallery-row" style="margin-top:8px">${imgs.map(im => `
+      <div class="ashop-img-box" data-lbsrc="${esc(im.src)}" data-lbalt="${esc(im.cap)}" title="Bấm để phóng to">
+        <span>${esc(im.cap)}</span>
+        <img src="${esc(im.src)}" alt="${esc(im.cap)}" loading="lazy" />
+      </div>`).join('')}</div>`;
   }
 
   function renderPetPage(art, page, prev, next, cat, catHubPage, h) {
@@ -1935,6 +1956,10 @@
                 </div>
               </article>`).join('')}
           </div>
+          ${inlineImgsHtml([
+            { src: 'images/wiki/pet/img-01.webp', cap: 'Bảng tóm tắt chỉ số Pet #1' },
+            { src: 'images/wiki/pet/img-02.webp', cap: 'Bảng tóm tắt chỉ số Pet #2' }
+          ], esc)}
         </div>
       </section>
       <section class="wiki-sec-card" style="margin-top:14px">
@@ -1968,6 +1993,12 @@
       {
         title: '2. Cấm Thuật (Kinjutsu)',
         badge: '3 ô chiến đấu',
+        imgs: [
+          { src: 'images/wiki/cam-thuat/img-00.webp', cap: 'Giao diện Cấm thuật' },
+          { src: 'images/wiki/cam-thuat/img-01.webp', cap: 'Cấm thuật #1' },
+          { src: 'images/wiki/cam-thuat/img-02.webp', cap: 'Cấm thuật #2' },
+          { src: 'images/wiki/cam-thuat/img-06.webp', cap: 'Cấm thuật #6' }
+        ],
         lines: [
           'Gồm: Bát Môn Độn Giáp, Izanagi, Hồi Sinh, Rashomon Rung Chuyển, Bất Tử · Tiên Nhân, Sáng Tạo Tái Sinh.',
           'Thắp 7 ngọc (VD: Ngọc 1 Máu+100 tốn 625 bí thuật) để mở khóa và kéo vào ô.',
@@ -2003,6 +2034,7 @@
                   <div class="ashop-meta"><span class="badge badge-edited">${b.badge}</span></div>
                 </div>
                 <div class="ashop-stats">${b.lines.map(l => `<div>• ${l}</div>`).join('')}</div>
+                ${inlineImgsHtml(b.imgs, h.esc)}
               </article>`).join('')}
           </div>
         </div>
@@ -2035,6 +2067,11 @@
             <div class="ashop-mats-lbl">Cấu trúc Mắt Trung Tâm &amp; Các Mắt Bị Động</div>
             <div class="ashop-mats-list">${eyes.map(e => `<span class="ashop-mat-chip">${esc(e)}</span>`).join('')}</div>
           </div>
+          ${inlineImgsHtml([
+            { src: 'images/wiki/kenkei/img-00.webp', cap: 'Giao diện Huyết Kế #1' },
+            { src: 'images/wiki/kenkei/img-01.webp', cap: 'Mắt Bị Động #2' },
+            { src: 'images/wiki/kenkei/img-02.webp', cap: 'Chi tiết Huyết Kế #3' }
+          ], esc)}
         </div>
       </section>`;
     renderRemadePageShell(art, page, prev, next, cat, catHubPage, h, {
@@ -2061,12 +2098,17 @@
             <div class="ashop-mats-lbl">8 Cửa Bát Môn</div>
             <div class="ashop-mats-list">${gates.map(g => `<span class="ashop-mat-chip">${g}</span>`).join('')}</div>
           </div>
+          ${inlineImgsHtml([
+            { src: 'images/wiki/tan-thu/17-lv36-bat-mon.png', cap: 'Giao diện Bát Môn thực tế (Lv.36)' },
+            { src: 'images/wiki/8-mon/img-00.webp', cap: 'Bảng 8 Cửa Bát Môn' }
+          ], h.esc)}
         </div>
       </section>`;
     renderRemadePageShell(art, page, prev, next, cat, catHubPage, h, {
       icon: '🌀',
       subtitle: 'Mở khóa ở Lv.36 · Nâng chỉ số riêng từng nhẫn giả bằng Năng lượng & Mảnh Bát môn',
-      sectionsHtml
+      sectionsHtml,
+      includeOldGallery: false
     });
   }
 
@@ -2091,6 +2133,7 @@
       {
         title: '3. Khảm Đá / Bảo Thạch (Lv.34)',
         badge: 'Năng lực → Bảo thạch',
+        imgs: [{ src: 'images/wiki/tan-thu/15-lv34-bao-thach.png', cap: 'Giao diện Bảo Thạch (Lv.34)' }],
         lines: [
           'Khảm ngọc: Không được gắn 2 viên đá cùng loại chỉ số trên cùng 1 món đồ.',
           'Ghép ngọc: 3 viên cùng loại & cùng cấp → 1 viên cấp cao hơn (cấp nhân vật càng cao mở giới hạn cấp đá càng cao).'
@@ -2099,6 +2142,7 @@
       {
         title: '4. Hợp Thành Trang Bị',
         badge: 'Hợp thành → Trang bị',
+        imgs: [{ src: 'images/wiki/tan-thu/18-lv39-tui-do.png', cap: 'Túi đồ & Trang bị trước khi ghép' }],
         lines: [
           'Ghép 5 món cùng màu (1 món chính + 4 món phụ) lên bậc màu kế tiếp.',
           'Giữ nguyên Chất lượng; reset cấp cường hóa về 0 và hoàn Bạc. Nếu xịt sẽ mất 4 món phụ.',
@@ -2130,6 +2174,7 @@
                   <div class="ashop-meta"><span class="badge badge-edited">${c.badge}</span></div>
                 </div>
                 <div class="ashop-stats">${c.lines.map(l => `<div>• ${l}</div>`).join('')}</div>
+                ${inlineImgsHtml(c.imgs, h.esc)}
               </article>`).join('')}
           </div>
           <div class="ashop-mats" style="margin-top:12px">
@@ -2150,7 +2195,7 @@
     const events = [
       { name: 'Akatsuki Tấn Công', lv: 'Lv.1', time: '6 khung/ngày (VD: 18:00, 21:00, 23:00)', desc: '2 Boss chung máu (30 phút, suy yếu sau 30s, 10 mức cổ vũ). Rơi EXP, Bí thuật, Danh vọng & Mặt nạ biến thân.' },
       { name: 'Hoang Mạc Lục Đạo', lv: 'Lv.20', time: '10:00 · 13:00 · 16:00 · 22:00', desc: 'Quái map + Boss thế giới Shukaku. Rơi Cuộn, Thiên địa ngọc bài, Điểm biến thân, Bí thuật.' },
-      { name: 'Uchiha Phản Tộc', lv: 'Lv.30', time: '12:00 & 18:30', desc: 'Thủ 3 cổng + Obito → Madara → Madara Lục Đạo. Rơi Mảnh Susanoo, Tinh Thể Susanoo, Tinh túy Lục Đạo & Vĩ Thú.' },
+      { name: 'Uchiha Phản Tộc', lv: 'Lv.30', time: '12:00 & 18:30', imgs: [{ src: 'images/wiki/tan-thu/11-lv30-uchiha-phan-toc.png', cap: 'Bản đồ Uchiha Phản Tộc' }], desc: 'Thủ 3 cổng + Obito → Madara → Madara Lục Đạo. Rơi Mảnh Susanoo, Tinh Thể Susanoo, Tinh túy Lục Đạo & Vĩ Thú.' },
       { name: 'Đại Chiến Làng Lá', lv: 'Lv.30', time: '01:00 · 14:00 · 17:00', desc: 'PvP tự ghép 30 phút chia 2 bảng (30–49 & 50+), giữ nguyên HP giữa các trận. Thưởng Sách Danh vọng, Viên nang bồi bổ.' },
       { name: 'Thuyền / Săn Kho Báu', lv: 'Lv.40–41', time: '15:00 & 21:00', desc: '5 tuyến đảo (Rùa, Ruru, Căn cứ, Lốc, Quặng). 3 lượt săn, 4 lượt cướp (tối đa 2 hit/-20%), 3 hộ tống (+10% DV).' },
       { name: 'Boss Bang Hội', lv: 'Lv.30', time: '19:00 – 20:30', desc: 'Yêu cầu vào bang đủ 48 giờ để tham gia & nhận thưởng.' },
@@ -2158,8 +2203,8 @@
       { name: 'Nhẫn Giả Đại Chiến', lv: 'Lv.60', time: 'x5 lúc 15:00 · x8 lúc 20:00', desc: 'Tối đa 4h tích lũy, khiên 15 phút, giới hạn 20 Lệnh tấn công.' }
     ];
     const dailies = [
-      { name: 'Phó Bản Cốt Truyện', lv: 'Lv.31', desc: '8 chương, 4 độ khó (Thường/Khó/Vực thẳm/Địa ngục), 5 thể lực/lượt. BXH Top 10 vượt ải thưởng đồ SSS; rơi Đồng xu Hoàng đạo, Cuộn, Thiên địa ngọc bài, TTLĐ.' },
-      { name: 'Phó Bản Tinh Anh', lv: 'Lv.24', desc: '11 chương. Farm chính Điểm biến thân, Bạc, EXP, Thẻ đồng hành (có mốc x3, VIP 3 quét nhanh).' },
+      { name: 'Phó Bản Cốt Truyện', lv: 'Lv.31', imgs: [{ src: 'images/wiki/tan-thu/14-lv31-pb-cot-truyen.png', cap: 'Phó Bản Cốt Truyện (Trung bình)' }], desc: '8 chương, 4 độ khó (Thường/Khó/Vực thẳm/Địa ngục), 5 thể lực/lượt. BXH Top 10 vượt ải thưởng đồ SSS; rơi Đồng xu Hoàng đạo, Cuộn, Thiên địa ngọc bài, TTLĐ.' },
+      { name: 'Phó Bản Tinh Anh', lv: 'Lv.24', imgs: [{ src: 'images/wiki/tan-thu/16-lv35-pb-tinh-anh-konohamaru.png', cap: 'Phó Bản Tinh Anh (Konohamaru)' }], desc: '11 chương. Farm chính Điểm biến thân, Bạc, EXP, Thẻ đồng hành (có mốc x3, VIP 3 quét nhanh).' },
       { name: 'Tháp Thất Lạc', lv: 'Lv.50', desc: '100 tầng, 0 thể lực, thanh HP chung toàn đội, reset 00:00 (1 lượt reset free/ngày, VIP 3 tự vượt). Rơi Linh thú quả, Gói biến hình, TTLĐ, Thiên địa ngọc bài, Tsukuyomi.' },
       { name: 'Chiến Dịch', lv: 'Lv.40', desc: '7 chiến dịch × 3 độ khó, tiêu hao Tinh huyết.' },
       { name: 'Đấu Trường & Liên Server', lv: 'Lv.22 / Lv.50', desc: 'Đấu trường reset 00:00 (Top 1 hiện Huy hiệu Vĩ Thú, 120.000 DV, 3,6tr EXP, Rương Vàng; Shop DV giới hạn 36.000/ngày). Đấu liên server (Shinobi số 1) thưởng Khế ước Cửu Vĩ, Đá đặc biệt Lv.10, Huy hiệu Hokage.' },
@@ -2184,6 +2229,7 @@
                     <div class="ashop-meta"><span class="badge">${esc(ev.lv)}</span> <span class="badge badge-edited">🕒 ${esc(ev.time)}</span></div>
                   </div>
                   <div class="ashop-stats"><div>• ${esc(ev.desc)}</div></div>
+                  ${inlineImgsHtml(ev.imgs, esc)}
                 </article>`).join('')}
             </div>
           </div>
@@ -2199,6 +2245,7 @@
                     <div class="ashop-meta"><span class="badge badge-guided">${esc(d.lv)}</span></div>
                   </div>
                   <div class="ashop-stats"><div>• ${esc(d.desc)}</div></div>
+                  ${inlineImgsHtml(d.imgs, esc)}
                 </article>`).join('')}
             </div>
           </div>
@@ -2233,6 +2280,7 @@
                 <div>• Nâng cấp bằng <b>Điểm biến thân</b> (farm từ Phó bản Tinh Anh); chỉ số cộng cho Main (VD Lv.2: Máu +1.040, Công TT/NT/AT +125, Công KN +58).</div>
                 <div>• <b>42 Thẻ biến hình</b> trong <code>Cửa hàng → Thẻ biến thân</code> mua bằng <b>10–250 Mặt nạ biến thân</b> (từ Boss Akatsuki).</div>
               </div>
+              ${inlineImgsHtml([{ src: 'images/wiki/tan-thu/10-lv26-bien-than.png', cap: 'Giao diện Biến Thân (Lv.26)' }], h.esc)}
             </article>
             <article class="ashop-card">
               <div class="ashop-title-wrap">
@@ -2243,6 +2291,10 @@
                 <div>• Mở khóa ở Lv.40, gồm 19 trang liên kết khác nhau; mỗi nhẫn giả có 3 ô gắn Ashikase.</div>
                 <div>• Dùng <b>Mảnh Ashikase</b> để kích hoạt và nâng cấp chỉ số liên kết.</div>
               </div>
+              ${inlineImgsHtml([
+                { src: 'images/wiki/ashi/img-00.webp', cap: 'Bảng liên kết Ashikase #1' },
+                { src: 'images/wiki/ashi/img-01.webp', cap: 'Bảng liên kết Ashikase #2' }
+              ], h.esc)}
             </article>
             <article class="ashop-card">
               <div class="ashop-title-wrap">
