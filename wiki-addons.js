@@ -2479,6 +2479,24 @@
           'Đúc đồ Lục Đạo ở Shop Đấu Trường: Nhớ ấn vào chữ trắng bên dưới món phổ thông để ghép thường, ấn nhầm nút bên kia dễ bay mất 5.000 Lễ Kim/click!',
           'Nhập hết Giftcode tại thanh "Giftcode → Đổi mã" ngay cạnh Cẩm nang ở góc dưới màn hình; ở Chương 1 nhớ kéo ngang bản đồ ải để thấy ải 8–9.'
         ]
+      },
+      {
+        title: '5. Làm Nông Farm Lễ Kim (LK) Bằng Clone & Bang Hội',
+        badge: '300–400 LK/ngày (20 clone)',
+        lines: [
+          'Ngày đầu ra SV mới tạo clone, nhận quà + nhập đủ code có ~650–700 LK → mở 6 ô Nông trại. Đặt tên theo chuỗi dễ nhớ (VD: ten1..ten20, dùng chung 1 mật khẩu).',
+          'Cơ chế thể lực: Reset 400 thể lực lúc 04:00 sáng VN (Thu hoạch / Diệt cỏ / Hái trộm tốn 5 TL = 80 lần/ngày). Riêng Xúc cây chết / Trồng cây mới / Thu hoạch nông trại chính mình KHÔNG tốn thể lực (6 ô = 12 lượt free/ngày → 20 clone cho ~300–400 LK/ngày từ Hòm quà Nông trại).',
+          'Gom clone lên Lv.28 vào chung 1 Bang riêng: Thứ 2 hàng tuần log clone nhận Lệnh cống hiến bang để up Lv Bang nhanh (Boss Bang thưởng cực nhiều Danh vọng) và ưu tiên mở full Nông trại + Túi + Kho trước khi ra sự kiện Cừu béo.'
+        ]
+      },
+      {
+        title: '6. Các Lỗi Mất Lễ Kim (LK) Oan Cần Tránh',
+        badge: 'Tiết kiệm LK',
+        lines: [
+          'Mua HP ở Chiến Dịch / Nhẫn Giới: Khi trong túi hết bình HP, lỡ tay bấm mua sẽ mất ngay 50 LK / 1 click.',
+          'Đúc đồ Lục Đạo (Shop Đấu Trường): Luôn bấm vào chữ trắng bên dưới món đồ phổ thông — bấm nhầm nút bên kia bay 5.000 LK / 1 click.',
+          'Mở Hộp Quà Biến Thân tốn LK ra thẻ biến thân (dư thì bán lấy Bạc cho rộng túi). Khi chơi Cừu béo mà ít LK chỉ nên đi Cừu 50 (3 lần/ngày), đừng đi Cừu 100.'
+        ]
       }
     ];
 
