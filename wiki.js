@@ -3288,6 +3288,22 @@
       return;
     }
 
+    const GENERAL_SHOP_SLUGS = new Set([
+      'shop/shop-sự-kiện',
+      'shop/shop-thiên-địa-ngọc-bài',
+      'shop/shop-nb-lễ-kim',
+      'shop/shop-điểm-mỹ-thực'
+    ]);
+    if (GENERAL_SHOP_SLUGS.has(page.slug) && state.mediaTab === 'all' && window.WIKI_ADDONS?.renderGeneralShopPage) {
+      if (tocObserver) tocObserver.disconnect();
+      window.WIKI_ADDONS.renderGeneralShopPage(art, page, prev, next, cat, catHubPage, {
+        PAGES, esc, norm, safeUrl, selectPage, openLightbox, findPageIdBySlug,
+        setLbImages: (imgs) => { state.lbImages = imgs; },
+        setMediaTab: (mtab) => { state.mediaTab = mtab; renderArticle(); }
+      });
+      return;
+    }
+
     if (page.slug === 'phân-tích-đồng-hành/build-đồng-hành' && state.mediaTab === 'all') {
       renderBuildGuidePage(art, page, prev, next, cat, catHubPage);
       return;
