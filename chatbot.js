@@ -253,6 +253,13 @@
       ]
     },
     {
+      re: /((kiem|cay|farm|lay|thieu|can|het|lam sao|o dau|muon co).*(ngoc bao|\bnb\b))|(\bnb o dau\b)|(ngoc bao o dau)/,
+      text: '💎 **Cách kiếm Ngọc Bảo (NB):** Cách duy nhất để có Ngọc Bảo là **Donate (nạp game)** nha, không có cách farm miễn phí như Lễ Kim (LK). Xem thông tin nạp & bảng VIP tại trang **DONATE (code)**.',
+      links: [
+        { label: '🎁 Mở DONATE (code)', href: wikiHref('p4') }
+      ]
+    },
+    {
       re: /((kiem|cay|farm|lay|thieu|can|het|lam sao|o dau).*(\bbac\b|\btien\b))|(\bbac o dau\b)|(\btien o dau\b)/,
       text: '💰 **Cách kiếm Bạc nhanh mỗi ngày:**\n• **Mèo thần tài / Mèo may mắn** (Lv.18+): quay 2 → 200 lượt/ngày theo VIP — nguồn thu Bạc lớn nhất.\n• **Đi Thuyền kho báu** (Lv.40+): đi giờ vàng **x3** (`15:00–16:00` & `21:00–22:00`), Vàng đi route 4, Tím đi route 5.\n• **Nông trại** (Lv.13+): trồng cây 8h thu 5 quả = `2.500 Bạc + 2 Linh thú quả`/ô (tối đa 12 ô).\n• **Hoạt động khác:** Chiến dịch, Phó bản cốt truyện, Quà trực tuyến (9 mốc/ngày), Boss Bang hội, Đại chiến Làng Lá, bán đồ/thẻ đồng hành thừa.',
       links: [
@@ -560,6 +567,91 @@
     };
   }
 
+  let awaitingGemPartner = false;
+
+  const PARTNER_GEM_ALIASES = [
+    { re: /\b(hanzo)\b/, name: 'Hanzo (S)', group: 'boss' },
+    { re: /\b(jin ?3|tam vi|yagura)\b/, name: 'Jinchuriki Tam Vĩ (Jin3)', group: 'notank' },
+    { re: /\b(jin ?4|tu vi|roshi)\b/, name: 'Jinchuriki Tứ Vĩ (Jin4)', group: 'notank' },
+    { re: /\b(zetsu)\b/, name: 'Zetsu', group: 'notank' },
+    { re: /\b(deidara)\b/, name: 'Deidara', group: 'notank' },
+    { re: /\b(tobi)\b/, name: 'Tobi', group: 'notank' },
+    { re: /\b(sasori)\b/, name: 'Sasori', group: 'notank' },
+    { re: /\b(tsunade)\b/, name: 'Tsunade', group: 'notank' },
+    { re: /\b(obito cuong no|cuong no|obito ss)\b/, name: 'Obito Cuồng Nộ', group: 'dps' },
+    { re: /\b(uchiha obito|obito ssp|obito)\b/, name: 'Uchiha Obito (SS+)', group: 'notank' },
+    { re: /\b(jin ?7|that vi|fuu)\b/, name: 'Jinchuriki Thất Vĩ (Jin7)', group: 'dps' },
+    { re: /\b(jin ?9|cuu vi|jin9)\b/, name: 'Jinchuriki Cửu Vĩ (Jin9)', group: 'dps' },
+    { re: /\b(hiruzen|d3|de tam)\b/, name: 'Hiruzen Hokage (D3)', group: 'dps' },
+    { re: /\b(raikage|ay)\b/, name: 'A Raikage', group: 'dps' },
+    { re: /\b(kazekage|kaze|gaara)\b/, name: 'Gaara Kazekage', group: 'dps' },
+    { re: /\b(hebi|sasuke luu vong)\b/, name: 'Hebi Sasuke', group: 'dps' },
+    { re: /\b(jin ?1|nhat vi)\b/, name: 'Jinchuriki Nhất Vĩ (Jin1)', group: 'tankcc' },
+    { re: /\b(jin ?2|nhi vi|yugito)\b/, name: 'Jinchuriki Nhị Vĩ (Jin2)', group: 'tankcc' },
+    { re: /\b(jin ?5|ngu vi|han)\b/, name: 'Jinchuriki Ngũ Vĩ (Jin5)', group: 'tankcc' },
+    { re: /\b(jin ?6|luc vi|utakata)\b/, name: 'Jinchuriki Lục Vĩ (Jin6)', group: 'tankcc' },
+    { re: /\b(jin ?8|bat vi|killer bee|bee)\b/, name: 'Jinchuriki Bát Vĩ (Jin8)', group: 'tankcc' },
+    { re: /\b(jin ?10|thap vi|obito thap vi)\b/, name: 'Jinchuriki Thập Vĩ (Jin10)', group: 'tankcc' },
+    { re: /\b(kabuto)\b/, name: 'Kabuto Tiên Nhân', group: 'tankcc' },
+    { re: /\b(otsutsuki madara|madara luc dao)\b/, name: 'Ōtsutsuki Madara', group: 'tankcc' },
+    { re: /\b(madara)\b/, name: 'Uchiha Madara', group: 'tankcc' },
+    { re: /\b(hashirama|d1|de nhat)\b/, name: 'Hashirama Hokage (D1)', group: 'tankcc' },
+    { re: /\b(tobirama|tobirara|d2|de nhi)\b/, name: 'Tobirama Hokage (D2)', group: 'tankcc' },
+    { re: /\b(minato|d4|de tu)\b/, name: 'Minato Hokage (D4)', group: 'tankcc' },
+    { re: /\b(itachi)\b/, name: 'Uchiha Itachi', group: 'tankcc' },
+    { re: /\b(pain)\b/, name: 'Pain', group: 'tankcc' },
+    { re: /\b(konan)\b/, name: 'Konan', group: 'tankcc' },
+    { re: /\b(kisame)\b/, name: 'Kisame', group: 'tankcc' },
+    { re: /\b(hidan)\b/, name: 'Hidan', group: 'tankcc' },
+    { re: /\b(kakuzu)\b/, name: 'Kakuzu', group: 'tankcc' },
+    { re: /\b(naruto cuu vi|naruto ss)\b/, name: 'Naruto Cửu Vĩ (SS)', group: 'tankcc' },
+    { re: /\b(kinkaku|ginkaku|kingin)\b/, name: 'Kinkaku - Ginkaku', group: 'tankcc' },
+    { re: /\b(onoki|tsuchikage)\b/, name: 'Onoki Tsuchikage', group: 'tankcc' },
+    { re: /\b(mei|mizukage)\b/, name: 'Mei Mizukage', group: 'tankcc' },
+    { re: /\b(chiyo)\b/, name: 'Bà Chiyo', group: 'tankcc' }
+  ];
+
+  const BUILD_GROUP_GUIDES = {
+    boss: {
+      role: 'Chuyên ăn Boss',
+      gems: 'Đá Né · Chính xác · Thủ rác (Pet: 9/7/3 Vĩ · Bát môn: CX + Né)',
+      set: '1 Manda 50 (rút 2% HP boss) + đồ 6x/8x/9x/110 trâu nhất',
+      weapon: 'Bất kỳ (tối ưu sống lâu, ưu tiên Né)'
+    },
+    notank: {
+      role: 'Không có CC (Full Tank)',
+      gems: 'Máu (HP) · Dẻo dai · Chính xác · Phòng TK · Phá kích · Chống đỡ (set 10) + ưu tiên Tam Lực / Tứ Phong Ấn',
+      set: '1 Gama 50 · 3 Nhẫn 90 · 1 Ảo 90',
+      weapon: 'Kabutowari (Phá kích) hoặc VIP 9 (đốt dài hơi)'
+    },
+    dps: {
+      role: 'Full Sát Thương / DPS',
+      gems: 'All-in: Công TK · Công HP · Tốc · Chính xác · Phá kích · Bạo kích (hoặc thay Công = HP + Dẻo cho bền)',
+      set: '1 Gama 50 · 1 Nhẫn 90 · 1 Sên 50 · 1 Thể 90 · 1 Ảo 90 (hoặc Máu 120)',
+      weapon: 'Nuibari / Hiramekarei / Kabutowari / Shibuki / Kiba'
+    },
+    tankcc: {
+      role: 'Tank Dame có CC',
+      gems: 'Máu (HP) · Dẻo dai · Chính xác · Phòng TK · Phá kích (hoặc Phòng HP) · Chống đỡ (set 10)',
+      set: '1 Gama 50 · 1 Nhẫn 90 · 1 Thể 90 · 1 Ảo 9x · 1 Phòng TK 120 (hoặc 3 Thể lấy 54k máu)',
+      weapon: 'Thất Kiếm Thể 9x / Samehada / VIP 9 / Kiba'
+    }
+  };
+
+  function tryGemPartnerAdvisor(qNorm) {
+    const matched = PARTNER_GEM_ALIASES.find(p => p.re.test(qNorm));
+    if (!matched) return null;
+    const g = BUILD_GROUP_GUIDES[matched.group];
+    return {
+      text: `💎 **Gợi ý Build Đá & Trang bị cho ${matched.name}** *(Nhóm: ${g.role})*:\n• **Đá quý:** ${g.gems}\n• **Set Lục Đạo:** ${g.set}\n• **Vũ khí:** ${g.weapon}`,
+      links: [
+        { label: '⚔️ Xem Build Đồng hành', href: wikiHref('p40') },
+        { label: '💎 Bảng 17 Dòng Đá Quý', href: wikiHref('p16') },
+        { label: '🛠️ Duo Builder', href: wikiHref('p40b') }
+      ]
+    };
+  }
+
   function answerQuery(rawQuery) {
     const query = String(rawQuery || '').trim();
     const qNorm = norm(query);
@@ -570,7 +662,25 @@
       };
     }
 
-    // 0. Live data calculators (Kekkei & Partner Upgrade Cost)
+    // 0. Live data calculators (Kekkei & Partner Upgrade Cost) & 2-turn gem advisor
+    if (awaitingGemPartner) {
+      awaitingGemPartner = false;
+      const gemAns = tryGemPartnerAdvisor(qNorm);
+      if (gemAns) return gemAns;
+    }
+    if (/\b(build da|ep da|lap da|tu van da|chon da|da cho)\b/.test(qNorm)) {
+      const gemAns = tryGemPartnerAdvisor(qNorm);
+      if (gemAns) return gemAns;
+      awaitingGemPartner = true;
+      return {
+        text: '💎 Không biết bạn đang muốn **build đá cho đồng hành nào** nhỉ?\nBạn nhắn tên đồng hành (VD: `Jin9`, `Hanzo`, `Obito Cuồng Nộ`, `Kabuto`, `D4`, `Zetsu`...) để mình phân tích nhóm build và gợi ý chuẩn bộ đá cho nhé!',
+        links: [
+          { label: '⚔️ Mở Build Đồng hành', href: wikiHref('p40') },
+          { label: '💎 Xem 17 Dòng Đá Quý', href: wikiHref('p16') }
+        ]
+      };
+    }
+
     const kkAns = tryCalcKekkei(qNorm);
     if (kkAns) return kkAns;
     const costAns = tryCalcPartnerCost(query, qNorm);
