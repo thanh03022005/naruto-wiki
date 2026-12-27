@@ -638,9 +638,10 @@
     }
   };
 
-  function tryGemPartnerAdvisor(qNorm) {
+  function tryGemPartnerAdvisor(qNorm, rawQuery) {
     const matched = PARTNER_GEM_ALIASES.find(p => p.re.test(qNorm));
     if (!matched) return null;
+    logQuestionToSupabase(`Build đá/đồ: ${matched.name} (Hỏi: "${rawQuery || qNorm}")`, 'gem_build_ask');
     const g = BUILD_GROUP_GUIDES[matched.group];
     return {
       text: `💎 **Gợi ý Build Đá & Trang bị cho ${matched.name}** *(Nhóm: ${g.role})*:\n• **Đá quý:** ${g.gems}\n• **Set Lục Đạo:** ${g.set}\n• **Vũ khí:** ${g.weapon}\n\n*⚠️ Lưu ý: Gợi ý build đá & đồng hành chỉ mang tính tham khảo, tùy đội hình thực tế để điều chỉnh.*`,
@@ -665,11 +666,11 @@
     // 0. Live data calculators (Kekkei & Partner Upgrade Cost) & 2-turn gem advisor
     if (awaitingGemPartner) {
       awaitingGemPartner = false;
-      const gemAns = tryGemPartnerAdvisor(qNorm);
+      const gemAns = tryGemPartnerAdvisor(qNorm, query);
       if (gemAns) return gemAns;
     }
     if (/\b(build da|ep da|lap da|tu van da|chon da|da cho)\b/.test(qNorm)) {
-      const gemAns = tryGemPartnerAdvisor(qNorm);
+      const gemAns = tryGemPartnerAdvisor(qNorm, query);
       if (gemAns) return gemAns;
       awaitingGemPartner = true;
       return {
@@ -679,6 +680,12 @@
           { label: '💎 Xem 17 Dòng Đá Quý', href: wikiHref('p16') }
         ]
       };
+    }
+    if (/\b(build|mix do|len do|trang bi cho|do cho)\b/.test(qNorm)) {
+      const partnerOnly = PARTNER_GEM_ALIASES.find(p => p.re.test(qNorm));
+      if (partnerOnly) {
+        logQuestionToSupabase(`Build ĐH/đồ: ${partnerOnly.name} (Hỏi: "${query}")`, 'partner_build_ask');
+      }
     }
 
     const kkAns = tryCalcKekkei(qNorm);

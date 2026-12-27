@@ -41,7 +41,9 @@ async function main() {
   const TAGS = {
     unanswered: '❌ Chưa trả lời được',
     weak_search: '⚠️ Kết quả yếu',
-    semantic_guess: '🤔 Bot đoán'
+    semantic_guess: '🤔 Bot đoán',
+    gem_build_ask: '💎 Hỏi build đá/đồ ĐH',
+    partner_build_ask: '⚔️ Hỏi build đồ ĐH'
   };
   const lines = [...counts.values()].map((item, i) => {
     const tag = TAGS[item.type] || '⚠️ Không chắc chắn';
