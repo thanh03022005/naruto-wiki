@@ -246,7 +246,7 @@
     },
     {
       re: /(build dong hanh|mix do|gama|manda|katsuyu|set do)|(^(?!.*tinh tuy).*luc dao)/,
-      text: 'Tóm tắt nhanh **Trang bị Lục Đạo** (đeo 1 món là kích hiệu ứng):\n• **Lv 50:** Gama (+15% ST kỹ năng), Manda (rút 2% máu hiện tại — hợp boss), Katsuyu (+15% ST chí mạng).\n• **Lv 90:** Thể 9x (+15% choáng), Nhẫn 9x (+15% ST gây ra), Ảo 9x (hút máu theo liên kích).\n• **Lv 100:** 7 thanh Thất Kiếm.',
+      text: 'Tóm tắt nhanh **Trang bị Lục Đạo** (đeo 1 món là kích hiệu ứng):\n• **Lv 50:** Gama (+15% ST kỹ năng), Manda (rút 2% máu hiện tại — hợp boss), Katsuyu (+15% ST chí mạng).\n• **Lv 90:** Thể 9x (+15% choáng), Nhẫn 9x (+15% ST gây ra), Ảo 9x (hút máu theo liên kích).\n• **Lv 100:** 7 thanh Thất Kiếm.\n\n*⚠️ Lưu ý: Gợi ý build chỉ mang tính tham khảo, tùy đội hình & đối thủ để điều chỉnh.*',
       links: [
         { label: '⚔️ Mở Build Đồng hành', href: wikiHref('p40') },
         { label: '🗡️ Thất Kiếm (Lv 100)', href: wikiHref('p32') }
@@ -381,7 +381,7 @@
     },
     {
       re: /(tier list|top dong hanh|dong hanh manh|dong hanh ngon|nen choi|nen nang|nen nuoi|an boss|con nao manh|con nao ngon|build team|doi hinh|tan thu choi|pvp|obito cuong no|kabuto|jin8|ashikase|lien ket)/,
-      text: '🏆 **Gợi Ý Đồng Hành Theo Giai Đoạn & Liên Kết Ashikase:**\n• **Ăn Boss (PvE):** **Hanzo (S)** + Manda Lv.50; End game có **Jin4 (Tứ Vĩ)** đốt 3% HP tối đa.\n• **Early–Mid:** Nhóm **Akatsuki SS** (Hidan, Deidara, Zetsu, Tobi), **Obito Cuồng Nộ**, **Hebi Sasuke**.\n• **End Game PvP:** **Jin9** (buff all +10% & phản dame), **Kabuto Tiên Nhân** (hồi 7% HP & hồi sinh), **Ōtsutsuki Madara** (miễn 100% đòn thường), **Jin8** (+20% HP & khóa chakra), **Jin10** (né 3 hiệp đầu).\n• **Ashikase:** Có đủ **37 bộ liên kết (19 trang)** tại mục `Ashi` để tra cứu theo tên nhẫn giả.',
+      text: '🏆 **Gợi Ý Đồng Hành Theo Giai Đoạn & Liên Kết Ashikase:**\n• **Ăn Boss (PvE):** **Hanzo (S)** + Manda Lv.50; End game có **Jin4 (Tứ Vĩ)** đốt 3% HP tối đa.\n• **Early–Mid:** Nhóm **Akatsuki SS** (Hidan, Deidara, Zetsu, Tobi), **Obito Cuồng Nộ**, **Hebi Sasuke**.\n• **End Game PvP:** **Jin9** (buff all +10% & phản dame), **Kabuto Tiên Nhân** (hồi 7% HP & hồi sinh), **Ōtsutsuki Madara** (miễn 100% đòn thường), **Jin8** (+20% HP & khóa chakra), **Jin10** (né 3 hiệp đầu).\n• **Ashikase:** Có đủ **37 bộ liên kết (19 trang)** tại mục `Ashi` để tra cứu theo tên nhẫn giả.\n\n*⚠️ Lưu ý: Gợi ý đồng hành chỉ mang tính tham khảo.*',
       links: [
         { label: '🏆 Tier List Đồng Hành', href: wikiHref('p40c') },
         { label: '🛠️ Duo Builder (Ghép cặp)', href: wikiHref('p40b') },
@@ -643,7 +643,7 @@
     if (!matched) return null;
     const g = BUILD_GROUP_GUIDES[matched.group];
     return {
-      text: `💎 **Gợi ý Build Đá & Trang bị cho ${matched.name}** *(Nhóm: ${g.role})*:\n• **Đá quý:** ${g.gems}\n• **Set Lục Đạo:** ${g.set}\n• **Vũ khí:** ${g.weapon}`,
+      text: `💎 **Gợi ý Build Đá & Trang bị cho ${matched.name}** *(Nhóm: ${g.role})*:\n• **Đá quý:** ${g.gems}\n• **Set Lục Đạo:** ${g.set}\n• **Vũ khí:** ${g.weapon}\n\n*⚠️ Lưu ý: Gợi ý build đá & đồng hành chỉ mang tính tham khảo, tùy đội hình thực tế để điều chỉnh.*`,
       links: [
         { label: '⚔️ Xem Build Đồng hành', href: wikiHref('p40') },
         { label: '💎 Bảng 17 Dòng Đá Quý', href: wikiHref('p16') },
