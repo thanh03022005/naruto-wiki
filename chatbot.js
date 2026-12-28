@@ -353,6 +353,7 @@
     {
       re: /(cuu beo|cuu 50|cuu 100|choi cuu|di cuu)/,
       text: '🐑 **Sự Kiện Cừu Béo (mở sau ~30 ngày từ khi ra SV mới):**\n• **Mục đích chính:** Cày **Điểm Chiêu Mộ (QCM)** — nếu đi **Cừu 100 liên trảm 3 lần/ngày** có thể kiếm tới **~14.000 Điểm chiêu mộ/ngày**.\n• **Mẹo tiết kiệm LK:** Nếu ít Lễ Kim chỉ nên đi **Cừu 50** (3 lần/ngày, tốn tầm **300–400 LK**), đừng cố đi Cừu 100. Nhớ **chat Thế giới** khi chơi Cừu béo để tối ưu lượt.',
+      imgs: [{ src: 'images/wiki/how-to-cay/img-49.webp', alt: "Biểu tượng Cừu Béo (Tsunade's Dice)" }],
       links: [
         { label: '⚠️ Lưu Ý & Mẹo Tân Thủ', href: wikiHref('p10c') },
         { label: '🌾 How to Cày', href: wikiHref('p12') }
