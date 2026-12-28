@@ -438,8 +438,16 @@
       ]
     },
     {
+      re: /(trang non|trang tron|binh minh|hoang hon|hyuga|1299|1599|2000|goi su kien|cac goi.*shop|do.*goi.*su kien)/,
+      text: '🎪 **Chi Tiết Các Gói Trong Shop Sự Kiện (Lv.40+):**\n• **Trăng non (599 Chuông):** Mặt nạ biến thân ×20, Ki bán hồn ×15, Lệnh Xanh lục ×1.\n• **Trăng non (799 Chuông):** Lễ Kim ×150, Mảnh Bát Môn ×50, Điểm biến thân ×10.000, Điểm kỹ năng ×10.000, Ramen(50) ×3.\n• **Trăng tròn (1.299 Chuông):** Mảnh khế ước SS ×15, Khế ước S ×1, Trứng triệu hồi ×2, Linh thú quả ×750, Ngọc 3 phẩy ×30.\n• **Bình minh (1.599 Chuông):** Đá kháng C1 ×3, Cuộn S ×10, Thiên Địa Ngọc Bài ×30, Phong Ấn Câu Ngọc ×50, Cuộn CM ×3.000, Biến hình SS ×10.\n• **Hoàng hôn (2.000 Chuông):** Cuộn SS ×5, Ki bán hồn ×25, Tsukuyomi ×70, TTVT ×150, TTLĐ ×300, Lệnh mỹ thực ×50, Đá cụi C3 ×1.\n• **Hyuga (500 NB):** Ngẫu nhiên Bạc ×10tr, Mặt nạ ×20, 99 Hoa ×3, Mảnh Ashikase ×1, LK ×300, Thiên Địa ×100.',
+      links: [
+        { label: '🎪 Mở Shop Sự Kiện', href: wikiHref('p25') },
+        { label: '🎁 DONATE (code) & VIP', href: wikiHref('p4') }
+      ]
+    },
+    {
       re: /(goi nap|nap nhe|nap it|799|599|tieu ngoc|tieu nb|ngoc bao|vip 4|vip 6)/,
-      text: '💳 **Tối Ưu Cho Người Nạp Nhẹ (VIP 1 → VIP 6):**\n• Giai đoạn đầu nên ưu tiên mua **gói 799 → 599** ở **2 Shop Sự Kiện**.\n• Hướng lên **VIP 6** để mở đủ tiện ích cực ngon: Cường hóa 100% (VIP 3), Tự đánh Tháp (VIP 3), Hợp thành 100% (VIP 4), Ghép ngọc nhanh (VIP 6) và tăng lượt quay Mèo thần tài.',
+      text: '💳 **Tối Ưu Cho Người Nạp Nhẹ (VIP 1 → VIP 6):**\n• Giai đoạn đầu nên ưu tiên mua **2 gói Trăng non (`799` & `599 Chuông`)** ở Shop Sự Kiện (lấy 150 LK, 10k ĐKN, 10k ĐBT, 20 Mặt nạ, 15 Ki bán hồn) và hướng lên **VIP 6**.\n• Khi cần **Linh thú quả / Khế ước** thì mua **Trăng tròn (1.299)**; cần **TTLĐ / TTVT / Cuộn SS** thì mua **Hoàng hôn (2.000)**.',
       links: [
         { label: '🎁 DONATE (code) & Bảng VIP', href: wikiHref('p4') },
         { label: '🎪 Shop Sự Kiện', href: wikiHref('p25') }
