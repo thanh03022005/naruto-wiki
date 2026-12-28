@@ -1940,60 +1940,70 @@
       {
         name: '1 Vĩ (Shukaku)',
         meta: 'SS · Bắt buộc mọi đồng hành',
+        img: 'images/wiki/pet/img-04.webp',
         stats: ['Công HP Nhẫn', 'Công TK', 'Bạo kích', 'Tất sát'],
         skills: ['Dùng cực ngon cho mọi đồng hành (đặc biệt tướng Nhẫn / sát thương).']
       },
       {
         name: '2 Vĩ (Matatabi)',
         meta: 'SS · Thiên Thể & Chống đỡ',
+        img: 'images/wiki/pet/img-05.webp',
         stats: ['Công HP Thể', 'Phòng TK', 'HP', 'Chống đỡ'],
         skills: ['Hợp đồng hành hệ Thể hoặc Tank cần thêm Chống đỡ & Phòng TK.']
       },
       {
         name: '3 Vĩ (Isobu)',
         meta: 'SS · Tướng Ảo / Né',
+        img: 'images/wiki/pet/img-06.webp',
         stats: ['Công HP Ảo', 'Né', 'Dẻo dai', 'Tốc đánh'],
         skills: ['Rất hợp đồng hành hệ Ảo đặc thù và Hanzo S chuyên né đánh Boss.']
       },
       {
         name: '4 Vĩ (Son Goku)',
         meta: 'SS · Phá kích & Phòng Thể',
+        img: 'images/wiki/pet/img-07.webp',
         stats: ['Phòng Thể HP', 'Phòng TK', 'Phá kích', 'HP'],
         skills: ['Tăng độ trâu trước sát thương Thể thuật và bổ sung Phá kích.']
       },
       {
         name: '5 Vĩ (Kokuo)',
         meta: 'SS · Dẻo dai & Phòng Nhẫn',
+        img: 'images/wiki/pet/img-08.webp',
         stats: ['Phòng Nhẫn HP', 'Phòng TK', 'Dẻo dai', 'HP'],
         skills: ['Tăng sức chống chịu Nhẫn thuật và Dẻo dai cho hàng trước.']
       },
       {
         name: '6 Vĩ (Saiken)',
         meta: 'SS · Chính xác & Phòng Ảo',
+        img: 'images/wiki/pet/img-09.webp',
         stats: ['Phòng Ảo HP', 'Phòng TK', 'Chính xác', 'HP'],
         skills: ['Bổ sung Chính xác để tránh hụt đòn và tăng Phòng Ảo thuật.']
       },
       {
         name: '7 Vĩ (Chomei) & 7 Vĩ Mini',
         meta: 'SS · Bắt buộc / Tank Bị động',
+        img: 'images/wiki/pet/img-10.webp',
         stats: ['Phòng TK', 'Dẻo dai', 'Chống đỡ', 'Né'],
         skills: ['7 Vĩ dùng được cho mọi đồng hành; bản 7 Vĩ Mini có nội tại tăng % kích hoạt kỹ năng bị động cực ngon cho Tank.']
       },
       {
         name: '8 Vĩ (Gyuki)',
         meta: 'SSS · Xịn nhất nhóm Vĩ Thú',
+        img: 'images/wiki/pet/img-11.webp',
         stats: ['Công TK', 'Phòng TK', 'Phòng dame hệ', 'HP'],
         skills: ['Toàn diện công thủ cho chủ lực cuối game (nhận khế từ Hồi kết / sự kiện).']
       },
       {
         name: '9 Vĩ (Kurama)',
         meta: 'SSS · Xịn nhất nhóm Vĩ Thú',
+        img: 'images/wiki/pet/img-12.webp',
         stats: ['Công HP', 'Né', 'Bạo kích', 'Tốc đánh'],
         skills: ['Đẩy tốc độ, bạo kích & né tránh tối đa cho chủ lực cuối game.']
       },
       {
         name: 'Susanoo Indra (4★)',
         meta: 'Lv.1 · Thức tỉnh · Thiên công kích',
+        img: 'images/wiki/tan-thu/11-lv30-uchiha-phan-toc.png',
         stats: ['Máu +10.625', 'Công hệ phái +5.100', 'Công kỹ năng +6.800', 'Phòng kỹ năng +1.700', 'Chakra +85'],
         skills: [
           'Tinh Thông Nhẫn Thuật (C4): +3.400 Công kỹ năng · Đồng Thuật Quan Sát (C4): +1.700 Chính xác · Ý Chí Khai Tổ (C4): +10% Kháng Câm lặng.',
@@ -2003,6 +2013,7 @@
       {
         name: 'Susanoo Itachi (2★)',
         meta: 'Lv.1 · Thức tỉnh · Thiên phòng thủ',
+        img: 'images/wiki/tan-thu/11-lv30-uchiha-phan-toc.png',
         stats: ['Máu +12.100', 'Phòng hệ phái +2.200', 'Phòng kỹ năng +6.600', 'Dẻo dai +633', 'Chakra +41'],
         skills: [
           'Khiên Yata, Hộ Thể (C2): +2.200 Phòng kỹ năng · Giáp Susanoo, Kiên Định (C2): +550 Dẻo dai.',
@@ -2050,6 +2061,7 @@
                   <div><strong>Chỉ số:</strong> ${esc(p.stats.join(' · '))}</div>
                   ${p.skills.map(s => `<div>• ${esc(s)}</div>`).join('')}
                 </div>
+                ${p.img ? inlineImgsHtml([{ src: p.img, cap: p.name }], esc) : ''}
               </article>`).join('')}
           </div>
           ${inlineImgsHtml([
