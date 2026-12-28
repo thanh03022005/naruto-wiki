@@ -310,6 +310,7 @@
     {
       re: /(ramen|the luc|hoi the luc|tinh than|het the luc|mua the luc)/,
       text: '🍜 **Cách kiếm Ramen & Hồi Thể Lực (Tinh thần):**\n• **Gói Shop Sự Kiện:** **Gói Trăng non (`799 Chuông`)** cho **`Ramen(50) ×3`**.\n• **Miễn phí hàng ngày:** Quà đăng nhập 7 ngày, Rương sao **Phó bản cốt truyện** (VD: Chương 2 60/60 sao cho *Ramen: 30 tinh thần*), Quà trực tuyến.\n• **Mua trực tiếp:** Bấm `+` ở thanh Thể lực (`20 NB/LK` = `+40 thể lực`, tối đa 2 lần/ngày).\n• **Lưu ý Nông trại:** Thể lực Nông trại là riêng (`400 TL` reset lúc `04:00` sáng VN).',
+      imgs: [{ src: 'images/wiki/tan-thu/14-lv31-pb-cot-truyen.png', alt: 'Phó Bản Cốt Truyện' }],
       links: [
         { label: '🎪 Shop Sự Kiện', href: wikiHref('p25') },
         { label: '🌾 Xem How to Cày', href: wikiHref('p12') }
@@ -334,6 +335,7 @@
     {
       re: /(susanoo|thong linh thu|linh thu qua|trung linh thu|khe uoc|manh bat mon|bat mon)/,
       text: '🐾 **Thông Linh Thú (Susanoo), Linh Thú Quả & Bát Môn:**\n• **Susanoo Indra (4★) & Susanoo Itachi (2★):** Mở Lv.50 tại `Năng lực → Thông linh thú` (1/1 per ĐH). Nuôi bằng **Linh thú quả**, tẩy sao bằng **Khế ước** (coi chừng tụt sao trước khi bấm Lưu), thức tỉnh từ mảnh ở **Uchiha Phản Tộc**.\n• **Linh Thú Quả & Trứng:** Farm ở Tháp Thất Lạc, Nông trại (`2 quả`/ô), Bí cảnh Lục Đạo, Shop Mỹ Thực, hoặc mua **Gói Trăng tròn (`1.299 Chuông`)** trong Shop Sự Kiện (`Linh thú quả ×750, Trứng triệu hồi ×2, Mảnh khế SS ×15, Khế S ×1`). *Mẹo: Trữ Trứng Linh Thú tới Lv.80 mới mở!*\n• **Bát Môn (Lv.36+):** 8 cửa dùng Năng lượng & Mảnh Bát môn (có trong **Gói Trăng non `799 Chuông`** = `Mảnh Bát Môn ×50`).',
+      imgs: [{ src: 'images/wiki/tan-thu/17-lv36-bat-mon.png', alt: 'Bát Môn (Lv.36)' }],
       links: [
         { label: '🐾 Thông Linh Thú & Susanoo', href: wikiHref('p13') },
         { label: '🌀 Bảng 8 Cửa Bát Môn', href: wikiHref('p21') }
@@ -359,6 +361,7 @@
     {
       re: /(gio vang|lich su kien|boss akat|hoang mac|thuyen kho bau|uchiha phan toc|dai chien)/,
       text: '⏰ **Lịch Giờ Vàng hằng ngày (UTC+7):**\n• `00:15–00:45`: Đại chiến Bang hội (Lv.35+)\n• `01:00 · 14:00 · 17:00`: Đại Chiến Làng Lá (Lv.30+)\n• `06:00 · 08:00 · 11:00 · 18:00 · 21:00 · 23:00`: Boss Akatsuki\n• `10:00 · 13:00 · 16:00 · 22:00`: Hoang mạc Lục Đạo\n• `12:00–12:30 · 18:30–19:00`: Uchiha Phản Tộc (rơi Mảnh Susanoo)\n• `15:00–16:00 · 21:00–22:00`: Thuyền kho báu **x3** (Bạc & DV)\n• `19:00–20:30`: Boss Bang hội (cần ở bang ≥48h)\n• `10–12h · 15–17h (x5)` & `20–22h (x8)`: Nhẫn Giới Đại Chiến',
+      imgs: [{ src: 'images/wiki/tan-thu/11-lv30-uchiha-phan-toc.png', alt: 'Uchiha Phản Tộc (12h & 18h30)' }],
       links: [
         { label: '⏰ Xem Đồng Hồ Giờ Vàng Trực Tiếp', href: wikiHref('p11') },
         { label: '🌾 How to Cày', href: wikiHref('p12') }
@@ -391,6 +394,10 @@
     {
       re: /(da quy|tam luc|tu phong an|da toc|da mau|da khang|da bi dong|kham ngoc|lap da)/,
       text: '💎 **Bảng Đá Quý (Cấp 1 – Cấp 12 · Không gắn 2 đá cùng loại/món):**\n• **Đá Tam Lực (Tất sát):** `+20` (Lv.1) → `+100` (Cấp 6) → `+245` (Cấp 10) → **`+350`** (Cấp 12, Lv.90).\n• **Đá Tứ Phong Ấn (Giảm ST nhận):** `+11` (Lv.1) → `+71` (Cấp 6) → `+177` (Cấp 10) → **`+250`** (Cấp 12, Lv.90).\n• **Mốc Cấp 12 phổ biến:** Công hệ `+2.000`, Công KN `+600`, Phòng hệ `+1.200`, Phòng KN `+1.800`, Máu `+20.000`, Tốc `+1.500`, Né `+360`, Bạo/Chống đỡ `+555`, Dẻo/CX/Phá kích `+600`, Chakra `+16`, Kháng `+1.000` (Lv.80), Bị động `+5%` (Lv.80).',
+      imgs: [
+        { src: 'images/wiki/gem-icons/161800.png', alt: 'Đá quý Tam Lực' },
+        { src: 'images/wiki/gem-icons/161900.png', alt: 'Đá quý Tứ Phong Ấn' }
+      ],
       links: [
         { label: '💎 Xem Full 17 Dòng Đá Quý', href: wikiHref('p16') },
         { label: '⚔️ Đá Quý theo Build ĐH', href: wikiHref('p40') }
@@ -450,6 +457,7 @@
     {
       re: /(trang non|trang tron|binh minh|hoang hon|hyuga|1299|1599|2000|goi su kien|cac goi.*shop|do.*goi.*su kien)/,
       text: '🎪 **Chi Tiết Các Gói Trong Shop Sự Kiện (Lv.40+):**\n• **Trăng non (599 Chuông):** Mặt nạ biến thân ×20, Ki bán hồn ×15, Lệnh Xanh lục ×1.\n• **Trăng non (799 Chuông):** Lễ Kim ×150, Mảnh Bát Môn ×50, Điểm biến thân ×10.000, Điểm kỹ năng ×10.000, Ramen(50) ×3.\n• **Trăng tròn (1.299 Chuông):** Mảnh khế ước SS ×15, Khế ước S ×1, Trứng triệu hồi ×2, Linh thú quả ×750, Ngọc 3 phẩy ×30.\n• **Bình minh (1.599 Chuông):** Đá kháng C1 ×3, Cuộn S ×10, Thiên Địa Ngọc Bài ×30, Phong Ấn Câu Ngọc ×50, Cuộn CM ×3.000, Biến hình SS ×10.\n• **Hoàng hôn (2.000 Chuông):** Cuộn SS ×5, Ki bán hồn ×25, Tsukuyomi ×70, TTVT ×150, TTLĐ ×300, Lệnh mỹ thực ×50, Đá cụi C3 ×1.\n• **Hyuga (500 NB):** Ngẫu nhiên Bạc ×10tr, Mặt nạ ×20, 99 Hoa ×3, Mảnh Ashikase ×1, LK ×300, Thiên Địa ×100.',
+      imgs: [{ src: 'images/wiki/shop-su-kien/img-00.webp', alt: 'Shop Sự Kiện' }],
       links: [
         { label: '🎪 Mở Shop Sự Kiện', href: wikiHref('p25') },
         { label: '🎁 DONATE (code) & VIP', href: wikiHref('p4') }
@@ -739,7 +747,7 @@
       const faq = QUICK_FAQS[i];
       if (faq.re.test(qIntent) || faq.re.test(qNorm)) {
         if (i > 0 && !faq.isJoke) logQuestionToSupabase(query, 'answered', faq.text);
-        return { text: faq.text, links: faq.links };
+        return { text: faq.text, links: faq.links, imgs: faq.imgs };
       }
     }
 
@@ -747,7 +755,7 @@
     const semanticFaq = findBestFaqSemantic(qNorm, qIntent);
     if (semanticFaq) {
       logQuestionToSupabase(query, 'semantic_guess', semanticFaq.text);
-      return { text: semanticFaq.text, links: semanticFaq.links };
+      return { text: semanticFaq.text, links: semanticFaq.links, imgs: semanticFaq.imgs };
     }
 
     const tokens = expandTokens(qNorm);
@@ -900,11 +908,19 @@
       ['Con đường Hokage', 'p12'],
       ['Đấu liên máy chủ', 'p12'],
       ['Đấu trường', 'p12'],
-      ['Shop Sự Kiện', 'p26'],
-      ['Shop Thiên Địa', 'p27'],
-      ['Shop Nguyên liệu', 'p28'],
-      ['Shop Mỹ Thực', 'p29'],
-      ['Shop Chiêu Mộ', 'p35'],
+      ['Shop Sự Kiện', 'p25'],
+      ['Shop Thiên Địa', 'p26'],
+      ['Shop Nguyên liệu', 'p27'],
+      ['Shop Mỹ Thực', 'p28'],
+      ['Shop Chiêu Mộ', 'p34'],
+      ['Gói Trăng non', 'p25'],
+      ['Gói Trăng tròn', 'p25'],
+      ['Gói Bình minh', 'p25'],
+      ['Gói Hoàng hôn', 'p25'],
+      ['Gói Hyuga', 'p25'],
+      ['Cừu béo', 'p10c'],
+      ['Phó bản Tinh Anh', 'p12'],
+      ['Phó bản cốt truyện', 'p12'],
       ['Duo Builder', 'p40b']
     ];
     const placeholders = [];
@@ -990,10 +1006,13 @@
 
     function renderMsgs() {
       msgsEl.innerHTML = history.map(m => {
+        const imgsHtml = Array.isArray(m.imgs) && m.imgs.length
+          ? `<div class="nw-bot-imgs">${m.imgs.map(im => `<a class="nw-bot-img-card" href="${esc(im.src)}" target="_blank" rel="noopener" title="Bấm xem ảnh lớn"><img src="${esc(im.src)}" alt="${esc(im.alt || '')}" loading="lazy" />${im.alt ? `<span class="nw-bot-img-cap">${esc(im.alt)}</span>` : ''}</a>`).join('')}</div>`
+          : '';
         const linksHtml = Array.isArray(m.links) && m.links.length
           ? `<div class="nw-bot-links">${m.links.map(l => `<a class="nw-bot-link" href="${esc(l.href)}">${esc(l.label)}</a>`).join('')}</div>`
           : '';
-        return `<div class="nw-bot-msg ${m.role === 'user' ? 'user' : 'bot'}">${m.role === 'user' ? esc(m.text) : formatBotHtml(m.text)}${linksHtml}</div>`;
+        return `<div class="nw-bot-msg ${m.role === 'user' ? 'user' : 'bot'}">${m.role === 'user' ? esc(m.text) : formatBotHtml(m.text)}${imgsHtml}${linksHtml}</div>`;
       }).join('');
       msgsEl.scrollTop = msgsEl.scrollHeight;
     }
@@ -1012,7 +1031,7 @@
       if (!q) return;
       history.push({ role: 'user', text: q });
       const ans = answerQuery(q);
-      history.push({ role: 'bot', text: ans.text, links: ans.links });
+      history.push({ role: 'bot', text: ans.text, links: ans.links, imgs: ans.imgs });
       saveHistory(history);
       renderMsgs();
     }

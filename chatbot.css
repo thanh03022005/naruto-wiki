@@ -32,6 +32,37 @@
   font-size: 18px;
   line-height: 1;
 }
+.nw-bot-imgs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+}
+.nw-bot-img-card {
+  display: inline-block;
+  border: 1px solid var(--border, #2b3142);
+  border-radius: 7px;
+  overflow: hidden;
+  background: var(--bg, #110f0d);
+  max-width: 145px;
+  text-decoration: none;
+}
+.nw-bot-img-card img {
+  display: block;
+  max-width: 145px;
+  max-height: 92px;
+  object-fit: contain;
+}
+.nw-bot-img-cap {
+  display: block;
+  font-size: 10.5px;
+  color: var(--text-3, #9ca3af);
+  padding: 2px 5px;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
 
 .nw-bot-panel {
   position: fixed;
