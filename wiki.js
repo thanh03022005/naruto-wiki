@@ -464,12 +464,14 @@
       sections.push(current);
     }
 
+    const ownerNameById = new Map();
     if (pageTier) {
       let ownerSec = null;
       for (const sec of sections) {
         if (sec.isChar) {
           ownerSec = sec;
-          sec.subTextParts = [];
+          ownerSec.subTextParts = [];
+          ownerNameById.set(ownerSec.id, ownerSec.title);
         } else if (ownerSec && sec.title) {
           sec.charOwnerId = ownerSec.id;
           ownerSec.subTextParts.push(sec.title, ...sec.items.filter(x => x.type === 'text').map(x => x.text));
@@ -545,6 +547,22 @@
         vidBuf = [];
       };
 
+      const isTalentSub = Boolean(pageTier && sec.charOwnerId && sec.title && sec.title.trim().toUpperCase() === 'THIÊN PHÚ');
+      let liveBonds = [];
+      let liveOwnerName = '';
+      if (isTalentSub) {
+        liveOwnerName = ownerNameById.get(sec.charOwnerId) || '';
+        const tryTiers = [pageTier, 'SSS', 'SSP', 'SS', 'S'];
+        for (const t of tryTiers) {
+          const found = getCharTalentBonds(t, liveOwnerName);
+          const filtered = (found || []).filter(b => b && (b.num >= 3 || (b.effects && b.effects.length)));
+          if (filtered.length) {
+            liveBonds = filtered;
+            break;
+          }
+        }
+      }
+
       for (const item of sec.items) {
         if (item.type === 'img') {
           const src = safeUrl(item.src);
@@ -565,6 +583,9 @@
         flushVids();
 
         const line = item.text;
+        if (liveBonds.length && /^[12]\.\s*lỗi$/i.test(String(line || '').trim())) {
+          continue;
+        }
         if (inCodeSec) {
           const cm = line.match(/^\d+\.\s*([A-Za-z0-9\-_]+)$/);
           if (cm) { codeBuf.push(cm[1]); continue; }
@@ -589,6 +610,22 @@
       flushVids();
       flushBullets();
       flushCodes();
+
+      if (liveBonds.length) {
+        bodyParts.push(`
+          <div class="ashop-grid" style="margin-top:10px">
+            <article class="ashop-card">
+              <div class="ashop-title-wrap"><h4>✨ Thiên Phú Cập Nhật Chuẩn Game (${esc(liveOwnerName)})</h4></div>
+              <div class="ashop-stats">
+                ${liveBonds.map(t => {
+                  const reqs = (t.partnerReqs || []).map(r => `${r.name} (${r.req})`).join(', ');
+                  const hkTxt = t.huyetKe && t.huyetKe > 1 ? ` · HK ≥ ${t.huyetKe}` : '';
+                  return `<div style="margin-bottom:6px"><strong>TP ${t.num}: ${esc(t.name || '')}${esc(hkTxt)}</strong><br/>• ${esc((t.effects || []).join(' '))}${reqs ? `<br/>• <em>Kích hoạt:</em> ${esc(reqs)}` : ''}</div>`;
+                }).join('')}
+              </div>
+            </article>
+          </div>`);
+      }
 
       if (!bodyParts.length && !sec.isChar) return '';
 
