@@ -1577,7 +1577,25 @@
       }
     }
 
-    const addonTableHtml = renderPageAddon(page, { esc, norm, linkifyPartnerNamesHtml: s => s });
+    const UNIFIED_GEMS = [
+      { id: '160000', name: 'Đá công hệ phái', attr: 'Công hệ phái (Thể / Nhẫn / Ảo)', c1: '+50 (Lv.1)', c6: '+400 (Lv.60)', c10: '+1.200 (Lv.80)', c12: '+2.000 (Lv.90)', matchRe: /công.*hệ|thể.*nhẫn.*ảo/i },
+      { id: '160100', name: 'Đá công kỹ năng', attr: 'Công kỹ năng', c1: '+15 (Lv.30)', c6: '+120 (Lv.60)', c10: '+360 (Lv.80)', c12: '+600 (Lv.90)', matchRe: /công.*kỹ năng|công.*kn/i },
+      { id: '160200', name: 'Đá phòng hệ phái', attr: 'Phòng hệ phái', c1: '+30 (Lv.1)', c6: '+240 (Lv.60)', c10: '+720 (Lv.80)', c12: '+1.200 (Lv.90)', matchRe: /phòng.*hệ/i },
+      { id: '160300', name: 'Đá phòng kỹ năng', attr: 'Phòng kỹ năng', c1: '+45 (Lv.35)', c6: '+360 (Lv.60)', c10: '+1.080 (Lv.80)', c12: '+1.800 (Lv.90)', matchRe: /phòng.*kỹ năng|phòng.*kn/i },
+      { id: '160400', name: 'Đá máu', attr: 'Máu (HP)', c1: '+1.000 (Lv.50)', c6: '+6.000 (Lv.60)', c10: '+12.500 (Lv.80)', c12: '+20.000 (Lv.90)', matchRe: /máu|hp/i },
+      { id: '160600', name: 'Đá dẻo', attr: 'Dẻo dai', c1: '+50 (Lv.1)', c6: '+300 (Lv.60)', c10: '+500 (Lv.80)', c12: '+600 (Lv.90)', matchRe: /dẻo/i },
+      { id: '160700', name: 'Đá chính xác', attr: 'Chính xác', c1: '+50 (Lv.1)', c6: '+300 (Lv.60)', c10: '+500 (Lv.80)', c12: '+600 (Lv.90)', matchRe: /chính xác/i },
+      { id: '160900', name: 'Đá phá kích', attr: 'Phá kích', c1: '+50 (Lv.1)', c6: '+300 (Lv.60)', c10: '+500 (Lv.80)', c12: '+600 (Lv.90)', matchRe: /phá kích/i },
+      { id: '161100', name: 'Đá chakra', attr: 'Chakra', c1: '+1 (Lv.1)', c6: '+6 (Lv.60)', c10: '+12 (Lv.80)', c12: '+16 (Lv.90)', matchRe: /chakra/i },
+      { id: '161200', name: 'Đá tốc', attr: 'Tốc độ', c1: '+100 (Lv.1)', c6: '+500 (Lv.60)', c10: '+1.090 (Lv.80)', c12: '+1.500 (Lv.90)', matchRe: /tốc/i },
+      { id: '161300', name: 'Đá né', attr: 'Né tránh', c1: '+25 (Lv.1)', c6: '+105 (Lv.60)', c10: '+255 (Lv.80)', c12: '+360 (Lv.90)', matchRe: /né/i },
+      { id: '161400', name: 'Đá bạo kích', attr: 'Bạo kích', c1: '+50 (Lv.1)', c6: '+225 (Lv.60)', c10: '+425 (Lv.80)', c12: '+555 (Lv.90)', matchRe: /bạo/i },
+      { id: '161500', name: 'Đá chống đỡ', attr: 'Chống đỡ', c1: '+50 (Lv.1)', c6: '+225 (Lv.60)', c10: '+425 (Lv.80)', c12: '+555 (Lv.90)', matchRe: /chống đỡ/i },
+      { id: '161600', name: 'Đá quý Kháng', attr: 'Kháng khống chế', c1: '+100 (Lv.1)', c6: '+250 (Lv.50)', c10: '+600 (Lv.70)', c12: '+1.000 (Lv.80)', matchRe: /kháng|cụi/i },
+      { id: '161700', name: 'Đá bị động', attr: 'Tỷ lệ KN bị động', c1: '+0,5% (Lv.1)', c6: '+2,25% (Lv.50)', c10: '+4% (Lv.70)', c12: '+5% (Lv.80)', matchRe: /bị động/i },
+      { id: '161800', name: 'Đá quý Tam Lực', attr: 'Tất sát (Mới)', c1: '+20 (Lv.1)', c6: '+100 (Lv.60)', c10: '+245 (Lv.80)', c12: '+350 (Lv.90)', matchRe: /tam lực/i, priceFallback: 'Sự kiện / Shop' },
+      { id: '161900', name: 'Đá quý Tứ Phong Ấn', attr: 'Giảm ST phải nhận (Mới)', c1: '+11 (Lv.1)', c6: '+71 (Lv.60)', c10: '+177 (Lv.80)', c12: '+250 (Lv.90)', matchRe: /tứ phong/i, priceFallback: 'Sự kiện / Shop' }
+    ];
 
     art.innerHTML = `
       <div class="wiki-doc-layout no-rail">
@@ -1592,55 +1610,54 @@
           </header>
 
           <div class="wiki-media-tabs" id="wikiMediaTabs">
-            <button type="button" class="tab active" data-mtab="all">Giao diện Thẻ &amp; Bảng chỉ số</button>
+            <button type="button" class="tab active" data-mtab="all">Bảng Đá Quý Tổng Hợp</button>
             <button type="button" class="tab" data-mtab="text">Nguyên văn cũ</button>
             ${lbImages.length ? `<button type="button" class="tab" data-mtab="imgs">Thư viện ảnh <span class="tab-count">${lbImages.length}</span></button>` : ''}
           </div>
 
-          ${addonTableHtml}
-
-          <section class="wiki-sec-card" style="margin-top:14px">
+          <section class="wiki-sec-card">
             <div class="wiki-sec-card-head">
-              <h3><span class="wiki-sec-num">💎</span><span>Icon Đá Quý Chuẩn Game (17 Dòng — Kèm Tam Lực &amp; Tứ Phong Ấn)</span></h3>
+              <h3><span class="wiki-sec-num">💎</span><span>Bảng Tổng Hợp 17 Loại Đá Quý (Icon · Chỉ Số Cấp 1 → 12 · Giá Shop)</span></h3>
             </div>
             <div class="wiki-sec-body">
-              <div class="ashop-grid">
-                ${NEW_GEM_ICONS.map(g => {
-                  const src = `images/wiki/gem-icons/${g.id}.png`;
-                  const lbIdx = srcToLb.has(src) ? srcToLb.get(src) : 0;
-                  return `
-                  <article class="ashop-card">
-                    <div class="ashop-head">
-                      <img class="ashop-thumb" src="${esc(src)}" alt="${esc(g.name)}" data-lbidx="${lbIdx}" loading="lazy" title="Bấm để phóng to" />
-                      <div class="ashop-title-wrap">
-                        <h4>${esc(g.name)}</h4>
-                        <div class="ashop-meta"><span class="badge">${esc(g.tag)}</span></div>
-                      </div>
-                    </div>
-                    <div class="ashop-stats"><div>• ${esc(g.note)}</div></div>
-                  </article>`;
-                }).join('')}
-              </div>
-            </div>
-          </section>
-
-          <section class="wiki-sec-card" style="margin-top:14px">
-            <div class="wiki-sec-card-head">
-              <h3><span class="wiki-sec-num">🏛️</span><span>Đá Quý Trong Cửa Hàng Bang Hội (${gemCards.length} mục — Ảnh đúng 1-1)</span></h3>
-            </div>
-            <div class="wiki-sec-body">
-              <div class="ashop-grid">
-                ${gemCards.map(g => `
-                  <article class="ashop-card">
-                    <div class="ashop-head">
-                      ${g.img ? `<img class="ashop-thumb" src="${esc(g.img.src)}" alt="${esc(g.name)}" data-lbidx="${g.img.lbIdx}" loading="lazy" title="Bấm để phóng to" />` : ''}
-                      <div class="ashop-title-wrap">
-                        <h4>${esc(g.name)}</h4>
-                        <div class="ashop-meta">${g.price ? `<span class="badge badge-edited">💰 ${esc(g.price)}</span>` : ''}</div>
-                      </div>
-                    </div>
-                    ${g.desc.length ? `<div class="ashop-stats">${g.desc.map(d => `<div>• ${esc(d)}</div>`).join('')}</div>` : ''}
-                  </article>`).join('')}
+              <div class="w-callout" style="margin-bottom:12px"><strong>Hợp thành Đá quý (mở Cấp 34):</strong> Mỗi món trang bị <strong>không gắn được 2 đá cùng loại</strong>. Ghép 5 viên cùng cấp lên 1 viên cấp cao hơn (VIP 1–3 tỷ lệ 80%, <strong>VIP 4+ đạt 100%</strong>; VIP 6+ mở <strong>Ghép ngọc nhanh</strong>).</div>
+              <div class="bg-table-wrap">
+                <table class="summary-table bg-table">
+                  <thead>
+                    <tr>
+                      <th>Đá Quý</th>
+                      <th>Thuộc tính</th>
+                      <th>Cấp 1</th>
+                      <th>Cấp 6</th>
+                      <th>Cấp 10</th>
+                      <th>Cấp 12</th>
+                      <th>Giá Shop Bang</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    ${UNIFIED_GEMS.map(g => {
+                      const src = `images/wiki/gem-icons/${g.id}.png`;
+                      const lbIdx = srcToLb.has(src) ? srcToLb.get(src) : 0;
+                      const matched = gemCards.find(gc => g.matchRe.test(gc.name));
+                      const price = matched?.price || g.priceFallback || '—';
+                      return `
+                        <tr>
+                          <td>
+                            <div style="display:flex;align-items:center;gap:8px;min-width:165px">
+                              <img src="${esc(src)}" alt="${esc(g.name)}" data-lbidx="${lbIdx}" loading="lazy" title="Bấm để phóng to" style="width:36px;height:36px;object-fit:contain;border-radius:6px;cursor:zoom-in;flex-shrink:0" />
+                              <strong>${esc(g.name)}</strong>
+                            </div>
+                          </td>
+                          <td>${esc(g.attr)}</td>
+                          <td>${esc(g.c1)}</td>
+                          <td>${esc(g.c6)}</td>
+                          <td>${esc(g.c10)}</td>
+                          <td><span style="color:var(--gold,#facc15);font-weight:700">${esc(g.c12)}</span></td>
+                          <td>${esc(price)}</td>
+                        </tr>`;
+                    }).join('')}
+                  </tbody>
+                </table>
               </div>
             </div>
           </section>
