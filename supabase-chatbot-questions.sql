@@ -7,10 +7,14 @@ create table if not exists public.chatbot_questions (
   id         bigserial primary key,
   question   text not null,
   match_type text not null default 'unanswered',
+  bot_answer text not null default '',
   page_path  text not null default '',
   status     text not null default 'open',
   created_at timestamptz not null default now()
 );
+
+alter table public.chatbot_questions
+  add column if not exists bot_answer text not null default '';
 
 create index if not exists idx_chatbot_questions_status_created
   on public.chatbot_questions (status, created_at desc);

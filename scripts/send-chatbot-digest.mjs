@@ -34,27 +34,56 @@ async function main() {
     const q = String(r.question || '').trim();
     if (!q) continue;
     const key = q.toLowerCase();
-    if (!counts.has(key)) counts.set(key, { text: q, count: 0, type: r.match_type || 'unanswered' });
+    if (!counts.has(key)) {
+      counts.set(key, {
+        text: q,
+        count: 0,
+        type: r.match_type || 'unanswered',
+        answer: String(r.bot_answer || '').replace(/\s+/g, ' ').trim()
+      });
+    }
     counts.get(key).count++;
+    if (!counts.get(key).answer && r.bot_answer) {
+      counts.get(key).answer = String(r.bot_answer).replace(/\s+/g, ' ').trim();
+    }
   }
 
   const TAGS = {
     unanswered: '❌ Chưa trả lời được',
-    weak_search: '⚠️ Kết quả yếu',
-    semantic_guess: '🤔 Bot đoán',
+    weak_search: '⚠️ Kết quả yếu (không chắc)',
+    semantic_guess: '🤔 Bot đoán (không chắc)',
     gem_build_ask: '💎 Hỏi build đá/đồ ĐH',
-    partner_build_ask: '⚔️ Hỏi build đồ ĐH'
+    partner_build_ask: '⚔️ Hỏi build đồ ĐH',
+    search: '📖 Tìm từ Wiki',
+    answered: '✅ Đã trả lời'
   };
-  const lines = [...counts.values()].map((item, i) => {
-    const tag = TAGS[item.type] || '⚠️ Không chắc chắn';
-    const rep = item.count > 1 ? ` **(×${item.count})**` : '';
-    return `${i + 1}. \`${item.text}\`${rep} — *${tag}*`;
-  });
+  const UNCERTAIN = new Set(['unanswered', 'weak_search', 'semantic_guess']);
 
-  const header = `📩 **TỔNG HỢP CÂU HỎI CHATBOT MỚI (${rows.length} lượt / ${counts.size} câu riêng biệt)**\n*(Copy các câu bên dưới sang Antigravity và trả lời ngắn để cập nhật vào Wiki nhé!)*\n\n`;
+  const fmtItem = (item, i) => {
+    const tag = TAGS[item.type] || '⚠️ Khác';
+    const rep = item.count > 1 ? ` **(×${item.count})**` : '';
+    const ansSnippet = item.answer
+      ? `\n   ↳ *Bot trả lời:* ${item.answer.length > 180 ? item.answer.slice(0, 177) + '…' : item.answer}`
+      : '';
+    return `${i + 1}. \`${item.text}\`${rep} — *${tag}*${ansSnippet}`;
+  };
+
+  const allItems = [...counts.values()];
+  const uncertainItems = allItems.filter(x => UNCERTAIN.has(x.type));
+  const answeredItems = allItems.filter(x => !UNCERTAIN.has(x.type));
+
+  const sections = [];
+  if (uncertainItems.length) {
+    sections.push(`🚨 **CẦN LƯU Ý — CHƯA TRẢ LỜI ĐƯỢC / KHÔNG CHẮC CHẮN (${uncertainItems.length})**\n` + uncertainItems.map(fmtItem).join('\n'));
+  }
+  if (answeredItems.length) {
+    sections.push(`✅ **CÁC CÂU ĐÃ TRẢ LỜI TRONG NGÀY (${answeredItems.length})**\n` + answeredItems.map(fmtItem).join('\n'));
+  }
+
+  const header = `📩 **TỔNG HỢP TẤT CẢ CÂU HỎI CHATBOT TRONG NGÀY (${rows.length} lượt / ${allItems.length} câu)**\n*(Ưu tiên kiểm tra mục 🚨 ở trên nếu bot trả lời chưa đúng ý nhé!)*\n\n`;
   let chunk = header;
   const payloads = [];
-  for (const line of lines) {
+  for (const line of sections.join('\n\n').split('\n')) {
     if ((chunk + line + '\n').length > 1900) {
       payloads.push(chunk);
       chunk = '';

@@ -648,10 +648,11 @@
   function tryGemPartnerAdvisor(qNorm, rawQuery) {
     const matched = PARTNER_GEM_ALIASES.find(p => p.re.test(qNorm));
     if (!matched) return null;
-    logQuestionToSupabase(`Build đá/đồ: ${matched.name} (Hỏi: "${rawQuery || qNorm}")`, 'gem_build_ask');
     const g = BUILD_GROUP_GUIDES[matched.group];
+    const text = `💎 **Gợi ý Build Đá & Trang bị cho ${matched.name}** *(Nhóm: ${g.role})*:\n• **Đá quý:** ${g.gems}\n• **Set Lục Đạo:** ${g.set}\n• **Vũ khí:** ${g.weapon}\n\n*⚠️ Lưu ý: Gợi ý build đá & đồng hành chỉ mang tính tham khảo, tùy đội hình thực tế để điều chỉnh.*`;
+    logQuestionToSupabase(`Build đá/đồ: ${matched.name} (Hỏi: "${rawQuery || qNorm}")`, 'gem_build_ask', text);
     return {
-      text: `💎 **Gợi ý Build Đá & Trang bị cho ${matched.name}** *(Nhóm: ${g.role})*:\n• **Đá quý:** ${g.gems}\n• **Set Lục Đạo:** ${g.set}\n• **Vũ khí:** ${g.weapon}\n\n*⚠️ Lưu ý: Gợi ý build đá & đồng hành chỉ mang tính tham khảo, tùy đội hình thực tế để điều chỉnh.*`,
+      text,
       links: [
         { label: '⚔️ Xem Build Đồng hành', href: wikiHref('p40') },
         { label: '💎 Bảng 17 Dòng Đá Quý', href: wikiHref('p16') },
@@ -696,14 +697,22 @@
     }
 
     const kkAns = tryCalcKekkei(qNorm);
-    if (kkAns) return kkAns;
+    if (kkAns) {
+      logQuestionToSupabase(query, 'answered', kkAns.text);
+      return kkAns;
+    }
     const costAns = tryCalcPartnerCost(query, qNorm);
-    if (costAns) return costAns;
+    if (costAns) {
+      logQuestionToSupabase(query, 'answered', costAns.text);
+      return costAns;
+    }
 
     // 1. Check direct FAQ intents (using canonicalized Vietnamese slang/synonyms)
     const qIntent = canonicalizeIntentQuery(qNorm);
-    for (const faq of QUICK_FAQS) {
+    for (let i = 0; i < QUICK_FAQS.length; i++) {
+      const faq = QUICK_FAQS[i];
       if (faq.re.test(qIntent) || faq.re.test(qNorm)) {
+        if (i > 0 && !faq.isJoke) logQuestionToSupabase(query, 'answered', faq.text);
         return { text: faq.text, links: faq.links };
       }
     }
@@ -711,7 +720,7 @@
     // 1b. Semantic + fuzzy typo match across all FAQ topics (still logged as uncertain)
     const semanticFaq = findBestFaqSemantic(qNorm, qIntent);
     if (semanticFaq) {
-      logQuestionToSupabase(query, 'semantic_guess');
+      logQuestionToSupabase(query, 'semantic_guess', semanticFaq.text);
       return { text: semanticFaq.text, links: semanticFaq.links };
     }
 
@@ -771,10 +780,11 @@
     const top = results.slice(0, 3);
 
     if (top.length) {
-      if (top[0].score < 24) logQuestionToSupabase(query, 'weak_search');
       const lines = top.map((r, i) => `${i + 1}. **${r.title}**\n   ${r.snippet || 'Mở trang để xem chi tiết.'}`);
+      const text = `Mình tìm được ${results.length} mục liên quan tới "${query}":\n\n${lines.join('\n\n')}`;
+      logQuestionToSupabase(query, top[0].score < 24 ? 'weak_search' : 'search', text);
       return {
-        text: `Mình tìm được ${results.length} mục liên quan tới "${query}":\n\n${lines.join('\n\n')}`,
+        text,
         links: top.map(r => ({
           label: `${r.type === 'quest' ? '📜' : '📖'} ${r.title.length > 26 ? r.title.slice(0, 24) + '…' : r.title}`,
           href: r.href
@@ -783,7 +793,6 @@
     }
 
     // 4. Friendly fallback
-    logQuestionToSupabase(query, 'unanswered');
     const fallbackLinks = [
       { label: '⚔️ Build Đồng hành', href: wikiHref('p40') },
       { label: '🛠️ Duo Builder', href: wikiHref('p40b') },
@@ -792,18 +801,21 @@
     const hint = wikiPages.length
       ? 'Thử dùng từ khóa ngắn hơn (ví dụ: `jin9`, `đá quý`, `pet`, `manda`, `thất kiếm`, `code`).'
       : 'Gợi ý: ở trang **Wiki (`index.html`)**, mình có thể tra sâu toàn bộ 45 trang hướng dẫn!';
+    const fbText = `🤔 Câu **"${query}"** này khó quá, **bố *éo biết** luôn á! (Nhớ là **bố của server chỉ có 1, đó là Kabuking** 😎).\n${hint}`;
+    logQuestionToSupabase(query, 'unanswered', fbText);
     return {
-      text: `🤔 Câu **"${query}"** này khó quá, **bố *éo biết** luôn á! (Nhớ là **bố của server chỉ có 1, đó là Kabuking** 😎).\n${hint}`,
+      text: fbText,
       links: fallbackLinks
     };
   }
 
-  function logQuestionToSupabase(query, matchType) {
+  function logQuestionToSupabase(query, matchType, botAnswer) {
     try {
       const cfg = window.APP_CONFIG;
       if (!cfg || !cfg.SUPABASE_URL || !cfg.SUPABASE_ANON_KEY) return;
       const clean = String(query || '').trim().slice(0, 240);
       if (clean.length < 3) return;
+      const cleanAns = String(botAnswer || '').replace(/\s+/g, ' ').trim().slice(0, 380);
       const logKey = 'naruto_wiki_logged_q_v1';
       let seen = [];
       try { seen = JSON.parse(sessionStorage.getItem(logKey) || '[]'); } catch {}
@@ -811,20 +823,27 @@
       if (seen.includes(dedupKey)) return;
       seen.push(dedupKey);
       try { sessionStorage.setItem(logKey, JSON.stringify(seen.slice(-30))); } catch {}
-      fetch(`${cfg.SUPABASE_URL}/rest/v1/chatbot_questions`, {
+      const headers = {
+        apikey: cfg.SUPABASE_ANON_KEY,
+        Authorization: `Bearer ${cfg.SUPABASE_ANON_KEY}`,
+        'Content-Type': 'application/json',
+        Prefer: 'return=minimal'
+      };
+      const basePayload = {
+        question: clean,
+        match_type: matchType || 'unanswered',
+        page_path: window.location.pathname || ''
+      };
+      const url = `${cfg.SUPABASE_URL}/rest/v1/chatbot_questions`;
+      fetch(url, {
         method: 'POST',
         keepalive: true,
-        headers: {
-          apikey: cfg.SUPABASE_ANON_KEY,
-          Authorization: `Bearer ${cfg.SUPABASE_ANON_KEY}`,
-          'Content-Type': 'application/json',
-          Prefer: 'return=minimal'
-        },
-        body: JSON.stringify({
-          question: clean,
-          match_type: matchType || 'unanswered',
-          page_path: window.location.pathname || ''
-        })
+        headers,
+        body: JSON.stringify(cleanAns ? { ...basePayload, bot_answer: cleanAns } : basePayload)
+      }).then(res => {
+        if (res.status === 400 && cleanAns) {
+          return fetch(url, { method: 'POST', keepalive: true, headers, body: JSON.stringify(basePayload) });
+        }
       }).catch(() => {});
     } catch {}
   }
