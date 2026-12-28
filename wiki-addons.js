@@ -2387,6 +2387,27 @@
   }
 
   function renderAshiTransformPage(art, page, prev, next, cat, catHubPage, h) {
+    const ashiPages = [
+      { p: 1, img: 'images/wiki/ashi/ashi-01.png', items: ['Âm và Dương (Phòng hệ phái +2.000, Dẻo dai +500 · Sasuke, Naruto)', 'Kiếm Sống (Công TT +2.000, Kháng Khống Chế +1.500 · Zabuza, Haku)'] },
+      { p: 2, img: 'images/wiki/ashi/ashi-02.png', items: ['Tương lai của Konoha (Công KN +2.000, Máu +10.000 · Rock Lee, Hinata, Shikamaru, Shino, Sakura)', 'Sức mạnh tuổi trẻ (Chính xác +1.000, Tốc độ +500 · Gai, Rock Lee)'] },
+      { p: 3, img: 'images/wiki/ashi/ashi-03.png', items: ['Đội 7 (Công hệ phái +3.000, Bạo kích +500 · Kakashi, Naruto, Sasuke, Sakura)', 'Câu đố (Né tránh +1.000, Chính xác Câm lặng +2.000 · Zetsu, Tobi)'] },
+      { p: 4, img: 'images/wiki/ashi/ashi-04.png', items: ['Đối thủ vĩnh cửu (Công hệ phái +2.000, Công KN +1.000 · Gai, Kakashi)', 'Tiên Nhân Huyền Thoại (Công hệ phái +3.000, Tốc độ +500 · Jiraiya, Orochimaru, Tsunade)'] },
+      { p: 5, img: 'images/wiki/ashi/ashi-05.png', items: ['Bất tử (Công KN +2.000, Phòng KN +3.000 · Hidan, Kakuzu)', 'Akatsuki Huyền Thoại (Công KN +2.000, Chống đỡ +500 · Itachi, Kisame)'] },
+      { p: 6, img: 'images/wiki/ashi/ashi-06.png', items: ['Sapphire (Bạo kích +1.000, Tất sát +500 · Sasori, Deidara)', 'Sự Cô Đơn của Làng Mưa (Dẻo dai +1.500, Kháng Cấm Thuật +1.500 · Pain, Konan)'] },
+      { p: 7, img: 'images/wiki/ashi/ashi-07.png', items: ['Sức mạnh tình bạn (Công hệ phái +3.000, Tất sát +1.000 · Pain, Naruto Chakra Cửu Vĩ)', 'Anh em Uchiha (Công hệ phái +4.000, Chính xác Khống chế +1.500 · Itachi, Sasuke)'] },
+      { p: 8, img: 'images/wiki/ashi/ashi-08.png', items: ['Tình cảm của cha (Tốc độ +2.000, Né tránh +1.000 · Minato Namikaze, Naruto Chakra Cửu Vĩ)', 'Mối liên kết vĩnh cửu (Bạo kích +1.000, Né tránh +1.000 · Naruto Chakra Cửu Vĩ, Sasuke Lưu Vong)'] },
+      { p: 9, img: 'images/wiki/ashi/ashi-09.png', items: ['Ngũ Kage (Công KN +5.000, Phòng KN +5.000 · Mei, Gaara, Ay, Onoki, Tsunade)', 'Ý Chí Hỏa (Máu +50.000, Bạo kích +2.000 · Hashirama, Tobirama, Hiruzen, Minato, Tsunade)'] },
+      { p: 10, img: 'images/wiki/ashi/ashi-10.png', items: ['Bậc thầy Taijutsu (Chính xác +2.000, Chống đỡ +1.000 · Gai, Minato, Tsunade, Hashirama, Obito Thập Vĩ)', 'Bậc thầy Ninjutsu (Chính xác +2.000, Tất sát +1.000 · Jiraiya, Naruto Cửu Vĩ, Gaara, Onoki, Hiruzen)'] },
+      { p: 11, img: 'images/wiki/ashi/ashi-11.png', items: ['Bậc thầy Genjutsu (Dẻo dai +3.000, Tốc độ +1.500 · Orochimaru, Sasuke Lưu Vong, Itachi, Tobirama, Uchiha Obito)', 'Phòng Thủ của Nagato (Máu +25.000, Phòng KN +2.500 · Súc Sinh, Địa Ngục, Ngạ Quỷ Đạo)'] },
+      { p: 12, img: 'images/wiki/ashi/ashi-12.png', items: ['Tấn công của Nagato (Chakra +75, Bạo kích +1.000 · Pain, Súc Sinh, Nhân Gian, Tu La Đạo)', 'Sức mạnh Rinnegan (Né tránh +1.500, Chống đỡ +1.500 · Súc Sinh, Địa Ngục, Ngạ Quỷ, Nhân Gian, Tu La Đạo)'] },
+      { p: 13, img: 'images/wiki/ashi/ashi-13.png', items: ['Sức mạnh Hiền nhân (Bạo kích +3.000, Tất sát +1.500 · Obito Thập Vĩ, Madara Lục Đạo)', 'Anh Em Sấm Sét (Chakra +150, Tốc độ +3.000 · Raikage Ay, Killer Bee Bát Vĩ)'] },
+      { p: 14, img: 'images/wiki/ashi/ashi-14.png', items: ['Con Đường Kazekage (Phòng KN +5.000, Chống đỡ +2.000 · Gaara, Kazekage Gaara, Gaara Nhất Vĩ)', 'Nhẫn giả mạnh nhất (Máu +150.000, Phòng KN +15.000 · Naruto Cửu Vĩ SSS, Madara Lục Đạo)'] },
+      { p: 15, img: 'images/wiki/ashi/ashi-15.png', items: ['Edo-Jinchuriki (Công KN +10.000, Phòng KN +10.000 · Tam Vĩ, Tứ Vĩ, Ngũ Vĩ, Lục Vĩ, Thất Vĩ)', 'Gia tộc Uchiha (Né tránh +3.000, Chính xác +3.000 · Itachi, Sasuke Lưu Vong, Uchiha Obito, Madara)'] },
+      { p: 16, img: 'images/wiki/ashi/ashi-16.png', items: ['Chakra Vĩ Thú (Chakra +200, Phòng KN +5.000 · Hashirama, Naruto Chakra Cửu Vĩ, Kisame, Kinkaku & Ginkaku)', 'Sức Mạnh Con Rối (Máu +25.000, Chính xác Khống chế +2.500 · Kankuro, Sasori, Bà Chiyo)'] },
+      { p: 17, img: 'images/wiki/ashi/ashi-17.png', items: ['Tứ Diện Obito (Công KN +8.000, Tất sát +2.000 · Obito Niên Thiếu, Tobi, Uchiha Obito, Obito Thập Vĩ)', 'Đồng Đội Năm Xưa (Chính xác +1.500, Công KN +1.500 · Obito Niên Thiếu, Kakashi)'] },
+      { p: 18, img: 'images/wiki/ashi/ashi-18.png', items: ['Đội Minato (Tốc độ +2.000, Né tránh +2.000 · Minato, Kakashi, Obito Niên Thiếu)', 'Mộc Độn Ký Sinh (Phòng KN +6.000, Chống đỡ +2.500 · Obito Niên Thiếu, Hashirama, Zetsu)'] },
+      { p: 19, img: 'images/wiki/ashi/ashi-19.png', items: ['Kế Hoạch Nguyệt Nhãn (Kháng Khống Chế +3.000, Dẻo dai +2.000 · Obito Niên Thiếu, Madara, Zetsu)'] }
+    ];
     const sectionsHtml = `
       <section class="wiki-sec-card">
         <div class="wiki-sec-card-head"><h3><span class="wiki-sec-num">🎭</span><span>Biến Thân, Thẻ Biến Hình, Danh Hiệu &amp; Ashikase</span></h3></div>
@@ -2408,15 +2429,15 @@
             <article class="ashop-card">
               <div class="ashop-title-wrap">
                 <h4>2. Ashikase (Liên Kết — Lv.40)</h4>
-                <div class="ashop-meta"><span class="badge badge-guided">19 trang liên kết · 3 ô/nhẫn giả</span></div>
+                <div class="ashop-meta"><span class="badge badge-guided">19 trang · 37 liên kết · 3 ô/nhẫn giả</span></div>
               </div>
               <div class="ashop-stats">
-                <div>• Mở khóa ở Lv.40, gồm 19 trang liên kết khác nhau; mỗi nhẫn giả có 3 ô gắn Ashikase.</div>
+                <div>• Mở khóa ở Lv.40, gồm <b>19 trang (37 liên kết)</b> khác nhau; mỗi nhẫn giả có 3 ô gắn Ashikase.</div>
                 <div>• Dùng <b>Mảnh Ashikase</b> để kích hoạt và nâng cấp chỉ số liên kết.</div>
               </div>
               ${inlineImgsHtml([
-                { src: 'images/wiki/ashi/img-00.webp', cap: 'Bảng liên kết Ashikase #1' },
-                { src: 'images/wiki/ashi/img-01.webp', cap: 'Bảng liên kết Ashikase #2' }
+                { src: 'images/wiki/ashi/ashi-01.png', cap: 'Ashikase Trang 1/19' },
+                { src: 'images/wiki/ashi/ashi-19.png', cap: 'Ashikase Trang 19/19' }
               ], h.esc)}
             </article>
             <article class="ashop-card">
@@ -2431,11 +2452,28 @@
             </article>
           </div>
         </div>
+      </section>
+      <section class="wiki-sec-card" style="margin-top:14px">
+        <div class="wiki-sec-card-head"><h3><span class="wiki-sec-num">🖼️</span><span>Toàn Bộ 19 Trang Ashikase Mới Nhất (37 Liên Kết)</span></h3></div>
+        <div class="wiki-sec-body">
+          <div class="ashop-grid">
+            ${ashiPages.map(ap => `
+              <article class="ashop-card">
+                <div class="ashop-title-wrap">
+                  <h4>Ashikase Trang ${ap.p}/19</h4>
+                  <div class="ashop-meta"><span class="badge badge-edited">${ap.items.length} liên kết</span></div>
+                </div>
+                <div class="ashop-stats">${ap.items.map(it => `<div>• ${h.esc(it)}</div>`).join('')}</div>
+                ${inlineImgsHtml([{ src: ap.img, cap: `Ashikase Trang ${ap.p}/19` }], h.esc)}
+              </article>`).join('')}
+          </div>
+        </div>
       </section>`;
     renderRemadePageShell(art, page, prev, next, cat, catHubPage, h, {
       icon: '🎭',
-      subtitle: 'Biến thân (42 thẻ biến hình), Ashikase (19 trang liên kết) & Danh hiệu Đấu trường',
-      sectionsHtml
+      subtitle: 'Biến thân (42 thẻ biến hình), Ashikase (19 trang · 37 liên kết mới nhất) & Danh hiệu Đấu trường',
+      sectionsHtml,
+      includeOldGallery: false
     });
   }
 
