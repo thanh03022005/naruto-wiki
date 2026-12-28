@@ -2407,6 +2407,66 @@
       }
     ];
 
+    const oldGuides = [
+      {
+        title: '1. Lưu Ý Sống Còn & 7 Ngày Đầu Tháng (x3 EXP)',
+        badge: 'Bắt buộc nhớ',
+        lines: [
+          'Nâng cấp đồng hành CHẬM thôi: bấm cách nhau 10–15 giây (đợi chữ lặn hẳn 1–2s rồi mới bấm tiếp), bấm quá nhanh dễ bị lag mất x2 cuộn tài nguyên.',
+          '7 ngày đầu tháng (x3 EXP): Đi thuyền x3, EXP đấu trường x3, EXP nhận quà x3 — buộc phải đi 99 trảm trong 7 ngày đầu tháng (tốn 300–400 LK reset vẫn rất lời).',
+          'Thuyền Vàng tuyến 4 nên để dành đi vào đầu tháng; cây Nông trại lên 100 Full EXP + cắn Buff Vàng cho tới ~7 triệu EXP.'
+        ]
+      },
+      {
+        title: '2. Giai Đoạn 1 (Lv.1 → Lv.59): Định Hướng Nạp, Main & Hoạt Động Ngày Đầu',
+        badge: 'Ngày 1 server mới · Mục tiêu Lv.40–50',
+        lines: [
+          'Nạp & VIP: Mốc 100k nhận Naruto + quà đầu game; nếu chơi lâu dài nên lên VIP 6 (700k = 8k NB: 500k lấy 6k NB + 200k lấy thêm 2k EXP VIP + mua 2k EXP VIP) để mở Skip miễn phí + 1 Buff vĩnh viễn + LK x3. Cày chay dùng công cụ hỗ trợ tốc độ/auto click.',
+          'Chọn hệ Main & Đồng hành đầu: Cày chay chọn Main Thể (chỉ số ổn, có Chính xác); VIP 9 đi boss có thể chơi Main Ảo. Giai đoạn đầu chỉ nâng Gaara (A), Naruto (B–A), Sasuke (B–A) (late vẫn dùng); KHÔNG up 8 Môn hay Keikei cho đồng hành phụ trước Lv.80.',
+          '8 Môn & Kỹ năng: Ưu tiên Chính xác – Bạo – Chống – Né. Nâng tối đa Kỹ năng & Cấm thuật (ưu tiên Cấm Chakra trước).',
+          'Tích trữ thông minh: Hộp quà Chiến dịch để tới Lv.60 cắn Buff Vàng mới mở; Trứng Linh Thú & Thuyền trữ tới Lv.80 mới mở để nhận quà ngon hơn.',
+          'Hoạt động & Shop ngày đầu: Đi đủ 4 ca Hoang mạc (10h, 13h, 16h, 22h — farm quái, nhặt ramen & Ngọc kỹ năng để cày 300k–700k điểm kỹ năng/ngày), 6 ca Boss Akatsuki, Boss Bang, Nhẫn giới giờ vàng (x3 quà) & Konoha War (T4). Shop sự kiện mua full gói 599 + 799 (gói 599 lấy Ký bán hồn + tích 2.500/1.000 mặt nạ đổi 50 thẻ biến 1 Vĩ vĩnh viễn chỉ tốn 1 LK, chỉ số ngang biến SSS). Shop VIP mua gói VIP 1 + VIP 3 lấy lệnh vàng & 999 hoa.'
+        ]
+      },
+      {
+        title: '3. Đúc Đồ Lục Đạo Lv.50 & Hợp Thành Trang Bị Tiết Kiệm',
+        badge: 'Tối ưu Bạc & Danh vọng',
+        lines: [
+          'Đúc đồ Lục Đạo Lv.50: KHÔNG đúc vũ khí, chỉ đúc 3 món (Áo – Đai lưng – Dây chuyền) vì tăng phòng hệ phái + máu: 1 món Manda (cho Hanzo đi boss), 3 món Gama (ai cũng cần), 1 món Sên (tướng bạo kích). 2 món còn lại (Mũ + Hộ phù) để dành cho đồ Lv.9x.',
+          'Trang bị Lv.40–80: Dùng đồ 4x Xanh, đồ 6x Tím — tuyệt đối KHÔNG up đồ vàng 6x (không cường hóa, không tẩy); vũ khí dùng vũ khí VIP 1–2–3 tới Lv.80. Mua hũ đồ 80 ở Shop Mỹ Thực (Shop 5) ghép thành đồ xanh để tiết kiệm Danh vọng.',
+          'Quy tắc Hợp thành: Genin (Trắng) → Chunin (Xanh lá) → Jonin (Xanh lam) → Anbu (Tím) → Kage (Vàng). Ghép được cách 20 cấp (vd 4 đồ Lv.20 + bạc → đồ Lv.40). Đồ Lục Đạo 50 cần đồ 40 Kage; Lục Đạo 9x / Thất kiếm cần đồ 90 Kage. Cơ cấu Late: Thất Kiếm + Set 3 Lục Đạo 90 (+50k HP) + 2 món mix.'
+        ]
+      },
+      {
+        title: '4. Giai Đoạn 2 (Lv.60 → Lv.80): Shop Buff, Đội Hình & Hanzo S Ăn Boss',
+        badge: '3–7 ngày đầu · Mở Shop Buff & Ngọc Bài',
+        lines: [
+          '2 Buff sống còn ở Shop 3 (Lv.60): Buff Xanh (+50% EXP farm quái/đánh boss/quét map) dùng khi đánh boss rồi quét map tận dụng thời gian; Buff Vàng (+50% EXP nhận quà) dùng trước khi mở hộp quà Chiến dịch, chơi 100 liên trảm Cừu béo, thu hoạch cây Nông trại.',
+          'Shop Thiên Địa Ngọc Bài (Shop 4): Đủ bài thì mua ngay 1 trong 3 tướng S; cày chay nên mua Gaara Hóa Thần → Kaze → Jin1 (chỉ up Kaze +10, không nâng 8 môn/Keikei cao để đỡ mất 20% khi truyền).',
+          'Đội hình cày chay ngon-bổ-rẻ: Hanzo (S) + D4 (Minato) (D4 khỏe từ Lv.70–95, không cần TP, lên Lv.70 up KK 1 là ổn; D4 full TP solo ăn được Jin7/Jin8/Jin4 3 TP nếu ngang buff) hoặc Hanzo (S) + Chiyo (tiện đường lên Jin1, farm Hoang mạc khỏe).',
+          'Bí kíp Hanzo (S) ăn Boss: Bắt buộc phải có (chiêu bằng Điểm chiêu mộ) — TP2 trừ 3% HP tối đa boss mỗi hiệp + Skill 4 buff né. Build: 1 món Manda + 3 Ashi né tránh + Đá & Bát môn chỉ cần Chính xác + Né tránh + Pet né tránh (không cần đồ dame).'
+        ]
+      },
+      {
+        title: '5. Giai Đoạn 3 (Lv.81 → Lv.101+): Cừu Béo, QCM & Ép Cấp Keikei',
+        badge: 'Bứt tốc & Late Game',
+        lines: [
+          'Sự kiện Cừu Béo & QCM (mở sau ~30 ngày): Đi Cừu 100 liên trảm 3 lần được ~14.000 QCM/ngày (cày chay đi Cừu 50 x3, không nên tốn 300 LK đi Cừu 100). Về late (~3 tháng) QCM sẽ dư để chiêu đủ tướng; hãy ưu tiên chiêu chay bằng thẻ Tsuchi cho dàn Jinchuriki SSS (Jin1–Jin9 từ quay Hắc Cầu / mốc nạp), còn Cuộn ưu tiên cho D1, D2, Jin10, U.O, 5 Kage, D3, Lục Đạo Pain (đua top server mới có thể chiêu Jin8 bằng cuộn / D5 chiêu chay để lên Jin9 sớm).',
+          'Mẹo Bánh EXP & Ép cấp Keikei: Lv.80 ăn được Bánh 60 + 80; Lv.90 (max KK 66) ăn 2 Bánh 90 + 3 Bánh 80 (= 280m gốc, +Buff Vàng + VIP 6 thành ~504m EXP/ngày); Lv.100 (max KK 106) ăn 2 Bánh 90 + 1 Bánh 100; Lv.110 (max KK 140) ăn 1 Bánh 100 + 1 Bánh 110 (cần VIP 7).',
+          'Mẹo truyền Keikei: Nuôi 3 đồng hành cấp B (Hinata, Tenten...) đẩy dần lên KK 66 → 106 → 120 rồi truyền sang đồng hành late game để giữ nguyên cấp Keikei. Nếu 25 ngày vẫn dưới Lv.85 thì cứ giữ ở Lv.90 để up đủ Keikei.',
+          'Mẹo lắp đồ 90+: Đồ Nhẫn tăng sát thương chung; Đồ Ảo tăng hút máu (hợp tướng nhiều hit liên kích); Đồ Thể tăng tỉ lệ choáng (CC).'
+        ]
+      },
+      {
+        title: '6. Tạo Clone Nông Trại & Bang Cày Lễ Kim',
+        badge: 'Kiếm 300–400 LK/ngày free',
+        lines: [
+          'Ngày đầu nhập đủ 6 code + quà được ~700 LK, đủ mở 6 ô Nông trại. Tạo 10–20 acc clone (400 thể lực reset 4h sáng mỗi ngày) để trồng/xới cây giúp acc chính — trung bình 20 acc clone kiếm 300–400 Lễ kim/ngày.',
+          'Lập 1 Bang riêng cho toàn bộ clone vào để ăn Boss Bang lấy Danh vọng, điểm cống hiến chỉ mua Buff Bang (không mua đá). Xem chi tiết từng bước ở trang Lưu Ý & Mẹo Tân Thủ.'
+        ]
+      }
+    ];
+
     const lbImages = (page.imgs || []).map((im, i) => ({
       src: safeUrl(typeof im === 'string' ? im : im.src),
       alt: (typeof im === 'object' && im.alt) ? im.alt : `${page.title} — ảnh ${i + 1}`
@@ -2438,8 +2498,8 @@
               ${cat ? `<span>›</span>${catHubPage && catHubPage.id !== page.id ? `<button type="button" class="wiki-bc-btn" data-jump="${esc(catHubPage.id)}">${esc(cat.title)}</button>` : `<span>${esc(cat.title)}</span>`}` : ''}
               <span>›</span><span>${esc(page.title)}</span>
             </div>
-            <h2>🧭 Hành Trình Tân Thủ (Test Thực Tế Lv.1 → Lv.40)</h2>
-            <p class="wiki-art-sub">Ghi chép thực tế từ acc mới tạo (Main Thể · S1 Senju) — đúng từng nhiệm vụ, nhập Giftcode &amp; mốc mở khóa</p>
+            <h2>🧭 Lộ Trình Chơi Game Toàn Tập (Lv.1 → Lv.40 → Lv.101+)</h2>
+            <p class="wiki-art-sub">Kết hợp ghi chép thực tế Lv.1 → Lv.40 (Main Thể · S1 Senju) và định hướng phát triển chuẩn cày chay / đua top (chắt lọc từ cẩm nang TD4 S37)</p>
             <div class="bg-quick-actions">
               ${codeId ? `<button type="button" class="btn btn-sm btn-primary" data-jump="${esc(codeId)}">🎁 Lấy Giftcode Tân Thủ</button>` : ''}
               ${tipsNewbieId ? `<button type="button" class="btn btn-sm btn-ghost" data-jump="${esc(tipsNewbieId)}">⚠️ Lưu Ý &amp; Mẹo Tân Thủ</button>` : ''}
@@ -2489,6 +2549,22 @@
                   </article>`).join('')}
               </div>
               ${tipsNewbieId ? `<div class="w-callout" style="margin-top:12px">Muốn xem chi tiết các bẫy Túi đồ, Quét nhanh, mẹo farm EXP &amp; chống mất Lễ Kim oan? <button type="button" class="btn btn-sm btn-primary" data-jump="${esc(tipsNewbieId)}" style="margin-left:6px">⚠️ Mở Lưu Ý &amp; Mẹo Tân Thủ →</button></div>` : ''}
+            </div>
+          </section>
+
+          <section class="wiki-sec-card" style="margin-top:14px">
+            <div class="wiki-sec-card-head"><h3><span class="wiki-sec-num">🗺️</span><span>Định Hướng Phát Triển &amp; Lộ Trình Chi Tiết (Lv.1 → Lv.101+ · Chắt Lọc TD4 S37)</span></h3></div>
+            <div class="wiki-sec-body">
+              <div class="ashop-grid">
+                ${oldGuides.map(g => `
+                  <article class="ashop-card">
+                    <div class="ashop-title-wrap">
+                      <h4>${esc(g.title)}</h4>
+                      <div class="ashop-meta"><span class="badge badge-guided">${esc(g.badge)}</span></div>
+                    </div>
+                    <div class="ashop-stats">${g.lines.map(l => `<div>• ${esc(l)}</div>`).join('')}</div>
+                  </article>`).join('')}
+              </div>
             </div>
           </section>
 
