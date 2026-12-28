@@ -2127,35 +2127,79 @@
   function renderKenkeiPage(art, page, prev, next, cat, catHubPage, h) {
     const { PAGES, esc } = h;
     const duoId = PAGES.find(p => p.slug === 'phân-tích-đồng-hành/tính-build-cặp-đồng-hành')?.id || '';
-    const eyes = [
-      'Mắt trung tâm (Máu)',
-      'Hồn Kiên Cường', 'Mộc Linh', 'Lực Tinh Thần', 'Hỏa Nộ',
-      'Tinh Túy Đồng Thuật', 'Luân Hồi Mới', 'Bão Lực', 'Kamui Tĩnh Lặng', 'Mê Cung Kim Cương'
+    const eyeCards = [
+      {
+        title: 'Mắt Trung Tâm (Tinh Hoa Sinh Linh)',
+        badge: 'Mở khóa vòng ngoài · +HP',
+        lines: [
+          'Tăng HP trực tiếp theo cấp: khởi đầu 1.100 HP ở cấp 1, tăng thêm (x × 100 + 100) HP mỗi cấp (với x là bậc KK; VD KK2 tăng +300 HP/cấp).',
+          'Mỗi khi nâng Mắt trung tâm lên cấp x9 (19, 29, 39...) sẽ mở khóa nâng 9 mắt vòng ngoài lên bậc tiếp theo: KK1 (Lv.17), KK2 (Lv.35), KK3 (Lv.53), KK4 (Lv.71), KK5 (Lv.90), KK6 (Lv.110), KK7 (Lv.120), KK8 (Lv.146), KK9 (Lv.161).',
+          'Hiệu ứng chênh lệch cấp: Nếu cấp Sinh linh cao hơn đối phương → tỉ lệ khống chế (trói, choáng, phong ấn...) tăng +15% (và đối thủ bị giảm 15%).'
+        ]
+      },
+      {
+        title: 'Hiệu Ứng 9 Mắt Vòng Ngoài (Bị Động)',
+        badge: '9 mắt · Nâng theo bậc KK',
+        lines: [
+          'Mộc Linh / Tăng HP tối đa: +5% HP tối đa mỗi cấp.',
+          'Hồn Kiên Cường / Giảm sát thương kỹ năng: Giảm 4% ở cấp 1 và +3% mỗi cấp tiếp theo.',
+          'Lực Tinh Thần / Tăng tỉ lệ kỹ năng bị động: Khởi đầu 3% ở cấp 1 và +2% mỗi cấp (tăng tỉ lệ né, hồi sinh, tự nổ...).',
+          'Tinh Túy Đồng Thuật / Tăng khống chế & câm lặng: Khởi đầu 5% ở cấp 1 và +2% mỗi cấp (đồng thời giảm tỉ lệ 2 hiệu ứng này từ địch).',
+          'Luân Hồi Mới / Hồi Chakra mỗi hiệp: Hồi thêm Chakra sau khi tung kỹ năng hoặc đánh thường (khởi đầu 5 điểm ở cấp 1, +2 điểm/cấp).',
+          'Hỏa Nộ / Tăng hồi phục HP: Gia tăng lượng HP hồi từ kỹ năng và Cấm thuật.',
+          'Kamui Tĩnh Lặng & Mê Cung Kim Cương / Giảm hồi chiêu: Có tỉ lệ giảm hiệp chờ (cooldown) của kỹ năng trong trận.',
+          'Bão Lực: Cộng chỉ số chiến đấu bổ trợ cho tướng theo bậc vòng ngoài.'
+        ]
+      },
+      {
+        title: 'Mốc Giới Hạn Level & Mẹo Nâng Kenkei',
+        badge: 'Lv.90 → Lv.110+',
+        lines: [
+          'Mốc LV Kenkei theo cấp nhân vật: Lv.90 max KK 66 · Lv.100 max KK 106 · Lv.110 max KK 130 (tối đa Lv.179).',
+          'Đầu game: Nên lên KK1 sớm nhất để lấy lợi thế +15% khống chế quái & người chưa có KK1, sau đó ưu tiên nâng max Kỹ năng & Cấm thuật trước rồi mới đẩy KK mạnh từ Lv.95+.',
+          'Quan hệ với Cấm Giảm Dame (Rashomon): Cấm giảm tính 50% trên sát thương lý thuyết (bỏ qua giảm ST của KK), nên không bật chung lúc đang có buff giảm ST từ skill (U.O skill 3, Tsuchi skill 2).'
+        ]
+      }
+    ];
+    const eyeImgs = [
+      { src: 'images/wiki/kenkei/img-00.webp', cap: 'Giao diện tổng thể Huyết Kế' },
+      { src: 'images/wiki/kenkei/img-01.webp', cap: 'Mắt Huyết Kế #2' },
+      { src: 'images/wiki/kenkei/img-02.webp', cap: 'Mắt Huyết Kế #3' },
+      { src: 'images/wiki/kenkei/img-03.webp', cap: 'Mắt Huyết Kế #4' },
+      { src: 'images/wiki/kenkei/img-04.webp', cap: 'Mắt Huyết Kế #5' },
+      { src: 'images/wiki/kenkei/img-05.webp', cap: 'Mắt Huyết Kế #6' },
+      { src: 'images/wiki/kenkei/img-06.webp', cap: 'Mắt Huyết Kế #7' },
+      { src: 'images/wiki/kenkei/img-07.webp', cap: 'Mắt Huyết Kế #8' },
+      { src: 'images/wiki/kenkei/img-08.webp', cap: 'Mắt Huyết Kế #9' },
+      { src: 'images/wiki/kenkei/img-09.webp', cap: 'Mắt Huyết Kế #10' }
     ];
     const sectionsHtml = `
       <section class="wiki-sec-card">
         <div class="wiki-sec-card-head"><h3><span class="wiki-sec-num">🧬</span><span>Huyết Kế (Kenkei) — Mở Lv.70 · Tối Đa Lv.179</span></h3></div>
         <div class="wiki-sec-body">
-          <div class="w-callout">
+          <div class="w-callout" style="margin-bottom:12px">
             • <b>Nguyên liệu nâng:</b> Kinh nghiệm nhân vật (EXP) + <b>Điểm kỹ năng (Bí thuật)</b>.<br/>
             • <b>Lưu ý quan trọng:</b> Mỗi đồng hành có bảng Huyết kế nâng <b>riêng biệt</b> (không dùng chung), dùng để mở khóa <b>Thiên phú 3 &amp; 4</b>.<br/>
             ${duoId ? `• Muốn tính chính xác EXP &amp; Bí thuật từng mốc (0→100+) cho cặp đồng hành: <button type="button" class="btn btn-sm btn-primary" data-jump="${esc(duoId)}" style="margin-left:6px">🛠️ Mở Tính Build &amp; Ghép Cặp</button>` : ''}
           </div>
-          <div class="ashop-mats" style="margin-top:12px">
-            <div class="ashop-mats-lbl">Cấu trúc Mắt Trung Tâm &amp; Các Mắt Bị Động</div>
-            <div class="ashop-mats-list">${eyes.map(e => `<span class="ashop-mat-chip">${esc(e)}</span>`).join('')}</div>
+          <div class="ashop-grid">
+            ${eyeCards.map(c => `
+              <article class="ashop-card">
+                <div class="ashop-title-wrap">
+                  <h4>${esc(c.title)}</h4>
+                  <div class="ashop-meta"><span class="badge badge-edited">${esc(c.badge)}</span></div>
+                </div>
+                <div class="ashop-stats">${c.lines.map(l => `<div>• ${esc(l)}</div>`).join('')}</div>
+              </article>`).join('')}
           </div>
-          ${inlineImgsHtml([
-            { src: 'images/wiki/kenkei/img-00.webp', cap: 'Giao diện Huyết Kế #1' },
-            { src: 'images/wiki/kenkei/img-01.webp', cap: 'Mắt Bị Động #2' },
-            { src: 'images/wiki/kenkei/img-02.webp', cap: 'Chi tiết Huyết Kế #3' }
-          ], esc)}
+          ${inlineImgsHtml(eyeImgs, esc)}
         </div>
       </section>`;
     renderRemadePageShell(art, page, prev, next, cat, catHubPage, h, {
       icon: '🧬',
-      subtitle: 'Tổng hợp mắt Huyết kế & liên kết nhanh sang công cụ tính EXP / Bí thuật',
-      sectionsHtml
+      subtitle: 'Hiệu ứng chi tiết Mắt Trung Tâm & 9 Mắt Vòng Ngoài + Công thức tính EXP / Bí thuật',
+      sectionsHtml,
+      includeOldGallery: false
     });
   }
 
