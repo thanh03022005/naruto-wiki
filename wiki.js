@@ -607,10 +607,7 @@
         flushVids();
 
         const line = item.text;
-        if (liveSkills) continue;
-        if (liveBonds.length && /^[12]\.\s*lỗi$/i.test(String(line || '').trim())) {
-          continue;
-        }
+        if (liveSkills || liveBonds.length) continue;
         if (isSkillSub) {
           if (/^Kỹ năng\s+\d+/i.test(line)) {
             flushBullets(); flushCodes(); flushSkill();
@@ -666,19 +663,7 @@
       flushCodes();
 
       if (liveBonds.length) {
-        bodyParts.push(`
-          <div class="ashop-grid" style="margin-top:10px">
-            <article class="ashop-card">
-              <div class="ashop-title-wrap"><h4>✨ Thiên Phú Cập Nhật Chuẩn Game (${esc(liveOwnerName)})</h4></div>
-              <div class="ashop-stats">
-                ${liveBonds.map(t => {
-                  const reqs = (t.partnerReqs || []).map(r => `${r.name} (${r.req})`).join(', ');
-                  const hkTxt = t.huyetKe && t.huyetKe > 1 ? ` · HK ≥ ${t.huyetKe}` : '';
-                  return `<div style="margin-bottom:6px"><strong>TP ${t.num}: ${esc(t.name || '')}${esc(hkTxt)}</strong><br/>• ${esc((t.effects || []).join(' '))}${reqs ? `<br/>• <em>Kích hoạt:</em> ${esc(reqs)}` : ''}</div>`;
-                }).join('')}
-              </div>
-            </article>
-          </div>`);
+        bodyParts.push(renderLiveTalentCards(liveBonds));
       }
 
       if (!bodyParts.length && !sec.isChar) return '';
@@ -2770,29 +2755,14 @@
       return '';
     };
 
-    const renderLiveTalentCard = (title, tiers) => {
-      const list = (tiers || []).filter(t => t && (t.num >= 3 || (t.effects && t.effects.length)));
-      if (!list.length) return '';
-      return `
-        <article class="ashop-card">
-          <div class="ashop-title-wrap"><h4>${esc(title)}</h4></div>
-          <div class="ashop-stats">
-            ${list.map(t => {
-              const reqs = (t.partnerReqs || []).map(r => `${r.name} (${r.req})`).join(', ');
-              const hkTxt = t.huyetKe && t.huyetKe > 1 ? ` · HK ≥ ${t.huyetKe}` : '';
-              return `<div style="margin-bottom:6px"><strong>TP ${t.num}: ${esc(t.name || '')}${esc(hkTxt)}</strong><br/>• ${esc((t.effects || []).join(' '))}${reqs ? `<br/>• <em>Kích hoạt:</em> ${esc(reqs)}` : ''}</div>`;
-            }).join('')}
-          </div>
-        </article>`;
-    };
     const painPathOrder = ['NHÂN GIAN ĐẠO', 'ĐỊA NGỤC ĐẠO', 'NGẠ QUỶ ĐẠO', 'TU LA ĐẠO', 'SÚC SINH ĐẠO'];
     let liveCards = '';
     if (analysisChar.name === 'PAIN LỤC ĐẠO') {
       const defs = window.DEFAULT_PARTNER_BONDS || {};
-      liveCards = painPathOrder.map(pn => renderLiveTalentCard(pn, defs[`bonds:S:${pn}`]?.tiers)).join('');
+      liveCards = painPathOrder.map(pn => renderLiveTalentCards(defs[`bonds:S:${pn}`]?.tiers)).join('');
     } else {
       const tiers = getCharTalentBonds(analysisChar.tier, analysisChar.name);
-      liveCards = renderLiveTalentCard(`${analysisChar.name} (${analysisChar.tier})`, tiers);
+      liveCards = renderLiveTalentCards(tiers);
     }
     const hasTalentSection = sections.some(s => s.kind === 'talents');
     let talentSecIdx = 0;
@@ -2808,20 +2778,20 @@
       let bodySec = sec;
       let extraLiveHtml = '';
       if (sec.kind === 'talents' && liveCards) {
-        if (Array.isArray(sec.items)) {
-          bodySec = {
-            ...sec,
-            items: sec.items.filter(it => !/^[12]\.\s*lỗi$/i.test(String(it?.text || it || '').trim())),
-          };
-        }
         let secCards = liveCards;
         if (analysisChar.name === 'PAIN LỤC ĐẠO') {
           const defs = window.DEFAULT_PARTNER_BONDS || {};
           const pn = painPathOrder[talentSecIdx++];
-          secCards = pn ? renderLiveTalentCard(pn, defs[`bonds:S:${pn}`]?.tiers) : '';
+          secCards = pn ? renderLiveTalentCards(defs[`bonds:S:${pn}`]?.tiers) : '';
         }
         if (secCards) {
-          extraLiveHtml = `<div class="ashop-grid" style="margin-top:12px">${secCards}</div>`;
+          if (Array.isArray(sec.items)) {
+            bodySec = {
+              ...sec,
+              items: sec.items.filter(it => it && it.type !== 'text' || /^Pain\s+/i.test(String(it?.text || '').trim())),
+            };
+          }
+          extraLiveHtml = secCards;
         }
       }
       return `
@@ -2869,7 +2839,7 @@
           ${!hasTalentSection && liveCards ? `
             <section class="wiki-sec-card" style="margin-bottom:14px">
               <div class="wiki-sec-card-head"><h3><span class="wiki-sec-num">✨</span><span>Thiên Phú Cập Nhật Chuẩn Game (Sách Nhẫn Giả)</span></h3></div>
-              <div class="wiki-sec-body"><div class="ashop-grid">${liveCards}</div></div>
+              <div class="wiki-sec-body">${liveCards}</div>
             </section>` : ''}
 
           ${cardsHtml}
@@ -4116,6 +4086,25 @@
         ${sk.effect ? `<p>${esc(sk.effect)}</p>` : ''}
         ${sk.qte ? `<p><span class="badge badge-milestone" style="margin-right:4px">⚡ QTE</span><strong>${esc(sk.qte)}</strong></p>` : ''}
       </div>`).join('');
+  }
+
+  function renderLiveTalentCards(tiers) {
+    const list = (tiers || []).filter(t => t && (t.num >= 3 || (t.effects && t.effects.length)));
+    if (!list.length) return '';
+    return list.map(t => {
+      const reqs = (t.partnerReqs || []).map(r => `${r.name} (${r.req})`).join(', ');
+      return `
+        <div class="an-skill-card">
+          <div class="an-skill-head">
+            <strong>Thiên phú ${t.num}${t.name ? ` — ${esc(t.name)}` : ''}</strong>
+            <div class="an-skill-meta">
+              ${t.huyetKe && t.huyetKe > 1 ? `<span class="badge badge-note">🧬 HK ≥ ${esc(t.huyetKe)}</span>` : ''}
+            </div>
+          </div>
+          ${Array.isArray(t.effects) && t.effects.length ? `<p>${esc(t.effects.join(' · '))}</p>` : ''}
+          ${reqs ? `<p style="color:var(--text-2);font-size:13px"><strong>Kích hoạt:</strong> ${esc(reqs)}</p>` : ''}
+        </div>`;
+    }).join('');
   }
 
   /**
