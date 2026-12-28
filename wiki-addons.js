@@ -1938,29 +1938,108 @@
     const { esc } = h;
     const pets = [
       {
-        name: 'Susanoo Indra (4 sao)',
-        meta: 'Lv.1 · 0/13.997 EXP · Thiên công kích',
-        stats: ['Máu +10.625', 'Công hệ phái +5.100', 'Công kỹ năng +6.800', 'Phòng kỹ năng +1.700', 'Chakra +85'],
-        skills: ['Tinh Thông Nhẫn Thuật (Cấp 4)', 'Đồng Thuật Quan Sát (Cấp 4)', 'Ý Chí Khai Tổ (Cấp 4)', 'Susanoo: Tụ Lực (Cấp 4)']
+        name: '1 Vĩ (Shukaku)',
+        meta: 'SS · Bắt buộc mọi đồng hành',
+        stats: ['Công HP Nhẫn', 'Công TK', 'Bạo kích', 'Tất sát'],
+        skills: ['Dùng cực ngon cho mọi đồng hành (đặc biệt tướng Nhẫn / sát thương).']
       },
       {
-        name: 'Susanoo Itachi (2 sao)',
-        meta: 'Lv.1 · 0/6.300 EXP · Thiên phòng thủ',
+        name: '2 Vĩ (Matatabi)',
+        meta: 'SS · Thiên Thể & Chống đỡ',
+        stats: ['Công HP Thể', 'Phòng TK', 'HP', 'Chống đỡ'],
+        skills: ['Hợp đồng hành hệ Thể hoặc Tank cần thêm Chống đỡ & Phòng TK.']
+      },
+      {
+        name: '3 Vĩ (Isobu)',
+        meta: 'SS · Tướng Ảo / Né',
+        stats: ['Công HP Ảo', 'Né', 'Dẻo dai', 'Tốc đánh'],
+        skills: ['Rất hợp đồng hành hệ Ảo đặc thù và Hanzo S chuyên né đánh Boss.']
+      },
+      {
+        name: '4 Vĩ (Son Goku)',
+        meta: 'SS · Phá kích & Phòng Thể',
+        stats: ['Phòng Thể HP', 'Phòng TK', 'Phá kích', 'HP'],
+        skills: ['Tăng độ trâu trước sát thương Thể thuật và bổ sung Phá kích.']
+      },
+      {
+        name: '5 Vĩ (Kokuo)',
+        meta: 'SS · Dẻo dai & Phòng Nhẫn',
+        stats: ['Phòng Nhẫn HP', 'Phòng TK', 'Dẻo dai', 'HP'],
+        skills: ['Tăng sức chống chịu Nhẫn thuật và Dẻo dai cho hàng trước.']
+      },
+      {
+        name: '6 Vĩ (Saiken)',
+        meta: 'SS · Chính xác & Phòng Ảo',
+        stats: ['Phòng Ảo HP', 'Phòng TK', 'Chính xác', 'HP'],
+        skills: ['Bổ sung Chính xác để tránh hụt đòn và tăng Phòng Ảo thuật.']
+      },
+      {
+        name: '7 Vĩ (Chomei) & 7 Vĩ Mini',
+        meta: 'SS · Bắt buộc / Tank Bị động',
+        stats: ['Phòng TK', 'Dẻo dai', 'Chống đỡ', 'Né'],
+        skills: ['7 Vĩ dùng được cho mọi đồng hành; bản 7 Vĩ Mini có nội tại tăng % kích hoạt kỹ năng bị động cực ngon cho Tank.']
+      },
+      {
+        name: '8 Vĩ (Gyuki)',
+        meta: 'SSS · Xịn nhất nhóm Vĩ Thú',
+        stats: ['Công TK', 'Phòng TK', 'Phòng dame hệ', 'HP'],
+        skills: ['Toàn diện công thủ cho chủ lực cuối game (nhận khế từ Hồi kết / sự kiện).']
+      },
+      {
+        name: '9 Vĩ (Kurama)',
+        meta: 'SSS · Xịn nhất nhóm Vĩ Thú',
+        stats: ['Công HP', 'Né', 'Bạo kích', 'Tốc đánh'],
+        skills: ['Đẩy tốc độ, bạo kích & né tránh tối đa cho chủ lực cuối game.']
+      },
+      {
+        name: 'Susanoo Indra (4★)',
+        meta: 'Lv.1 · Thức tỉnh · Thiên công kích',
+        stats: ['Máu +10.625', 'Công hệ phái +5.100', 'Công kỹ năng +6.800', 'Phòng kỹ năng +1.700', 'Chakra +85'],
+        skills: [
+          'Tinh Thông Nhẫn Thuật (C4): +3.400 Công kỹ năng · Đồng Thuật Quan Sát (C4): +1.700 Chính xác · Ý Chí Khai Tổ (C4): +10% Kháng Câm lặng.',
+          'Susanoo: Tụ Lực (C4): Mỗi lần thi triển kỹ năng tích 1 tầng; đòn thứ 3 tăng +30% sát thương.'
+        ]
+      },
+      {
+        name: 'Susanoo Itachi (2★)',
+        meta: 'Lv.1 · Thức tỉnh · Thiên phòng thủ',
         stats: ['Máu +12.100', 'Phòng hệ phái +2.200', 'Phòng kỹ năng +6.600', 'Dẻo dai +633', 'Chakra +41'],
-        skills: ['Khiên Yata, Hộ Thể (Cấp 2)', 'Giáp Susanoo, Kiên Định (Cấp 2)', 'Kiếm Totsuka, Chấn Nhiếp (Cấp 2)', 'Yata, Phản Kích (Cấp 2)']
+        skills: [
+          'Khiên Yata, Hộ Thể (C2): +2.200 Phòng kỹ năng · Giáp Susanoo, Kiên Định (C2): +550 Dẻo dai.',
+          'Kiếm Totsuka (C2): Kỹ năng tấn công (kể cả bị động) có 11% gây choáng 1 lượt · Yata, Phản Kích (C2): Dưới 50% HP, đòn kế chắc chắn trúng & choáng 1 lượt.'
+        ]
       }
     ];
     const sectionsHtml = `
       <section class="wiki-sec-card">
-        <div class="wiki-sec-card-head"><h3><span class="wiki-sec-num">🐾</span><span>Thông Linh Thú &amp; Cơ Chế Nâng Cấp (Mở Lv.50)</span></h3></div>
+        <div class="wiki-sec-card-head"><h3><span class="wiki-sec-num">🐾</span><span>Cơ Chế Thông Linh Thú (Lv.50) &amp; Mẹo Bug Linh Thú Quả</span></h3></div>
         <div class="wiki-sec-body">
-          <div class="w-callout">
-            <strong>Vị trí:</strong> <code>Năng lực → Thông linh thú</code> (mỗi đồng hành trang bị tối đa <b>1/1</b> Thông linh thú).<br/>
-            <strong>Nuôi:</strong> Dùng <b>Linh thú quả</b> (farm ở <i>Tháp Thất Lạc</i>, <i>Nông trại</i>). Hạ cấp pet sẽ hoàn trả một phần Linh thú quả.<br/>
-            <strong>Tẩy luyện:</strong> Dùng <b>Khế ước</b> để roll lại số sao — <b>có thể tụt sao</b>, cần kiểm tra kỹ trước khi bấm <b>Lưu</b>.<br/>
-            <strong>Thức tỉnh:</strong> <i>Mảnh Susanoo Itachi / Indra</i> + <i>Tinh Thể Susanoo</i> rơi từ sự kiện <b>Uchiha Phản Tộc</b>.
+          <div class="tl-mistakes-grid">
+            <div class="tl-mistake-card is-tip">
+              <h4>📦 Tích Trữ &amp; Quy Tắc Nuôi Pet</h4>
+              <ul>
+                <li><strong>Vị trí:</strong> <code>Năng lực → Thông linh thú</code> (mỗi đồng hành đeo tối đa 1/1 pet).</li>
+                <li><strong>Tích Trứng + Khế tới Lv.80:</strong> Bỏ qua pet A/B/C; kiếm trứng nhanh từ gói Điểm kỹ năng &amp; gói Bát môn (tối đa 10 gói/ngày). Không nên mua gói Danh vọng ở SV mới vì Lv.80–100 cực kỳ thiếu Danh vọng.</li>
+                <li><strong>Tẩy luyện:</strong> Dùng Khế ước roll lại sao — <strong>có thể tụt sao</strong>, phải kiểm tra kỹ trước khi bấm <strong>Lưu</strong>.</li>
+                <li><strong>Thức tỉnh Susanoo:</strong> Mảnh Susanoo Itachi / Indra + Tinh Thể Susanoo rơi từ sự kiện <strong>Uchiha Phản Tộc</strong>.</li>
+              </ul>
+            </div>
+            <div class="tl-mistake-card">
+              <h4>🔁 5 Bước Bug Linh Thú Quả (Cày LTQ)</h4>
+              <ul>
+                <li><strong>Nguyên lý:</strong> Nuôi pet 1★ tốn ít LTQ hơn pet 5★, khi hạ cấp thu lại LTQ theo bậc sao mới → sinh lãi (1★→2★: ×7/6 · 3★: ×8/6 · 4★: ×9/6 · 5★: ×10/6).</li>
+                <li><strong>B1–B2:</strong> Tích khế (C–SS), mở hoặc tẩy pet cần bug về <strong>1★</strong> (riêng pet S nên mở thay vì tẩy về 1★).</li>
+                <li><strong>B3–B4:</strong> Nâng pet 1★ lên <strong>Lv.10</strong> → tẩy lên <strong>4★ hoặc 5★</strong> (ít khế nên dừng ở 4★).</li>
+                <li><strong>B5:</strong> Hạ cấp / rút pet 4–5★ Lv.10 để thu lãi LTQ. Có thể nuôi cùng lúc 2–3 con khi quét map.</li>
+              </ul>
+            </div>
           </div>
-          <div class="ashop-grid" style="margin-top:12px">
+        </div>
+      </section>
+      <section class="wiki-sec-card" style="margin-top:14px">
+        <div class="wiki-sec-card-head"><h3><span class="wiki-sec-num">🦊</span><span>Toàn Bộ Thông Linh Thú (1 Vĩ → 9 Vĩ &amp; 2 Pet Susanoo)</span></h3></div>
+        <div class="wiki-sec-body">
+          <div class="ashop-grid">
             ${pets.map(p => `
               <article class="ashop-card">
                 <div class="ashop-title-wrap">
@@ -1968,31 +2047,22 @@
                   <div class="ashop-meta"><span class="badge badge-edited">${esc(p.meta)}</span></div>
                 </div>
                 <div class="ashop-stats">
-                  <div><strong>Chỉ số Lv.1:</strong> ${esc(p.stats.join(' · '))}</div>
+                  <div><strong>Chỉ số:</strong> ${esc(p.stats.join(' · '))}</div>
                   ${p.skills.map(s => `<div>• ${esc(s)}</div>`).join('')}
                 </div>
               </article>`).join('')}
           </div>
           ${inlineImgsHtml([
+            { src: 'images/wiki/pet/img-00.webp', cap: 'Bảng nâng điểm Pet' },
             { src: 'images/wiki/pet/img-01.webp', cap: 'Bảng tóm tắt chỉ số Pet #1' },
-            { src: 'images/wiki/pet/img-02.webp', cap: 'Bảng tóm tắt chỉ số Pet #2' }
+            { src: 'images/wiki/pet/img-02.webp', cap: 'Bảng tóm tắt chỉ số Pet #2' },
+            { src: 'images/wiki/pet/img-03.webp', cap: 'Gói Trứng Linh Thú nên mua' }
           ], esc)}
-        </div>
-      </section>
-      <section class="wiki-sec-card" style="margin-top:14px">
-        <div class="wiki-sec-card-head"><h3><span class="wiki-sec-num">🦊</span><span>Trạng Thái Hệ Thống Vĩ Thú Trong Game</span></h3></div>
-        <div class="wiki-sec-body">
-          <div class="w-callout">
-            Bản game hiện tại <b>chưa có menu nuôi Vĩ Thú / Đuôi vĩ thú riêng</b>. Các nội dung Vĩ Thú xuất hiện tại:<br/>
-            • <b>Tinh túy vĩ thú:</b> Rơi từ <i>Bí cảnh Lục Đạo</i> (×10), <i>Uchiha Phản Tộc</i> — dùng để nâng đồng hành SS+ &amp; SSS.<br/>
-            • <b>Boss &amp; Phần thưởng:</b> Boss <i>Shukaku</i> (Hoang mạc Lục Đạo), <i>Huy hiệu Vĩ Thú</i> (Top 1 Đấu trường), <i>Khế ước Cửu Vĩ</i> (Vô địch Đấu liên máy chủ).<br/>
-            • <b>Thẻ biến hình:</b> <i>Shukaku Nhất Vĩ</i> (50 Mặt nạ), <i>Obito Thập Vĩ</i> (100), và 9 Jinchuriki (150 Mặt nạ/thẻ).
-          </div>
         </div>
       </section>`;
     renderRemadePageShell(art, page, prev, next, cat, catHubPage, h, {
       icon: '🐾',
-      subtitle: 'Chuẩn hóa theo giao diện Năng lực → Thông linh thú & ghi chú Vĩ Thú bản hiện tại',
+      subtitle: 'Gộp chung toàn bộ Vĩ Thú (1 Vĩ → 9 Vĩ) & 2 Pet Susanoo + Mẹo Bug Linh Thú Quả',
       sectionsHtml
     });
   }
