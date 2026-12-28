@@ -2664,6 +2664,32 @@
       return '';
     };
 
+    const renderLiveTalentCard = (title, tiers) => {
+      const list = (tiers || []).filter(t => t && (t.num >= 3 || (t.effects && t.effects.length)));
+      if (!list.length) return '';
+      return `
+        <article class="ashop-card">
+          <div class="ashop-title-wrap"><h4>${esc(title)}</h4></div>
+          <div class="ashop-stats">
+            ${list.map(t => {
+              const reqs = (t.partnerReqs || []).map(r => `${r.name} (${r.req})`).join(', ');
+              const hkTxt = t.huyetKe && t.huyetKe > 1 ? ` · HK ≥ ${t.huyetKe}` : '';
+              return `<div style="margin-bottom:6px"><strong>TP ${t.num}: ${esc(t.name || '')}${esc(hkTxt)}</strong><br/>• ${esc((t.effects || []).join(' '))}${reqs ? `<br/>• <em>Kích hoạt:</em> ${esc(reqs)}` : ''}</div>`;
+            }).join('')}
+          </div>
+        </article>`;
+    };
+    let liveCards = '';
+    if (analysisChar.name === 'PAIN LỤC ĐẠO') {
+      const defs = window.DEFAULT_PARTNER_BONDS || {};
+      const paths = ['ĐỊA NGỤC ĐẠO', 'NGẠ QUỶ ĐẠO', 'NHÂN GIAN ĐẠO', 'SÚC SINH ĐẠO', 'TU LA ĐẠO'];
+      liveCards = paths.map(pn => renderLiveTalentCard(pn, defs[`bonds:S:${pn}`]?.tiers)).join('');
+    } else {
+      const tiers = getCharTalentBonds(analysisChar.tier, analysisChar.name);
+      liveCards = renderLiveTalentCard(`${analysisChar.name} (${analysisChar.tier})`, tiers);
+    }
+    const hasTalentSection = sections.some(s => s.kind === 'talents');
+
     const cardsHtml = sections.map((sec, sIdx) => {
       const cls = sec.kind === 'pros' ? 'an-card-pros'
         : sec.kind === 'cons' ? 'an-card-cons'
@@ -2672,10 +2698,21 @@
         <div class="wiki-sec-card-head">
           <h3><span class="wiki-sec-num">#${sIdx + 1}</span><span>${sectionIcon(sec.kind)}${esc(sec.title)}</span></h3>
         </div>` : '';
+      let bodySec = sec;
+      let extraLiveHtml = '';
+      if (sec.kind === 'talents' && liveCards) {
+        if (Array.isArray(sec.items)) {
+          bodySec = {
+            ...sec,
+            items: sec.items.filter(it => !/^[12]\.\s*lỗi$/i.test(String(it?.text || it || '').trim())),
+          };
+        }
+        extraLiveHtml = `<div class="ashop-grid" style="margin-top:12px">${liveCards}</div>`;
+      }
       return `
         <section class="wiki-sec-card an-sec-card ${cls}" id="${esc(sec.id)}">
           ${head}
-          <div class="wiki-sec-body">${renderSectionBody(sec)}</div>
+          <div class="wiki-sec-body">${renderSectionBody(bodySec)}${extraLiveHtml}</div>
         </section>`;
     }).join('');
 
@@ -2714,38 +2751,11 @@
               </div>
             </details>` : ''}
 
-          ${(() => {
-            const renderLiveTalentCard = (title, tiers) => {
-              const list = (tiers || []).filter(t => t && (t.num >= 3 || (t.effects && t.effects.length)));
-              if (!list.length) return '';
-              return `
-                <article class="ashop-card">
-                  <div class="ashop-title-wrap"><h4>${esc(title)}</h4></div>
-                  <div class="ashop-stats">
-                    ${list.map(t => {
-                      const reqs = (t.partnerReqs || []).map(r => `${r.name} (${r.req})`).join(', ');
-                      const hkTxt = t.huyetKe && t.huyetKe > 1 ? ` · HK ≥ ${t.huyetKe}` : '';
-                      return `<div style="margin-bottom:6px"><strong>TP ${t.num}: ${esc(t.name || '')}${esc(hkTxt)}</strong><br/>• ${esc((t.effects || []).join(' '))}${reqs ? `<br/>• <em>Kích hoạt:</em> ${esc(reqs)}` : ''}</div>`;
-                    }).join('')}
-                  </div>
-                </article>`;
-            };
-            let liveCards = '';
-            if (analysisChar.name === 'PAIN LỤC ĐẠO') {
-              const defs = window.DEFAULT_PARTNER_BONDS || {};
-              const paths = ['ĐỊA NGỤC ĐẠO', 'NGẠ QUỶ ĐẠO', 'NHÂN GIAN ĐẠO', 'SÚC SINH ĐẠO', 'TU LA ĐẠO'];
-              liveCards = paths.map(pn => renderLiveTalentCard(pn, defs[`bonds:S:${pn}`]?.tiers)).join('');
-            } else {
-              const tiers = getCharTalentBonds(analysisChar.tier, analysisChar.name);
-              liveCards = renderLiveTalentCard(`${analysisChar.name} (${analysisChar.tier})`, tiers);
-            }
-            if (!liveCards) return '';
-            return `
-              <section class="wiki-sec-card" style="margin-bottom:14px">
-                <div class="wiki-sec-card-head"><h3><span class="wiki-sec-num">✨</span><span>Thiên Phú Cập Nhật Chuẩn Game (Sách Nhẫn Giả)</span></h3></div>
-                <div class="wiki-sec-body"><div class="ashop-grid">${liveCards}</div></div>
-              </section>`;
-          })()}
+          ${!hasTalentSection && liveCards ? `
+            <section class="wiki-sec-card" style="margin-bottom:14px">
+              <div class="wiki-sec-card-head"><h3><span class="wiki-sec-num">✨</span><span>Thiên Phú Cập Nhật Chuẩn Game (Sách Nhẫn Giả)</span></h3></div>
+              <div class="wiki-sec-body"><div class="ashop-grid">${liveCards}</div></div>
+            </section>` : ''}
 
           ${cardsHtml}
 
