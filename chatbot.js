@@ -284,7 +284,7 @@
     },
     {
       re: /((kiem|cay|farm|lay|thieu|can|o dau).*(bien than|mat na))|(diem bien than|bien than o dau|mat na bien than|the bien than)/,
-      text: '🎭 **Cách kiếm Điểm Biến Thân & Mặt Nạ Biến Thân:**\n• **Phó bản Tinh Anh / Ải Biến Thân** (Lv.24+, 11 chương, reset mỗi ngày): nguồn cày chính — nhớ cắn Buff EXP xanh + vàng khi quét.\n• **Hoang mạc Lục Đạo** (`10:00, 13:00, 16:00, 22:00`): hạ boss chung **Shukaku** & farm quái.\n• **Đấu liên máy chủ** (Lv.50+), **Gói Trăng non** (`799 Chuông` = 10.000 điểm) & **Gói biến hình A / S / SS** trong `Shop Nguyên liệu` (`250k / 500k / 2M Bạc`).\n• **Mặt nạ biến thân** (đổi 42 Thẻ biến thân): rơi khi hạ thủ lĩnh **Akatsuki** hoặc mua ở `Shop Sự Kiện`.',
+      text: '🎭 **Cách kiếm Điểm Biến Thân & Mặt Nạ Biến Thân:**\n• **Phó bản Tinh Anh / Ải Biến Thân** (Lv.24+, 11 chương, reset mỗi ngày): nguồn cày chính — nhớ cắn Buff EXP xanh + vàng khi quét.\n• **Hoang mạc Lục Đạo** (`10:00, 13:00, 16:00, 22:00`): hạ boss chung **Shukaku** & farm quái.\n• **Đấu liên máy chủ** (Lv.50+), **Gói Trăng non (`799 Chuông`)** (+10.000 điểm) & **Gói biến hình A / S / SS** trong `Shop Nguyên liệu` (`250k / 500k / 2M Bạc`).\n• **Mặt nạ biến thân** (đổi 42 Thẻ biến thân): rơi khi hạ thủ lĩnh **Akatsuki**, mua ở `Shop Sự Kiện`, **Gói Trăng non (`599 Chuông`)** (`×20`), hoặc **Gói Hyuga (`500 NB`)** (`×20`).',
       links: [
         { label: '🎭 Xem Biến Thân & Ashikase', href: wikiHref('p20') },
         { label: '🌾 Xem How to Cày', href: wikiHref('p12') }
@@ -316,7 +316,7 @@
     },
     {
       re: /(tinh tuy|ttld|ttvt|tsukuyomi|thien dia ngoc bai|ngoc bai)/,
-      text: '🔮 **Cách kiếm Tinh túy Lục Đạo (TTLĐ), Vĩ Thú (TTVT), Tsukuyomi & Thiên Địa Ngọc Bài:**\n• **Tháp Thất Lạc** (Lv.50+, 100 tầng — cụm `81–100` rơi mảnh Lục Đạo / Vĩ Thú / Tsukuyomi).\n• **Nhẫn Giới Đại Chiến** (Lv.60+): chiếm mỏ Boss (giờ vàng **x5 / x8**).\n• **Uchiha Phản Tộc** (`12:00, 18:30`): nhận TTLĐ, TTVT, Mảnh Susanoo **kể cả khi thua**.\n• **Hoang mạc Lục Đạo** (rơi Thiên địa ngọc bài, Cuộn), **Bí cảnh Lục Đạo**, **Đấu liên máy chủ** (Thiên địa ngọc bài).\n• **Quy đổi ở Shop Nguyên liệu:** `20 NB = 1 TTLĐ`, `40 NB = 1 TTVT`, `2 TTLĐ = 1 TTVT`, `1 Tsukuyomi = 1 TTLĐ`.',
+      text: '🔮 **Cách kiếm Tinh túy Lục Đạo (TTLĐ), Vĩ Thú (TTVT), Tsukuyomi & Thiên Địa Ngọc Bài:**\n• **Tháp Thất Lạc** (Lv.50+, 100 tầng — cụm `81–100` rơi mảnh Lục Đạo / Vĩ Thú / Tsukuyomi).\n• **Nhẫn Giới Đại Chiến** (Lv.60+): chiếm mỏ Boss (giờ vàng **x5 / x8**).\n• **Uchiha Phản Tộc** (`12:00, 18:30`): nhận TTLĐ, TTVT, Mảnh Susanoo **kể cả khi thua**.\n• **Shop Sự Kiện (nhanh nhất):** **Gói Hoàng hôn (`2.000 Chuông`)** cho **`TTLĐ ×300, TTVT ×150, Tsukuyomi ×70`**; **Gói Bình minh (`1.599 Chuông`)** cho **`Thiên Địa Ngọc Bài ×30`**; **Gói Hyuga (`500 NB`)** có tỷ lệ ra **`Thiên Địa ×100`**.\n• **Hoạt động & Quy đổi:** Hoang mạc Lục Đạo, Bí cảnh Lục Đạo, Đấu liên SV. Ở Shop Nguyên liệu: `20 NB = 1 TTLĐ`, `40 NB = 1 TTVT`, `2 TTLĐ = 1 TTVT`, `1 Tsukuyomi = 1 TTLĐ`.',
       links: [
         { label: '🏪 Shop Nguyên liệu', href: wikiHref('p28') },
         { label: '🏪 Shop Thiên Địa', href: wikiHref('p27') }
@@ -324,7 +324,7 @@
     },
     {
       re: /(susanoo|thong linh thu|linh thu qua|trung linh thu|khe uoc|manh bat mon|bat mon)/,
-      text: '🐾 **Thông Linh Thú (Susanoo), Linh Thú Quả & Bát Môn:**\n• **Susanoo Indra (4★) & Susanoo Itachi (2★):** Mở Lv.50 tại `Năng lực → Thông linh thú` (1/1 per ĐH). Nuôi bằng **Linh thú quả**, tẩy sao bằng **Khế ước** (coi chừng tụt sao trước khi bấm Lưu), thức tỉnh từ mảnh ở **Uchiha Phản Tộc**.\n• **Linh Thú Quả & Trứng:** Farm ở Tháp Thất Lạc, Nông trại (`2 quả`/ô), Bí cảnh Lục Đạo, Shop Mỹ Thực. *Mẹo: Trữ Trứng Linh Thú tới Lv.80 mới mở!*\n• **Bát Môn (Lv.36+):** 8 cửa dùng Năng lượng & Mảnh Bát môn.',
+      text: '🐾 **Thông Linh Thú (Susanoo), Linh Thú Quả & Bát Môn:**\n• **Susanoo Indra (4★) & Susanoo Itachi (2★):** Mở Lv.50 tại `Năng lực → Thông linh thú` (1/1 per ĐH). Nuôi bằng **Linh thú quả**, tẩy sao bằng **Khế ước** (coi chừng tụt sao trước khi bấm Lưu), thức tỉnh từ mảnh ở **Uchiha Phản Tộc**.\n• **Linh Thú Quả & Trứng:** Farm ở Tháp Thất Lạc, Nông trại (`2 quả`/ô), Bí cảnh Lục Đạo, Shop Mỹ Thực, hoặc mua **Gói Trăng tròn (`1.299 Chuông`)** trong Shop Sự Kiện (`Linh thú quả ×750, Trứng triệu hồi ×2, Mảnh khế SS ×15, Khế S ×1`). *Mẹo: Trữ Trứng Linh Thú tới Lv.80 mới mở!*\n• **Bát Môn (Lv.36+):** 8 cửa dùng Năng lượng & Mảnh Bát môn (có trong **Gói Trăng non `799 Chuông`** = `Mảnh Bát Môn ×50`).',
       links: [
         { label: '🐾 Thông Linh Thú & Susanoo', href: wikiHref('p13') },
         { label: '🌀 Bảng 8 Cửa Bát Môn', href: wikiHref('p21') }
@@ -332,9 +332,10 @@
     },
     {
       re: /(diem ninja|diem nhan gia|diem my thuc|lenh my thuc|diem chieu mo|ki ban hon)/,
-      text: '🎟️ **Cách kiếm Điểm Ninja (Điểm Nhẫn Giả / Mỹ Thực) & Điểm Chiêu Mộ:**\n• **Điểm Ninja / Điểm Nhẫn Giả:** Bán **Lệnh Mỹ thực** (`1.000 điểm/quả`), làm nhiệm vụ hằng ngày, quay **Bí cảnh Lục Đạo** (`+1.000`). Dùng mua *Cuộn Phong ấn Kinjutsu (15.000)*, *Vĩ thú triệu hồi (1.000)*, *Kiếm Kusanagi/Lửa/Hoàng Gia*, *Cuộn Ninja 1–3*, *Ki Bán Hồn* ở `Shop Mỹ Thực`.\n• **Điểm Chiêu Mộ:** Mở **Ki Bán Hồn** (`10–50 điểm`/lần, có x2/x5 + Cuộn B/A), đi **Cừu béo**, lật thẻ Chiêu mộ (1 lượt free/ngày mỗi bậc), hoặc mở thẻ đồng hành trùng.',
+      text: '🎟️ **Cách kiếm Điểm Ninja (Điểm Nhẫn Giả / Mỹ Thực) & Điểm Chiêu Mộ:**\n• **Điểm Ninja / Điểm Nhẫn Giả:** Bán **Lệnh Mỹ thực** (`1.000 điểm/quả`), làm nhiệm vụ hằng ngày, quay **Bí cảnh Lục Đạo** (`+1.000`), hoặc mua **Gói Hoàng hôn (`2.000 Chuông`)** ở Shop Sự Kiện (cho **Lệnh mỹ thực ×50** = `50.000` điểm!). Dùng mua *Cuộn Phong ấn Kinjutsu (15.000)*, *Vĩ thú triệu hồi (1.000)*, *Kiếm Kusanagi/Lửa/Hoàng Gia*, *Cuộn Ninja 1–3*, *Ki Bán Hồn* ở `Shop Mỹ Thực`.\n• **Điểm Chiêu Mộ:** Mở **Ki Bán Hồn** (`10–50 điểm`/lần, có x2/x5 + Cuộn B/A), đi **Cừu béo**, lật thẻ Chiêu mộ (1 lượt free/ngày mỗi bậc), hoặc mua **Gói Hoàng hôn (`2.000 Chuông`)** lấy **Ki bán hồn ×25** / **Gói Trăng non (`599 Chuông`)** lấy **Ki bán hồn ×15** về mở!',
       links: [
         { label: '🏪 Shop Điểm Mỹ Thực', href: wikiHref('p28') },
+        { label: '🎪 Shop Sự Kiện', href: wikiHref('p25') },
         { label: '🎴 Shop Chiêu Mộ', href: wikiHref('p34') }
       ]
     },
