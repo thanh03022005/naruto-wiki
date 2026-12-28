@@ -2716,16 +2716,17 @@
           </div>
         </article>`;
     };
+    const painPathOrder = ['NHÂN GIAN ĐẠO', 'ĐỊA NGỤC ĐẠO', 'NGẠ QUỶ ĐẠO', 'TU LA ĐẠO', 'SÚC SINH ĐẠO'];
     let liveCards = '';
     if (analysisChar.name === 'PAIN LỤC ĐẠO') {
       const defs = window.DEFAULT_PARTNER_BONDS || {};
-      const paths = ['ĐỊA NGỤC ĐẠO', 'NGẠ QUỶ ĐẠO', 'NHÂN GIAN ĐẠO', 'SÚC SINH ĐẠO', 'TU LA ĐẠO'];
-      liveCards = paths.map(pn => renderLiveTalentCard(pn, defs[`bonds:S:${pn}`]?.tiers)).join('');
+      liveCards = painPathOrder.map(pn => renderLiveTalentCard(pn, defs[`bonds:S:${pn}`]?.tiers)).join('');
     } else {
       const tiers = getCharTalentBonds(analysisChar.tier, analysisChar.name);
       liveCards = renderLiveTalentCard(`${analysisChar.name} (${analysisChar.tier})`, tiers);
     }
     const hasTalentSection = sections.some(s => s.kind === 'talents');
+    let talentSecIdx = 0;
 
     const cardsHtml = sections.map((sec, sIdx) => {
       const cls = sec.kind === 'pros' ? 'an-card-pros'
@@ -2744,7 +2745,15 @@
             items: sec.items.filter(it => !/^[12]\.\s*lỗi$/i.test(String(it?.text || it || '').trim())),
           };
         }
-        extraLiveHtml = `<div class="ashop-grid" style="margin-top:12px">${liveCards}</div>`;
+        let secCards = liveCards;
+        if (analysisChar.name === 'PAIN LỤC ĐẠO') {
+          const defs = window.DEFAULT_PARTNER_BONDS || {};
+          const pn = painPathOrder[talentSecIdx++];
+          secCards = pn ? renderLiveTalentCard(pn, defs[`bonds:S:${pn}`]?.tiers) : '';
+        }
+        if (secCards) {
+          extraLiveHtml = `<div class="ashop-grid" style="margin-top:12px">${secCards}</div>`;
+        }
       }
       return `
         <section class="wiki-sec-card an-sec-card ${cls}" id="${esc(sec.id)}">
