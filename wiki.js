@@ -548,6 +548,8 @@
       };
 
       const isSkillSub = Boolean(sec.title && /^kỹ năng/i.test(sec.title.trim()));
+      const skillOwnerName = (isSkillSub && sec.charOwnerId) ? (ownerNameById.get(sec.charOwnerId) || '') : '';
+      const liveSkills = skillOwnerName ? getLivePartnerSkills(skillOwnerName) : null;
       let skillBuf = null;
       const flushSkill = () => {
         if (!skillBuf) return;
@@ -605,6 +607,7 @@
         flushVids();
 
         const line = item.text;
+        if (liveSkills) continue;
         if (liveBonds.length && /^[12]\.\s*lỗi$/i.test(String(line || '').trim())) {
           continue;
         }
@@ -654,6 +657,9 @@
         bodyParts.push(`<p>${linkifyPartnerNamesHtml(esc(line))}</p>`);
       }
       flushSkill();
+      if (liveSkills) {
+        bodyParts.push(renderLiveSkillCards(liveSkills));
+      }
       flushImgs();
       flushVids();
       flushBullets();
@@ -2672,6 +2678,8 @@
         skillBuf = null;
       };
 
+      const liveCharSkills = (sec.kind === 'skills' && analysisChar?.name) ? getLivePartnerSkills(analysisChar.name) : null;
+
       for (const item of sec.items) {
         if (item.type === 'img') {
           const src = safeUrl(item.src);
@@ -2693,6 +2701,7 @@
 
         const line = String(item.text || '').trim();
         if (!line) continue;
+        if (liveCharSkills) continue;
 
         if (sec.kind === 'skills') {
           if (/^Kỹ năng\s+\d+/i.test(line)) {
@@ -2728,6 +2737,9 @@
         parts.push(`<p>${formatRichLine(line)}</p>`);
       }
       flushSkill();
+      if (liveCharSkills) {
+        parts.push(renderLiveSkillCards(liveCharSkills));
+      }
       flushImgs();
       flushVids();
       return parts.join('');
@@ -4035,6 +4047,75 @@
       if (Array.isArray(entry?.tiers) && entry.tiers.length) return entry.tiers;
     }
     return [];
+  }
+
+  const SKILL_NAME_ALIASES = {
+    'PAIN YAHIKO': 'PAIN',
+    'D4': 'MINATO NAMIKAZE',
+    'MINATO': 'MINATO NAMIKAZE',
+    'OBITO CUỒNG NỘ': 'OBITO NIÊN THIẾU',
+    'NARUTO CỬU VĨ': 'NARUTO CHAKRA CỬU VĨ',
+    'HEBI SASUKE': 'SASUKE LƯU VONG',
+    'KINKAKU- GINKAKU': 'KINKAKU VÀ GINKAKU',
+    'KINKAKU & GINKAKU': 'KINKAKU VÀ GINKAKU',
+    'HASHIRAMA- HOKAGE': 'HASHIRAMA SENJU',
+    'HASHIRAMA (D1)': 'HASHIRAMA SENJU',
+    'TOBIRARA- HOKAGE': 'TOBIRAMA SENJU',
+    'TOBIRAMA- HOKAGE': 'TOBIRAMA SENJU',
+    'TOBIRAMA (D2)': 'TOBIRAMA SENJU',
+    'HIRUZEN- HOKAGE': 'SARUTOBI HIRUZEN',
+    'HIRUZEN (D3)': 'SARUTOBI HIRUZEN',
+    'TSUNADE- HOKAGE': 'HOKAGE TSUNADE',
+    'TSUNADE HOKAGE': 'HOKAGE TSUNADE',
+    'ONOKI- TSUCHIKAGE': 'TSUCHIKAGE ONOKI',
+    'A- RAIKACE': 'RAIKAGE AY',
+    'A- RAIKAGE': 'RAIKAGE AY',
+    'MEI- MIZUKACE': 'MIZUKAGE TERUMI MEI',
+    'MEI- MIZUKAGE': 'MIZUKAGE TERUMI MEI',
+    'GAARA- KAZEKAGE': 'KAZEKAGE GAARA',
+    'UCHIHA ITACHI': 'ITACHI',
+    'KABUTO TIÊN NHÂN HOÀN CHỈNH': 'KABUTO TIÊN NHÂN',
+    'ŌTSUTSUKI MADARA': 'MADARA LỤC ĐẠO',
+    'OTSUTSUKI MADARA': 'MADARA LỤC ĐẠO',
+    'UCHIHA MADARA': 'MADARA',
+    'JINCHURIKI NHẤT VĨ': 'GAARA JINCHURIKI NHẤT VĨ',
+    'JINCHURIKI NHỊ VĨ': 'YUGITO JINCHURIKI NHỊ VĨ',
+    'JINCHURIKI TAM VĨ': 'YAGURA JINCHURIKI TAM VĨ',
+    'JINCHURIKI TỨ VĨ': 'ROSHI JINCHURIKI TỨ VĨ',
+    'JINCHURIKI NGŨ VĨ': 'HAN JINCHURIKI NGŨ VĨ',
+    'JINCHURIKI LỤC VĨ': 'UTAKATA JINCHURIKI LỤC VĨ',
+    'JINCHURIKI THẤT VĨ': 'FUU JINCHURIKI THẤT VĨ',
+    'JINCHURIKI BÁT VĨ': 'KILLER BEE JINCHURIKI BÁT VĨ',
+    'JINCHURIKI CỬU VĨ': 'NARUTO JINCHURIKI CỬU VĨ',
+    'JINCHURIKI THẬP VĨ': 'OBITO THẬP VĨ'
+  };
+
+  function getLivePartnerSkills(charName) {
+    const db = window.DEFAULT_PARTNER_SKILLS || {};
+    const rawUp = String(charName || '').trim().toUpperCase();
+    if (!rawUp) return null;
+    const normUp = normalizePartnerName(rawUp);
+    const candidates = [rawUp, normUp, SKILL_NAME_ALIASES[rawUp], SKILL_NAME_ALIASES[normUp]].filter(Boolean);
+    for (const k of candidates) {
+      if (Array.isArray(db[k]) && db[k].length) return db[k];
+    }
+    return null;
+  }
+
+  function renderLiveSkillCards(skills) {
+    return (skills || []).map(sk => `
+      <div class="an-skill-card">
+        <div class="an-skill-head">
+          <strong>Kỹ năng ${sk.num}${sk.name ? ` — ${esc(sk.name)}` : ''}</strong>
+          <div class="an-skill-meta">
+            ${sk.cd ? `<span class="badge badge-note">⏱ ${esc(sk.cd)}</span>` : ''}
+            ${sk.cost ? `<span class="badge badge-edited">⚡ ${esc(sk.cost)}</span>` : ''}
+          </div>
+        </div>
+        ${sk.desc ? `<p style="color:var(--text-2);font-size:13px"><em>${esc(sk.desc)}</em></p>` : ''}
+        ${sk.effect ? `<p>${esc(sk.effect)}</p>` : ''}
+        ${sk.qte ? `<p><span class="badge badge-milestone" style="margin-right:4px">⚡ QTE</span><strong>${esc(sk.qte)}</strong></p>` : ''}
+      </div>`).join('');
   }
 
   /**
