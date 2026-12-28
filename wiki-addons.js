@@ -2002,8 +2002,8 @@
       },
       {
         name: 'Susanoo Indra (4★)',
-        meta: 'Lv.1 · Thức tỉnh · Thiên công kích',
-        img: 'images/wiki/tan-thu/11-lv30-uchiha-phan-toc.png',
+        meta: 'SSS · Lv.1 · Thức tỉnh · Thiên công kích',
+        img: 'images/wiki/pet/susanoo-indra.jpg',
         stats: ['Máu +10.625', 'Công hệ phái +5.100', 'Công kỹ năng +6.800', 'Phòng kỹ năng +1.700', 'Chakra +85'],
         skills: [
           'Tinh Thông Nhẫn Thuật (C4): +3.400 Công kỹ năng · Đồng Thuật Quan Sát (C4): +1.700 Chính xác · Ý Chí Khai Tổ (C4): +10% Kháng Câm lặng.',
@@ -2012,8 +2012,8 @@
       },
       {
         name: 'Susanoo Itachi (2★)',
-        meta: 'Lv.1 · Thức tỉnh · Thiên phòng thủ',
-        img: 'images/wiki/tan-thu/11-lv30-uchiha-phan-toc.png',
+        meta: 'SS+ · Lv.1 · Thức tỉnh · Thiên phòng thủ',
+        img: 'images/wiki/pet/susanoo-itachi.jpg',
         stats: ['Máu +12.100', 'Phòng hệ phái +2.200', 'Phòng kỹ năng +6.600', 'Dẻo dai +633', 'Chakra +41'],
         skills: [
           'Khiên Yata, Hộ Thể (C2): +2.200 Phòng kỹ năng · Giáp Susanoo, Kiên Định (C2): +550 Dẻo dai.',
