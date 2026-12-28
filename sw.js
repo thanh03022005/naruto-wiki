@@ -1,5 +1,5 @@
 /* Service Worker cho Naruto Wiki — hỗ trợ mở nhanh & offline cơ bản */
-const CACHE_NAME = 'naruto-wiki-v5';
+const CACHE_NAME = 'naruto-wiki-v6';
 const CORE_ASSETS = [
   './',
   './index.html',
