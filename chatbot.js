@@ -331,11 +331,19 @@
       ]
     },
     {
-      re: /(diem nhan gia|diem my thuc|lenh my thuc|diem chieu mo|ki ban hon)/,
-      text: '🎟️ **Cách kiếm Điểm Nhẫn Giả (Mỹ Thực) & Điểm Chiêu Mộ:**\n• **Điểm Nhẫn Giả:** Bán **Lệnh Mỹ thực** (`1.000 điểm/quả`), làm nhiệm vụ hằng ngày, Bí cảnh Lục Đạo (`+1.000`). Dùng mua Kiếm Kusanagi/Lửa/Hoàng Gia, Cuộn Ninja 1–3, Vĩ thú triệu hồi, Ki Bán Hồn, Bình vũ khí ở `Shop Mỹ Thực`.\n• **Điểm Chiêu Mộ:** Mở **Ki Bán Hồn** (`10–50 điểm`/lần, có x2/x5 + Cuộn B/A), lật thẻ Chiêu mộ (1 lượt miễn phí/ngày mỗi bậc), hoặc mở thẻ đồng hành trùng.',
+      re: /(diem ninja|diem nhan gia|diem my thuc|lenh my thuc|diem chieu mo|ki ban hon)/,
+      text: '🎟️ **Cách kiếm Điểm Ninja (Điểm Nhẫn Giả / Mỹ Thực) & Điểm Chiêu Mộ:**\n• **Điểm Ninja / Điểm Nhẫn Giả:** Bán **Lệnh Mỹ thực** (`1.000 điểm/quả`), làm nhiệm vụ hằng ngày, quay **Bí cảnh Lục Đạo** (`+1.000`). Dùng mua *Cuộn Phong ấn Kinjutsu (15.000)*, *Vĩ thú triệu hồi (1.000)*, *Kiếm Kusanagi/Lửa/Hoàng Gia*, *Cuộn Ninja 1–3*, *Ki Bán Hồn* ở `Shop Mỹ Thực`.\n• **Điểm Chiêu Mộ:** Mở **Ki Bán Hồn** (`10–50 điểm`/lần, có x2/x5 + Cuộn B/A), đi **Cừu béo**, lật thẻ Chiêu mộ (1 lượt free/ngày mỗi bậc), hoặc mở thẻ đồng hành trùng.',
       links: [
-        { label: '🏪 Shop Điểm Mỹ Thực', href: wikiHref('p29') },
-        { label: '🎴 Shop Chiêu Mộ', href: wikiHref('p35') }
+        { label: '🏪 Shop Điểm Mỹ Thực', href: wikiHref('p28') },
+        { label: '🎴 Shop Chiêu Mộ', href: wikiHref('p34') }
+      ]
+    },
+    {
+      re: /(cuu beo|cuu 50|cuu 100|choi cuu|di cuu)/,
+      text: '🐑 **Sự Kiện Cừu Béo (mở sau ~30 ngày từ khi ra SV mới):**\n• **Mục đích chính:** Cày **Điểm Chiêu Mộ (QCM)** — nếu đi **Cừu 100 liên trảm 3 lần/ngày** có thể kiếm tới **~14.000 Điểm chiêu mộ/ngày**.\n• **Mẹo tiết kiệm LK:** Nếu ít Lễ Kim chỉ nên đi **Cừu 50** (3 lần/ngày, tốn tầm **300–400 LK**), đừng cố đi Cừu 100. Nhớ **chat Thế giới** khi chơi Cừu béo để tối ưu lượt.',
+      links: [
+        { label: '⚠️ Lưu Ý & Mẹo Tân Thủ', href: wikiHref('p10c') },
+        { label: '🌾 How to Cày', href: wikiHref('p12') }
       ]
     },
     {
