@@ -2279,6 +2279,7 @@
                 <div>• Game hiện <b>không có mục Thời trang, Cánh hay Hào quang riêng</b> — toàn bộ ngoại hình &amp; chỉ số nằm tại <b>Biến thân</b>.</div>
                 <div>• Nâng cấp bằng <b>Điểm biến thân</b> (farm từ Phó bản Tinh Anh); chỉ số cộng cho Main (VD Lv.2: Máu +1.040, Công TT/NT/AT +125, Công KN +58).</div>
                 <div>• <b>42 Thẻ biến hình</b> trong <code>Cửa hàng → Thẻ biến thân</code> mua bằng <b>10–250 Mặt nạ biến thân</b> (từ Boss Akatsuki).</div>
+                <div>• <b>Trick đầu game (chỉ tốn 1 LK kích hoạt vĩnh viễn):</b> tích <b>1.000 Mặt nạ</b> mua <b>100 thẻ Zetsu</b> (ngon nhất cho Main dame Boss) hoặc tích <b>2.500 Mặt nạ</b> mua <b>50 thẻ 1 Vĩ</b> (cộng chỉ số ngang biến SSS, dùng khỏe tới Lv.100) → dùng hết thẻ → vào Biến thân bấm biến vĩnh viễn (1 LK).</div>
               </div>
               ${inlineImgsHtml([{ src: 'images/wiki/tan-thu/10-lv26-bien-than.png', cap: 'Giao diện Biến Thân (Lv.26)' }], h.esc)}
             </article>
@@ -2717,6 +2718,18 @@
           'Nâng cấp đồng hành CHẬM thôi: bấm cách nhau 10–15 giây (đợi chữ lặn hẳn 1–2s rồi mới bấm tiếp), bấm quá nhanh dễ bị lag mất x2 cuộn tài nguyên.',
           '7 ngày đầu tháng (x3 EXP): Đi thuyền x3, EXP đấu trường x3, EXP nhận quà x3 — buộc phải đi 99 trảm trong 7 ngày đầu tháng (tốn 300–400 LK reset vẫn rất lời).',
           'Thuyền Vàng tuyến 4 nên để dành đi vào đầu tháng; cây Nông trại lên 100 Full EXP + cắn Buff Vàng cho tới ~7 triệu EXP.'
+        ]
+      },
+      {
+        title: '8. Trick Biến Thân 1 Vĩ & Zetsu Vĩnh Viễn Đầu Game',
+        badge: 'Chỉ tốn 1 LK · Ngang biến SSS',
+        imgs: [
+          { src: 'images/wiki/tan-thu/10-lv26-bien-than.png', cap: 'Giao diện Biến Thân — kích hoạt vĩnh viễn chỉ 1 LK' }
+        ],
+        lines: [
+          'Cách gom Mặt nạ sớm: Mua gói 599 ở Shop Sự Kiện (lấy Ký bán hồn + Mặt nạ biến thân) kết hợp farm Boss Akatsuki.',
+          'Trick Zetsu (1.000 Mặt nạ): Vào Shop Biến thân mua 100 thẻ biến thân Zetsu (10 Mặt nạ/thẻ) → sử dụng hết 100 thẻ → vào Biến thân chọn biến vĩnh viễn (tốn 1 LK). Zetsu cực ngon cho Main để dame Boss đầu game.',
+          'Trick 1 Vĩ / Shukaku (2.500 Mặt nạ): Tích 2.500 Mặt nạ → vào Shop Biến thân mua 50 thẻ biến 1 Vĩ (50 Mặt nạ/thẻ) → sử dụng hết 50 thẻ → vào Biến thân chọn biến vĩnh viễn (tốn 1 LK). Cộng siêu nhiều chỉ số ngang biến SSS + kỹ năng cực khỏe cho Main, dùng tới Lv.100 vẫn ổn.'
         ]
       }
     ];
