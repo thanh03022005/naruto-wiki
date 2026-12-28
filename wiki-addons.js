@@ -2409,16 +2409,7 @@
 
     const oldGuides = [
       {
-        title: '1. Lưu Ý Sống Còn & 7 Ngày Đầu Tháng (x3 EXP)',
-        badge: 'Bắt buộc nhớ',
-        lines: [
-          'Nâng cấp đồng hành CHẬM thôi: bấm cách nhau 10–15 giây (đợi chữ lặn hẳn 1–2s rồi mới bấm tiếp), bấm quá nhanh dễ bị lag mất x2 cuộn tài nguyên.',
-          '7 ngày đầu tháng (x3 EXP): Đi thuyền x3, EXP đấu trường x3, EXP nhận quà x3 — buộc phải đi 99 trảm trong 7 ngày đầu tháng (tốn 300–400 LK reset vẫn rất lời).',
-          'Thuyền Vàng tuyến 4 nên để dành đi vào đầu tháng; cây Nông trại lên 100 Full EXP + cắn Buff Vàng cho tới ~7 triệu EXP.'
-        ]
-      },
-      {
-        title: '2. Giai Đoạn 1 (Lv.1 → Lv.59): Định Hướng Nạp, Main & Hoạt Động Ngày Đầu',
+        title: '1. Giai Đoạn 1 (Lv.1 → Lv.59): Định Hướng Nạp, Main & Hoạt Động Ngày Đầu',
         badge: 'Ngày 1 server mới · Mục tiêu Lv.40–50',
         lines: [
           'Nạp & VIP: Mốc 100k nhận Naruto + quà đầu game; nếu chơi lâu dài nên lên VIP 6 (700k = 8k NB: 500k lấy 6k NB + 200k lấy thêm 2k EXP VIP + mua 2k EXP VIP) để mở Skip miễn phí + 1 Buff vĩnh viễn + LK x3. Cày chay dùng công cụ hỗ trợ tốc độ/auto click.',
@@ -2429,7 +2420,7 @@
         ]
       },
       {
-        title: '3. Đúc Đồ Lục Đạo Lv.50 & Hợp Thành Trang Bị Tiết Kiệm',
+        title: '2. Đúc Đồ Lục Đạo Lv.50 & Hợp Thành Trang Bị Tiết Kiệm',
         badge: 'Tối ưu Bạc & Danh vọng',
         lines: [
           'Đúc đồ Lục Đạo Lv.50: KHÔNG đúc vũ khí, chỉ đúc 3 món (Áo – Đai lưng – Dây chuyền) vì tăng phòng hệ phái + máu: 1 món Manda (cho Hanzo đi boss), 3 món Gama (ai cũng cần), 1 món Sên (tướng bạo kích). 2 món còn lại (Mũ + Hộ phù) để dành cho đồ Lv.9x.',
@@ -2438,7 +2429,7 @@
         ]
       },
       {
-        title: '4. Giai Đoạn 2 (Lv.60 → Lv.80): Shop Buff, Đội Hình & Hanzo S Ăn Boss',
+        title: '3. Giai Đoạn 2 (Lv.60 → Lv.80): Shop Buff, Đội Hình & Hanzo S Ăn Boss',
         badge: '3–7 ngày đầu · Mở Shop Buff & Ngọc Bài',
         lines: [
           '2 Buff sống còn ở Shop 3 (Lv.60): Buff Xanh (+50% EXP farm quái/đánh boss/quét map) dùng khi đánh boss rồi quét map tận dụng thời gian; Buff Vàng (+50% EXP nhận quà) dùng trước khi mở hộp quà Chiến dịch, chơi 100 liên trảm Cừu béo, thu hoạch cây Nông trại.',
@@ -2448,21 +2439,13 @@
         ]
       },
       {
-        title: '5. Giai Đoạn 3 (Lv.81 → Lv.101+): Cừu Béo, QCM & Ép Cấp Keikei',
+        title: '4. Giai Đoạn 3 (Lv.81 → Lv.101+): Cừu Béo, QCM & Ép Cấp Keikei',
         badge: 'Bứt tốc & Late Game',
         lines: [
           'Sự kiện Cừu Béo & QCM (mở sau ~30 ngày): Đi Cừu 100 liên trảm 3 lần được ~14.000 QCM/ngày (cày chay đi Cừu 50 x3, không nên tốn 300 LK đi Cừu 100). Về late (~3 tháng) QCM sẽ dư để chiêu đủ tướng; hãy ưu tiên chiêu chay bằng thẻ Tsuchi cho dàn Jinchuriki SSS (Jin1–Jin9 từ quay Hắc Cầu / mốc nạp), còn Cuộn ưu tiên cho D1, D2, Jin10, U.O, 5 Kage, D3, Lục Đạo Pain (đua top server mới có thể chiêu Jin8 bằng cuộn / D5 chiêu chay để lên Jin9 sớm).',
           'Mẹo Bánh EXP & Ép cấp Keikei: Lv.80 ăn được Bánh 60 + 80; Lv.90 (max KK 66) ăn 2 Bánh 90 + 3 Bánh 80 (= 280m gốc, +Buff Vàng + VIP 6 thành ~504m EXP/ngày); Lv.100 (max KK 106) ăn 2 Bánh 90 + 1 Bánh 100; Lv.110 (max KK 140) ăn 1 Bánh 100 + 1 Bánh 110 (cần VIP 7).',
           'Mẹo truyền Keikei: Nuôi 3 đồng hành cấp B (Hinata, Tenten...) đẩy dần lên KK 66 → 106 → 120 rồi truyền sang đồng hành late game để giữ nguyên cấp Keikei. Nếu 25 ngày vẫn dưới Lv.85 thì cứ giữ ở Lv.90 để up đủ Keikei.',
           'Mẹo lắp đồ 90+: Đồ Nhẫn tăng sát thương chung; Đồ Ảo tăng hút máu (hợp tướng nhiều hit liên kích); Đồ Thể tăng tỉ lệ choáng (CC).'
-        ]
-      },
-      {
-        title: '6. Tạo Clone Nông Trại & Bang Cày Lễ Kim',
-        badge: 'Kiếm 300–400 LK/ngày free',
-        lines: [
-          'Ngày đầu nhập đủ 6 code + quà được ~700 LK, đủ mở 6 ô Nông trại. Tạo 10–20 acc clone (400 thể lực reset 4h sáng mỗi ngày) để trồng/xới cây giúp acc chính — trung bình 20 acc clone kiếm 300–400 Lễ kim/ngày.',
-          'Lập 1 Bang riêng cho toàn bộ clone vào để ăn Boss Bang lấy Danh vọng, điểm cống hiến chỉ mua Buff Bang (không mua đá). Xem chi tiết từng bước ở trang Lưu Ý & Mẹo Tân Thủ.'
         ]
       }
     ];
@@ -2713,7 +2696,7 @@
         lines: [
           'Ngày đầu ra SV mới tạo clone, nhận quà + nhập đủ code có ~650–700 LK → mở 6 ô Nông trại. Đặt tên theo chuỗi dễ nhớ (VD: ten1..ten20, dùng chung 1 mật khẩu).',
           'Cơ chế thể lực: Reset 400 thể lực lúc 04:00 sáng VN (Thu hoạch / Diệt cỏ / Hái trộm tốn 5 TL = 80 lần/ngày). Riêng Xúc cây chết / Trồng cây mới / Thu hoạch nông trại chính mình KHÔNG tốn thể lực (6 ô = 12 lượt free/ngày → 20 clone cho ~300–400 LK/ngày từ Hòm quà Nông trại).',
-          'Gom clone lên Lv.28 vào chung 1 Bang riêng: Thứ 2 hàng tuần log clone nhận Lệnh cống hiến bang để up Lv Bang nhanh (Boss Bang thưởng cực nhiều Danh vọng) và ưu tiên mở full Nông trại + Túi + Kho trước khi ra sự kiện Cừu béo.'
+          'Gom clone lên Lv.28 vào chung 1 Bang riêng: Thứ 2 hàng tuần log clone nhận Lệnh cống hiến bang để up Lv Bang nhanh (Boss Bang thưởng cực nhiều Danh vọng), điểm cống hiến chỉ nên mua Buff Bang (không mua đá), và ưu tiên mở full Nông trại + Túi + Kho trước khi ra sự kiện Cừu béo.'
         ]
       },
       {
@@ -2724,6 +2707,16 @@
           'Mua HP ở Chiến Dịch / Nhẫn Giới: Khi trong túi hết bình HP, lỡ tay bấm mua sẽ mất ngay 50 LK / 1 click.',
           'Đúc đồ Lục Đạo (Shop Đấu Trường): Luôn bấm vào chữ trắng bên dưới món đồ phổ thông — bấm nhầm nút bên kia bay 5.000 LK / 1 click.',
           'Mở Hộp Quà Biến Thân tốn LK ra thẻ biến thân (dư thì bán lấy Bạc cho rộng túi). Khi chơi Cừu béo mà ít LK chỉ nên đi Cừu 50 (3 lần/ngày), đừng đi Cừu 100.'
+        ]
+      },
+      {
+        title: '7. Lưu Ý Sống Còn & 7 Ngày Đầu Tháng (x3 EXP)',
+        badge: 'Bắt buộc nhớ',
+        imgs: [],
+        lines: [
+          'Nâng cấp đồng hành CHẬM thôi: bấm cách nhau 10–15 giây (đợi chữ lặn hẳn 1–2s rồi mới bấm tiếp), bấm quá nhanh dễ bị lag mất x2 cuộn tài nguyên.',
+          '7 ngày đầu tháng (x3 EXP): Đi thuyền x3, EXP đấu trường x3, EXP nhận quà x3 — buộc phải đi 99 trảm trong 7 ngày đầu tháng (tốn 300–400 LK reset vẫn rất lời).',
+          'Thuyền Vàng tuyến 4 nên để dành đi vào đầu tháng; cây Nông trại lên 100 Full EXP + cắn Buff Vàng cho tới ~7 triệu EXP.'
         ]
       }
     ];
