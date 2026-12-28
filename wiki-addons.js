@@ -2022,6 +2022,64 @@
         ]
       }
     ];
+    const kinjutsuList = [
+      {
+        num: '#1',
+        name: 'Bát Môn Độn Giáp',
+        cd: '6 hiệp',
+        kind: 'Chủ động · Ưu tiên',
+        img: 'images/wiki/cam-thuat/img-00.webp',
+        effect: 'Tăng 200 Chakra khi người chơi tấn công lần tiếp theo.'
+      },
+      {
+        num: '#2',
+        name: 'Izanagi',
+        cd: '7 hiệp · Tỉ lệ 15%',
+        kind: 'Bị động · Ưu tiên',
+        img: 'images/wiki/cam-thuat/img-01.webp',
+        effect: 'Không bị mất HP khi nhận sát thương và được hồi HP bằng 50% sát thương nhận được.'
+      },
+      {
+        num: '#3',
+        name: 'Hồi Sinh',
+        cd: '8 hiệp · Tỉ lệ 20%',
+        kind: 'Bị động',
+        img: 'images/wiki/cam-thuat/img-02.webp',
+        effect: 'Trong 5 lượt tiếp theo, có tỉ lệ hồi sinh người chơi sau khi chết và phục hồi 30% HP.'
+      },
+      {
+        num: '#4',
+        name: 'Rashomon Rung Chuyển',
+        cd: '8 hiệp',
+        kind: 'Chủ động',
+        img: 'images/wiki/cam-thuat/img-03.webp',
+        effect: 'Giảm sát thương nhận vào trong lượt tiếp theo đi 50%.'
+      },
+      {
+        num: '#5',
+        name: 'Bất Tử · Tiên Nhân',
+        cd: '8 hiệp',
+        kind: 'Chủ động',
+        img: 'images/wiki/cam-thuat/img-04.webp',
+        effect: 'Tăng sát thương gây ra trong 2 lượt tiếp theo 40%.'
+      },
+      {
+        num: '#6',
+        name: 'Sáng Tạo Tái Sinh',
+        cd: '9 hiệp',
+        kind: 'Chủ động · Ưu tiên',
+        img: 'images/wiki/cam-thuat/img-05.webp',
+        effect: 'Hồi 1.000 HP với mỗi điểm Chakra hiện có (tối đa 1.000.000 HP).'
+      },
+      {
+        num: 'Slot 3',
+        name: 'Cuộn Mở Ô Cấm Thuật',
+        cd: 'Mở ô thứ 3',
+        kind: 'Vật phẩm',
+        img: 'images/wiki/cam-thuat/img-06.webp',
+        effect: 'Dùng để mở thêm ô Cấm thuật thứ 3 (mua ở Shop Sự Kiện 750 xu hoặc Shop Trang Bị 15.000 điểm nhẫn giả).'
+      }
+    ];
     const sectionsHtml = `
       <section class="wiki-sec-card">
         <div class="wiki-sec-card-head"><h3><span class="wiki-sec-num">⚡</span><span>Hệ Thống Kỹ Năng, Cấm Thuật, Thiên Phú &amp; Kết Ấn</span></h3></div>
@@ -2035,6 +2093,26 @@
                 </div>
                 <div class="ashop-stats">${b.lines.map(l => `<div>• ${l}</div>`).join('')}</div>
                 ${inlineImgsHtml(b.imgs, h.esc)}
+              </article>`).join('')}
+          </div>
+        </div>
+      </section>
+      <section class="wiki-sec-card" style="margin-top:14px">
+        <div class="wiki-sec-card-head"><h3><span class="wiki-sec-num">🚫</span><span>Chi Tiết Tác Dụng 6 Cấm Thuật &amp; Cuộn Mở Ô</span></h3></div>
+        <div class="wiki-sec-body">
+          <div class="w-callout" style="margin-bottom:10px"><strong>Lưu ý ưu tiên đầu game:</strong> Ưu tiên lấy &amp; lắp 3 Cấm thuật <strong>#1 (Bát Môn Độn Giáp)</strong>, <strong>#2 (Izanagi)</strong> và <strong>#6 (Sáng Tạo Tái Sinh)</strong> — combo tối ưu cho cả PvP lẫn Đánh Boss.</div>
+          <div class="ashop-grid">
+            ${kinjutsuList.map(k => `
+              <article class="ashop-card">
+                <div class="ashop-title-wrap">
+                  <h4>${h.esc(k.num)} · ${h.esc(k.name)}</h4>
+                  <div class="ashop-meta">
+                    <span class="badge badge-note">⏱ ${h.esc(k.cd)}</span>
+                    <span class="badge badge-edited">${h.esc(k.kind)}</span>
+                  </div>
+                </div>
+                <div class="ashop-stats"><div>• <strong>Tác dụng:</strong> ${h.esc(k.effect)}</div></div>
+                ${inlineImgsHtml([{ src: k.img, cap: `${k.num} · ${k.name}` }], h.esc)}
               </article>`).join('')}
           </div>
         </div>
