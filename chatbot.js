@@ -231,6 +231,7 @@
     {
       re: /(giftcode|nhap code|nap xeng|\bcode\b|donate)/,
       text: 'Mình thấy bạn đang hỏi về **Code / Donate**. Bạn mở trang **DONATE (code)** để xem danh sách mã mới nhất và bấm Copy nhanh từng mã nhé.',
+      imgs: [{ src: 'images/wiki/tan-thu/19-lv39-lang-la-giftcode.png', alt: 'Thanh Giftcode → Đổi mã' }],
       links: [
         { label: '🎁 Mở DONATE (code)', href: wikiHref('p4') }
       ]
@@ -238,6 +239,7 @@
     {
       re: /(duo|ghep cap|tuong thich|preset|tinh build)/,
       text: 'Để **tính tài nguyên nâng bậc, Huyết kế & gợi ý Đồng hành 2 hợp Thiên phú**, bạn dùng công cụ **Duo Builder** nhé! Có hỗ trợ lưu preset đội hình và copy link chia sẻ.',
+      imgs: [{ src: 'images/wiki/kenkei/img-00.webp', alt: 'Huyết Kế & Ghép cặp' }],
       links: [
         { label: '🛠️ Mở Duo Builder', href: wikiHref('p40b') },
         { label: '⚔️ Build Đồng hành', href: wikiHref('p40') }
@@ -246,6 +248,7 @@
     {
       re: /(that kiem|lvl 100|lv 100|nuibari|hiramekarei|kabutowari|shibuki|kiba|samehada)/,
       text: 'Ở **Lv 100**, mỗi đồng hành có thể dùng 1 trong **7 thanh Thất Kiếm** tùy tình huống (Nuibari one-hit, Hiramekarei dame ổn định, Kabutowari phá bị động, Shibuki đánh trước & né hiệp 1, Kiba chính xác…). Xem chi tiết tại đây:',
+      imgs: [{ src: 'images/wiki/shop-lvl-100/img-00.webp', alt: 'Thất Kiếm Lv.100' }],
       links: [
         { label: '🗡️ SHOP LVL 100 (Thất Kiếm)', href: wikiHref('p32') },
         { label: '⚔️ Build Đồng hành', href: wikiHref('p40') }
@@ -254,6 +257,7 @@
     {
       re: /(build dong hanh|mix do|gama|manda|katsuyu|set do)|(^(?!.*tinh tuy).*luc dao)/,
       text: 'Tóm tắt nhanh **Trang bị Lục Đạo** (đeo 1 món là kích hiệu ứng):\n• **Lv 50:** Gama (+15% ST kỹ năng), Manda (rút 2% máu hiện tại — hợp boss), Katsuyu (+15% ST chí mạng).\n• **Lv 90:** Thể 9x (+15% choáng), Nhẫn 9x (+15% ST gây ra), Ảo 9x (hút máu theo liên kích).\n• **Lv 100:** 7 thanh Thất Kiếm.\n\n*⚠️ Lưu ý: Gợi ý build chỉ mang tính tham khảo, tùy đội hình & đối thủ để điều chỉnh.*',
+      imgs: [{ src: 'images/wiki/build-dong-hanh/img-00.webp', alt: 'Build Đồng Hành' }],
       links: [
         { label: '⚔️ Mở Build Đồng hành', href: wikiHref('p40') },
         { label: '🗡️ Thất Kiếm (Lv 100)', href: wikiHref('p32') }
@@ -262,6 +266,7 @@
     {
       re: /((kiem|cay|farm|lay|thieu|can|het|lam sao|o dau|muon co).*(ngoc bao|\bnb\b))|(\bnb o dau\b)|(ngoc bao o dau)/,
       text: '💎 **Cách kiếm Ngọc Bảo (NB):** Cách duy nhất để có Ngọc Bảo là **Donate (nạp game)** nha, không có cách farm miễn phí như Lễ Kim (LK). Xem thông tin nạp & bảng VIP tại trang **DONATE (code)**.',
+      imgs: [{ src: 'images/wiki/donate/img-00.webp', alt: 'Donate & Bảng VIP' }],
       links: [
         { label: '🎁 Mở DONATE (code)', href: wikiHref('p4') }
       ]
@@ -269,6 +274,7 @@
     {
       re: /((kiem|cay|farm|lay|thieu|can|het|lam sao|o dau).*(\bbac\b|\btien\b))|(\bbac o dau\b)|(\btien o dau\b)/,
       text: '💰 **Cách kiếm Bạc nhanh mỗi ngày:**\n• **Mèo thần tài / Mèo may mắn** (Lv.18+): quay 2 → 200 lượt/ngày theo VIP — nguồn thu Bạc lớn nhất.\n• **Đi Thuyền kho báu** (Lv.40+): đi giờ vàng **x3** (`15:00–16:00` & `21:00–22:00`), Vàng đi route 4, Tím đi route 5.\n• **Nông trại** (Lv.13+): trồng cây 8h thu 5 quả = `2.500 Bạc + 2 Linh thú quả`/ô (tối đa 12 ô).\n• **Gói Shop Sự Kiện:** **Gói Hyuga (`500 NB`)** có tỷ lệ ra **Bạc ×10.000.000 (`10tr`)**.\n• **Hoạt động khác:** Chiến dịch, Phó bản cốt truyện, Quà trực tuyến (9 mốc/ngày), Boss Bang hội, Đại chiến Làng Lá, bán đồ/thẻ đồng hành thừa.',
+      imgs: [{ src: 'images/wiki/how-to-cay/img-00.webp', alt: 'How to Cày & Kiếm Bạc' }],
       links: [
         { label: '🌾 Xem How to Cày', href: wikiHref('p12') },
         { label: '⏰ Lịch Giờ Vàng', href: wikiHref('p11') }
@@ -277,6 +283,7 @@
     {
       re: /((kiem|cay|farm|lay|thieu|can|het|lam sao|o dau).*(diem ky nang|bi thuat))|(diem ky nang)/,
       text: '📘 **Cách kiếm Điểm Kỹ Năng / Bí Thuật:**\n• **Hoang mạc Lục Đạo** (`10:00, 13:00, 16:00, 22:00`): nhặt ngọc xanh trên map & farm quái/boss Shukaku.\n• **Nhẫn Giới Đại Chiến** (Lv.60+): chiếm mỏ quái cho rất nhiều Điểm kỹ năng & Quyển nâng cấp (giờ vàng **x5**: `10–12h, 15–17h`; **x8**: `20–22h`).\n• **Tháp Thất Lạc** (Lv.50+, mỗi tầng +50 Bí kỹ), **Boss Bang hội** (`19:00–20:30`), **Đại chiến Bang hội** (`00:15–00:45`), **Uchiha Phản Tộc** (`12:00, 18:30`).\n• **Quà & Shop:** Quà trực tuyến (9 mốc/ngày), Bí cảnh Lục Đạo (`+1.000`), Quà VIP 1 (`+10.000`).',
+      imgs: [{ src: 'images/wiki/tan-thu/14-lv31-pb-cot-truyen.png', alt: 'Phó bản & Bí thuật' }],
       links: [
         { label: '🌾 Xem How to Cày', href: wikiHref('p12') },
         { label: '🧬 Tính Huyết kế (KK)', href: wikiHref('p40b') }
@@ -285,6 +292,10 @@
     {
       re: /((kiem|cay|farm|lay|thieu|can|o dau).*(bien than|mat na))|(diem bien than|bien than o dau|mat na bien than|the bien than)/,
       text: '🎭 **Cách kiếm Điểm Biến Thân & Mặt Nạ Biến Thân:**\n• **Phó bản Tinh Anh / Ải Biến Thân** (Lv.24+, 11 chương, reset mỗi ngày): nguồn cày chính — nhớ cắn Buff EXP xanh + vàng khi quét.\n• **Hoang mạc Lục Đạo** (`10:00, 13:00, 16:00, 22:00`): hạ boss chung **Shukaku** & farm quái.\n• **Đấu liên máy chủ** (Lv.50+), **Gói Trăng non (`799 Chuông`)** (+10.000 điểm) & **Gói biến hình A / S / SS** trong `Shop Nguyên liệu` (`250k / 500k / 2M Bạc`).\n• **Mặt nạ biến thân** (đổi 42 Thẻ biến thân): rơi khi hạ thủ lĩnh **Akatsuki**, mua ở `Shop Sự Kiện`, **Gói Trăng non (`599 Chuông`)** (`×20`), hoặc **Gói Hyuga (`500 NB`)** (`×20`).',
+      imgs: [
+        { src: 'images/wiki/tan-thu/10-lv26-bien-than.png', alt: 'Biến Thân (Lv.26)' },
+        { src: 'images/wiki/tan-thu/16-lv35-pb-tinh-anh-konohamaru.png', alt: 'Phó Bản Tinh Anh' }
+      ],
       links: [
         { label: '🎭 Xem Biến Thân & Ashikase', href: wikiHref('p20') },
         { label: '🌾 Xem How to Cày', href: wikiHref('p12') }
@@ -293,6 +304,7 @@
     {
       re: /((kiem|cay|farm|lay|thieu|can|o dau).*danh vong)|(danh vong|uy tin)/,
       text: '🏅 **Cách kiếm Danh Vọng nhanh:**\n• **Đấu trường** (Lv.22+): tối đa **36.000 DV/ngày**, hạ hết 6 đối thủ thưởng thêm **+3.000 DV**, Hạng 1 ngày nhận **120.000 DV**.\n• **Thuyền kho báu** (Lv.40+): đi giờ vàng **x3** (`15:00–16:00` & `21:00–22:00`, Vàng route 4, Tím route 5).\n• **Boss & Chiến trường:** Boss Akatsuki, Hoang mạc Lục Đạo, Uchiha Phản Tộc (`12:00, 18:30`), Đại chiến Làng Lá (`01:00, 14:00, 17:00`), Boss Bang hội (`19:00–20:30`).\n• **Mẹo:** Đừng tiêu Danh vọng phung phí ở sv mới trước mốc Lv.80–100 vì nâng bậc SS/SSS cần cực nhiều DV!',
+      imgs: [{ src: 'images/wiki/dau-truong/img-00.webp', alt: 'Đấu Trường & Danh Vọng' }],
       links: [
         { label: '🌾 Xem How to Cày', href: wikiHref('p12') },
         { label: '⏰ Lịch Giờ Vàng', href: wikiHref('p11') }
@@ -301,6 +313,7 @@
     {
       re: /((kiem|cay|farm|lay|thieu|can|o dau).*le kim)|(le kim)/,
       text: '💎 **Cách kiếm Lễ Kim (LK) miễn phí & từ Gói Sự Kiện:**\n• **Giftcode:** Nhập hết mã ở trang **DONATE (code)**.\n• **Hành trình Nhẫn giả / Con đường Hokage** (Lv.25+): 8 mốc rương sao (`30 → 500` sao) thưởng rất nhiều Lễ Kim.\n• **Gói Shop Sự Kiện:** **Gói Trăng non (`799 Chuông`)** cho **Lễ Kim ×150**; **Gói Hyuga (`500 NB`)** có tỷ lệ ra **Lễ Kim ×300**.\n• **Hằng ngày & Sự kiện:** Quà trực tuyến (9 mốc/ngày), Quà đăng nhập 7 ngày, Lễ kim lễ hội, Cừu béo, Tiệc bang, Clone Nông trại.\n• **Chống mất LK oan:** Tắt tự mua bình HP bằng LK, bấm chữ trắng dưới đồ phổ thông khi đúc Lục Đạo (tránh mất 5k LK), và chat Thế giới khi chơi Cừu béo!',
+      imgs: [{ src: 'images/wiki/tan-thu/19-lv39-lang-la-giftcode.png', alt: 'Giftcode & Lễ Kim' }],
       links: [
         { label: '🎁 DONATE (code)', href: wikiHref('p4') },
         { label: '🎪 Shop Sự Kiện', href: wikiHref('p25') },
@@ -319,6 +332,7 @@
     {
       re: /(exp|banh exp|cay level|len level|tang level|farm level|up level|nhanh.*level|level.*nhanh)/,
       text: '⚡ **Cách cày EXP & Lên cấp nhanh:**\n• **Đánh liên 99 Đấu trường** + **Ải Chiến dịch** (Lv.40+, dùng Tinh huyết) + **Phó bản Tinh Anh / Cốt truyện**.\n• **Boss Akatsuki** (`06:00, 08:00, 11:00, 18:00, 21:00, 23:00`): dùng **Hanzo (S) + Manda Lv.50** và cắn **Buff EXP** (viên xanh trước khi đánh, viên vàng trước khi nhận quà Boss / ăn Bánh EXP).\n• **Nông trại:** Thu hoạch **Cây kinh nghiệm** (`+24.000 EXP`).\n• **Shop Nguyên liệu:** Mua **Bánh EXP** theo cấp (`Đu đủ Lv.40`, `Bánh gạo Lv.60`, `Bánh quy Lv.80`, `Thẻ Lv.90`, `Ấn Lv.100`, `Cuộn Lv.110`).',
+      imgs: [{ src: 'images/wiki/tan-thu/14-lv31-pb-cot-truyen.png', alt: 'Phó bản cày EXP' }],
       links: [
         { label: '⏰ Lịch Giờ Vàng & Tips', href: wikiHref('p11') },
         { label: '🗺️ Lộ Trình & Mốc Dừng Cấp', href: wikiHref('p10b') }
@@ -327,6 +341,7 @@
     {
       re: /(tinh tuy|ttld|ttvt|tsukuyomi|thien dia ngoc bai|ngoc bai)/,
       text: '🔮 **Cách kiếm Tinh túy Lục Đạo (TTLĐ), Vĩ Thú (TTVT), Tsukuyomi & Thiên Địa Ngọc Bài:**\n• **Tháp Thất Lạc** (Lv.50+, 100 tầng — cụm `81–100` rơi mảnh Lục Đạo / Vĩ Thú / Tsukuyomi).\n• **Nhẫn Giới Đại Chiến** (Lv.60+): chiếm mỏ Boss (giờ vàng **x5 / x8**).\n• **Uchiha Phản Tộc** (`12:00, 18:30`): nhận TTLĐ, TTVT, Mảnh Susanoo **kể cả khi thua**.\n• **Shop Sự Kiện (nhanh nhất):** **Gói Hoàng hôn (`2.000 Chuông`)** cho **`TTLĐ ×300, TTVT ×150, Tsukuyomi ×70`**; **Gói Bình minh (`1.599 Chuông`)** cho **`Thiên Địa Ngọc Bài ×30`**; **Gói Hyuga (`500 NB`)** có tỷ lệ ra **`Thiên Địa ×100`**.\n• **Hoạt động & Quy đổi:** Hoang mạc Lục Đạo, Bí cảnh Lục Đạo, Đấu liên SV. Ở Shop Nguyên liệu: `20 NB = 1 TTLĐ`, `40 NB = 1 TTVT`, `2 TTLĐ = 1 TTVT`, `1 Tsukuyomi = 1 TTLĐ`.',
+      imgs: [{ src: 'images/wiki/tan-thu/11-lv30-uchiha-phan-toc.png', alt: 'Uchiha Phản Tộc' }],
       links: [
         { label: '🏪 Shop Nguyên liệu', href: wikiHref('p28') },
         { label: '🏪 Shop Thiên Địa', href: wikiHref('p27') }
@@ -344,6 +359,10 @@
     {
       re: /(diem ninja|diem nhan gia|diem my thuc|lenh my thuc|diem chieu mo|ki ban hon)/,
       text: '🎟️ **Cách kiếm Điểm Ninja (Điểm Nhẫn Giả / Mỹ Thực) & Điểm Chiêu Mộ:**\n• **Điểm Ninja / Điểm Nhẫn Giả:** Bán **Lệnh Mỹ thực** (`1.000 điểm/quả`), làm nhiệm vụ hằng ngày, quay **Bí cảnh Lục Đạo** (`+1.000`), hoặc mua **Gói Hoàng hôn (`2.000 Chuông`)** ở Shop Sự Kiện (cho **Lệnh mỹ thực ×50** = `50.000` điểm!). Dùng mua *Cuộn Phong ấn Kinjutsu (15.000)*, *Vĩ thú triệu hồi (1.000)*, *Kiếm Kusanagi/Lửa/Hoàng Gia*, *Cuộn Ninja 1–3*, *Ki Bán Hồn* ở `Shop Mỹ Thực`.\n• **Điểm Chiêu Mộ:** Mở **Ki Bán Hồn** (`10–50 điểm`/lần, có x2/x5 + Cuộn B/A), đi **Cừu béo**, lật thẻ Chiêu mộ (1 lượt free/ngày mỗi bậc), hoặc mua **Gói Hoàng hôn (`2.000 Chuông`)** lấy **Ki bán hồn ×25** / **Gói Trăng non (`599 Chuông`)** lấy **Ki bán hồn ×15** về mở!',
+      imgs: [
+        { src: 'images/wiki/shop-diem-my-thuc/img-00.webp', alt: 'Shop Điểm Mỹ Thực' },
+        { src: 'images/wiki/shop-chieu-mo/img-00.webp', alt: 'Shop Chiêu Mộ' }
+      ],
       links: [
         { label: '🏪 Shop Điểm Mỹ Thực', href: wikiHref('p28') },
         { label: '🎪 Shop Sự Kiện', href: wikiHref('p25') },
@@ -407,6 +426,7 @@
     {
       re: /(hop may man|hop 1|hop 2|hop 3|hop 4|shop thien dia)/,
       text: '🎁 **Hộp May Mắn 1–4 & Shop Thiên Địa:**\n• **Hộp May Mắn 1 (1.000 NB):** Lục Đạo Pain (Thiên/Tu La/Nhân Gian/Ngạ Quỷ/Súc Sanh/Địa Ngục).\n• **Hộp May Mắn 2 (1.000 NB):** Tobirama, Hashirama, Uchiha Obito, Obito Thập Vĩ.\n• **Hộp May Mắn 3 (1.000 NB):** 9 Jinchuriki (Nhất Vĩ → Cửu Vĩ).\n• **Hộp May Mắn 4 (1.500 NB):** Kabuto Bạch Xà, Uế thổ Madara, Madara Lục Đạo.\n• **Shop Thiên Địa:** Thẻ Naruto TN / Sasuke NA / Gaara QT (`100`), Cuộn SS (`20`), Cuộn S (`4`), Mảnh khế SS (`3`), Mảnh khế S (`2`), Ngọc vận mệnh (`2`).',
+      imgs: [{ src: 'images/wiki/shop-thien-dia/img-00.webp', alt: 'Shop Thiên Địa' }],
       links: [
         { label: '🏪 Shop Nguyên liệu', href: wikiHref('p28') },
         { label: '🏪 Shop Thiên Địa', href: wikiHref('p27') }
@@ -415,6 +435,7 @@
     {
       re: /(tier list|top dong hanh|dong hanh manh|dong hanh ngon|nen choi|nen nang|nen nuoi|an boss|con nao manh|con nao ngon|build team|doi hinh|tan thu choi|pvp|obito cuong no|kabuto|jin8|ashikase|lien ket)/,
       text: '🏆 **Gợi Ý Đồng Hành Theo Giai Đoạn & Liên Kết Ashikase:**\n• **Ăn Boss (PvE):** **Hanzo (S)** + Manda Lv.50; End game có **Jin4 (Tứ Vĩ)** đốt 3% HP tối đa.\n• **Early–Mid:** Nhóm **Akatsuki SS** (Hidan, Deidara, Zetsu, Tobi), **Obito Cuồng Nộ**, **Hebi Sasuke**.\n• **End Game PvP:** **Jin9** (buff all +10% & phản dame), **Kabuto Tiên Nhân** (hồi 7% HP & hồi sinh), **Ōtsutsuki Madara** (miễn 100% đòn thường), **Jin8** (+20% HP & khóa chakra), **Jin10** (né 3 hiệp đầu).\n• **Ashikase:** Có đủ **37 bộ liên kết (19 trang)** tại mục `Ashi` để tra cứu theo tên nhẫn giả.\n\n*⚠️ Lưu ý: Gợi ý đồng hành chỉ mang tính tham khảo.*',
+      imgs: [{ src: 'images/wiki/ashi/img-00.webp', alt: 'Bảng Liên Kết Ashikase' }],
       links: [
         { label: '🏆 Tier List Đồng Hành', href: wikiHref('p40c') },
         { label: '🛠️ Duo Builder (Ghép cặp)', href: wikiHref('p40b') },
@@ -424,6 +445,7 @@
     {
       re: /(huyet ke|kenkei|\bkk\b|bi thuat)/,
       text: 'Trong **Duo Builder**, bạn nhập **cấp KK hiện tại (0–179)** của từng đồng hành để tự tính số **Bí thuật & EXP** cần thêm, kèm bảng tra cứu chuẩn KK 1 → 179.',
+      imgs: [{ src: 'images/wiki/kenkei/img-00.webp', alt: 'Huyết Kế (Kenkei)' }],
       links: [
         { label: '🛠️ Tính Huyết kế (Duo Builder)', href: wikiHref('p40b') },
         { label: '🧬 Xem trang Kenkei', href: wikiHref('p18') }
@@ -432,6 +454,7 @@
     {
       re: /(main.*(he|gi|nao)|choi main|chon he|tan thu|dau game|ngay dau|moi choi|doi hinh.*(early|mid|tan thu)|early|mid game|kaze|chiyo)/,
       text: '🥷 **Hướng Dẫn Tân Thủ, Chọn Hệ Main & Đội Hình Early–Mid:**\n• **Chọn hệ Main:** Tân thủ / cày chay nên chơi **Main Thể**; nếu xác định lên **VIP 9** có thể chơi **Main Ảo**.\n• **Đội hình Early & Mid (Lv.50–95):** Dùng **Hanzo (S)** + 1 đồng hành bất kỳ, ưu tiên **Gaara Kazekage** hoặc **Bà Chiyo** (*Hanzo* để ăn Boss, *Kaze / Chiyo* để đi map & farm).\n• **Ngày đầu cần làm:** Đánh Phó bản Tinh Anh / Cốt truyện, làm Hành trình Nhẫn giả lấy LK, tích Danh vọng & không tiêu phung phí trước Lv.80–100.',
+      imgs: [{ src: 'images/wiki/tan-thu/12-lv30-tong-ket.png', alt: 'Hành Trình Tân Thủ' }],
       links: [
         { label: '🗺️ Lộ Trình & Chống Sai Lầm', href: wikiHref('p10b') },
         { label: '⚔️ Build Đồng hành', href: wikiHref('p40') },
@@ -441,6 +464,7 @@
     {
       re: /(cam thuat|kinjutsu|o 3|o thu 3|phong an|bat mon don giap|izanagi|sang tao tai sinh)/,
       text: '📜 **Cấm Thuật & Mở Ô Thứ 3 (Cuộn Phong Ấn Kinjutsu):**\n• **Cách kiếm Cuộn Phong ấn Kinjutsu (mở ô 3):** Mua ở **Shop Sự Kiện** (shop đầu tiên, giá **750 xu sự kiện**) hoặc **Shop Trang bị / Mỹ Thực** (**15.000 Điểm Nhẫn Giả**).\n• **Combo 3 Cấm thuật tối ưu (PvP & Boss):** **Bát Môn Độn Giáp** + **Izanagi** + **Sáng Tạo Tái Sinh**.',
+      imgs: [{ src: 'images/wiki/cam-thuat/img-00.webp', alt: 'Cấm Thuật (Kinjutsu)' }],
       links: [
         { label: '⚡ Kỹ năng & Cấm thuật', href: wikiHref('p19') },
         { label: '🏪 Shop Điểm Mỹ Thực', href: wikiHref('p28') },
@@ -450,6 +474,10 @@
     {
       re: /(than khi|than binh|bang deo|dai lung|day chuyen|giap.*50|bua 50|bua 90|do vang)/,
       text: '⚒️ **Ưu Tiên Nâng Thần Khí & Đồ Vàng (Lv.50 / Lv.90):**\n• **Ở Lv.50:** Ưu tiên lên Thần khí cho **Giáp, Đai lưng và Dây chuyền**.\n• **Ở Lv.90:** Hoàn thiện 2 món **Băng đeo và Bùa** (nên dùng **Băng đeo & Bùa Lv.90** thay vì Lv.50).\n• **Lưu ý Hợp thành:** Đồ đang khảm đá không ghép được (phải tháo đá trước), giữ nguyên Chất lượng khi lên bậc màu.',
+      imgs: [
+        { src: 'images/wiki/shop-lvl-50/img-00.webp', alt: 'Trang bị Lục Đạo Lv.50' },
+        { src: 'images/wiki/shop-lvl-90/img-00.webp', alt: 'Trang bị Lục Đạo Lv.90' }
+      ],
       links: [
         { label: '⚒️ Trang bị & Thần khí', href: wikiHref('p15') },
         { label: '🏟️ Shop Đấu trường 50/90', href: wikiHref('p30') }
