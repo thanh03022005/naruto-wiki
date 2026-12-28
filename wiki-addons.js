@@ -2467,6 +2467,19 @@
       }
     ];
 
+    const levelMilestones = [
+      { id: 'lv1', lv: 'Lv 1 – 49', title: 'Khởi động & Tích lũy tài nguyên', badge: 'Giai đoạn 1', summary: 'Làm sạch nhiệm vụ đầu game, tạo clone nông trại + bang cày lễ kim và tích sẵn trang bị 4x.', tasks: ['Nhập toàn bộ giftcode ở trang DONATE (code) và tick mã đã nhập.', 'Tạo clone nông trại + vào bang để cày lễ kim & hưởng buff bang.', 'Giữ trang bị từ Lv 4x để hợp thành về sau, tiết kiệm bạc và danh vọng.', 'Hoàn thành chuỗi Nhiệm vụ Giai đoạn 1 (Nhóm A, B, BL10–BL40).'] },
+      { id: 'lv50', lv: 'Lv 50', title: 'Đúc đồ Lục Đạo Lv 50 chuẩn', badge: 'Mốc quan trọng', summary: 'Mốc đầu tiên mở hiệu ứng set Lục Đạo — chỉ cần đeo 1 món là kích hiệu ứng.', tasks: ['Ưu tiên 1 món Gama (Cóc) (+15% ST kỹ năng) cho mọi đồng hành.', 'Sắm 1 món Manda (Rắn) (rút 2% máu hiện tại) gắn cho đồng hành chuyên boss (Hanzo).', 'Đồng hành full dame/chí mạng lấy thêm 1 món Katsuyu (Sên) (+15% ST chí mạng).'] },
+      { id: 'lv70', lv: 'Lv 70 – 84', title: 'Mở nhóm Akatsuki SS & Tối ưu Đá quý / Bát môn', badge: 'Early–Mid', summary: 'Bắt đầu chiêu mộ đồng hành SS (nhóm Akatsuki dùng 50 Tinh túy lục đạo/bậc, tổng 23.250 TTLĐ lên +30).', tasks: ['Ưu tiên nhóm Akatsuki SS (Hidan, Deidara, Tobi, Zetsu, Sasori) để dễ lên bậc.', 'Hoàn thiện Bát môn chính (Chính xác + Né tránh cho Hanzo đánh boss).', 'Lắp đá quý theo đúng vai trò (Tank ưu tiên HP + Dẻo dai + Phòng TK + Chống đỡ).'] },
+      { id: 'lv85', lv: 'Lv 85 – 89', title: 'Nhóm SS Lục Đạo 50 & Hoàn tất Giai đoạn 2', badge: 'Mid game', summary: 'Chuyển sang các đồng hành SS mạnh hơn (Obito Cuồng Nộ, Hebi Sasuke, Naruto Cửu Vĩ).', tasks: ['Cày xong Nhiệm vụ Giai đoạn 2 (đặc biệt mốc P5.5 cấp 85) để gom thẻ Obito Cuồng Nộ.', 'Dùng Duo Builder kiểm tra điều kiện kích Thiên phú trước khi đầu tư bậc cao.', 'Chuẩn bị Tinh túy lục đạo và Danh vọng cho mốc đồ 90.'] },
+      { id: 'lv90', lv: 'Lv 90', title: 'Mốc đồ Lục Đạo 9x (Thể / Nhẫn / Ảo)', badge: 'Bùng nổ sức mạnh', summary: 'Hoàn thiện 2 vị trí Mũ (Phòng TK) và Hộ Ngạch (HP) bằng set Lục Đạo 9x.', tasks: ['Mọi đồng hành đều nên có 1 Nhẫn 9x (+15% ST gây ra).', 'Đồng hành có CC lấy thêm 1 Thể 9x (+15% tỉ lệ choáng).', 'Đồng hành nhiều hit liên kích lấy 1 Ảo 9x (hút máu 10% ST gây ra).'] },
+      { id: 'lv100', lv: 'Lv 100', title: 'Mở Thất Kiếm Sương Mù (Vũ khí End-game)', badge: 'Mốc lớn', summary: 'Chọn đúng 1 trong 7 thanh Thất Kiếm theo vai trò (one-hit, ổn định, phá bị động, né hiệp 1).', tasks: ['Full dame: Nuibari (one-hit), Hiramekarei (ổn định), Kabutowari (phá bị động) hoặc Kiba (chính xác).', 'Main / đánh trước: Shibuki (né hiệp đầu, không cần đá tốc).', 'Tank Dame: Thể 9x, Samehada hoặc VIP 9 (đốt máu).'] },
+      { id: 'lv110', lv: 'Lv 110 – 119', title: 'Kích TP2 nhóm SSS & Chuẩn bị Huyết kế cao', badge: 'End game', summary: 'Giai đoạn lên đỉnh meta với Jin9 (+20), Kabuto, Ōtsutsuki Madara, Jin8, Jin10.', tasks: ['Ưu tiên nâng Jin9 kích TP2 sớm (giá rẻ hơn nhiều so với Kabuto / Madara CS).', 'Dùng máy tính Huyết kế (KK) & Budget Planner trong Duo Builder để phân bổ Bí thuật / EXP.', 'Ghép cặp chuẩn (ví dụ Jin9 + Jin8 lấy +20% HP hoặc Jin9 + Jin4 lấy +20% công TK).'] },
+      { id: 'lv120', lv: 'Lv 120', title: 'Hoàn thiện set 120 & Giai đoạn 3 · Hồi kết', badge: 'Max cấp', summary: 'Phối đồ 120 tối ưu HP / Phòng TK và hoàn thành 15 việc Hồi kết (mốc H.M).', tasks: ['Main: 1 món 120 (HP) · 1 Ảo 9x · 1 Nhẫn 9x · 1 Thể 9x · 1 Gama 50.', 'Tank Dame có CC: thay món ít cần thiết bằng 1 Phòng TK 120 (hoặc set 3 Thể lấy 54k máu).', 'Cày hoàn tất Giai đoạn 3 · Hồi kết (H.1–H.15 & H.M) để nhận Khế ước Bát Vĩ, Cửu Vĩ & Thức tỉnh Susanoo Indra.'] }
+    ];
+    let tlDone = new Set();
+    try { tlDone = new Set(JSON.parse(localStorage.getItem('naruto_timeline_done_v1') || '[]')); } catch {}
+
     const lbImages = (page.imgs || []).map((im, i) => ({
       src: safeUrl(typeof im === 'string' ? im : im.src),
       alt: (typeof im === 'object' && im.alt) ? im.alt : `${page.title} — ảnh ${i + 1}`
@@ -2568,6 +2581,43 @@
             </div>
           </section>
 
+          <section class="wiki-sec-card" style="margin-top:14px">
+            <div class="wiki-sec-card-head"><h3><span class="wiki-sec-num">📊</span><span>Lộ Trình Theo Mốc Level (Lv.1 → Lv.120) &amp; Bảng Huyết Kế</span></h3></div>
+            <div class="wiki-sec-body">
+              <div class="ashop-grid">
+                ${levelMilestones.map(m => {
+                  const isDone = tlDone.has(m.id);
+                  return `
+                    <article class="ashop-card">
+                      <div class="ashop-title-wrap">
+                        <h4>${esc(m.lv)} · ${esc(m.title)}</h4>
+                        <div class="ashop-meta">
+                          <span class="badge badge-edited">${esc(m.badge)}</span>
+                          <label class="code-used-lbl" style="margin-left:6px"><input type="checkbox" class="nj-ms-cb" data-msid="${esc(m.id)}" ${isDone ? 'checked' : ''} /> <span>Đã xong</span></label>
+                        </div>
+                      </div>
+                      <p style="margin:4px 0 6px;color:var(--text-2);font-size:13px">${esc(m.summary)}</p>
+                      <div class="ashop-stats">${m.tasks.map(t => `<div>• ${esc(t)}</div>`).join('')}</div>
+                    </article>`;
+                }).join('')}
+              </div>
+              <div class="bg-table-wrap" style="margin-top:12px">
+                <table class="summary-table bg-table">
+                  <thead>
+                    <tr><th>Mốc cấp</th><th>Mục tiêu trọng tâm</th><th>Huyết kế nên đạt</th><th>Ưu tiên tài nguyên</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td><strong>Lv 50</strong></td><td>Hoàn thành set Lục Đạo 50 (Gama / Manda / Katsuyu)</td><td>16</td><td>Trữ Trứng + Khế Linh Thú</td></tr>
+                    <tr><td><strong>Lv 80</strong></td><td>Bung trứng Linh Thú lấy 1 Vĩ / 7 Vĩ / 3 Vĩ</td><td>52</td><td>Giữ Danh vọng, farm Chiến dịch</td></tr>
+                    <tr><td><strong>Lv 90</strong></td><td>Đúc set Lục Đạo 9x (Nhẫn / Thể / Ảo)</td><td>66</td><td>Danh vọng + Tinh túy lục đạo</td></tr>
+                    <tr><td><strong>Lv 100</strong></td><td>Sắm Thất Kiếm Sương Mù phù hợp vai trò</td><td>106</td><td>Danh vọng + Tinh túy vĩ thú</td></tr>
+                    <tr><td><strong>Lv 110+</strong></td><td>Kích Thiên phú 2–4 cho chủ lực SSS</td><td>146</td><td>Bí thuật + EXP + Thẻ S ngẫu nhiên</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </section>
+
           ${lbImages.length > NEWBIE_SHOTS.length ? `
             <section class="wiki-sec-card" style="margin-top:14px">
               <div class="wiki-sec-card-head"><h3><span class="wiki-sec-num">🖼️</span><span>Ảnh Minh Họa Cũ (${lbImages.length - NEWBIE_SHOTS.length})</span></h3></div>
@@ -2596,6 +2646,11 @@
       if (!btn) return;
       setMediaTab(btn.dataset.mtab);
     });
+    art.querySelectorAll('.nj-ms-cb').forEach(cb => cb.addEventListener('change', () => {
+      if (cb.checked) tlDone.add(cb.dataset.msid);
+      else tlDone.delete(cb.dataset.msid);
+      try { localStorage.setItem('naruto_timeline_done_v1', JSON.stringify([...tlDone])); } catch {}
+    }));
   }
 
   function renderNewbieTipsPage(art, page, prev, next, cat, catHubPage, h) {
