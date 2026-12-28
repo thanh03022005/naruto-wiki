@@ -547,6 +547,28 @@
         vidBuf = [];
       };
 
+      const isSkillSub = Boolean(sec.title && /^kỹ năng/i.test(sec.title.trim()));
+      let skillBuf = null;
+      const flushSkill = () => {
+        if (!skillBuf) return;
+        const formatSkillLine = (l) => {
+          const escaped = linkifyPartnerNamesHtml(esc(l));
+          return escaped.replace(/(QTE\s*[:：]\s*.+)$/i, '<span class="badge badge-milestone" style="margin-right:4px">⚡ QTE</span><strong>$1</strong>');
+        };
+        bodyParts.push(`
+          <div class="an-skill-card">
+            <div class="an-skill-head">
+              <strong>${esc(skillBuf.title)}</strong>
+              <div class="an-skill-meta">
+                ${skillBuf.cd ? `<span class="badge badge-note">⏱ ${esc(skillBuf.cd)}</span>` : ''}
+                ${skillBuf.cost ? `<span class="badge badge-edited">⚡ ${esc(skillBuf.cost)}</span>` : ''}
+              </div>
+            </div>
+            ${skillBuf.lines.map(l => `<p>${formatSkillLine(l)}</p>`).join('')}
+          </div>`);
+        skillBuf = null;
+      };
+
       const isTalentSub = Boolean(pageTier && sec.charOwnerId && sec.title && sec.title.trim().toUpperCase() === 'THIÊN PHÚ');
       let liveBonds = [];
       let liveOwnerName = '';
@@ -586,6 +608,31 @@
         if (liveBonds.length && /^[12]\.\s*lỗi$/i.test(String(line || '').trim())) {
           continue;
         }
+        if (isSkillSub) {
+          if (/^Kỹ năng\s+\d+/i.test(line)) {
+            flushBullets(); flushCodes(); flushSkill();
+            skillBuf = { title: line, cd: '', cost: '', lines: [] };
+            continue;
+          }
+          if (skillBuf) {
+            if (/^Hồi chiêu\s*:/i.test(line)) {
+              skillBuf.cd = line.replace(/^Hồi chiêu\s*:\s*/i, '').trim();
+              continue;
+            }
+            const costQte = line.match(/^Tiêu hao\s*:\s*([^.]+?)\.\s*(QTE\s*[:：].+)$/i);
+            if (costQte) {
+              skillBuf.cost = costQte[1].trim();
+              skillBuf.lines.push(costQte[2].trim());
+              continue;
+            }
+            if (/^Tiêu hao\s*:/i.test(line) && line.length < 40) {
+              skillBuf.cost = line.replace(/^Tiêu hao\s*:\s*/i, '').trim();
+              continue;
+            }
+            skillBuf.lines.push(line);
+            continue;
+          }
+        }
         if (inCodeSec) {
           const cm = line.match(/^\d+\.\s*([A-Za-z0-9\-_]+)$/);
           if (cm) { codeBuf.push(cm[1]); continue; }
@@ -606,6 +653,7 @@
         }
         bodyParts.push(`<p>${linkifyPartnerNamesHtml(esc(line))}</p>`);
       }
+      flushSkill();
       flushImgs();
       flushVids();
       flushBullets();
@@ -2565,9 +2613,12 @@
     const formatRichLine = (line) => {
       const lm = line.match(/^([A-Za-zÀ-ỹ0-9\s/()]+?)\s*:\s*(.+)$/);
       if (lm && lm[1].length <= 36 && /^(Ashi|Đá|Đá quý|Bát môn|Pet|Trang bị|Vũ khí|Combo|Đồng hành đi cùng|Lối chơi|Hồi chiêu|Tiêu hao|Lưu ý|Tóm lại|Đặc biệt|Cấp SSS|Cấp SS|QTE|Shibuki|Nuibari|Hiramekarei|Kabutowari|Kiba|VIP\s*\d+)/i.test(lm[1])) {
+        if (/^QTE$/i.test(lm[1].trim())) {
+          return `<span class="badge badge-milestone" style="margin-right:4px">⚡ QTE</span><strong>${esc(lm[2])}</strong>`;
+        }
         return `<strong>${esc(lm[1])}:</strong> ${esc(lm[2])}`;
       }
-      return esc(line);
+      return esc(line).replace(/(QTE\s*[:：]\s*.+)$/i, '<span class="badge badge-milestone" style="margin-right:4px">⚡ QTE</span><strong>$1</strong>');
     };
 
     const renderSectionBody = (sec) => {
@@ -2652,6 +2703,12 @@
           if (skillBuf) {
             if (/^Hồi chiêu\s*:/i.test(line)) {
               skillBuf.cd = line.replace(/^Hồi chiêu\s*:\s*/i, '').trim();
+              continue;
+            }
+            const costQte = line.match(/^Tiêu hao\s*:\s*([^.]+?)\.\s*(QTE\s*[:：].+)$/i);
+            if (costQte) {
+              skillBuf.cost = costQte[1].trim();
+              skillBuf.lines.push(costQte[2].trim());
               continue;
             }
             if (/^Tiêu hao\s*:/i.test(line) && line.length < 40) {
