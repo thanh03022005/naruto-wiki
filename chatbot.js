@@ -268,7 +268,7 @@
     },
     {
       re: /((kiem|cay|farm|lay|thieu|can|het|lam sao|o dau).*(\bbac\b|\btien\b))|(\bbac o dau\b)|(\btien o dau\b)/,
-      text: '💰 **Cách kiếm Bạc nhanh mỗi ngày:**\n• **Mèo thần tài / Mèo may mắn** (Lv.18+): quay 2 → 200 lượt/ngày theo VIP — nguồn thu Bạc lớn nhất.\n• **Đi Thuyền kho báu** (Lv.40+): đi giờ vàng **x3** (`15:00–16:00` & `21:00–22:00`), Vàng đi route 4, Tím đi route 5.\n• **Nông trại** (Lv.13+): trồng cây 8h thu 5 quả = `2.500 Bạc + 2 Linh thú quả`/ô (tối đa 12 ô).\n• **Hoạt động khác:** Chiến dịch, Phó bản cốt truyện, Quà trực tuyến (9 mốc/ngày), Boss Bang hội, Đại chiến Làng Lá, bán đồ/thẻ đồng hành thừa.',
+      text: '💰 **Cách kiếm Bạc nhanh mỗi ngày:**\n• **Mèo thần tài / Mèo may mắn** (Lv.18+): quay 2 → 200 lượt/ngày theo VIP — nguồn thu Bạc lớn nhất.\n• **Đi Thuyền kho báu** (Lv.40+): đi giờ vàng **x3** (`15:00–16:00` & `21:00–22:00`), Vàng đi route 4, Tím đi route 5.\n• **Nông trại** (Lv.13+): trồng cây 8h thu 5 quả = `2.500 Bạc + 2 Linh thú quả`/ô (tối đa 12 ô).\n• **Gói Shop Sự Kiện:** **Gói Hyuga (`500 NB`)** có tỷ lệ ra **Bạc ×10.000.000 (`10tr`)**.\n• **Hoạt động khác:** Chiến dịch, Phó bản cốt truyện, Quà trực tuyến (9 mốc/ngày), Boss Bang hội, Đại chiến Làng Lá, bán đồ/thẻ đồng hành thừa.',
       links: [
         { label: '🌾 Xem How to Cày', href: wikiHref('p12') },
         { label: '⏰ Lịch Giờ Vàng', href: wikiHref('p11') }
@@ -300,10 +300,19 @@
     },
     {
       re: /((kiem|cay|farm|lay|thieu|can|o dau).*le kim)|(le kim)/,
-      text: '💎 **Cách kiếm Lễ Kim (LK) miễn phí:**\n• **Giftcode:** Nhập hết mã ở trang **DONATE (code)**.\n• **Hành trình Nhẫn giả / Con đường Hokage** (Lv.25+): 8 mốc rương sao (`30 → 500` sao) thưởng rất nhiều Lễ Kim.\n• **Hằng ngày & Sự kiện:** Quà trực tuyến (9 mốc/ngày), Quà đăng nhập 7 ngày, Lễ kim lễ hội, Cừu béo, Tiệc bang, Quà nạp đầu.\n• **Chống mất LK oan:** Tắt tự mua bình HP bằng LK, kiểm tra cuộn trước khi auto kết ấn, và chat Thế giới khi chơi Cừu béo!',
+      text: '💎 **Cách kiếm Lễ Kim (LK) miễn phí & từ Gói Sự Kiện:**\n• **Giftcode:** Nhập hết mã ở trang **DONATE (code)**.\n• **Hành trình Nhẫn giả / Con đường Hokage** (Lv.25+): 8 mốc rương sao (`30 → 500` sao) thưởng rất nhiều Lễ Kim.\n• **Gói Shop Sự Kiện:** **Gói Trăng non (`799 Chuông`)** cho **Lễ Kim ×150**; **Gói Hyuga (`500 NB`)** có tỷ lệ ra **Lễ Kim ×300**.\n• **Hằng ngày & Sự kiện:** Quà trực tuyến (9 mốc/ngày), Quà đăng nhập 7 ngày, Lễ kim lễ hội, Cừu béo, Tiệc bang, Clone Nông trại.\n• **Chống mất LK oan:** Tắt tự mua bình HP bằng LK, bấm chữ trắng dưới đồ phổ thông khi đúc Lục Đạo (tránh mất 5k LK), và chat Thế giới khi chơi Cừu béo!',
       links: [
         { label: '🎁 DONATE (code)', href: wikiHref('p4') },
-        { label: '🗺️ Lộ Trình & Chống Sai Lầm', href: wikiHref('p10b') }
+        { label: '🎪 Shop Sự Kiện', href: wikiHref('p25') },
+        { label: '⚠️ Lưu Ý & Mẹo Tân Thủ', href: wikiHref('p10c') }
+      ]
+    },
+    {
+      re: /(ramen|the luc|hoi the luc|tinh than|het the luc|mua the luc)/,
+      text: '🍜 **Cách kiếm Ramen & Hồi Thể Lực (Tinh thần):**\n• **Gói Shop Sự Kiện:** **Gói Trăng non (`799 Chuông`)** cho **`Ramen(50) ×3`**.\n• **Miễn phí hàng ngày:** Quà đăng nhập 7 ngày, Rương sao **Phó bản cốt truyện** (VD: Chương 2 60/60 sao cho *Ramen: 30 tinh thần*), Quà trực tuyến.\n• **Mua trực tiếp:** Bấm `+` ở thanh Thể lực (`20 NB/LK` = `+40 thể lực`, tối đa 2 lần/ngày).\n• **Lưu ý Nông trại:** Thể lực Nông trại là riêng (`400 TL` reset lúc `04:00` sáng VN).',
+      links: [
+        { label: '🎪 Shop Sự Kiện', href: wikiHref('p25') },
+        { label: '🌾 Xem How to Cày', href: wikiHref('p12') }
       ]
     },
     {
