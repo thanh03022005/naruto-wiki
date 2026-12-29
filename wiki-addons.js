@@ -2591,7 +2591,16 @@
       { src: 'images/wiki/tan-thu/16-lv35-pb-tinh-anh-konohamaru.png', title: 'Lv.35 · Phó Bản Tinh Anh: Konohamaru (6/6)' },
       { src: 'images/wiki/tan-thu/17-lv36-bat-mon.png', title: 'Lv.36 · Mở Bát Môn (Cổng Mở - Bậc 1)' },
       { src: 'images/wiki/tan-thu/18-lv39-tui-do.png', title: 'Lv.39 · Túi Đồ 18 Ô, Kho & Bán Đồ' },
-      { src: 'images/wiki/tan-thu/19-lv39-lang-la-giftcode.png', title: 'Lv.39 · Thanh Giftcode & Preview Mở Khóa Lv.40' }
+      { src: 'images/wiki/tan-thu/19-lv39-lang-la-giftcode.png', title: 'Lv.39 · Thanh Giftcode & Preview Mở Khóa Lv.40' },
+      { src: 'images/wiki/tan-thu/20-lv40-chien-dich.png', title: 'Lv.40 · Chiến Dịch (Trận Chiến Konoha)' },
+      { src: 'images/wiki/tan-thu/23-lv50-thong-linh-thu.png', title: 'Lv.50 · Mở Thông Linh Thú (Pet)' },
+      { src: 'images/wiki/tan-thu/24-lv50-thap-that-lac.png', title: 'Lv.50 · Mở Tháp Thất Lạc (100 Tầng)' },
+      { src: 'images/wiki/tan-thu/25-lv50-cam-thuat.png', title: 'Lv.50 · Mở Cấm Thuật (Bát Môn Độn Giáp)' },
+      { src: 'images/wiki/tan-thu/26-lv50-sach-hang-s.png', title: 'Lv.50 · Mở Sách Shinobi [Hạng S]' },
+      { src: 'images/wiki/tan-thu/27-lv50-dau-lien-sv.png', title: 'Lv.50 · Mở Đăng Ký Đấu Liên Máy Chủ' },
+      { src: 'images/wiki/tan-thu/28-lv50-shop-luc-dao-50.png', title: 'Lv.50 · Shop Lục Đạo Lv.50 (Đấu Trường)' },
+      { src: 'images/wiki/tan-thu/29-lv50-nhiem-vu-moc-50.png', title: 'Lv.50 · Quà Mốc Nhiệm Vụ Cấp 50 (20k NB)' },
+      { src: 'images/wiki/tan-thu/30-lv50-hoang-mac-luc-dao.png', title: 'Lv.50 · Hoang Mạc Lục Đạo (Sa Mạc)' }
     ];
 
     const stages = [
@@ -2666,6 +2675,39 @@
           'Lv.34: Mở Bảo thạch (khảm đá). Lv.35: Mở Phó bản Tinh Anh: Konohamaru (6/6 trận nhận thưởng qua chương 90.000 EXP, 410×3 Năng lượng Bát môn & thẻ Konohamaru B).',
           'Lv.36: Mở Bát môn (Cổng Mở - Bậc 1: +500 Phòng KN). Lv.39: Chuỗi Kỳ thi Chūnin (Yoroi +160k, Shiba & Midori +165k, Gaara +200k, Baki +250k EXP); để vượt tường ~388k EXP lên Lv.40 nhanh nhất hãy đánh Phó bản cốt truyện Chương 2 Trung bình (7.900 → 9.700 EXP / 5 thể lực — gấp đôi quái map thường).',
           'Lv.40: Mở khóa Sách Shinobi [Hạng A], Chiến dịch, Ashikase (Liên kết) & Thuyền kho báu (mốc Lv.50 sẽ mở thêm Túi linh thú & Cấm thuật; Lv.60 mở Thiên phú).'
+        ]
+      },
+      {
+        title: 'Chặng 7 (Lv.41 → Lv.49): Hoạt Động Hàng Ngày, Chiến Dịch & Săn Kho Báu',
+        badge: 'Chiến dịch (Lv.40) · Săn kho báu (Lv.41) · Tinh Anh Iruka (Lv.45)',
+        imgs: [
+          { src: 'images/wiki/tan-thu/20-lv40-chien-dich.png', cap: 'Lv.40 · Chiến Dịch (Trận Chiến Konoha)' },
+          { src: 'images/wiki/tan-thu/30-lv50-hoang-mac-luc-dao.png', cap: 'Hoang Mạc Lục Đạo (Farm điểm & Boss)' }
+        ],
+        lines: [
+          'Đẩy cấp Lv.41 → Lv.49 bằng hoạt động hàng ngày: Làm sạch chuỗi nhiệm vụ chính Chương 4 Hiểm họa Làng Lá I (Cát sắt → Ninja Làng Cát tinh nhuệ, +240.000 EXP/nhiệm vụ), kết hợp đi đủ hoạt động ngày như Chiến dịch (Trận Chiến Konoha dùng Tinh huyết riêng, trữ hộp quà tới Lv.60 cắn Buff Vàng mới mở), Săn kho báu / Thuyền kho báu (5 lượt/ngày, giờ vàng 15:00 & 21:00), Đấu trường và Hoang mạc Lục Đạo.',
+          'Phó bản Tinh Anh (Lv.45): Mở tới Chương 3 Iruka (rương qua chương cho 80.000 EXP ×3 trước Lv.50). Ngoài ra có thể ăn thêm Đu đủ kinh nghiệm (tối đa 5 quả/ngày ở Lv.40+ = +10 triệu EXP/ngày) để chạm mốc Lv.50 rất nhanh.',
+          'Sách Shinobi [Hạng A] & Đấu Liên Máy Chủ: Lv.40 mở Sách Hạng A (100 NB/LK/lượt, miễn phí mỗi 2 ngày — Kankuro A, Kimimaro AA, Gai A, Kakashi A) và mở xem/đặt cược Đấu liên máy chủ.'
+        ]
+      },
+      {
+        title: 'Chặng 8 (Lv.50): Mở Thông Linh Thú, Tháp Thất Lạc, Cấm Thuật & Lục Đạo 50',
+        badge: 'Thông linh thú · Tháp 100 tầng · Cấm thuật · Sách Hạng S · Shop 50',
+        imgs: [
+          { src: 'images/wiki/tan-thu/23-lv50-thong-linh-thu.png', cap: 'Lv.50 · Mở Thông Linh Thú (Pet)' },
+          { src: 'images/wiki/tan-thu/24-lv50-thap-that-lac.png', cap: 'Lv.50 · Tháp Thất Lạc (100 tầng)' },
+          { src: 'images/wiki/tan-thu/25-lv50-cam-thuat.png', cap: 'Lv.50 · Cấm Thuật (Bát Môn Độn Giáp)' },
+          { src: 'images/wiki/tan-thu/26-lv50-sach-hang-s.png', cap: 'Lv.50 · Sách Shinobi [Hạng S]' },
+          { src: 'images/wiki/tan-thu/27-lv50-dau-lien-sv.png', cap: 'Lv.50 · Đăng Ký Đấu Liên Máy Chủ' },
+          { src: 'images/wiki/tan-thu/28-lv50-shop-luc-dao-50.png', cap: 'Lv.50 · Shop Lục Đạo 50 (Manda / Cóc / Katsuyu)' },
+          { src: 'images/wiki/tan-thu/29-lv50-nhiem-vu-moc-50.png', cap: 'Lv.50 · Quà Mốc Cấp 50 (20k NB + 10M Bạc + 2k LK)' }
+        ],
+        lines: [
+          'Quà mốc Nhiệm vụ Cấp 50 (Nhóm B): Nhận ngay 20.000 Ngọc Bảo, 10.000.000 Bạc, 2.000 Lễ Kim, 100.000 Danh vọng, Kiếm Kusanagi ×1 & Khế ước A ×3.',
+          'Thông linh thú & Túi linh thú (Lv.50): Mỗi đồng hành đeo tối đa 1 Pet (C → SSS), nuôi bằng Linh thú quả, tẩy sao bằng Khế ước (lưu ý tích Trứng/Khế tới Lv.80 mới bung mạnh).',
+          'Tháp Thất Lạc / Tháp Lạc Lối (Lv.50): 100 tầng không tốn thể lực (cả đội dùng chung thanh máu, reset 00:00, 1 lượt Làm lại free/ngày), rơi Linh thú quả, Lệnh Mỹ thực, Gói biến hình B, EXP & Bí thuật.',
+          'Cấm thuật & Sách Shinobi [Hạng S]: Mở tab Cấm thuật (Bát Môn Độn Giáp tốn 625 bí thuật thắp ngọc kích hoạt); Sách Hạng S (500 NB/phiếu, free mỗi 3 ngày, 10% ra SS — Orochimaru, Hanzo, Tsunade, Jiraiya).',
+          'Đấu Liên Máy Chủ & Shop Lục Đạo 50: Lv.50 mở đăng ký thi đấu Liên SV (kiếm Thiên Địa Ngọc Bài mua tướng S ở Shop Thiên Địa) và mở Shop Danh Vọng Lục Đạo 50 (đúc 1 Manda cho Hanzo + 3 Gama + 1 Sên ở các vị trí Áo, Đai lưng, Dây chuyền).'
         ]
       }
     ];
@@ -2757,8 +2799,8 @@
               ${cat ? `<span>›</span>${catHubPage && catHubPage.id !== page.id ? `<button type="button" class="wiki-bc-btn" data-jump="${esc(catHubPage.id)}">${esc(cat.title)}</button>` : `<span>${esc(cat.title)}</span>`}` : ''}
               <span>›</span><span>${esc(page.title)}</span>
             </div>
-            <h2>🧭 Lộ Trình Chơi Game Toàn Tập (Lv.1 → Lv.40 → Lv.101+)</h2>
-            <p class="wiki-art-sub">Kết hợp ghi chép thực tế Lv.1 → Lv.40 (Main Thể · S1 Senju) và định hướng phát triển chuẩn cày chay / đua top (chắt lọc từ cẩm nang TD4 S37)</p>
+            <h2>🧭 Lộ Trình Chơi Game Toàn Tập (Lv.1 → Lv.50 → Lv.101+)</h2>
+            <p class="wiki-art-sub">Kết hợp ghi chép thực tế Lv.1 → Lv.50 (Main Thể · S1 Senju) và định hướng phát triển chuẩn cày chay / đua top (chắt lọc từ cẩm nang TD4 S37)</p>
             <div class="bg-quick-actions">
               ${codeId ? `<button type="button" class="btn btn-sm btn-primary" data-jump="${esc(codeId)}">🎁 Lấy Giftcode Tân Thủ</button>` : ''}
               ${tipsNewbieId ? `<button type="button" class="btn btn-sm btn-ghost" data-jump="${esc(tipsNewbieId)}">⚠️ Lưu Ý &amp; Mẹo Tân Thủ</button>` : ''}
@@ -2774,7 +2816,7 @@
           </div>
 
           <section class="wiki-sec-card">
-            <div class="wiki-sec-card-head"><h3><span class="wiki-sec-num">📸</span><span>Ảnh Thực Tế Các Mốc Quan Trọng (Lv.26 → Lv.30)</span></h3></div>
+            <div class="wiki-sec-card-head"><h3><span class="wiki-sec-num">📸</span><span>Ảnh Thực Tế Các Mốc Quan Trọng (Lv.26 → Lv.50)</span></h3></div>
             <div class="wiki-sec-body">
               <div class="ashop-set-gallery-row">
                 ${shotEntries.map(s => `
@@ -2787,7 +2829,7 @@
           </section>
 
           <section class="wiki-sec-card" style="margin-top:14px">
-            <div class="wiki-sec-card-head"><h3><span class="wiki-sec-num">🚀</span><span>Chi Tiết Từng Chặng Tân Thủ (Lv.1 → Lv.30 → Lv.40)</span></h3></div>
+            <div class="wiki-sec-card-head"><h3><span class="wiki-sec-num">🚀</span><span>Chi Tiết Từng Chặng Tân Thủ (Lv.1 → Lv.50)</span></h3></div>
             <div class="wiki-sec-body">
               <div class="ashop-grid">
                 ${stages.map(st => `
