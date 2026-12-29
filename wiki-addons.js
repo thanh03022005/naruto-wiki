@@ -2034,6 +2034,7 @@
                 <li><strong>Tẩy luyện:</strong> Dùng Khế ước roll lại sao — <strong>có thể tụt sao</strong>, phải kiểm tra kỹ trước khi bấm <strong>Lưu</strong>.</li>
                 <li><strong>Thức tỉnh Susanoo:</strong> Mảnh Susanoo Itachi / Indra + Tinh Thể Susanoo rơi từ sự kiện <strong>Uchiha Phản Tộc</strong>.</li>
               </ul>
+              ${inlineImgsHtml([{ src: 'images/wiki/pet/img-03.webp', cap: '3 gói Trứng Linh Thú nên mua (tránh gói Danh vọng)' }], esc)}
             </div>
             <div class="tl-mistake-card">
               <h4>🔁 5 Bước Bug Linh Thú Quả (Cày LTQ)</h4>
@@ -2044,6 +2045,14 @@
                 <li><strong>B5:</strong> Hạ cấp / rút pet 4–5★ Lv.10 để thu lãi LTQ. Có thể nuôi cùng lúc 2–3 con khi quét map.</li>
               </ul>
             </div>
+          </div>
+          <div style="margin-top:12px">
+            <div style="font-weight:700;font-size:13.5px;margin-bottom:6px">📊 Bảng Tính Số Quả Nuôi Pet &amp; Tóm Tắt Chỉ Số</div>
+            ${inlineImgsHtml([
+              { src: 'images/wiki/pet/img-00.webp', cap: 'Bảng tính số quả nuôi Pet (nâng điểm)' },
+              { src: 'images/wiki/pet/img-01.webp', cap: 'Bảng tóm tắt chỉ số Pet #1' },
+              { src: 'images/wiki/pet/img-02.webp', cap: 'Bảng tóm tắt chỉ số Pet #2' }
+            ], esc)}
           </div>
         </div>
       </section>
@@ -2064,12 +2073,6 @@
                 ${p.img ? inlineImgsHtml([{ src: p.img, cap: p.name }], esc) : ''}
               </article>`).join('')}
           </div>
-          ${inlineImgsHtml([
-            { src: 'images/wiki/pet/img-00.webp', cap: 'Bảng nâng điểm Pet' },
-            { src: 'images/wiki/pet/img-01.webp', cap: 'Bảng tóm tắt chỉ số Pet #1' },
-            { src: 'images/wiki/pet/img-02.webp', cap: 'Bảng tóm tắt chỉ số Pet #2' },
-            { src: 'images/wiki/pet/img-03.webp', cap: 'Gói Trứng Linh Thú nên mua' }
-          ], esc)}
         </div>
       </section>`;
     renderRemadePageShell(art, page, prev, next, cat, catHubPage, h, {
