@@ -492,15 +492,6 @@
       ]
     },
     {
-      re: /(jin ?4.*jin ?7|jin ?4,? ?7|5x.*10x.*jin|end game.*jin ?4|huong.*jin ?4)/,
-      text: '🔥 **Lộ Trình Build Hướng End-Game Jin4 + Jin7 Từ 5x → 10x:**\n• **Giai đoạn 5x–7x (Chuẩn bị):** Chưa mở SSS nên dùng tạm **Hanzo (S) + D4 (Minato)** hoặc **Hanzo (S) + Chiyo / Kaze**; đúc **Lục Đạo 50** (1 Manda cho Hanzo ăn boss, 3 Gama cho team); tích **Danh vọng, Tinh túy vĩ thú & Thẻ Jinchuriki** và nuôi sẵn **3 tướng B** để truyền Keikei.\n• **Giai đoạn 8x–9x (Chuyển giao):** Đúc set **Lục Đạo 9x** (mỗi tướng 1 Nhẫn 9x; thêm 1 Thể 9x cho tướng có CC, 1 Ảo 9x cho tướng nhiều hit), đẩy **Keikei lên 66** ở Lv.90.\n• **Giai đoạn 10x+ (End-game Jin4 + Jin7):**\n  – **Jin4 (Tứ Vĩ — Tank Dame / Đốt máu + Choáng):** Đá **Máu, Dẻo dai, Phòng TK, Chống đỡ, Chính xác, Phá kích**; trang bị set Lục Đạo 9x (Nhẫn + Thể) + Thất Kiếm (**Thể 9x / Hiramekarei / Samehada**).\n  – **Jin7 (Thất Vĩ — Full Dame nhiều hit + Phong ấn):** Đá **Công TK, Công HP, Bạo kích, Tất sát, Chính xác, Phá kích** (kèm Máu/Dẻo); trang bị **1 Nhẫn 9x + 1 Ảo 9x + 1 Gama 50** + Thất Kiếm (**Nuibari / Hiramekarei / Kabutowari**).\n\n*⚠️ Lưu ý: Build trên chỉ mang tính tham khảo.*',
-      links: [
-        { label: '📘 Phân Tích Jin4', href: wikiHref('p52') },
-        { label: '📘 Phân Tích Jin7', href: wikiHref('p54') },
-        { label: '🛠️ Duo Builder (Jin4 + Jin7)', href: wikiHref('p40b') }
-      ]
-    },
-    {
       re: /(trang non|trang tron|binh minh|hoang hon|hyuga|1299|1599|2000|goi su kien|cac goi.*shop|do.*goi.*su kien)/,
       text: '🎪 **Chi Tiết Các Gói Trong Shop Sự Kiện (Lv.40+):**\n• **Trăng non (599 Chuông):** Mặt nạ biến thân ×20, Ki bán hồn ×15, Lệnh Xanh lục ×1.\n• **Trăng non (799 Chuông):** Lễ Kim ×150, Mảnh Bát Môn ×50, Điểm biến thân ×10.000, Điểm kỹ năng ×10.000, Ramen(50) ×3.\n• **Trăng tròn (1.299 Chuông):** Mảnh khế ước SS ×15, Khế ước S ×1, Trứng triệu hồi ×2, Linh thú quả ×750, Ngọc 3 phẩy ×30.\n• **Bình minh (1.599 Chuông):** Đá kháng C1 ×3, Cuộn S ×10, Thiên Địa Ngọc Bài ×30, Phong Ấn Câu Ngọc ×50, Cuộn CM ×3.000, Biến hình SS ×10.\n• **Hoàng hôn (2.000 Chuông):** Cuộn SS ×5, Ki bán hồn ×25, Tsukuyomi ×70, TTVT ×150, TTLĐ ×300, Lệnh mỹ thực ×50, Đá cụi C3 ×1.\n• **Hyuga (500 NB):** Ngẫu nhiên Bạc ×10tr, Mặt nạ ×20, 99 Hoa ×3, Mảnh Ashikase ×1, LK ×300, Thiên Địa ×100.',
       imgs: [{ src: 'images/wiki/shop-su-kien/img-00.webp', alt: 'Shop Sự Kiện' }],
@@ -725,12 +716,34 @@
     }
   };
 
+  function findMatchedPartners(qNorm) {
+    const qExpanded = qNorm.replace(/\bjin\s*(\d+(?:\s*[,/&+]\s*\d+)+)/g, (_, nums) =>
+      nums.split(/[,/&+]/).map(n => `jin${n.trim()}`).join(' ')
+    );
+    const seen = new Set();
+    const out = [];
+    for (const p of PARTNER_GEM_ALIASES) {
+      if ((p.re.test(qExpanded) || p.re.test(qNorm)) && !seen.has(p.name)) {
+        seen.add(p.name);
+        out.push(p);
+      }
+    }
+    return out;
+  }
+
   function tryGemPartnerAdvisor(qNorm, rawQuery) {
-    const matched = PARTNER_GEM_ALIASES.find(p => p.re.test(qNorm));
-    if (!matched) return null;
-    const g = BUILD_GROUP_GUIDES[matched.group];
-    const text = `💎 **Gợi ý Build Đá & Trang bị cho ${matched.name}** *(Nhóm: ${g.role})*:\n• **Đá quý:** ${g.gems}\n• **Set Lục Đạo:** ${g.set}\n• **Vũ khí:** ${g.weapon}\n\n*⚠️ Lưu ý: Gợi ý build đá & đồng hành chỉ mang tính tham khảo, tùy đội hình thực tế để điều chỉnh.*`;
-    logQuestionToSupabase(`Build đá/đồ: ${matched.name} (Hỏi: "${rawQuery || qNorm}")`, 'gem_build_ask', text);
+    const list = findMatchedPartners(qNorm);
+    if (!list.length) return null;
+    const isRoadmap = /\b(5x|6x|7x|8x|9x|10x|end ?game|lo trinh|huong)\b/.test(qNorm);
+    const introRoadmap = isRoadmap
+      ? `🗺️ **Lộ Trình 5x → 10x+ & Build End-Game cho ${list.map(x => x.name).join(' + ')}:**\n• **5x–7x (Chuẩn bị):** Dùng tạm **Hanzo (S) + D4** hoặc **Hanzo (S) + Chiyo / Kaze** đi map & ăn boss; đúc **Lục Đạo 50** (1 Manda cho Hanzo, 3 Gama cho team); tích **Danh vọng, Tinh túy (TTLĐ/TTVT), Thẻ chiêu mộ** & nuôi sẵn **3 tướng B** truyền Keikei.\n• **8x–9x (Chuyển giao):** Đúc set **Lục Đạo 9x** theo vai trò, đẩy **Keikei lên 66 (Lv.90) → 106 (Lv.100)**.\n• **10x+ (Chi tiết Build End-Game):**\n`
+      : '';
+    const details = list.map(m => {
+      const g = BUILD_GROUP_GUIDES[m.group];
+      return `💎 **${m.name}** *(Nhóm: ${g.role})*:\n• **Đá quý:** ${g.gems}\n• **Set Lục Đạo:** ${g.set}\n• **Vũ khí:** ${g.weapon}`;
+    }).join('\n\n');
+    const text = `${introRoadmap}${details}\n\n*⚠️ Lưu ý: Gợi ý build đá & đồng hành chỉ mang tính tham khảo, tùy đội hình thực tế để điều chỉnh.*`;
+    logQuestionToSupabase(`Build ĐH/đồ: ${list.map(x => x.name).join(', ')} (Hỏi: "${rawQuery || qNorm}")`, 'gem_build_ask', text);
     return {
       text,
       links: [
@@ -785,6 +798,11 @@
     if (costAns) {
       logQuestionToSupabase(query, 'answered', costAns.text);
       return costAns;
+    }
+
+    if (/\b(build|huong|end ?game|5x|6x|7x|8x|9x|10x|lo trinh|len do|ep do|lap do|vu khi|that kiem|da quy|ep da|lap da|tu van)\b/.test(qNorm)) {
+      const partnerBuildAns = tryGemPartnerAdvisor(qNorm, query);
+      if (partnerBuildAns) return partnerBuildAns;
     }
 
     // 1. Check direct FAQ intents (using canonicalized Vietnamese slang/synonyms)
