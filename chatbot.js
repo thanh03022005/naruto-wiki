@@ -484,6 +484,23 @@
       ]
     },
     {
+      re: /(sat thuong dac biet|cong dac biet|st dac biet|phong dac biet|dat biet.*(he phai|tuyet ky)|dac biet.*(he phai|tuyet ky))/,
+      text: '⚡ **Giải Thích "Sát Thương Đặc Biệt" Trong Game:**\n• Trong bản dịch của game, **"Sát thương đặc biệt / Công đặc biệt"** chính là **Công Tuyệt Kỹ (Công Kỹ Năng)** — KHÔNG phải Công hệ phái.\n• Tương tự, **"Phòng đặc biệt"** chính là **Phòng Tuyệt Kỹ (Phòng Kỹ Năng)**.\n• Còn **Công hệ phái** là chỉ số công theo hệ của tướng (**Thể thuật / Nhẫn thuật / Ảo thuật**).',
+      links: [
+        { label: '💎 Bảng Đá & Chỉ số', href: wikiHref('p16') },
+        { label: '⚔️ Build Đồng hành', href: wikiHref('p40') }
+      ]
+    },
+    {
+      re: /(jin ?4.*jin ?7|jin ?4,? ?7|5x.*10x.*jin|end game.*jin ?4|huong.*jin ?4)/,
+      text: '🔥 **Lộ Trình Build Hướng End-Game Jin4 + Jin7 Từ 5x → 10x:**\n• **Giai đoạn 5x–7x (Chuẩn bị):** Chưa mở SSS nên dùng tạm **Hanzo (S) + D4 (Minato)** hoặc **Hanzo (S) + Chiyo / Kaze**; đúc **Lục Đạo 50** (1 Manda cho Hanzo ăn boss, 3 Gama cho team); tích **Danh vọng, Tinh túy vĩ thú & Thẻ Jinchuriki** và nuôi sẵn **3 tướng B** để truyền Keikei.\n• **Giai đoạn 8x–9x (Chuyển giao):** Đúc set **Lục Đạo 9x** (mỗi tướng 1 Nhẫn 9x; thêm 1 Thể 9x cho tướng có CC, 1 Ảo 9x cho tướng nhiều hit), đẩy **Keikei lên 66** ở Lv.90.\n• **Giai đoạn 10x+ (End-game Jin4 + Jin7):**\n  – **Jin4 (Tứ Vĩ — Tank Dame / Đốt máu + Choáng):** Đá **Máu, Dẻo dai, Phòng TK, Chống đỡ, Chính xác, Phá kích**; trang bị set Lục Đạo 9x (Nhẫn + Thể) + Thất Kiếm (**Thể 9x / Hiramekarei / Samehada**).\n  – **Jin7 (Thất Vĩ — Full Dame nhiều hit + Phong ấn):** Đá **Công TK, Công HP, Bạo kích, Tất sát, Chính xác, Phá kích** (kèm Máu/Dẻo); trang bị **1 Nhẫn 9x + 1 Ảo 9x + 1 Gama 50** + Thất Kiếm (**Nuibari / Hiramekarei / Kabutowari**).\n\n*⚠️ Lưu ý: Build trên chỉ mang tính tham khảo.*',
+      links: [
+        { label: '📘 Phân Tích Jin4', href: wikiHref('p52') },
+        { label: '📘 Phân Tích Jin7', href: wikiHref('p54') },
+        { label: '🛠️ Duo Builder (Jin4 + Jin7)', href: wikiHref('p40b') }
+      ]
+    },
+    {
       re: /(trang non|trang tron|binh minh|hoang hon|hyuga|1299|1599|2000|goi su kien|cac goi.*shop|do.*goi.*su kien)/,
       text: '🎪 **Chi Tiết Các Gói Trong Shop Sự Kiện (Lv.40+):**\n• **Trăng non (599 Chuông):** Mặt nạ biến thân ×20, Ki bán hồn ×15, Lệnh Xanh lục ×1.\n• **Trăng non (799 Chuông):** Lễ Kim ×150, Mảnh Bát Môn ×50, Điểm biến thân ×10.000, Điểm kỹ năng ×10.000, Ramen(50) ×3.\n• **Trăng tròn (1.299 Chuông):** Mảnh khế ước SS ×15, Khế ước S ×1, Trứng triệu hồi ×2, Linh thú quả ×750, Ngọc 3 phẩy ×30.\n• **Bình minh (1.599 Chuông):** Đá kháng C1 ×3, Cuộn S ×10, Thiên Địa Ngọc Bài ×30, Phong Ấn Câu Ngọc ×50, Cuộn CM ×3.000, Biến hình SS ×10.\n• **Hoàng hôn (2.000 Chuông):** Cuộn SS ×5, Ki bán hồn ×25, Tsukuyomi ×70, TTVT ×150, TTLĐ ×300, Lệnh mỹ thực ×50, Đá cụi C3 ×1.\n• **Hyuga (500 NB):** Ngẫu nhiên Bạc ×10tr, Mặt nạ ×20, 99 Hoa ×3, Mảnh Ashikase ×1, LK ×300, Thiên Địa ×100.',
       imgs: [{ src: 'images/wiki/shop-su-kien/img-00.webp', alt: 'Shop Sự Kiện' }],
