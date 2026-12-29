@@ -2727,10 +2727,17 @@
       {
         title: '2. Đúc Đồ Lục Đạo Lv.50 & Hợp Thành Trang Bị Tiết Kiệm',
         badge: 'Tối ưu Bạc & Danh vọng',
+        imgs: [
+          { src: 'images/wiki/lo-trinh/img-11.webp', cap: 'Quà 65/65 sao Chương 4 cho sẵn phôi đồ xanh 4x' },
+          { src: 'images/wiki/lo-trinh/img-12.webp', cap: 'Map Chương 4 (Boss cuối rơi bộ phôi xanh 4x)' },
+          { src: 'images/wiki/lo-trinh/img-13.webp', cap: 'Vị trí Map Chương 4 & Chương 5 quét phôi 4x' },
+          { src: 'images/wiki/lo-trinh/img-14.webp', cap: 'Map Chương 5: ải 6 rơi Đai lưng / Dây chuyền / Áo xanh 4x' }
+        ],
         lines: [
+          'Cách quét phôi 4x Xanh làm đồ Lục Đạo 50: Giữ lại toàn bộ trang bị quà vượt ải Chương 4 (65/65 sao), quét Boss cuối Chương 4 và các ải cuối Chương 5 (Suburban Woods 6 rơi Đai lưng xanh, Joy Land 6 rơi Dây chuyền xanh, Boss rơi Áo xanh). Mua thêm hũ đồ 80 ở Shop Mỹ Thực (Shop 5) ghép thành đồ xanh để tiết kiệm Danh vọng.',
           'Đúc đồ Lục Đạo Lv.50: KHÔNG đúc vũ khí, chỉ đúc 3 món (Áo – Đai lưng – Dây chuyền) vì tăng phòng hệ phái + máu: 1 món Manda (cho Hanzo đi boss), 3 món Gama (ai cũng cần), 1 món Sên (tướng bạo kích). 2 món còn lại (Mũ + Hộ phù) để dành cho đồ Lv.9x.',
-          'Trang bị Lv.40–80: Dùng đồ 4x Xanh, đồ 6x Tím — tuyệt đối KHÔNG up đồ vàng 6x (không cường hóa, không tẩy); vũ khí dùng vũ khí VIP 1–2–3 tới Lv.80. Mua hũ đồ 80 ở Shop Mỹ Thực (Shop 5) ghép thành đồ xanh để tiết kiệm Danh vọng.',
-          'Quy tắc Hợp thành: Genin (Trắng) → Chunin (Xanh lá) → Jonin (Xanh lam) → Anbu (Tím) → Kage (Vàng). Ghép được cách 20 cấp (vd 4 đồ Lv.20 + bạc → đồ Lv.40). Đồ Lục Đạo 50 cần đồ 40 Kage; Lục Đạo 9x / Thất kiếm cần đồ 90 Kage. Cơ cấu Late: Thất Kiếm + Set 3 Lục Đạo 90 (+50k HP) + 2 món mix.'
+          'Trang bị Lv.40–80: Dùng đồ 4x Xanh, đồ 6x Tím — tuyệt đối KHÔNG up đồ vàng 6x (không cường hóa, không tẩy); vũ khí dùng vũ khí VIP 1–2–3 tới Lv.80.',
+          'Quy tắc Hợp thành: Genin (Trắng) → Chunin (Xanh lá) → Jonin (Xanh lam) → Anbu (Tím) → Kage (Vàng). Ghép được cách 20 cấp (vd 4 đồ Lv.20 + bạc → đồ Lv.40). Đồ Lục Đạo 50 cần đồ 40 Kage + Công thức ở Shop Đấu Trường Lv.50; Lục Đạo 9x / Thất kiếm cần đồ 90 Kage. Cơ cấu Late: Thất Kiếm + Set 3 Lục Đạo 90 (+50k HP) + 2 món mix.'
         ]
       },
       {
@@ -2782,6 +2789,7 @@
     };
     NEWBIE_SHOTS.forEach(s => regShot(s.src, s.title));
     stages.forEach(st => (st.imgs || []).forEach(im => { im.lbIdx = regShot(im.src, im.cap); }));
+    oldGuides.forEach(g => (g.imgs || []).forEach(im => { im.lbIdx = regShot(im.src, im.cap); }));
     const shotEntries = NEWBIE_SHOTS.map(s => ({ ...s, lbIdx: regShot(s.src, s.title) }));
     setLbImages(lbImages);
 
@@ -2864,6 +2872,14 @@
                       <div class="ashop-meta"><span class="badge badge-guided">${esc(g.badge)}</span></div>
                     </div>
                     <div class="ashop-stats">${g.lines.map(l => `<div>• ${esc(l)}</div>`).join('')}</div>
+                    ${(g.imgs && g.imgs.length) ? `
+                      <div class="ashop-set-gallery-row" style="margin-top:8px">
+                        ${g.imgs.map(im => `
+                          <div class="ashop-img-box" data-lbidx="${im.lbIdx}" title="Bấm để phóng to">
+                            <span>${esc(im.cap)}</span>
+                            <img src="${esc(im.src)}" alt="${esc(im.cap)}" loading="lazy" />
+                          </div>`).join('')}
+                      </div>` : ''}
                   </article>`).join('')}
               </div>
             </div>
