@@ -1,6 +1,5 @@
-// Gửi tổng hợp câu hỏi Chatbot mới (status=open) từ Supabase về Discord Webhook mỗi ngày.
-const SUPABASE_URL = process.env.SUPABASE_URL || 'https://hgesbulqhkakmrcxehea.supabase.co';
-const SUPABASE_KEY = process.env.SUPABASE_ANON_KEY || 'sb_publishable_NngObWFkMZfq1Fn3PYuMbw_znlm41vG';
+// Gửi tổng hợp câu hỏi Chatbot mới (status=open) từ Cloudflare D1 (/api/chatbot-log) về Discord Webhook mỗi ngày.
+const DIGEST_API_URL = process.env.CHATBOT_LOG_API_URL || 'https://naruto-wiki.pages.dev/api/chatbot-log';
 const DISCORD_WEBHOOK_URL = process.env.DISCORD_WEBHOOK_URL || '';
 
 async function main() {
@@ -9,18 +8,11 @@ async function main() {
     return;
   }
 
-  const headers = {
-    apikey: SUPABASE_KEY,
-    Authorization: `Bearer ${SUPABASE_KEY}`,
-    'Content-Type': 'application/json'
-  };
-
-  const res = await fetch(
-    `${SUPABASE_URL}/rest/v1/chatbot_questions?status=eq.open&order=created_at.asc&limit=100`,
-    { headers }
-  );
+  const res = await fetch(DIGEST_API_URL, {
+    headers: { 'Content-Type': 'application/json' }
+  });
   if (!res.ok) {
-    throw new Error(`Supabase fetch failed (${res.status}): ${await res.text()}`);
+    throw new Error(`D1 API fetch failed (${res.status}): ${await res.text()}`);
   }
   const rows = await res.json();
   if (!Array.isArray(rows) || !rows.length) {
@@ -106,14 +98,11 @@ async function main() {
   // Đánh dấu đã gửi để ngày mai không lặp lại
   const ids = rows.map(r => r.id).filter(Boolean);
   if (ids.length) {
-    const uRes = await fetch(
-      `${SUPABASE_URL}/rest/v1/chatbot_questions?id=in.(${ids.join(',')})`,
-      {
-        method: 'PATCH',
-        headers,
-        body: JSON.stringify({ status: 'sent' })
-      }
-    );
+    const uRes = await fetch(DIGEST_API_URL, {
+      method: 'PATCH',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ ids })
+    });
     if (!uRes.ok) {
       console.warn(`Không đánh dấu được status=sent (${uRes.status})`);
     }

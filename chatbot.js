@@ -909,8 +909,6 @@
 
   function logQuestionToSupabase(query, matchType, botAnswer) {
     try {
-      const cfg = window.APP_CONFIG;
-      if (!cfg || !cfg.SUPABASE_URL || !cfg.SUPABASE_ANON_KEY) return;
       const clean = String(query || '').trim().slice(0, 240);
       if (clean.length < 3) return;
       const cleanAns = String(botAnswer || '').replace(/\s+/g, ' ').trim().slice(0, 380);
@@ -921,27 +919,17 @@
       if (seen.includes(dedupKey)) return;
       seen.push(dedupKey);
       try { sessionStorage.setItem(logKey, JSON.stringify(seen.slice(-30))); } catch {}
-      const headers = {
-        apikey: cfg.SUPABASE_ANON_KEY,
-        Authorization: `Bearer ${cfg.SUPABASE_ANON_KEY}`,
-        'Content-Type': 'application/json',
-        Prefer: 'return=minimal'
-      };
-      const basePayload = {
+      const payload = {
         question: clean,
         match_type: matchType || 'unanswered',
+        bot_answer: cleanAns,
         page_path: window.location.pathname || ''
       };
-      const url = `${cfg.SUPABASE_URL}/rest/v1/chatbot_questions`;
-      fetch(url, {
+      fetch('/api/chatbot-log', {
         method: 'POST',
         keepalive: true,
-        headers,
-        body: JSON.stringify(cleanAns ? { ...basePayload, bot_answer: cleanAns } : basePayload)
-      }).then(res => {
-        if (res.status === 400 && cleanAns) {
-          return fetch(url, { method: 'POST', keepalive: true, headers, body: JSON.stringify(basePayload) });
-        }
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
       }).catch(() => {});
     } catch {}
   }
