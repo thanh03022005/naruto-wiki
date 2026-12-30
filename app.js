@@ -300,11 +300,10 @@
         }
       });
     } catch (err) {
-      console.error('Supabase sync error:', err);
-      state.syncMode = 'error';
-      state.syncError = err?.message || 'Lỗi kết nối cơ sở dữ liệu.';
+      console.warn('Supabase sync unavailable, using local data:', err?.message || err);
+      state.syncMode = 'local';
+      state.syncError = '';
       updateSyncUi();
-      showToast('Chưa kết nối được Supabase — tạm dùng dữ liệu cục bộ.');
     }
 
     // Load feedback & quest overrides independently so missing optional tables never break guides sync
