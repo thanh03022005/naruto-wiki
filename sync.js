@@ -1,38 +1,35 @@
 /**
- * Module đồng bộ dữ liệu chung (Supabase Postgres + Realtime + Storage Upload MP4).
- * Nếu config.js chưa điền SUPABASE_URL / SUPABASE_ANON_KEY thì tự chạy chế độ cục bộ (localStorage).
+ * Module đồng bộ dữ liệu chung qua Cloudflare D1 SQLite (/api/sync).
+ * Khi chạy trực tiếp từ file:// (không có Pages Function), tự fallback về chế độ cục bộ (localStorage).
  */
 (() => {
   'use strict';
 
   const cfg = window.APP_CONFIG || {};
-  const SUPABASE_URL = String(cfg.SUPABASE_URL || '').trim().replace(/\/+$/, '');
-  const SUPABASE_KEY = String(cfg.SUPABASE_ANON_KEY || '').trim();
-  const BUCKET = String(cfg.STORAGE_BUCKET || 'quest-videos').trim();
-  const MAX_MB = Number(cfg.MAX_VIDEO_MB) > 0 ? Number(cfg.MAX_VIDEO_MB) : 50;
-
-  let client = null;
-  let channel = null;
-  let fbChannel = null;
-  let ovChannel = null;
-  let pcChannel = null;
+  const MAX_MB = Number(cfg.MAX_VIDEO_MB) || 50;
+  const BUCKET = cfg.STORAGE_BUCKET || 'quest-videos';
+  const API_URL = '/api/sync';
 
   function isConfigured() {
-    return !!(SUPABASE_URL && SUPABASE_KEY && /^https?:\/\//i.test(SUPABASE_URL));
+    return typeof window !== 'undefined' && /^https?:$/i.test(window.location?.protocol || '');
   }
 
   function hasSdk() {
-    return !!(window.supabase && typeof window.supabase.createClient === 'function');
+    return typeof fetch === 'function';
   }
 
-  function init() {
-    if (!isConfigured() || !hasSdk()) return false;
-    if (!client) {
-      client = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY, {
-        auth: { persistSession: false }
-      });
+  async function apiFetch(op, opts = {}) {
+    if (!isConfigured()) throw new Error('Đang chạy cục bộ (file://)');
+    const res = await fetch(`${API_URL}?op=${encodeURIComponent(op)}`, {
+      method: opts.method || 'GET',
+      headers: { 'Content-Type': 'application/json' },
+      body: opts.body ? JSON.stringify(opts.body) : undefined
+    });
+    const data = await res.json().catch(() => null);
+    if (!res.ok) {
+      throw new Error(data?.error || `Lỗi D1 API (${res.status})`);
     }
-    return true;
+    return data;
   }
 
   function normalizeRow(row) {
@@ -52,11 +49,8 @@
   }
 
   async function fetchAllGuides() {
-    if (!init()) return null;
-    const { data, error } = await client
-      .from('quest_guides')
-      .select('quest_id, steps, note, videos, updated_by, version, updated_at');
-    if (error) throw error;
+    if (!isConfigured()) return null;
+    const data = await apiFetch('guides');
     const map = {};
     for (const row of (data || [])) {
       const n = normalizeRow(row);
@@ -67,277 +61,79 @@
     return map;
   }
 
-  /**
-   * Lưu 1 hướng dẫn kèm kiểm tra xung đột phiên bản (optimistic concurrency).
-   * Nếu force = false và có người khác vừa lưu bản mới hơn, trả về { conflict: true, latest }.
-   */
   async function saveGuide(questId, entry, expectedVersion = 0, force = false) {
-    if (!init()) throw new Error('Chưa kết nối Supabase');
-
-    // Kiểm tra bản hiện tại trên server để tránh ghi đè nhầm bài của người khác
-    const { data: current, error: curErr } = await client
-      .from('quest_guides')
-      .select('quest_id, steps, note, videos, updated_by, version, updated_at')
-      .eq('quest_id', questId)
-      .maybeSingle();
-    if (curErr) throw curErr;
-
-    const serverVersion = current ? (Number(current.version) || 1) : 0;
-    if (!force && serverVersion > expectedVersion) {
-      return { conflict: true, latest: normalizeRow(current) };
+    const res = await apiFetch('save_guide', {
+      method: 'POST',
+      body: {
+        quest_id: questId,
+        steps: entry.steps || '',
+        note: entry.note || '',
+        videos: Array.isArray(entry.videos) ? entry.videos : [],
+        updated_by: (entry.updatedBy || 'Ẩn danh').trim() || 'Ẩn danh',
+        expected_version: expectedVersion,
+        force
+      }
+    });
+    if (res.conflict) {
+      return { conflict: true, latest: normalizeRow(res.latest) };
     }
-
-    const nextVersion = serverVersion + 1;
-    const nowIso = new Date().toISOString();
-    const record = {
-      quest_id: questId,
-      steps: entry.steps || '',
-      note: entry.note || '',
-      videos: Array.isArray(entry.videos) ? entry.videos : [],
-      updated_by: (entry.updatedBy || 'Ẩn danh').trim() || 'Ẩn danh',
-      version: nextVersion,
-      updated_at: nowIso
-    };
-
-    const { data: saved, error: saveErr } = await client
-      .from('quest_guides')
-      .upsert(record, { onConflict: 'quest_id' })
-      .select('quest_id, steps, note, videos, updated_by, version, updated_at')
-      .single();
-    if (saveErr) throw saveErr;
-
-    // Lưu lịch sử phiên bản (không chặn lưu chính nếu lỗi nhỏ)
-    client.from('quest_guide_history').insert({
-      quest_id: questId,
-      steps: record.steps,
-      note: record.note,
-      videos: record.videos,
-      updated_by: record.updated_by,
-      version: nextVersion,
-      created_at: nowIso
-    }).then(() => {}, () => {});
-
-    return { conflict: false, entry: normalizeRow(saved) };
+    return { conflict: false, entry: normalizeRow(res.entry) };
   }
 
   async function deleteGuide(questId, deletedBy = 'Ẩn danh') {
-    if (!init()) throw new Error('Chưa kết nối Supabase');
-
-    // Lưu bản cũ vào lịch sử trước khi xóa để có thể khôi phục nếu xóa nhầm
-    const { data: current } = await client
-      .from('quest_guides')
-      .select('steps, note, videos, version')
-      .eq('quest_id', questId)
-      .maybeSingle();
-
-    if (current) {
-      await client.from('quest_guide_history').insert({
-        quest_id: questId,
-        steps: current.steps || '',
-        note: current.note || '',
-        videos: current.videos || [],
-        updated_by: `${deletedBy} (trước khi xóa)`,
-        version: Number(current.version) || 1
-      });
-    }
-
-    const { error } = await client.from('quest_guides').delete().eq('quest_id', questId);
-    if (error) throw error;
+    await apiFetch('delete_guide', {
+      method: 'DELETE',
+      body: { quest_id: questId, deleted_by: deletedBy }
+    });
     return true;
   }
 
   async function fetchHistory(questId) {
-    if (!init()) return [];
-    const { data, error } = await client
-      .from('quest_guide_history')
-      .select('id, quest_id, steps, note, videos, updated_by, version, created_at')
-      .eq('quest_id', questId)
-      .order('created_at', { ascending: false })
-      .limit(20);
-    if (error) throw error;
-    return data || [];
+    if (!isConfigured()) return [];
+    const res = await fetch(`${API_URL}?op=history&quest_id=${encodeURIComponent(questId)}`);
+    if (!res.ok) return [];
+    return (await res.json().catch(() => [])) || [];
   }
 
-  function sanitizeFileName(name) {
-    return String(name || 'video.mp4')
-      .normalize('NFD')
-      .replace(/[\u0300-\u036f]/g, '')
-      .replace(/đ/g, 'd').replace(/Đ/g, 'D')
-      .replace(/[^a-zA-Z0-9._-]+/g, '-')
-      .replace(/-+/g, '-')
-      .toLowerCase();
+  function uploadVideoFile() {
+    return Promise.reject(new Error('Upload MP4 trực tiếp đã tắt khi chuyển sang D1 — vui lòng dán link YouTube / Streamable / Google Drive.'));
   }
 
-  /**
-   * Upload trực tiếp file MP4/WebM/OGG/MOV lên Supabase Storage có thanh tiến trình thực.
-   */
-  function uploadVideoFile(file, questId, onProgress) {
-    return new Promise((resolve, reject) => {
-      if (!isConfigured()) {
-        reject(new Error('Chưa kết nối Supabase Storage. Hãy cấu hình config.js (xem DEPLOY.md) hoặc dán link YouTube/Drive.'));
-        return;
-      }
-      if (!file) {
-        reject(new Error('Không tìm thấy file video.'));
-        return;
-      }
-      const allowedExt = /\.(mp4|webm|ogg|mov)$/i;
-      if (!allowedExt.test(file.name) && !(file.type && file.type.startsWith('video/'))) {
-        reject(new Error('Chỉ hỗ trợ file video .mp4, .webm, .ogg hoặc .mov'));
-        return;
-      }
-      const maxBytes = MAX_MB * 1024 * 1024;
-      if (file.size > maxBytes) {
-        reject(new Error(`File quá lớn (${(file.size / 1048576).toFixed(1)} MB). Giới hạn hiện tại là ${MAX_MB} MB — hãy nén nhỏ hơn hoặc upload YouTube/Drive rồi dán link.`));
-        return;
-      }
-
-      const safeQid = sanitizeFileName(questId || 'quest');
-      const safeName = sanitizeFileName(file.name);
-      const path = `${safeQid}/${Date.now()}-${safeName}`;
-      const uploadUrl = `${SUPABASE_URL}/storage/v1/object/${encodeURIComponent(BUCKET)}/${path}`;
-      const publicUrl = `${SUPABASE_URL}/storage/v1/object/public/${encodeURIComponent(BUCKET)}/${path}`;
-
-      const xhr = new XMLHttpRequest();
-      xhr.open('POST', uploadUrl, true);
-      xhr.setRequestHeader('apikey', SUPABASE_KEY);
-      if (!SUPABASE_KEY.startsWith('sb_publishable_')) {
-        xhr.setRequestHeader('Authorization', `Bearer ${SUPABASE_KEY}`);
-      }
-      xhr.setRequestHeader('Content-Type', file.type || 'video/mp4');
-      xhr.setRequestHeader('x-upsert', 'true');
-
-      xhr.upload.onprogress = e => {
-        if (e.lengthComputable && typeof onProgress === 'function') {
-          onProgress(Math.round((e.loaded / e.total) * 100));
-        }
-      };
-
-      xhr.onload = () => {
-        if (xhr.status >= 200 && xhr.status < 300) {
-          if (typeof onProgress === 'function') onProgress(100);
-          resolve({ url: publicUrl, path, fileName: file.name });
-        } else {
-          let detail = '';
-          try {
-            const parsed = JSON.parse(xhr.responseText);
-            detail = parsed.message || parsed.error || '';
-          } catch { /* ignore */ }
-          reject(new Error(`Upload thất bại (${xhr.status})${detail ? ': ' + detail : ''}`));
-        }
-      };
-
-      xhr.onerror = () => reject(new Error('Lỗi mạng khi upload video.'));
-      xhr.send(file);
-    });
-  }
-
-  function subscribeRealtime(onEvent) {
-    if (!init()) return;
-    if (channel) {
-      client.removeChannel(channel);
-      channel = null;
-    }
-    channel = client
-      .channel('quest-guides-live')
-      .on(
-        'postgres_changes',
-        { event: '*', schema: 'public', table: 'quest_guides' },
-        payload => {
-          if (typeof onEvent !== 'function') return;
-          if (payload.eventType === 'DELETE') {
-            onEvent({ type: 'DELETE', questId: payload.old?.quest_id });
-          } else {
-            const row = payload.new;
-            onEvent({
-              type: payload.eventType,
-              questId: row.quest_id,
-              entry: normalizeRow(row)
-            });
-          }
-        }
-      )
-      .subscribe();
-  }
+  function subscribeRealtime() {}
 
   // ==================== FEEDBACK API ====================
   async function fetchFeedback() {
-    if (!init()) return null;
-    const { data, error } = await client
-      .from('quest_feedback')
-      .select('id, quest_id, category, message, sender, status, reply, created_at, updated_at')
-      .order('created_at', { ascending: false })
-      .limit(200);
-    if (error) throw error;
-    return data || [];
+    if (!isConfigured()) return null;
+    return (await apiFetch('feedback')) || [];
   }
 
   async function submitFeedback({ questId, category, message, sender }) {
-    if (!init()) throw new Error('Chưa kết nối Supabase');
-    const record = {
-      quest_id: questId || null,
-      category: category || 'tip',
-      message: String(message || '').trim(),
-      sender: String(sender || 'Ẩn danh').trim() || 'Ẩn danh',
-      status: 'open',
-      reply: '',
-      updated_at: new Date().toISOString()
-    };
-    const { data, error } = await client
-      .from('quest_feedback')
-      .insert(record)
-      .select('id, quest_id, category, message, sender, status, reply, created_at, updated_at')
-      .single();
-    if (error) throw error;
-    return data;
+    return await apiFetch('submit_feedback', {
+      method: 'POST',
+      body: {
+        quest_id: questId || null,
+        category: category || 'tip',
+        message: String(message || '').trim(),
+        sender: String(sender || 'Ẩn danh').trim() || 'Ẩn danh'
+      }
+    });
   }
 
   async function updateFeedback(id, patch) {
-    if (!init()) throw new Error('Chưa kết nối Supabase');
-    const update = { updated_at: new Date().toISOString() };
-    if (typeof patch.status === 'string') update.status = patch.status;
-    if (typeof patch.reply === 'string') update.reply = patch.reply.trim();
-    const { data, error } = await client
-      .from('quest_feedback')
-      .update(update)
-      .eq('id', id)
-      .select('id, quest_id, category, message, sender, status, reply, created_at, updated_at')
-      .single();
-    if (error) throw error;
-    return data;
+    return await apiFetch('update_feedback', {
+      method: 'PATCH',
+      body: { id, ...patch }
+    });
   }
 
   async function deleteFeedback(id) {
-    if (!init()) throw new Error('Chưa kết nối Supabase');
-    const { error } = await client.from('quest_feedback').delete().eq('id', id);
-    if (error) throw error;
+    await apiFetch('delete_feedback', { method: 'DELETE', body: { id } });
     return true;
   }
 
-  function subscribeFeedbackRealtime(onEvent) {
-    if (!init()) return;
-    if (fbChannel) {
-      client.removeChannel(fbChannel);
-      fbChannel = null;
-    }
-    fbChannel = client
-      .channel('quest-feedback-live')
-      .on(
-        'postgres_changes',
-        { event: '*', schema: 'public', table: 'quest_feedback' },
-        payload => {
-          if (typeof onEvent !== 'function') return;
-          onEvent({
-            type: payload.eventType,
-            row: payload.new,
-            old: payload.old
-          });
-        }
-      )
-      .subscribe();
-  }
+  function subscribeFeedbackRealtime() {}
 
-  // ==================== QUEST OVERRIDES (TITLE & REWARDS) ====================
+  // ==================== QUEST OVERRIDES ====================
   function normalizeOverride(row) {
     if (!row) return null;
     return {
@@ -359,11 +155,8 @@
   }
 
   async function fetchOverrides() {
-    if (!init()) return null;
-    const { data, error } = await client
-      .from('quest_overrides')
-      .select('quest_id, title, description, counter, edited, rewards, rewards_note, updated_by, updated_at');
-    if (error) throw error;
+    if (!isConfigured()) return null;
+    const data = await apiFetch('overrides');
     const map = {};
     for (const row of (data || [])) {
       const n = normalizeOverride(row);
@@ -373,60 +166,28 @@
   }
 
   async function saveOverride(questId, ov) {
-    if (!init()) throw new Error('Chưa kết nối Supabase');
-    const record = {
-      quest_id: questId,
-      title: typeof ov.title === 'string' ? ov.title.trim() : null,
-      description: typeof ov.desc === 'string' ? ov.desc.trim() : null,
-      counter: typeof ov.counter === 'string' ? ov.counter.trim() : null,
-      edited: typeof ov.edited === 'boolean' ? ov.edited : true,
-      rewards: Array.isArray(ov.rewards) ? ov.rewards : [],
-      rewards_note: typeof ov.rewardsNote === 'string' ? ov.rewardsNote.trim() : '',
-      updated_by: String(ov.updatedBy || 'Ẩn danh').trim() || 'Ẩn danh',
-      updated_at: new Date().toISOString()
-    };
-    const { data, error } = await client
-      .from('quest_overrides')
-      .upsert(record, { onConflict: 'quest_id' })
-      .select('quest_id, title, description, counter, edited, rewards, rewards_note, updated_by, updated_at')
-      .single();
-    if (error) throw error;
-    return normalizeOverride(data);
+    const saved = await apiFetch('save_override', {
+      method: 'POST',
+      body: {
+        quest_id: questId,
+        title: typeof ov.title === 'string' ? ov.title.trim() : null,
+        description: typeof ov.desc === 'string' ? ov.desc.trim() : null,
+        counter: typeof ov.counter === 'string' ? ov.counter.trim() : null,
+        edited: typeof ov.edited === 'boolean' ? ov.edited : true,
+        rewards: Array.isArray(ov.rewards) ? ov.rewards : [],
+        rewards_note: typeof ov.rewardsNote === 'string' ? ov.rewardsNote.trim() : '',
+        updated_by: String(ov.updatedBy || 'Ẩn danh').trim() || 'Ẩn danh'
+      }
+    });
+    return normalizeOverride(saved);
   }
 
   async function deleteOverride(questId) {
-    if (!init()) throw new Error('Chưa kết nối Supabase');
-    const { error } = await client.from('quest_overrides').delete().eq('quest_id', questId);
-    if (error) throw error;
+    await apiFetch('delete_override', { method: 'DELETE', body: { quest_id: questId } });
     return true;
   }
 
-  function subscribeOverridesRealtime(onEvent) {
-    if (!init()) return;
-    if (ovChannel) {
-      client.removeChannel(ovChannel);
-      ovChannel = null;
-    }
-    ovChannel = client
-      .channel('quest-overrides-live')
-      .on(
-        'postgres_changes',
-        { event: '*', schema: 'public', table: 'quest_overrides' },
-        payload => {
-          if (typeof onEvent !== 'function') return;
-          if (payload.eventType === 'DELETE') {
-            onEvent({ type: 'DELETE', questId: payload.old?.quest_id });
-          } else {
-            onEvent({
-              type: payload.eventType,
-              questId: payload.new?.quest_id,
-              entry: normalizeOverride(payload.new)
-            });
-          }
-        }
-      )
-      .subscribe();
-  }
+  function subscribeOverridesRealtime() {}
 
   // ==================== PARTNER UPGRADE COSTS ====================
   function normalizePartnerCost(row) {
@@ -443,11 +204,8 @@
   }
 
   async function fetchPartnerCosts() {
-    if (!init()) return null;
-    const { data, error } = await client
-      .from('partner_upgrade_costs')
-      .select('cost_key, kind, tier, character_name, tiers, updated_by, updated_at');
-    if (error) throw error;
+    if (!isConfigured()) return null;
+    const data = await apiFetch('partner_costs');
     const map = {};
     for (const row of (data || [])) {
       const n = normalizePartnerCost(row);
@@ -457,58 +215,26 @@
   }
 
   async function savePartnerCost(costKey, payload) {
-    if (!init()) throw new Error('Chưa kết nối Supabase');
-    const record = {
-      cost_key: costKey,
-      kind: payload.kind || 'tier',
-      tier: payload.tier || 'S',
-      character_name: payload.characterName || '',
-      tiers: Array.isArray(payload.tiers) ? payload.tiers : [],
-      updated_by: String(payload.updatedBy || 'Ẩn danh').trim() || 'Ẩn danh',
-      updated_at: new Date().toISOString()
-    };
-    const { data, error } = await client
-      .from('partner_upgrade_costs')
-      .upsert(record, { onConflict: 'cost_key' })
-      .select('cost_key, kind, tier, character_name, tiers, updated_by, updated_at')
-      .single();
-    if (error) throw error;
-    return normalizePartnerCost(data);
+    const saved = await apiFetch('save_partner_cost', {
+      method: 'POST',
+      body: {
+        cost_key: costKey,
+        kind: payload.kind || 'tier',
+        tier: payload.tier || 'S',
+        character_name: payload.characterName || '',
+        tiers: Array.isArray(payload.tiers) ? payload.tiers : [],
+        updated_by: String(payload.updatedBy || 'Ẩn danh').trim() || 'Ẩn danh'
+      }
+    });
+    return normalizePartnerCost(saved);
   }
 
   async function deletePartnerCost(costKey) {
-    if (!init()) throw new Error('Chưa kết nối Supabase');
-    const { error } = await client.from('partner_upgrade_costs').delete().eq('cost_key', costKey);
-    if (error) throw error;
+    await apiFetch('delete_partner_cost', { method: 'DELETE', body: { cost_key: costKey } });
     return true;
   }
 
-  function subscribePartnerCostsRealtime(onEvent) {
-    if (!init()) return;
-    if (pcChannel) {
-      client.removeChannel(pcChannel);
-      pcChannel = null;
-    }
-    pcChannel = client
-      .channel('partner-costs-live')
-      .on(
-        'postgres_changes',
-        { event: '*', schema: 'public', table: 'partner_upgrade_costs' },
-        payload => {
-          if (typeof onEvent !== 'function') return;
-          if (payload.eventType === 'DELETE') {
-            onEvent({ type: 'DELETE', costKey: payload.old?.cost_key });
-          } else {
-            onEvent({
-              type: payload.eventType,
-              costKey: payload.new?.cost_key,
-              entry: normalizePartnerCost(payload.new)
-            });
-          }
-        }
-      )
-      .subscribe();
-  }
+  function subscribePartnerCostsRealtime() {}
 
   window.GuideSync = {
     isConfigured,
