@@ -1467,28 +1467,40 @@
               role: 'Tank Dame có CC',
               weapon: 'Thất Kiếm Thể 9x / Samehada / VIP 9 / Kiba',
               set: '1 Gama 50 · 1 Nhẫn 90 · 1 Thể 90 · 1 Ảo 9x · 1 Phòng TK 120 (hoặc 3 Thể lấy 54k máu)',
-              gems: 'Máu (HP) · Dẻo dai · Chính xác · Phòng TK · Phá kích (hoặc Phòng HP) · Chống đỡ (set 10)'
+              gems: 'Máu (HP) · Dẻo dai · Chính xác · Phòng TK · Phá kích (hoặc Phòng HP) · Chống đỡ (set 10)',
+              pet: 'Pet 7 Vĩ (Tank/CC) · End-game: 8 Vĩ SSS / 9 Vĩ SSS'
             };
             if (/HANZO/.test(nm)) {
               rec = {
                 role: 'Chuyên ăn Boss',
                 weapon: 'Bất kỳ (tối ưu sống lâu, ưu tiên Né)',
                 set: '1 Manda 50 (rút 2% HP boss) + đồ 6x/8x/9x/110 trâu nhất',
-                gems: 'Đá Né · Chính xác · Thủ rác (Pet: 9/7/3 Vĩ · Bát môn: CX + Né)'
+                gems: 'Đá Né · Chính xác · Thủ rác (Bát môn: CX + Né)',
+                pet: '9 Vĩ S / 3 Vĩ S / 7 Vĩ S (hoặc 9/3/7 Vĩ thường ưu tiên Né)'
+              };
+            } else if (/HEBI|ŌTSUTSUKI MADARA|MADARA LỤC ĐẠO/.test(nm)) {
+              rec = {
+                role: /HEBI/.test(nm) ? 'Full Sát Thương / Ảo' : 'Tank Dame / Ảo đặc thù',
+                weapon: /HEBI/.test(nm) ? 'Nuibari / Hiramekarei / Shibuki' : 'Kabutowari / Thất Kiếm Thể 9x / VIP 9',
+                set: '1 Gama 50 · 1 Nhẫn 90 · 1 Thể 90 · 1 Ảo 90 · 1 Phòng TK 120',
+                gems: 'Máu (HP) · Dẻo dai · Chính xác · Phòng TK · Phá kích · Chống đỡ',
+                pet: 'Pet 3 Vĩ (hợp tướng Ảo đặc thù) · End-game: 8 Vĩ SSS / 9 Vĩ SSS'
               };
             } else if (/TAM VĨ|TỨ VĨ|ZETSU|DEIDARA|TOBI|SASORI|TSUNADE|OBITO$/.test(nm) && !/CUỒNG NỘ/.test(nm)) {
               rec = {
                 role: 'Không có CC (Full Tank)',
                 weapon: 'Kabutowari (Phá kích) hoặc VIP 9 (đốt dài hơi)',
                 set: '1 Gama 50 · 3 Nhẫn 90 · 1 Ảo 90',
-                gems: 'Máu (HP) · Dẻo dai · Chính xác · Phòng TK · Phá kích · Chống đỡ (set 10)'
+                gems: 'Máu (HP) · Dẻo dai · Chính xác · Phòng TK · Phá kích · Chống đỡ (set 10)',
+                pet: 'Pet 7 Vĩ (ưu tiên Trâu/HP) · End-game: 8 Vĩ SSS / 9 Vĩ SSS'
               };
-            } else if (/THẤT VĨ|CỬU VĨ|HIRUZEN|RAIKAGE|KAZEKAGE|OBITO CUỒNG NỘ|HEBI/.test(nm)) {
+            } else if (/THẤT VĨ|CỬU VĨ|HIRUZEN|RAIKAGE|KAZEKAGE|OBITO CUỒNG NỘ|UCHIHA MADARA/.test(nm)) {
               rec = {
                 role: 'Full Sát Thương / DPS',
                 weapon: 'Nuibari / Hiramekarei / Kabutowari / Shibuki / Kiba',
                 set: '1 Gama 50 · 1 Nhẫn 90 · 1 Sên 50 · 1 Thể 90 · 1 Ảo 90 (hoặc Máu 120)',
-                gems: 'All-in: Công TK · Công HP · Tốc · CX · Phá · Bạo (hoặc thay Công = HP + Dẻo)'
+                gems: 'All-in: Công TK · Công HP · Tốc · CX · Phá · Bạo (hoặc thay Công = HP + Dẻo)',
+                pet: 'Pet 1 Vĩ (tối đa dame) hoặc 9 Vĩ (nếu cần Tốc đánh đi trước)'
               };
             }
             return `
@@ -1501,6 +1513,7 @@
                   <div><strong>Vũ khí:</strong> ${esc(rec.weapon)}</div>
                   <div><strong>Lục Đạo:</strong> ${esc(rec.set)}</div>
                   <div><strong>Đá quý:</strong> ${esc(rec.gems)}</div>
+                  <div><strong>Pet (Linh thú):</strong> ${esc(rec.pet)}</div>
                 </div>
               </div>`;
           })()}
@@ -2841,6 +2854,45 @@
               <div class="wiki-sec-card-head"><h3><span class="wiki-sec-num">✨</span><span>Thiên Phú Cập Nhật Chuẩn Game (Sách Nhẫn Giả)</span></h3></div>
               <div class="wiki-sec-body">${liveCards}</div>
             </section>` : ''}
+
+          ${(() => {
+            const nm = String(analysisChar?.name || page.title || '').toUpperCase();
+            let petMain = 'Pet 7 Vĩ';
+            let petAlt = '8 Vĩ SSS / 9 Vĩ SSS (End-game)';
+            let petReason = 'Tăng khả năng trụ sân & chống chịu cho đồng hành Tank / CC (nếu chuyển sang build Full Dame có thể đổi sang Pet 1 Vĩ).';
+            if (/HANZO/.test(nm)) {
+              petMain = '9 Vĩ S / 3 Vĩ S / 7 Vĩ S (hoặc 9 / 3 / 7 Vĩ thường)';
+              petAlt = 'Ưu tiên Pet có chỉ số Né cao';
+              petReason = 'Hanzo là đồng hành chuyên ăn Boss theo % máu, chỉ cần sống càng lâu càng gây nhiều sát thương.';
+            } else if (/HEBI|ŌTSUTSUKI|MADARA LỤC ĐẠO/.test(nm)) {
+              petMain = 'Pet 3 Vĩ';
+              petAlt = 'Pet 1 Vĩ (nếu build Full Dame) · 8 Vĩ SSS / 9 Vĩ SSS';
+              petReason = 'Phù hợp cho nhóm đồng hành hệ Ảo / cơ chế đặc thù (Hebi Sasuke, Madara Lục Đạo).';
+            } else if (/THẤT VĨ|CỬU VĨ|NARUTO CỬU VĨ|HIRUZEN|RAIKAGE|KAZEKAGE|OBITO CUỒNG NỘ|UCHIHA MADARA/.test(nm)) {
+              petMain = 'Pet 1 Vĩ (ưu tiên Full Dame)';
+              petAlt = 'Pet 9 Vĩ (nếu cần Tốc đánh đi trước) · 8 Vĩ SSS / 9 Vĩ SSS';
+              petReason = 'Pet 1 Vĩ cộng Công HP Nhẫn, Công TK, Bạo kích & Tất sát — tối ưu nhất cho đồng hành dồn sát thương.';
+            } else if (/TAM VĨ|TỨ VĨ|ZETSU|DEIDARA|TOBI|SASORI|TSUNADE|UCHIHA OBITO/.test(nm)) {
+              petMain = 'Pet 7 Vĩ (Full Tank)';
+              petAlt = '8 Vĩ SSS / 9 Vĩ SSS (End-game)';
+              petReason = 'Tối ưu độ trâu, giữ ổn định khi đánh dài hơi cho nhóm không có CC / Tank.';
+            }
+            const petPageId = findPageIdBySlug('pet-linh-thú') || 'p13';
+            return `
+              <section class="wiki-sec-card" style="margin-bottom:14px">
+                <div class="wiki-sec-card-head">
+                  <h3><span class="wiki-sec-num">🦊</span><span>Gợi ý Pet (Linh Thú) khuyên dùng</span></h3>
+                  <button type="button" class="btn btn-sm btn-ghost" data-jump="${esc(petPageId)}">Xem chi tiết Pet →</button>
+                </div>
+                <div class="wiki-sec-body">
+                  <div class="bg-extra-pills" style="margin-bottom:6px">
+                    <span class="reward-chip cat-currency"><span class="reward-name">Ưu tiên</span><span class="reward-qty">${esc(petMain)}</span></span>
+                    <span class="reward-chip cat-material"><span class="reward-name">Thay thế / End-game</span><span class="reward-qty">${esc(petAlt)}</span></span>
+                  </div>
+                  <p style="margin:0;color:var(--text-2);font-size:13.2px">${esc(petReason)}</p>
+                </div>
+              </section>`;
+          })()}
 
           ${cardsHtml}
 
