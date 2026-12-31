@@ -320,6 +320,24 @@
       ]
     },
     {
+      re: /(cuu beo|di cuu|choi cuu|su kien cuu|\bcuu\b.*(50|100|le kim|qcm))/,
+      text: '🐑 **Hướng dẫn chơi Sự kiện Cừu Béo (mở sau 30 ngày ra SV mới):**\n• **Mẹo tránh tốn ×2 Lễ Kim:** Trước khi vào chơi hãy **chat Thế Giới** báo mình đang chơi Cừu, tránh 2 người chơi cùng lúc làm tốn Lễ Kim gấp đôi!\n• **Ít Lễ Kim (cày chay):** Chỉ nên đi **Cừu 50 (3 lần/ngày)** — tốn tầm `300–400 LK/3 lần`, **không đi Cừu 100**.\n• **Dư Lễ Kim / Cày QCM:** Đi **Cừu 100 liên trảm ×3** để nhận ~**14.000 QCM/ngày** + nhiều Điểm chiêu mộ & EXP. Nhớ cắn **Buff Vàng (+50% EXP)** trước khi nhận quà EXP từ Cừu!',
+      imgs: [{ src: 'images/wiki/tips/img-00.webp', alt: 'Tips Sự kiện Cừu Béo' }],
+      links: [
+        { label: '💡 Xem Tips Chơi Game', href: wikiHref('p11') },
+        { label: '🗺️ Lộ Trình Theo Mốc Level', href: wikiHref('p10b') }
+      ]
+    },
+    {
+      re: /((kiem|cay|farm|lay|thieu|can|mua|doi|o dau).*cuon\s*(chieu mo\s*)?ss\b)|(cuon\s*(chieu mo\s*)?ss.*(o dau|kiem))/,
+      text: '📜 **Các nguồn kiếm Cuộn (SS) / Cuộn chiêu mộ SS:**\n• **Hoang mạc Lục Đạo Lv.110:** Mỗi ca Hoang mạc 110 có thể rơi tới **50 Cuộn (SS)** *(còn HM Lv.96 rơi ~100 Cuộn S)*.\n• **Shop Thiên Địa Ngọc Bài (`p26`):** Đổi trực tiếp Cuộn (SS) & Cuộn (S) bằng Thiên Địa Ngọc Bài.\n• **Nhiệm vụ Cẩm nang (`quests.html`):** Thưởng rất nhiều Cuộn (SS) ở **Giai đoạn 2 (`P1–P5`)** và **Giai đoạn 3 · Hồi kết** (`H.1–H.15` mỗi việc +20, mốc `H.M` +200).\n• *(Lưu ý: **Cuộn chiêu mộ** & **Điểm chiêu mộ** kiếm từ Gói Shop Sự Kiện và sự kiện **Cừu béo**.)*',
+      links: [
+        { label: '🏪 Shop Thiên Địa Ngọc Bài', href: wikiHref('p26') },
+        { label: '🌾 Xem How to Cày', href: wikiHref('p12') },
+        { label: '📜 119 Nhiệm Vụ', href: 'quests.html' }
+      ]
+    },
+    {
       re: /((kiem|cay|farm|lay|thieu|can|o dau).*le kim)|(le kim)/,
       text: '💎 **Cách kiếm Lễ Kim (LK) miễn phí & từ Gói Sự Kiện:**\n• **Giftcode:** Nhập hết mã ở trang **DONATE (code)**.\n• **Hành trình Nhẫn giả / Con đường Hokage** (Lv.25+): 8 mốc rương sao (`30 → 500` sao) thưởng rất nhiều Lễ Kim.\n• **Gói Shop Sự Kiện:** **Gói Trăng non (`799 Chuông`)** cho **Lễ Kim ×150**; **Gói Hyuga (`500 NB`)** có tỷ lệ ra **Lễ Kim ×300**.\n• **Hằng ngày & Sự kiện:** Quà trực tuyến (9 mốc/ngày), Quà đăng nhập 7 ngày, Lễ kim lễ hội, Cừu béo, Tiệc bang, Clone Nông trại.\n• **Chống mất LK oan:** Tắt tự mua bình HP bằng LK, bấm chữ trắng dưới đồ phổ thông khi đúc Lục Đạo (tránh mất 5k LK), và chat Thế giới khi chơi Cừu béo!',
       imgs: [{ src: 'images/wiki/tan-thu/19-lv39-lang-la-giftcode.png', alt: 'Giftcode & Lễ Kim' }],
@@ -354,6 +372,15 @@
       links: [
         { label: '🏪 Shop Nguyên liệu', href: wikiHref('p28') },
         { label: '🏪 Shop Thiên Địa', href: wikiHref('p27') }
+      ]
+    },
+    {
+      re: /\b(1\s*v[yi]|3\s*v[yi]|7\s*v[yi]|8\s*v[yi]|9\s*v[yi]|pet\s*(nao|gi|ngon|dame|tank)|chon\s*pet|dung\s*pet)\b/,
+      text: '🦊 **Chọn Pet (Linh Thú): 1 Vĩ vs 9 Vĩ & các Vĩ thú khác:**\n• **Pet 1 Vĩ** (`Công HP Nhẫn, Công TK, Bạo, Tất sát`): **Ngon nhất cho đồng hành build Full Dame / Sốc sát thương** (như **Jin7**, Naruto SS, Jin9 build all-in). Trong bài Thất Kiếm cũng khuyên *"Jin7 kết hợp pet 1 vĩ dame bao to"*.\n• **Pet 9 Vĩ** (`Công HP, Né, Bạo kích, Tốc đánh`): Chọn khi kèo PvP cần **Tốc đánh để đi trước** + thêm Né, hoặc dùng **9 Vĩ SSS / 8 Vĩ SSS** ở cuối game.\n• **Pet 7 Vĩ:** Hợp cho **Main / Tank**; **Pet 3 Vĩ:** Hợp tướng Ảo đặc thù (Hebi Sasuke, Madara LĐ).\n• **Mẹo:** Tích Trứng Linh Thú lên **Lv.80** mới mở để tăng tỷ lệ ra Khế S/SS.',
+      imgs: [{ src: 'images/wiki/pet/img-00.webp', alt: 'Thông tin Pet (Linh Thú)' }],
+      links: [
+        { label: '🦊 Xem trang Pet (Linh Thú)', href: wikiHref('p13') },
+        { label: '⚔️ Build Đồng hành', href: wikiHref('p40') }
       ]
     },
     {
@@ -442,7 +469,17 @@
       ]
     },
     {
-      re: /(tier list|top dong hanh|dong hanh manh|dong hanh ngon|nen choi|nen nang|nen nuoi|an boss|con nao manh|con nao ngon|build team|doi hinh|tan thu choi|pvp|obito cuong no|kabuto|jin8|ashikase|lien ket)/,
+      re: /(main.*(he|gi|nao)|choi main|chon he|choi he|tan thu|dau game|ngay dau|moi choi|doi hinh.*(early|mid|tan thu)|early|mid game|kaze|chiyo)/,
+      text: '🥷 **Hướng Dẫn Tân Thủ, Chọn Hệ Main & Đội Hình Early–Mid:**\n• **Chọn hệ Main:** Tân thủ / cày chay nên chơi **Main Thể**; nếu xác định lên **VIP 9** có thể chơi **Main Ảo**.\n• **Đội hình Early & Mid (Lv.50–95):** Dùng **Hanzo (S)** + 1 đồng hành bất kỳ, ưu tiên **Gaara Kazekage** hoặc **Bà Chiyo** (*Hanzo* để ăn Boss, *Kaze / Chiyo* để đi map & farm).\n• **End Game:** Lên dần **Akatsuki SS** / **Obito Cuồng Nộ** / **Hebi Sasuke**, rồi **Jin9, Kabuto, Ōtsutsuki Madara, Jin8, Jin10**.\n• **Ngày đầu cần làm:** Đánh Phó bản Tinh Anh / Cốt truyện, làm Hành trình Nhẫn giả lấy LK, tích Danh vọng & không tiêu phung phí trước Lv.80–100.',
+      imgs: [{ src: 'images/wiki/tan-thu/12-lv30-tong-ket.png', alt: 'Hành Trình Tân Thủ' }],
+      links: [
+        { label: '🗺️ Lộ Trình & Chống Sai Lầm', href: wikiHref('p10b') },
+        { label: '⚔️ Build Đồng hành', href: wikiHref('p40') },
+        { label: '🏆 Tier List', href: wikiHref('p40c') }
+      ]
+    },
+    {
+      re: /(tier list|top dong hanh|dong hanh manh|dong hanh ngon|nen choi|nen nang|nen nuoi|an boss|con nao manh|con nao ngon|build team|doi hinh|pvp|obito cuong no|kabuto|jin8|ashikase|lien ket)/,
       text: '🏆 **Gợi Ý Đồng Hành Theo Giai Đoạn & Liên Kết Ashikase:**\n• **Ăn Boss (PvE):** **Hanzo (S)** + Manda Lv.50; End game có **Jin4 (Tứ Vĩ)** đốt 3% HP tối đa.\n• **Early–Mid:** Nhóm **Akatsuki SS** (Hidan, Deidara, Zetsu, Tobi), **Obito Cuồng Nộ**, **Hebi Sasuke**.\n• **End Game PvP:** **Jin9** (buff all +10% & phản dame), **Kabuto Tiên Nhân** (hồi 7% HP & hồi sinh), **Ōtsutsuki Madara** (miễn 100% đòn thường), **Jin8** (+20% HP & khóa chakra), **Jin10** (né 3 hiệp đầu).\n• **Ashikase:** Có đủ **37 bộ liên kết (19 trang)** tại mục `Ashi` để tra cứu theo tên nhẫn giả.\n\n*⚠️ Lưu ý: Gợi ý đồng hành chỉ mang tính tham khảo.*',
       imgs: [{ src: 'images/wiki/ashi/img-00.webp', alt: 'Bảng Liên Kết Ashikase' }],
       links: [
@@ -458,16 +495,6 @@
       links: [
         { label: '🛠️ Tính Huyết kế (Duo Builder)', href: wikiHref('p40b') },
         { label: '🧬 Xem trang Kenkei', href: wikiHref('p18') }
-      ]
-    },
-    {
-      re: /(main.*(he|gi|nao)|choi main|chon he|tan thu|dau game|ngay dau|moi choi|doi hinh.*(early|mid|tan thu)|early|mid game|kaze|chiyo)/,
-      text: '🥷 **Hướng Dẫn Tân Thủ, Chọn Hệ Main & Đội Hình Early–Mid:**\n• **Chọn hệ Main:** Tân thủ / cày chay nên chơi **Main Thể**; nếu xác định lên **VIP 9** có thể chơi **Main Ảo**.\n• **Đội hình Early & Mid (Lv.50–95):** Dùng **Hanzo (S)** + 1 đồng hành bất kỳ, ưu tiên **Gaara Kazekage** hoặc **Bà Chiyo** (*Hanzo* để ăn Boss, *Kaze / Chiyo* để đi map & farm).\n• **Ngày đầu cần làm:** Đánh Phó bản Tinh Anh / Cốt truyện, làm Hành trình Nhẫn giả lấy LK, tích Danh vọng & không tiêu phung phí trước Lv.80–100.',
-      imgs: [{ src: 'images/wiki/tan-thu/12-lv30-tong-ket.png', alt: 'Hành Trình Tân Thủ' }],
-      links: [
-        { label: '🗺️ Lộ Trình & Chống Sai Lầm', href: wikiHref('p10b') },
-        { label: '⚔️ Build Đồng hành', href: wikiHref('p40') },
-        { label: '🏆 Tier List', href: wikiHref('p40c') }
       ]
     },
     {
@@ -791,7 +818,9 @@
         ]
       };
     }
-    if (/\b(build|mix do|len do|trang bi cho|do cho)\b/.test(qNorm)) {
+    const isPetAsk = /\b(pet|linh thu|1\s*v[yi]|3\s*v[yi]|7\s*v[yi]|8\s*v[yi]|9\s*v[yi])\b/.test(qNorm) && !/\b(da quy|ep da|lap da|tu van da|set do|luc dao)\b/.test(qNorm);
+
+    if (!isPetAsk && /\b(build|mix do|len do|trang bi cho|do cho)\b/.test(qNorm)) {
       const partnerOnly = PARTNER_GEM_ALIASES.find(p => p.re.test(qNorm));
       if (partnerOnly) {
         logQuestionToSupabase(`Build ĐH/đồ: ${partnerOnly.name} (Hỏi: "${query}")`, 'partner_build_ask');
@@ -809,7 +838,7 @@
       return costAns;
     }
 
-    if (/\b(build|huong|end ?game|5x|6x|7x|8x|9x|10x|lo trinh|len do|ep do|lap do|vu khi|that kiem|da quy|ep da|lap da|tu van)\b/.test(qNorm)) {
+    if (!isPetAsk && /\b(build|huong|end ?game|5x|6x|7x|8x|9x|10x|lo trinh|len do|ep do|lap do|vu khi|that kiem|da quy|ep da|lap da|tu van)\b/.test(qNorm)) {
       const partnerBuildAns = tryGemPartnerAdvisor(qNorm, query);
       if (partnerBuildAns) return partnerBuildAns;
     }
