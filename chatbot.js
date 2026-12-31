@@ -508,6 +508,26 @@
       ]
     },
     {
+      re: /(\b1\s*(nhan|the|ao)\s*(90|9x)|\b(nhan|the|ao)\s*(90|9x)\s*la gi|set (nhan|the|ao) (90|9x))/,
+      text: '💡 **Giải Thích "1 Nhẫn 90 / 1 Thể 90 / 1 Ảo 90":**\n• Đây là cách gọi tắt **1 món bất kỳ thuộc bộ trang bị Lục Đạo Lv.90** (mua công thức tại **Shop Đấu Trường Lv.90**). Vì đồ Lục Đạo **chỉ cần đeo 1 món là kích hiệu ứng**:\n  – **1 Nhẫn 90 (Bộ Nhẫn Thuật Lv.90):** Kích hiệu ứng **+15% sát thương gây ra** (hầu hết đồng hành đều nên đeo 1 món).\n  – **1 Thể 90 (Bộ Thể Thuật Lv.90):** Kích hiệu ứng **+15% tỉ lệ làm choáng** (hợp tướng có CC).\n  – **1 Ảo 90 (Bộ Ảo Thuật Lv.90):** Kích hiệu ứng **hút máu 10% sát thương gây ra** (hợp tướng nhiều hit liên kích).\n• Tương tự, **"1 Gama 50 / 1 Manda 50 / 1 Sên 50"** là 1 món thuộc các bộ Lục Đạo Lv.50.',
+      imgs: [{ src: 'images/wiki/shop-lvl-90/img-00.webp', alt: 'Trang bị Lục Đạo Lv.90' }],
+      links: [
+        { label: '🏟️ Shop Lục Đạo Lv.90', href: wikiHref('p31') },
+        { label: '🏟️ Shop Lục Đạo Lv.50', href: wikiHref('p30') },
+        { label: '⚔️ Build Đồng hành', href: wikiHref('p40') }
+      ]
+    },
+    {
+      re: /((cap 90|level 90|lv ?90|moc 90|9x).*(trang bi|sai|dung|mac|do gi|len do)|(trang bi|sai|dung|mac|do gi).*(cap 90|level 90|lv ?90|moc 90|9x))/,
+      text: '⚔️ **Trang Bị Chuẩn Ở Mốc Lv.90 (Lục Đạo 9x):**\n• **2 món ưu tiên nâng trước ở Lv.90:** Hoàn thiện **Băng đeo (Mũ) & Bùa (Hộ phù) Lv.90** (thay cho đồ 50 vì cộng nhiều Máu + Phòng tuyệt kỹ).\n• **Hiệu ứng set (chỉ cần đeo 1 món để kích):**\n  – **1 Nhẫn 90:** +15% sát thương gây ra *(hầu hết đồng hành đều nên có)*.\n  – **1 Thể 90:** +15% tỉ lệ choáng *(dành cho tướng có CC)*.\n  – **1 Ảo 90:** Hút máu 10% sát thương gây ra *(dành cho tướng nhiều hit liên kích)*.\n• **Đeo đủ 3 món cùng bộ Lv.90:** Kích thêm hiệu ứng set **+50.000 HP** (hoặc set 3 Thể lấy 54k máu).\n\n*⚠️ Lưu ý: Gợi ý trang bị chỉ mang tính tham khảo.*',
+      imgs: [{ src: 'images/wiki/shop-lvl-90/img-00.webp', alt: 'Shop Lục Đạo Lv.90' }],
+      links: [
+        { label: '🏟️ Shop Lục Đạo Lv.90', href: wikiHref('p31') },
+        { label: '⚒️ Trang bị & Thần khí', href: wikiHref('p15') },
+        { label: '⚔️ Build Đồng hành', href: wikiHref('p40') }
+      ]
+    },
+    {
       re: /(than khi|than binh|bang deo|dai lung|day chuyen|giap.*50|bua 50|bua 90|do vang)/,
       text: '⚒️ **Ưu Tiên Nâng Thần Khí & Đồ Vàng (Lv.50 / Lv.90):**\n• **Ở Lv.50:** Ưu tiên lên Thần khí cho **Giáp, Đai lưng và Dây chuyền**.\n• **Ở Lv.90:** Hoàn thiện 2 món **Băng đeo và Bùa** (nên dùng **Băng đeo & Bùa Lv.90** thay vì Lv.50).\n• **Lưu ý Hợp thành:** Đồ đang khảm đá không ghép được (phải tháo đá trước), giữ nguyên Chất lượng khi lên bậc màu.',
       imgs: [
