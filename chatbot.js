@@ -329,8 +329,8 @@
       ]
     },
     {
-      re: /((kiem|cay|farm|lay|thieu|can|mua|doi|o dau).*cuon\s*(chieu mo\s*)?ss\b)|(cuon\s*(chieu mo\s*)?ss.*(o dau|kiem))/,
-      text: '📜 **Các nguồn kiếm Cuộn (SS) / Cuộn chiêu mộ SS:**\n• **Hoang mạc Lục Đạo Lv.110:** Mỗi ca Hoang mạc 110 có thể rơi tới **50 Cuộn (SS)** *(còn HM Lv.96 rơi ~100 Cuộn S)*.\n• **Shop Thiên Địa Ngọc Bài (`p26`):** Đổi trực tiếp Cuộn (SS) & Cuộn (S) bằng Thiên Địa Ngọc Bài.\n• **Nhiệm vụ Cẩm nang (`quests.html`):** Thưởng rất nhiều Cuộn (SS) ở **Giai đoạn 2 (`P1–P5`)** và **Giai đoạn 3 · Hồi kết** (`H.1–H.15` mỗi việc +20, mốc `H.M` +200).\n• *(Lưu ý: **Cuộn chiêu mộ** & **Điểm chiêu mộ** kiếm từ Gói Shop Sự Kiện và sự kiện **Cừu béo**.)*',
+      re: /((kiem|cay|farm|lay|thieu|can|mua|doi|nang cap|ghep|ep|o dau).*cuon\s*(chieu mo\s*)?ss\b)|(cuon\s*(chieu mo\s*)?ss.*(o dau|kiem|farm|ghep|nang))/,
+      text: '📜 **Cách kiếm & Farm Cuộn (SS) / Cuộn chiêu mộ SS:**\n• **Nguồn farm chính:** **Hoang mạc Lục Đạo** (HM Lv.110 có thể rơi ~50 Cuộn SS/ca), **Sự kiện Cừu Béo**, và **Hắc Cầu Ngọc**.\n• **Nâng cấp / Ghép lên:** Có thể **nâng cấp từ cuộn bậc dưới lên** thành Cuộn (SS).\n• **Đổi & Thưởng thêm:** **Shop Thiên Địa Ngọc Bài (`p26`)** + thưởng **Nhiệm vụ GĐ 2 (`P1–P5`)** và **GĐ 3 · Hồi kết** (`H.1–H.15` +20, mốc `H.M` +200).\n• *(Lưu ý: **Cuộn chiêu mộ** & **Điểm chiêu mộ** kiếm nhiều từ Gói Shop Sự Kiện và đi **Cừu béo**.)*',
       links: [
         { label: '🏪 Shop Thiên Địa Ngọc Bài', href: wikiHref('p26') },
         { label: '🌾 Xem How to Cày', href: wikiHref('p12') },
