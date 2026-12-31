@@ -2863,51 +2863,48 @@
 
           ${(() => {
             const nm = String(analysisChar?.name || page.title || '').toUpperCase();
-            let petMain = 'Pet 8 Vĩ (Tank / Semi-dame Tank)';
-            let petAlt = 'Pet 9 Vĩ (nếu cần Tốc cao / thêm Né) · Pet 1 Vĩ (nếu build Full Dame)';
-            let susanoo = 'Susanoo Indra (4★) cho chủ lực · Susanoo Itachi (2★) cho tướng phụ/Tank';
-            let petReason = 'Pet 8 Vĩ tối ưu cho nhóm Tank hoặc Semi-dame Tank; nếu cần ưu tiên tốc độ hoặc thêm né thì dùng Pet 9 Vĩ.';
+            let petMain = 'Pet 8 Vĩ (Tank / Semi-dame Tank) hoặc Susanoo Indra (4★)';
+            let petAlt = 'Pet 9 Vĩ (cần Tốc/Né) · Pet 1 Vĩ (Full Dame) · Susanoo Itachi (2★) cho tướng phụ/Tank';
+            let petReason = 'Pet 8 Vĩ tối ưu cho nhóm Tank hoặc Semi-dame Tank; chủ lực lên Susanoo Indra (4★) còn tướng phụ/Tank dùng Susanoo Itachi (2★). Nếu cần ưu tiên tốc độ hoặc thêm né thì dùng Pet 9 Vĩ.';
             if (/HANZO/.test(nm)) {
               petMain = 'Pet 9 Vĩ (ưu tiên Tốc cao & Né)';
-              petAlt = 'Pet 3 Vĩ / 8 Vĩ (nếu chưa có 9 Vĩ)';
-              susanoo = 'Susanoo Itachi (2★) giúp tăng chống chịu khi ăn Boss';
-              petReason = 'Hanzo cần Tốc & Né cao để sống lâu ăn Boss theo % máu.';
+              petAlt = 'Susanoo Itachi (2★) tăng chống chịu · Pet 3 Vĩ / 8 Vĩ (nếu chưa có 9 Vĩ)';
+              petReason = 'Hanzo cần Tốc & Né cao để sống lâu ăn Boss theo % máu; có thể dùng kèm Susanoo Itachi (2★) để tăng độ trâu.';
             } else if (/NHẤT VĨ|JIN1|HASHIRAMA|\bD1\b|MIZUKAGE|\bMEI\b|MINATO|\bD4\b/.test(nm)) {
               petMain = 'Pet 7 Vĩ (Tank & có Bị động) hoặc Pet 8 Vĩ (Semi-dame Tank)';
-              petAlt = 'Pet 9 Vĩ (nếu cần Tốc/Né) · Pet 1 Vĩ (nếu chuyển Full Dame)';
-              susanoo = 'Susanoo Indra (4★) hoặc Susanoo Itachi (2★)';
-              petReason = 'Phù hợp đồng hành Tank có kỹ năng/cơ chế bị động (Jin1, Hashirama D1, Minato D4, Mizukage...); hoặc dùng 8 Vĩ nếu đánh Semi-dame Tank.';
+              petAlt = 'Susanoo Indra (4★) / Susanoo Itachi (2★) · Pet 9 Vĩ (cần Tốc/Né) · Pet 1 Vĩ (Full Dame)';
+              petReason = 'Phù hợp đồng hành Tank có kỹ năng/cơ chế bị động (Jin1, Hashirama D1, Minato D4, Mizukage...); hoặc dùng 8 Vĩ nếu đánh Semi-dame Tank, kết hợp Susanoo Indra/Itachi tùy vai trò chủ lực hay phụ.';
             } else if (/HEBI|ŌTSUTSUKI|MADARA LỤC ĐẠO/.test(nm)) {
               const isHebi = /HEBI/.test(nm);
-              petMain = isHebi ? 'Pet 3 Vĩ hoặc Pet 9 Vĩ (tốc/né)' : 'Pet 7 Vĩ (Tank có Bị động) / Pet 8 Vĩ (Semi-tank)';
-              petAlt = isHebi ? 'Pet 1 Vĩ (nếu build dame tốc cao)' : 'Pet 3 Vĩ hoặc Pet 9 Vĩ (tốc/né)';
-              susanoo = 'Susanoo Indra (4★) · hoặc Susanoo Itachi (2★) giai đoạn giữa game';
+              petMain = isHebi
+                ? 'Pet 3 Vĩ hoặc Pet 9 Vĩ (tốc/né) · Susanoo Indra (4★)'
+                : 'Pet 7 Vĩ (Tank có Bị động) / Pet 8 Vĩ (Semi-tank) · Susanoo Indra (4★)';
+              petAlt = isHebi
+                ? 'Pet 1 Vĩ (build dame tốc cao) · Susanoo Itachi (2★) giữa game'
+                : 'Pet 3 Vĩ hoặc Pet 9 Vĩ (tốc/né) · Susanoo Itachi (2★) giữa game';
               petReason = isHebi
-                ? 'Hợp tướng Ảo / cần tốc cao & né; nếu dồn sát thương tốc cao có thể dùng Pet 1 Vĩ.'
-                : 'Madara Lục Đạo có bị động miễn đòn thường & lối đánh Tank / Semi-dame Tank nên rất hợp Pet 7 Vĩ hoặc 8 Vĩ.';
+                ? 'Hợp tướng Ảo / cần tốc cao & né; nếu dồn sát thương tốc cao có thể dùng Pet 1 Vĩ hoặc Susanoo Indra (4★).'
+                : 'Madara Lục Đạo có bị động miễn đòn thường & lối đánh Tank / Semi-dame Tank nên rất hợp Pet 7 Vĩ, 8 Vĩ hoặc Susanoo Indra (4★).';
             } else if (/THẤT VĨ|CỬU VĨ|NARUTO CỬU VĨ|HIRUZEN|RAIKAGE|KAZEKAGE|OBITO CUỒNG NỘ|UCHIHA MADARA/.test(nm)) {
-              petMain = 'Pet 1 Vĩ (Dame & Tốc cao)';
-              petAlt = 'Pet 9 Vĩ (nếu cần thêm Né / out tốc) · Pet 8 Vĩ (nếu build Semi-tank)';
-              susanoo = 'Susanoo Indra (4★) (ưu tiên tối đa sát thương cho DPS chủ lực)';
-              petReason = 'Pet 1 Vĩ là lựa chọn số 1 cho đồng hành dame tốc cao; kèo cần tốc cao hơn nữa hoặc thêm né thì dùng Pet 9 Vĩ.';
+              petMain = 'Pet 1 Vĩ (Dame & Tốc cao) hoặc Susanoo Indra (4★)';
+              petAlt = 'Pet 9 Vĩ (cần thêm Né / out tốc) · Pet 8 Vĩ (build Semi-tank)';
+              petReason = 'Pet 1 Vĩ và Susanoo Indra (4★) là lựa chọn hàng đầu cho đồng hành dame tốc cao / chủ lực; kèo cần tốc cao hơn nữa hoặc thêm né thì dùng Pet 9 Vĩ.';
             } else if (/TAM VĨ|TỨ VĨ|ZETSU|DEIDARA|TOBI|SASORI|TSUNADE|UCHIHA OBITO/.test(nm)) {
               petMain = 'Pet 8 Vĩ (Tank / Semi-dame Tank) hoặc Pet 7 Vĩ (Tank bị động)';
-              petAlt = 'Pet 9 Vĩ (nếu cần Tốc / Né)';
-              susanoo = 'Susanoo Itachi (2★) hoặc Susanoo Indra (4★)';
-              petReason = 'Nhóm Tank / không có CC dùng Pet 8 Vĩ (hoặc 7 Vĩ nếu thiên Tank bị động) để tối đa độ trâu và chống chịu dài hơi.';
+              petAlt = 'Susanoo Itachi (2★) / Susanoo Indra (4★) · Pet 9 Vĩ (nếu cần Tốc / Né)';
+              petReason = 'Nhóm Tank / không có CC dùng Pet 8 Vĩ (hoặc 7 Vĩ nếu thiên Tank bị động) cùng Susanoo Itachi (2★) để tối đa độ trâu và chống chịu dài hơi.';
             }
             const petPageId = findPageIdBySlug('pet-linh-thú') || 'p13';
             return `
               <section class="wiki-sec-card" style="margin-bottom:14px">
                 <div class="wiki-sec-card-head">
-                  <h3><span class="wiki-sec-num">🦊</span><span>Gợi ý Pet &amp; Susanoo (Thông Linh Thú)</span></h3>
+                  <h3><span class="wiki-sec-num">🦊</span><span>Gợi ý Pet (Linh Thú / Susanoo)</span></h3>
                   <button type="button" class="btn btn-sm btn-ghost" data-jump="${esc(petPageId)}">Xem chi tiết Pet →</button>
                 </div>
                 <div class="wiki-sec-body">
                   <div class="bg-extra-pills" style="margin-bottom:6px">
                     <span class="reward-chip cat-currency"><span class="reward-name">Pet ưu tiên</span><span class="reward-qty">${esc(petMain)}</span></span>
-                    <span class="reward-chip cat-material"><span class="reward-name">Thay thế</span><span class="reward-qty">${esc(petAlt)}</span></span>
-                    <span class="reward-chip cat-exp"><span class="reward-name">Susanoo (Lv.50+)</span><span class="reward-qty">${esc(susanoo)}</span></span>
+                    <span class="reward-chip cat-material"><span class="reward-name">Thay thế / Linh hoạt</span><span class="reward-qty">${esc(petAlt)}</span></span>
                   </div>
                   <p style="margin:0;color:var(--text-2);font-size:13.2px">${esc(petReason)}</p>
                 </div>
