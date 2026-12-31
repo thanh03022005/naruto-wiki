@@ -229,8 +229,17 @@
       ]
     },
     {
-      re: /(giftcode|nhap code|nap xeng|\bcode\b|donate)/,
-      text: 'Mình thấy bạn đang hỏi về **Code / Donate**. Bạn mở trang **DONATE (code)** để xem danh sách mã mới nhất và bấm Copy nhanh từng mã nhé.',
+      re: /(rate nap|ti le nap|ty le nap|bang gia nap|gia nap|bang nap|quy doi ryo|\bryo\b|nap game|nap the|nap xeng|\brate\b)/,
+      text: '💎 **Bảng giá & Tỉ lệ nạp mới (quy đổi Ryō → Ngọc Bảo):**\n• **1.000 NB (10 Ryō):** 100.000đ\n• **5.000 NB (50 Ryō):** 490.000đ (-2%)\n• **10.000 NB (100 Ryō):** 960.000đ (-4%)\n• **20.000 NB (200 Ryō):** 1.900.000đ (-5%)\n• **50.000 NB (500 Ryō):** 4.500.000đ (-10%)\n\nXem chi tiết các mốc trong ảnh bên dưới (bấm vào ảnh để phóng to):',
+      imgs: [{ src: 'images/wiki/donate/bang-gia-nap.webp', alt: 'Bảng giá quy đổi Ryō ra Ngọc Bảo' }],
+      links: [
+        { label: '🌐 Cổng nạp chính thức', href: 'https://forum.naruto-konoha.online/vi' },
+        { label: '🎁 Mở trang DONATE (code)', href: wikiHref('p4') }
+      ]
+    },
+    {
+      re: /(giftcode|nhap code|\bcode\b|donate)/,
+      text: '🎁 **Danh sách Giftcode hiện có** (qua chỗ Kakashi để nhập):\n`HYUGA`, `TSUNADE`, `TRI-AN-PLAYER`, `MINIUPDATE`, `NHATBUOITRUA`, `DENBU`, `CHAOBUOISANG`, `BETATEST`.\n\nMở trang **DONATE (code)** để bấm Copy nhanh và tick mã đã nhập nhé!',
       imgs: [{ src: 'images/wiki/tan-thu/19-lv39-lang-la-giftcode.png', alt: 'Thanh Giftcode → Đổi mã' }],
       links: [
         { label: '🎁 Mở DONATE (code)', href: wikiHref('p4') }
@@ -1062,7 +1071,10 @@
           ? `<div class="nw-bot-imgs">${m.imgs.map(im => `<a class="nw-bot-img-card" href="${esc(im.src)}" target="_blank" rel="noopener" title="Bấm xem ảnh lớn"><img src="${esc(im.src)}" alt="${esc(im.alt || '')}" loading="lazy" />${im.alt ? `<span class="nw-bot-img-cap">${esc(im.alt)}</span>` : ''}</a>`).join('')}</div>`
           : '';
         const linksHtml = Array.isArray(m.links) && m.links.length
-          ? `<div class="nw-bot-links">${m.links.map(l => `<a class="nw-bot-link" href="${esc(l.href)}">${esc(l.label)}</a>`).join('')}</div>`
+          ? `<div class="nw-bot-links">${m.links.map(l => {
+              const isExt = /^https?:\/\//i.test(l.href || '');
+              return `<a class="nw-bot-link" href="${esc(l.href)}"${isExt ? ' target="_blank" rel="noopener noreferrer"' : ''}>${esc(l.label)}</a>`;
+            }).join('')}</div>`
           : '';
         return `<div class="nw-bot-msg ${m.role === 'user' ? 'user' : 'bot'}">${m.role === 'user' ? esc(m.text) : formatBotHtml(m.text)}${imgsHtml}${linksHtml}</div>`;
       }).join('');
