@@ -243,35 +243,55 @@ window.WIKI_PAGES = [
       },
       {
         "type": "text",
-        "text": "1. HYUGA"
+        "text": "1. BANHQUY"
       },
       {
         "type": "text",
-        "text": "2. TSUNADE"
+        "text": "2. CUON"
       },
       {
         "type": "text",
-        "text": "3. TRI-AN-PLAYER"
+        "text": "3. BUFFV2"
       },
       {
         "type": "text",
-        "text": "4. MINIUPDATE"
+        "text": "4. BUFFTEST"
       },
       {
         "type": "text",
-        "text": "5. NHATBUOITRUA"
+        "text": "5. FINALTEST"
       },
       {
         "type": "text",
-        "text": "6. DENBU"
+        "text": "6. HYUGA"
       },
       {
         "type": "text",
-        "text": "7. CHAOBUOISANG"
+        "text": "7. TSUNADE"
       },
       {
         "type": "text",
-        "text": "8. BETATEST"
+        "text": "8. TRI-AN-PLAYER"
+      },
+      {
+        "type": "text",
+        "text": "9. MINIUPDATE"
+      },
+      {
+        "type": "text",
+        "text": "10. NHATBUOITRUA"
+      },
+      {
+        "type": "text",
+        "text": "11. DENBU"
+      },
+      {
+        "type": "text",
+        "text": "12. CHAOBUOISANG"
+      },
+      {
+        "type": "text",
+        "text": "13. BETATEST"
       },
       {
         "type": "img",
