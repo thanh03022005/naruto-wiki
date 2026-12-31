@@ -77,7 +77,7 @@ window.WIKI_PAGES = [
     "depth": 1,
     "title": "DONATE ( code )",
     "url": "https://sites.google.com/view/naruto-infinity/n%E1%BA%A1p-x%C3%A8ng-code",
-    "bodyText": "DONATE\nNẠP GAME\nCổng nạp chính thức: https://forum.naruto-konoha.online/vi\nBảng giá quy đổi Ryō ra Ngọc Bảo\n- 1.000 NB (10 Ryō): 100.000 đ\n- 2.000 NB (20 Ryō): 200.000 đ\n- 3.000 NB (30 Ryō): 300.000 đ\n- 5.000 NB (50 Ryō): 490.000 đ (giảm 2%)\n- 6.000 NB (60 Ryō): 588.000 đ (giảm 2%)\n- 10.000 NB (100 Ryō): 960.000 đ (giảm 4%)\n- 12.000 NB (120 Ryō): 1.152.000 đ (giảm 4%)\n- 13.000 NB (130 Ryō): 1.248.000 đ (giảm 4%)\n- 18.000 NB (180 Ryō): 1.710.000 đ (giảm 5%)\n- 20.000 NB (200 Ryō): 1.900.000 đ (giảm 5%)\n- 24.000 NB (240 Ryō): 2.256.000 đ (giảm 6%)\n- 30.000 NB (300 Ryō): 2.790.000 đ (giảm 7%)\n- 36.000 NB (360 Ryō): 3.348.000 đ (giảm 7%)\n- 44.000 NB (440 Ryō): 4.048.000 đ (giảm 8%)\n- 50.000 NB (500 Ryō): 4.500.000 đ (giảm 10%)\nVũ khí Vip9\ncông tuyệt kỹ + 3000\nHP + 30000Chakra + 5025% loại bỏ trạng thái tiêu cực ở mỗi vòngRút 5% máu tối đa của đối thủ\nVũ khí Vip11\nTác dụng :\nĐốt 10% máu tối đa ( vô hạn với pvp và 400k với boss )\nPhản 20% dame\nQUA CHỖ KAKASHI ĐỂ NHẬP CODE\n1. HYUGA\n2. TSUNADE\n3. TRI-AN-PLAYER\n4. MINIUPDATE\n5. NHATBUOITRUA\n6. DENBU\n7. CHAOBUOISANG\n8. BETATEST",
+    "bodyText": "DONATE\nCổng nạp chính thức: https://forum.naruto-konoha.online/vi\nBảng giá quy đổi Ryō ra Ngọc Bảo\n- 1.000 NB (10 Ryō): 100.000 đ\n- 2.000 NB (20 Ryō): 200.000 đ\n- 3.000 NB (30 Ryō): 300.000 đ\n- 5.000 NB (50 Ryō): 490.000 đ (giảm 2%)\n- 6.000 NB (60 Ryō): 588.000 đ (giảm 2%)\n- 10.000 NB (100 Ryō): 960.000 đ (giảm 4%)\n- 12.000 NB (120 Ryō): 1.152.000 đ (giảm 4%)\n- 13.000 NB (130 Ryō): 1.248.000 đ (giảm 4%)\n- 18.000 NB (180 Ryō): 1.710.000 đ (giảm 5%)\n- 20.000 NB (200 Ryō): 1.900.000 đ (giảm 5%)\n- 24.000 NB (240 Ryō): 2.256.000 đ (giảm 6%)\n- 30.000 NB (300 Ryō): 2.790.000 đ (giảm 7%)\n- 36.000 NB (360 Ryō): 3.348.000 đ (giảm 7%)\n- 44.000 NB (440 Ryō): 4.048.000 đ (giảm 8%)\n- 50.000 NB (500 Ryō): 4.500.000 đ (giảm 10%)\nVũ khí Vip9\n- Công tuyệt kỹ +3.000\n- HP +30.000 · Chakra +50\n- 25% loại bỏ trạng thái tiêu cực ở mỗi vòng\n- Rút 5% máu tối đa của đối thủ\nVũ khí Vip11\n- Đốt 10% máu tối đa (vô hạn với PvP và 400k với Boss)\n- Phản 20% sát thương\nQUA CHỖ KAKASHI ĐỂ NHẬP CODE\n1. HYUGA\n2. TSUNADE\n3. TRI-AN-PLAYER\n4. MINIUPDATE\n5. NHATBUOITRUA\n6. DENBU\n7. CHAOBUOISANG\n8. BETATEST",
     "headings": [
       "DONATE",
       "Bảng giá quy đổi Ryō ra Ngọc Bảo",
@@ -99,36 +99,28 @@ window.WIKI_PAGES = [
       },
       {
         "src": "images/wiki/donate/img-00.webp",
-        "alt": null
+        "alt": "Vũ khí Vip9"
       },
       {
         "src": "images/wiki/donate/img-02.webp",
-        "alt": null
-      },
-      {
-        "src": "images/wiki/donate/img-03.webp",
-        "alt": null
+        "alt": "Vũ khí Vip11"
       },
       {
         "src": "images/wiki/donate/img-04.webp",
-        "alt": null
+        "alt": "Vị trí NPC Kakashi"
       },
       {
         "src": "images/wiki/donate/img-05.webp",
-        "alt": null
+        "alt": "Hộp thoại nhập code Kakashi"
       }
     ],
-    "imgsCount": 6,
+    "imgsCount": 5,
     "iframes": [],
     "expanded": false,
     "blocks": [
       {
-        "type": "text",
+        "type": "heading",
         "text": "DONATE"
-      },
-      {
-        "type": "text",
-        "text": "NẠP GAME"
       },
       {
         "type": "text",
@@ -204,50 +196,49 @@ window.WIKI_PAGES = [
         "text": "- 50.000 NB (500 Ryō): 4.500.000 đ (giảm 10%)"
       },
       {
-        "type": "img",
-        "src": "images/wiki/donate/img-00.webp",
-        "alt": null
-      },
-      {
-        "type": "text",
+        "type": "heading",
         "text": "Vũ khí Vip9"
       },
       {
         "type": "text",
-        "text": "công tuyệt kỹ + 3000"
+        "text": "- Công tuyệt kỹ +3.000"
       },
       {
         "type": "text",
-        "text": "HP + 30000Chakra + 5025% loại bỏ trạng thái tiêu cực ở mỗi vòngRút 5% máu tối đa của đối thủ"
+        "text": "- HP +30.000 · Chakra +50"
+      },
+      {
+        "type": "text",
+        "text": "- 25% loại bỏ trạng thái tiêu cực ở mỗi vòng"
+      },
+      {
+        "type": "text",
+        "text": "- Rút 5% máu tối đa của đối thủ"
       },
       {
         "type": "img",
-        "src": "images/wiki/donate/img-02.webp",
-        "alt": null
+        "src": "images/wiki/donate/img-00.webp",
+        "alt": "Vũ khí Vip9"
       },
       {
-        "type": "text",
+        "type": "heading",
         "text": "Vũ khí Vip11"
       },
       {
         "type": "text",
-        "text": "Tác dụng :"
+        "text": "- Đốt 10% máu tối đa (vô hạn với PvP và 400k với Boss)"
       },
       {
         "type": "text",
-        "text": "Đốt 10% máu tối đa ( vô hạn với pvp và 400k với boss )"
-      },
-      {
-        "type": "text",
-        "text": "Phản 20% dame"
+        "text": "- Phản 20% sát thương"
       },
       {
         "type": "img",
-        "src": "images/wiki/donate/img-03.webp",
-        "alt": null
+        "src": "images/wiki/donate/img-02.webp",
+        "alt": "Vũ khí Vip11"
       },
       {
-        "type": "text",
+        "type": "heading",
         "text": "QUA CHỖ KAKASHI ĐỂ NHẬP CODE"
       },
       {
@@ -285,12 +276,12 @@ window.WIKI_PAGES = [
       {
         "type": "img",
         "src": "images/wiki/donate/img-04.webp",
-        "alt": null
+        "alt": "Vị trí NPC Kakashi"
       },
       {
         "type": "img",
         "src": "images/wiki/donate/img-05.webp",
-        "alt": null
+        "alt": "Hộp thoại nhập code Kakashi"
       }
     ]
   },
