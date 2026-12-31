@@ -376,7 +376,7 @@
     },
     {
       re: /\b(1\s*v[yi]|3\s*v[yi]|7\s*v[yi]|8\s*v[yi]|9\s*v[yi]|pet\s*(nao|gi|ngon|dame|tank)|chon\s*pet|dung\s*pet)\b/,
-      text: '🦊 **Chọn Pet (Linh Thú) theo meta thực tế:**\n• **Pet 1 Vĩ** (`Công HP Nhẫn, Công TK, Bạo, Tất sát`): Dùng cho đồng hành **dame tốc cao** (như **Jin7**, Naruto SS, Jin9 build dame).\n• **Pet 9 Vĩ** (`Công HP, Né, Bạo kích, Tốc đánh`): Dùng cho đồng hành **cần tốc cao hoặc thêm né** (Hanzo ăn Boss, kèo cần out tốc).\n• **Pet 8 Vĩ:** Chuẩn nhất cho đồng hành **Tank hoặc Semi-dame Tank** *(Pet 7 Vĩ hiện không được ưa chuộng)*.\n• **Pet 3 Vĩ:** Hợp một số tướng Ảo đặc thù (Hebi Sasuke, Madara LĐ).\n• **Mẹo:** Tích Trứng Linh Thú lên **Lv.80** mới mở để tăng tỷ lệ ra Khế S/SS.',
+      text: '🦊 **Chọn Pet (Linh Thú) & Susanoo theo meta thực tế:**\n• **Pet 1 Vĩ** (`Công HP Nhẫn, Công TK, Bạo, Tất sát`): Dùng cho đồng hành **dame tốc cao** (như **Jin7**, Naruto SS, Jin9 build dame).\n• **Pet 9 Vĩ** (`Công HP, Né, Bạo kích, Tốc đánh`): Dùng cho đồng hành **cần tốc cao hoặc thêm né** (Hanzo ăn Boss, kèo cần out tốc).\n• **Pet 8 Vĩ:** Chuẩn cho đồng hành **Tank hoặc Semi-dame Tank**.\n• **Pet 7 Vĩ:** Hợp với đồng hành **Tank và có bị động** (như Jin1, Hashirama D1, Minato D4, Mizukage, Madara LĐ).\n• **Pet 3 Vĩ:** Hợp một số tướng Ảo đặc thù (Hebi Sasuke, Madara LĐ).\n• **Susanoo (Thông linh thú Lv.50+):** **Susanoo Indra (4★)** cho chủ lực / DPS, **Susanoo Itachi (2★)** cho tướng phụ / Tank (nuôi bằng Linh thú quả, tẩy sao bằng Khế ước).',
       imgs: [{ src: 'images/wiki/pet/img-00.webp', alt: 'Thông tin Pet (Linh Thú)' }],
       links: [
         { label: '🦊 Xem trang Pet (Linh Thú)', href: wikiHref('p13') },
