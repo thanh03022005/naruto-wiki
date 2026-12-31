@@ -449,7 +449,8 @@
       if (!started && (NAV_NOISE.has(low) || low === titleLow)) continue;
       started = true;
 
-      if (b.type === 'heading' || isHeadingLine(line, headingSet)) {
+      const isNumberedCode = isDonatePage && /^\d+\.\s*[A-Za-z0-9\-_]+$/.test(line);
+      if (!isNumberedCode && (b.type === 'heading' || isHeadingLine(line, headingSet))) {
         if (current.title !== null || current.items.length > 0) {
           sections.push(current);
         }
