@@ -1468,7 +1468,7 @@
               weapon: 'Thất Kiếm Thể 9x / Samehada / VIP 9 / Kiba',
               set: '1 Gama 50 · 1 Nhẫn 90 · 1 Thể 90 · 1 Ảo 9x · 1 Phòng TK 120 (hoặc 3 Thể lấy 54k máu)',
               gems: 'Máu (HP) · Dẻo dai · Chính xác · Phòng TK · Phá kích (hoặc Phòng HP) · Chống đỡ (set 10)',
-              pet: 'Pet 7 Vĩ (Tank/CC) · End-game: 8 Vĩ SSS / 9 Vĩ SSS'
+              pet: 'Pet 8 Vĩ (Tank / Semi-dame Tank) · hoặc 9 Vĩ nếu cần thêm Tốc/Né'
             };
             if (/HANZO/.test(nm)) {
               rec = {
@@ -1476,7 +1476,7 @@
                 weapon: 'Bất kỳ (tối ưu sống lâu, ưu tiên Né)',
                 set: '1 Manda 50 (rút 2% HP boss) + đồ 6x/8x/9x/110 trâu nhất',
                 gems: 'Đá Né · Chính xác · Thủ rác (Bát môn: CX + Né)',
-                pet: '9 Vĩ S / 3 Vĩ S / 7 Vĩ S (hoặc 9/3/7 Vĩ thường ưu tiên Né)'
+                pet: 'Pet 9 Vĩ (ưu tiên Tốc cao & Né để trụ lâu ăn Boss) · hoặc 3/8 Vĩ'
               };
             } else if (/HEBI|ŌTSUTSUKI MADARA|MADARA LỤC ĐẠO/.test(nm)) {
               rec = {
@@ -1484,7 +1484,7 @@
                 weapon: /HEBI/.test(nm) ? 'Nuibari / Hiramekarei / Shibuki' : 'Kabutowari / Thất Kiếm Thể 9x / VIP 9',
                 set: '1 Gama 50 · 1 Nhẫn 90 · 1 Thể 90 · 1 Ảo 90 · 1 Phòng TK 120',
                 gems: 'Máu (HP) · Dẻo dai · Chính xác · Phòng TK · Phá kích · Chống đỡ',
-                pet: 'Pet 3 Vĩ (hợp tướng Ảo đặc thù) · End-game: 8 Vĩ SSS / 9 Vĩ SSS'
+                pet: /HEBI/.test(nm) ? 'Pet 3 Vĩ hoặc 9 Vĩ (cần tốc/né)' : 'Pet 8 Vĩ (Tank / Semi-dame Tank) hoặc 3 Vĩ'
               };
             } else if (/TAM VĨ|TỨ VĨ|ZETSU|DEIDARA|TOBI|SASORI|TSUNADE|OBITO$/.test(nm) && !/CUỒNG NỘ/.test(nm)) {
               rec = {
@@ -1492,7 +1492,7 @@
                 weapon: 'Kabutowari (Phá kích) hoặc VIP 9 (đốt dài hơi)',
                 set: '1 Gama 50 · 3 Nhẫn 90 · 1 Ảo 90',
                 gems: 'Máu (HP) · Dẻo dai · Chính xác · Phòng TK · Phá kích · Chống đỡ (set 10)',
-                pet: 'Pet 7 Vĩ (ưu tiên Trâu/HP) · End-game: 8 Vĩ SSS / 9 Vĩ SSS'
+                pet: 'Pet 8 Vĩ (chuẩn cho Tank / Semi-dame Tank)'
               };
             } else if (/THẤT VĨ|CỬU VĨ|HIRUZEN|RAIKAGE|KAZEKAGE|OBITO CUỒNG NỘ|UCHIHA MADARA/.test(nm)) {
               rec = {
@@ -1500,7 +1500,7 @@
                 weapon: 'Nuibari / Hiramekarei / Kabutowari / Shibuki / Kiba',
                 set: '1 Gama 50 · 1 Nhẫn 90 · 1 Sên 50 · 1 Thể 90 · 1 Ảo 90 (hoặc Máu 120)',
                 gems: 'All-in: Công TK · Công HP · Tốc · CX · Phá · Bạo (hoặc thay Công = HP + Dẻo)',
-                pet: 'Pet 1 Vĩ (tối đa dame) hoặc 9 Vĩ (nếu cần Tốc đánh đi trước)'
+                pet: 'Pet 1 Vĩ (dame tốc cao) hoặc 9 Vĩ (nếu cần Tốc cao / thêm Né)'
               };
             }
             return `
@@ -2859,25 +2859,28 @@
 
           ${(() => {
             const nm = String(analysisChar?.name || page.title || '').toUpperCase();
-            let petMain = 'Pet 7 Vĩ';
-            let petAlt = '8 Vĩ SSS / 9 Vĩ SSS (End-game)';
-            let petReason = 'Tăng khả năng trụ sân & chống chịu cho đồng hành Tank / CC (nếu chuyển sang build Full Dame có thể đổi sang Pet 1 Vĩ).';
+            let petMain = 'Pet 8 Vĩ (Tank / Semi-dame Tank)';
+            let petAlt = 'Pet 9 Vĩ (nếu cần Tốc cao / thêm Né) · Pet 1 Vĩ (nếu build Full Dame)';
+            let petReason = 'Pet 8 Vĩ tối ưu nhất cho nhóm đồng hành Tank hoặc Semi-dame Tank; nếu cần ưu tiên tốc độ hoặc thêm né thì chuyển sang Pet 9 Vĩ.';
             if (/HANZO/.test(nm)) {
-              petMain = '9 Vĩ S / 3 Vĩ S / 7 Vĩ S (hoặc 9 / 3 / 7 Vĩ thường)';
-              petAlt = 'Ưu tiên Pet có chỉ số Né cao';
-              petReason = 'Hanzo là đồng hành chuyên ăn Boss theo % máu, chỉ cần sống càng lâu càng gây nhiều sát thương.';
+              petMain = 'Pet 9 Vĩ (ưu tiên Tốc cao & Né)';
+              petAlt = 'Pet 3 Vĩ / 8 Vĩ (nếu chưa có 9 Vĩ)';
+              petReason = 'Hanzo cần Tốc & Né cao để sống lâu ăn Boss theo % máu.';
             } else if (/HEBI|ŌTSUTSUKI|MADARA LỤC ĐẠO/.test(nm)) {
-              petMain = 'Pet 3 Vĩ';
-              petAlt = 'Pet 1 Vĩ (nếu build Full Dame) · 8 Vĩ SSS / 9 Vĩ SSS';
-              petReason = 'Phù hợp cho nhóm đồng hành hệ Ảo / cơ chế đặc thù (Hebi Sasuke, Madara Lục Đạo).';
+              const isHebi = /HEBI/.test(nm);
+              petMain = isHebi ? 'Pet 3 Vĩ hoặc Pet 9 Vĩ (tốc/né)' : 'Pet 8 Vĩ (Tank / Semi-dame Tank)';
+              petAlt = isHebi ? 'Pet 1 Vĩ (nếu build dame tốc cao)' : 'Pet 3 Vĩ hoặc Pet 9 Vĩ (tốc/né)';
+              petReason = isHebi
+                ? 'Hợp tướng Ảo / cần tốc cao & né; nếu dồn sát thương tốc cao có thể dùng Pet 1 Vĩ.'
+                : 'Madara Lục Đạo hướng Tank / Semi-dame Tank rất hợp Pet 8 Vĩ (hoặc 3 Vĩ / 9 Vĩ tùy kèo).';
             } else if (/THẤT VĨ|CỬU VĨ|NARUTO CỬU VĨ|HIRUZEN|RAIKAGE|KAZEKAGE|OBITO CUỒNG NỘ|UCHIHA MADARA/.test(nm)) {
-              petMain = 'Pet 1 Vĩ (ưu tiên Full Dame)';
-              petAlt = 'Pet 9 Vĩ (nếu cần Tốc đánh đi trước) · 8 Vĩ SSS / 9 Vĩ SSS';
-              petReason = 'Pet 1 Vĩ cộng Công HP Nhẫn, Công TK, Bạo kích & Tất sát — tối ưu nhất cho đồng hành dồn sát thương.';
+              petMain = 'Pet 1 Vĩ (Dame & Tốc cao)';
+              petAlt = 'Pet 9 Vĩ (nếu cần thêm Né / out tốc) · Pet 8 Vĩ (nếu build Semi-tank)';
+              petReason = 'Pet 1 Vĩ là lựa chọn số 1 cho đồng hành dame tốc cao; kèo cần tốc cao hơn nữa hoặc thêm né thì dùng Pet 9 Vĩ.';
             } else if (/TAM VĨ|TỨ VĨ|ZETSU|DEIDARA|TOBI|SASORI|TSUNADE|UCHIHA OBITO/.test(nm)) {
-              petMain = 'Pet 7 Vĩ (Full Tank)';
-              petAlt = '8 Vĩ SSS / 9 Vĩ SSS (End-game)';
-              petReason = 'Tối ưu độ trâu, giữ ổn định khi đánh dài hơi cho nhóm không có CC / Tank.';
+              petMain = 'Pet 8 Vĩ (Tank / Semi-dame Tank)';
+              petAlt = 'Pet 9 Vĩ (nếu cần Tốc / Né)';
+              petReason = 'Nhóm Tank / không có CC dùng Pet 8 Vĩ để tối đa độ trâu và chống chịu dài hơi.';
             }
             const petPageId = findPageIdBySlug('pet-linh-thú') || 'p13';
             return `

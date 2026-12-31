@@ -376,7 +376,7 @@
     },
     {
       re: /\b(1\s*v[yi]|3\s*v[yi]|7\s*v[yi]|8\s*v[yi]|9\s*v[yi]|pet\s*(nao|gi|ngon|dame|tank)|chon\s*pet|dung\s*pet)\b/,
-      text: '🦊 **Chọn Pet (Linh Thú): 1 Vĩ vs 9 Vĩ & các Vĩ thú khác:**\n• **Pet 1 Vĩ** (`Công HP Nhẫn, Công TK, Bạo, Tất sát`): **Ngon nhất cho đồng hành build Full Dame / Sốc sát thương** (như **Jin7**, Naruto SS, Jin9 build all-in). Trong bài Thất Kiếm cũng khuyên *"Jin7 kết hợp pet 1 vĩ dame bao to"*.\n• **Pet 9 Vĩ** (`Công HP, Né, Bạo kích, Tốc đánh`): Chọn khi kèo PvP cần **Tốc đánh để đi trước** + thêm Né, hoặc dùng **9 Vĩ SSS / 8 Vĩ SSS** ở cuối game.\n• **Pet 7 Vĩ:** Hợp cho **Main / Tank**; **Pet 3 Vĩ:** Hợp tướng Ảo đặc thù (Hebi Sasuke, Madara LĐ).\n• **Mẹo:** Tích Trứng Linh Thú lên **Lv.80** mới mở để tăng tỷ lệ ra Khế S/SS.',
+      text: '🦊 **Chọn Pet (Linh Thú) theo meta thực tế:**\n• **Pet 1 Vĩ** (`Công HP Nhẫn, Công TK, Bạo, Tất sát`): Dùng cho đồng hành **dame tốc cao** (như **Jin7**, Naruto SS, Jin9 build dame).\n• **Pet 9 Vĩ** (`Công HP, Né, Bạo kích, Tốc đánh`): Dùng cho đồng hành **cần tốc cao hoặc thêm né** (Hanzo ăn Boss, kèo cần out tốc).\n• **Pet 8 Vĩ:** Chuẩn nhất cho đồng hành **Tank hoặc Semi-dame Tank** *(Pet 7 Vĩ hiện không được ưa chuộng)*.\n• **Pet 3 Vĩ:** Hợp một số tướng Ảo đặc thù (Hebi Sasuke, Madara LĐ).\n• **Mẹo:** Tích Trứng Linh Thú lên **Lv.80** mới mở để tăng tỷ lệ ra Khế S/SS.',
       imgs: [{ src: 'images/wiki/pet/img-00.webp', alt: 'Thông tin Pet (Linh Thú)' }],
       links: [
         { label: '🦊 Xem trang Pet (Linh Thú)', href: wikiHref('p13') },
