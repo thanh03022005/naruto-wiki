@@ -2855,6 +2855,8 @@
               <div class="wiki-sec-body">${liveCards}</div>
             </section>` : ''}
 
+          ${cardsHtml}
+
           ${(() => {
             const nm = String(analysisChar?.name || page.title || '').toUpperCase();
             let petMain = 'Pet 7 Vĩ';
@@ -2893,8 +2895,6 @@
                 </div>
               </section>`;
           })()}
-
-          ${cardsHtml}
 
           <div class="wiki-pager">
             ${prev ? `<button type="button" class="btn btn-ghost" data-jump="${esc(prev.id)}">← ${esc(prev.title)}</button>` : '<span></span>'}
