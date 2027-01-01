@@ -1041,8 +1041,8 @@
 
   function loadHistory() {
     try {
-      const arr = JSON.parse(sessionStorage.getItem(SS_KEY) || '[]');
-      if (Array.isArray(arr) && arr.length) return arr.slice(-30);
+      const arr = JSON.parse(localStorage.getItem(SS_KEY) || sessionStorage.getItem(SS_KEY) || '[]');
+      if (Array.isArray(arr) && arr.length) return arr.slice(-40);
     } catch {}
     return [
       {
@@ -1058,8 +1058,37 @@
 
   function saveHistory(arr) {
     try {
-      sessionStorage.setItem(SS_KEY, JSON.stringify(arr.slice(-30)));
+      localStorage.setItem(SS_KEY, JSON.stringify(arr.slice(-40)));
     } catch {}
+  }
+
+  function getFollowUpSuggestions(lastQuery) {
+    const qn = norm(lastQuery || '');
+    const matched = findMatchedPartners(qn);
+    if (matched.length) {
+      const pName = matched[0].name.replace(/\s*\([^)]*\)/g, '').trim();
+      return [
+        `Đá quý cho ${pName}?`,
+        `${pName} +20 tốn gì?`,
+        `Build hướng end game ${pName}`
+      ];
+    }
+    if (/(tan thu|main|doi hinh|moi choi|lv|level|exp|cay)/.test(qn)) {
+      return ['Kiếm bạc ở đâu?', 'Đúc đồ Lv.50 thế nào?', 'Giftcode mới nhất?'];
+    }
+    if (/(than khi|trang bi|90|9x|nhan 90|that kiem|do vang)/.test(qn)) {
+      return ['1 nhẫn 90 là gì?', 'Thất Kiếm chọn cây nào?', 'Đá quý nên ép loại nào?'];
+    }
+    if (/(cam thuat|kinjutsu|ky nang|kenkei|kk|bat mon)/.test(qn)) {
+      return ['Mở ô Cấm thuật 3 ở đâu?', 'Điểm kỹ năng kiếm ở đâu?', 'KK 0 lên 100 tốn gì?'];
+    }
+    if (/(bac|le kim|lk|chieu mo|su kien|goi|cuu beo|ramen)/.test(qn)) {
+      return ['Các gói Shop Sự Kiện?', 'Cừu béo đi sao cho lời?', 'Kiếm điểm chiêu mộ ở đâu?'];
+    }
+    if (/(pet|linh thu|susanoo|vi thu)/.test(qn)) {
+      return ['Bug Linh thú quả thế nào?', 'Pet Susanoo có gì?', '1 Vĩ vs 7 Vĩ dùng cho ai?'];
+    }
+    return ['Đá quý cho tướng nào?', 'Thất Kiếm chọn cây nào?', 'Cừu béo đi thế nào?'];
   }
 
   function init() {
@@ -1104,8 +1133,22 @@
     document.body.appendChild(panel);
 
     const msgsEl = document.getElementById('nwBotMsgs');
+    const chipsEl = document.getElementById('nwBotChips');
     const inputEl = document.getElementById('nwBotInput');
     let history = loadHistory();
+
+    function renderChips() {
+      if (!chipsEl) return;
+      const lastUser = [...history].reverse().find(m => m.role === 'user');
+      if (lastUser) {
+        const followUps = getFollowUpSuggestions(lastUser.text);
+        chipsEl.classList.add('is-compact');
+        chipsEl.innerHTML = followUps.map(s => `<button type="button" class="nw-bot-chip" data-q="${esc(s)}">↳ ${esc(s)}</button>`).join('');
+      } else {
+        chipsEl.classList.remove('is-compact');
+        chipsEl.innerHTML = SUGGESTIONS.map(s => `<button type="button" class="nw-bot-chip" data-q="${esc(s)}">${esc(s)}</button>`).join('');
+      }
+    }
 
     function renderMsgs() {
       msgsEl.innerHTML = history.map(m => {
@@ -1121,6 +1164,7 @@
         return `<div class="nw-bot-msg ${m.role === 'user' ? 'user' : 'bot'}">${m.role === 'user' ? esc(m.text) : formatBotHtml(m.text)}${imgsHtml}${linksHtml}</div>`;
       }).join('');
       msgsEl.scrollTop = msgsEl.scrollHeight;
+      renderChips();
     }
 
     function setOpen(open) {
@@ -1145,7 +1189,7 @@
     fab.addEventListener('click', () => setOpen(panel.hidden));
     document.getElementById('nwBotClose').addEventListener('click', () => setOpen(false));
     document.getElementById('nwBotClear').addEventListener('click', () => {
-      sessionStorage.removeItem(SS_KEY);
+      try { localStorage.removeItem(SS_KEY); sessionStorage.removeItem(SS_KEY); } catch {}
       history = loadHistory();
       renderMsgs();
     });

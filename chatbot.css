@@ -217,6 +217,20 @@
   background: var(--surface, #161922);
   border-top: 1px solid var(--border, #2b3142);
 }
+.nw-bot-chips.is-compact {
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  padding: 5px 10px 2px;
+  gap: 5px;
+  scrollbar-width: none;
+}
+.nw-bot-chips.is-compact::-webkit-scrollbar { display: none; }
+.nw-bot-chips.is-compact .nw-bot-chip {
+  white-space: nowrap;
+  flex-shrink: 0;
+  font-size: 11px;
+  padding: 3px 8px;
+}
 .nw-bot-chip {
   font-family: inherit;
   font-size: 11.8px;
