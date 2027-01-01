@@ -1992,3 +1992,127 @@ mark.wiki-hl {
 }
 
 
+
+/* ==================== LIVE EVENT BAR, DAILY CHECKLIST & META POLL ==================== */
+.live-event-bar {
+  background: var(--surface, #171412);
+  border-bottom: 1px solid var(--border, rgba(255,255,255,0.08));
+  padding: 6px 16px;
+  font-size: 12.5px;
+}
+.live-event-inner {
+  max-width: 1380px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.live-event-status {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  color: var(--text-2, #b8b0a6);
+}
+.live-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(255,255,255,0.06);
+  color: var(--text, #f3efe8);
+}
+.live-pill.is-active {
+  background: rgba(34, 197, 94, 0.16);
+  border: 1px solid rgba(34, 197, 94, 0.45);
+  color: #86efac;
+  font-weight: 600;
+}
+.live-next-hint {
+  color: var(--text-2, #a8a29e);
+  font-size: 12px;
+}
+.live-event-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.live-ev-btn {
+  border: 1px solid var(--border, rgba(255,255,255,0.14));
+  background: rgba(255,255,255,0.05);
+  color: var(--text, #f3efe8);
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+}
+.live-ev-btn:hover { background: rgba(255,255,255,0.1); }
+.live-ev-btn.is-on {
+  border-color: rgba(249, 115, 22, 0.65);
+  background: rgba(249, 115, 22, 0.16);
+  color: #fdba74;
+}
+.live-ev-btn.is-checklist {
+  border-color: rgba(249, 115, 22, 0.45);
+  font-weight: 600;
+}
+.daily-task-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid var(--border, rgba(255,255,255,0.1));
+  background: rgba(255,255,255,0.03);
+  cursor: pointer;
+}
+.daily-task-row.is-done {
+  opacity: 0.65;
+  text-decoration: line-through;
+}
+.daily-task-txt {
+  flex: 1;
+  font-size: 13.5px;
+}
+.meta-poll-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.meta-poll-row {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 9px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border, rgba(255,255,255,0.1));
+  background: rgba(255,255,255,0.03);
+  color: var(--text, #f3efe8);
+  cursor: pointer;
+  overflow: hidden;
+  text-align: left;
+}
+.meta-poll-row:hover { border-color: rgba(249, 115, 22, 0.55); }
+.meta-poll-row.is-mine { border-color: #f97316; }
+.meta-poll-fill {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  background: rgba(249, 115, 22, 0.18);
+  pointer-events: none;
+  transition: width 0.25s ease;
+}
+.meta-poll-name, .meta-poll-stat {
+  position: relative;
+  z-index: 1;
+  font-size: 13px;
+}
+.meta-poll-name { font-weight: 600; }
+.meta-poll-stat { color: var(--text-2, #b8b0a6); font-size: 12.5px; }

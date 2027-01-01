@@ -243,7 +243,7 @@
     partnerCosts: {}, // { 'tier:SS': {...}, 'char:SS:UCHIHA OBITO': {...} }
     partnerRemoteReady: false,
     partnerModal: { open: false, tier: 'SS', charName: '', tab: 'view', calcFrom: 0, calcTo: 0, editMode: 'tier' },
-    charFilter: { q: '', group: 'all', traits: new Set() },
+    charFilter: { q: '', group: 'all', traits: new Set(), skills: new Set() },
     duoBuilder: {
       a: { tier: 'SS', name: 'OBITO CUỒNG NỘ', fromLv: 0, toLv: 25, curKk: 0, tps: new Set([1, 2, 3, 4]) },
       b: { tier: 'SS', name: 'TOBI', fromLv: 0, toLv: 20, curKk: 0, tps: new Set([1, 2, 3, 4]) },
@@ -683,9 +683,12 @@
         const groupKind = pageTier === 'SS'
           ? (AKATSUKI_SS.has(upName) ? 'akatsuki' : ((upName.includes('CỬU VĨ') || upName.includes('VĨ')) ? 'special' : 'normal'))
           : (pageTier === 'SSS' && upName.includes('KABUTO') ? 'special' : 'normal');
-        const fullSecText = [sec.title, ...sec.items.filter(x => x.type === 'text').map(x => x.text), ...(sec.subTextParts || [])].join(' ');
+        const liveSk = getLivePartnerSkills(sec.title);
+        const liveSkTxt = liveSk ? liveSk.map(s => `${s.name} ${s.effect} ${s.qte || ''}`).join(' ') : '';
+        const fullSecText = [sec.title, ...sec.items.filter(x => x.type === 'text').map(x => x.text), ...(sec.subTextParts || []), liveSkTxt].join(' ');
         const matchedFactions = FACTION_RULES.filter(r => r.re.test(fullSecText)).map(r => r.id).join(',');
-        charAttrs = `data-charcard="1" data-charname="${esc(norm(sec.title))}" data-chargroup="${groupKind}" data-chartraits="${esc(matchedFactions)}" data-chartext="${esc(norm(fullSecText))}"`;
+        const matchedSkills = SKILL_FILTER_RULES.filter(r => r.re.test(fullSecText)).map(r => r.id).join(',');
+        charAttrs = `data-charcard="1" data-charname="${esc(norm(sec.title))}" data-chargroup="${groupKind}" data-chartraits="${esc(matchedFactions)}" data-charskills="${esc(matchedSkills)}" data-chartext="${esc(norm(fullSecText))}"`;
       } else if (sec.charOwnerId) {
         charAttrs = `data-charowner="${esc(sec.charOwnerId)}"`;
       }
@@ -1029,6 +1032,7 @@
         const sub = getCategoryPages(cat.id).filter(p => !HUB_SLUGS.has(p.slug));
         return renderDirectoryCards(sub.slice(0, 6), `${CAT_ICONS[cat.id] || '📄'} ${esc(cat.title)} (${sub.length})`);
       }).join('')}
+      <div id="homeMetaPollSlot"></div>
     `;
   }
 
@@ -3264,6 +3268,7 @@
         </div>`;
 
       art.querySelectorAll('[data-jump]').forEach(btn => btn.addEventListener('click', () => selectPage(btn.dataset.jump)));
+      window.WIKI_WIDGETS?.mountMetaPoll?.(art.querySelector('#tierMetaPollSlot'));
       art.querySelectorAll('[data-charcost]').forEach(btn => btn.addEventListener('click', () => openPartnerModal(btn.dataset.chartier, btn.dataset.charcost, 'view')));
       art.querySelector('#tlJumpMistakesBtn')?.addEventListener('click', () => {
         document.getElementById('tlMistakesSection')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -3404,6 +3409,7 @@
             </div>
 
             <div class="tl-list">${rowsHtml}</div>
+            <div id="tierMetaPollSlot"></div>
 
             <div class="wiki-pager">
               ${prev ? `<button type="button" class="btn btn-ghost" data-jump="${esc(prev.id)}">← ${esc(prev.title)}</button>` : '<span></span>'}
@@ -3413,6 +3419,7 @@
         </div>`;
 
       art.querySelectorAll('[data-jump]').forEach(btn => btn.addEventListener('click', () => selectPage(btn.dataset.jump)));
+      window.WIKI_WIDGETS?.mountMetaPoll?.(art.querySelector('#tierMetaPollSlot'));
       art.querySelectorAll('.tl-mode').forEach(btn => btn.addEventListener('click', () => {
         mode = btn.dataset.tlm;
         draw();
@@ -3718,6 +3725,10 @@
           <div class="char-filter-chips" id="cfTraitChips">
             <span class="char-filter-label">Phe / Dòng:</span>
             ${FACTION_RULES.map(tr => `<button type="button" class="chip ${state.charFilter.traits.has(tr.id) ? 'active' : ''}" data-cftrait="${esc(tr.id)}">${esc(tr.label)}</button>`).join('')}
+          </div>
+          <div class="char-filter-chips" id="cfSkillChips">
+            <span class="char-filter-label">Kỹ năng / QTE:</span>
+            ${SKILL_FILTER_RULES.map(sr => `<button type="button" class="chip ${state.charFilter.skills.has(sr.id) ? 'active' : ''}" data-cfskill="${esc(sr.id)}">${esc(sr.label)}</button>`).join('')}
           </div>` : ''}
       </div>
       <div class="fb-empty" id="cfEmptyState" hidden>Không tìm thấy đồng hành nào khớp bộ lọc — bấm <b>Đặt lại</b> để xem lại tất cả.</div>` : '';
@@ -3761,6 +3772,9 @@
     `;
 
     // Wire interactions
+    if (isHome) {
+      window.WIKI_WIDGETS?.mountMetaPoll?.(art.querySelector('#homeMetaPollSlot'));
+    }
     art.querySelectorAll('[data-jump]').forEach(btn => {
       btn.addEventListener('click', () => selectPage(btn.dataset.jump));
     });
@@ -3880,8 +3894,13 @@
           for (const reqT of state.charFilter.traits) {
             if (!cardTraits.has(reqT)) { okTraits = false; break; }
           }
+          const cardSkills = new Set((c.dataset.charskills || '').split(',').filter(Boolean));
+          let okSkills = true;
+          for (const reqS of state.charFilter.skills) {
+            if (!cardSkills.has(reqS)) { okSkills = false; break; }
+          }
           const okText = !state.charFilter.q.trim() || matchesQueryWithAliases(c.dataset.chartext || '', state.charFilter.q);
-          const show = okGroup && okTraits && okText;
+          const show = okGroup && okTraits && okSkills && okText;
           c.classList.toggle('cf-hidden', !show);
           art.querySelectorAll(`[data-charowner="${c.id}"]`).forEach(sub => sub.classList.toggle('cf-hidden', !show));
           if (show) visible++;
@@ -3912,12 +3931,21 @@
         chip.classList.toggle('active', state.charFilter.traits.has(tid));
         applyCharFilters();
       });
+      art.querySelector('#cfSkillChips')?.addEventListener('click', e => {
+        const chip = e.target.closest('[data-cfskill]');
+        if (!chip) return;
+        const sid = chip.dataset.cfskill;
+        if (state.charFilter.skills.has(sid)) state.charFilter.skills.delete(sid);
+        else state.charFilter.skills.add(sid);
+        chip.classList.toggle('active', state.charFilter.skills.has(sid));
+        applyCharFilters();
+      });
       art.querySelector('#cfResetBtn')?.addEventListener('click', () => {
-        state.charFilter = { q: '', group: 'all', traits: new Set() };
+        state.charFilter = { q: '', group: 'all', traits: new Set(), skills: new Set() };
         const inp = art.querySelector('#cfSearchInput');
         if (inp) inp.value = '';
         art.querySelectorAll('#cfGroupChips .chip').forEach(c => c.classList.toggle('active', c.dataset.cfgroup === 'all'));
-        art.querySelectorAll('#cfTraitChips .chip').forEach(c => c.classList.remove('active'));
+        art.querySelectorAll('#cfTraitChips .chip, #cfSkillChips .chip').forEach(c => c.classList.remove('active'));
         applyCharFilters();
       });
       applyCharFilters();
@@ -3984,6 +4012,15 @@
     { id: 'jinchuriki', label: 'Vĩ thú / Jinchuriki', re: /jinchuriky|vĩ|cửu vĩ|nhất vĩ|thập vĩ/i },
     { id: 'uchiha', label: 'Uchiha', re: /uchiha|obito|sasuke|itachi|madara/i },
     { id: 'sannin', label: 'Sannin / Tiên nhân', re: /tiên nhân|jiraiya|jiraija|tsunade|kabuto|orochimaru/i }
+  ];
+
+  const SKILL_FILTER_RULES = [
+    { id: 'qte_kill', label: '⚡ QTE Kết liễu', re: /kết liễu|tiêu diệt.*ngay lập tức/i },
+    { id: 'cc', label: '💫 Choáng / Phong ấn / Câm lặng', re: /choáng|phong ấn|câm lặng|trói|tê liệt/i },
+    { id: 'burn', label: '🔥 Đốt máu %HP', re: /chảy máu|bỏng|độc|thiêu đốt|mất \d+% hp/i },
+    { id: 'revive', label: '♻️ Hồi sinh', re: /hồi sinh/i },
+    { id: 'reflect', label: '🛡️ Phản sát thương', re: /phản lại|phản đòn/i },
+    { id: 'ignore_passive', label: '🗡️ Xuyên bị động', re: /bỏ qua.*bị động|xuyên.*bị động/i }
   ];
 
   function getPartnerFactions(name, talents) {
