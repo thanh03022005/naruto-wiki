@@ -565,6 +565,15 @@
       ]
     },
     {
+      re: /(set da|so set|may set|1 set.*da|da.*bao nhieu vien|kham may vien|toi da.*vien da|giu.*set da|up da|ghep da)/,
+      text: '💎 **Quy Tắc Khảm & Số Set Đá Nên Giữ (1 Set = 6 Viên):**\n• **Cơ chế:** Mỗi món trang bị khảm tối đa **6 viên đá khác nhau** (không gắn 2 viên cùng loại trên 1 món). 1 nhân vật có **6 món đồ** → gắn cùng 1 loại đá lên cả 6 món = **1 Set đá (6 viên)** *(vd: Set Chống đỡ 10 = 6 viên Chống đỡ Lv.10)*.\n• **3 Set (18 viên):** HP · Dẻo dai · Chính xác · Phòng TK · Chống đỡ *(5 loại đá trấn phái — rải đều cho 3 đồng hành trước khi ghép lên cấp cao)*.\n• **2 Set (12 viên):** Phá kích · Bạo kích *(giữ cho 2 đồng hành chính, dư 12 viên mới ghép lên)*.\n• **1–2 Set (6–12 viên):** Công HP · Công TK · Phòng HP *(tùy con thuần dame / đốt máu)*.\n• **1 Set (6 viên):** Né tránh *(Hebi, Madara CS, Jin7)* · Bị động *(Hidan / Main Hidan)*.\n• **0 Set:** Đá Chakra · Đá cùi *(bán cho gọn kho)*.\n• *⚠️ Lưu ý: Ưu tiên rải đủ set 6 viên cho cả đội hình ("Cân bằng") trước khi dồn ghép lên cấp cao.*',
+      imgs: [{ src: 'images/wiki/da-quy/img-18.webp', alt: 'Bảng số set đá nên giữ' }],
+      links: [
+        { label: '💎 Xem trang Đá Quý', href: wikiHref('p16') },
+        { label: '⚔️ Đá theo Build ĐH', href: wikiHref('p40') }
+      ]
+    },
+    {
       re: /(uu tien chi so|chi so nao|deo dai|mau hay|toc do hay|khang khong che|ep ngoc|kham da nao|chi so an)/,
       text: '📊 **Ưu Tiên Chỉ Số & Khảm Đá (Mốc Lv.90–110):**\n• Nên ưu tiên các chỉ số dùng chung cho **tất cả đồng hành** trước như **Máu (HP)** và **Dẻo dai** (tránh bị one-shot), sau đó mới đắp thêm Tốc độ, Kháng khống chế, Phòng TK, Chống đỡ / Bạo kích tùy vai trò tướng.\n• Không thể gắn 2 viên đá cùng loại trên cùng 1 món đồ; ưu tiên **Tam Lực** (Tất sát) & **Tứ Phong Ấn** (Giảm ST nhận).',
       links: [
@@ -988,6 +997,7 @@
   function formatBotHtml(text) {
     let html = esc(text)
       .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+      .replace(/(?<!\*)\*([^*\n]+?)\*(?!\*)/g, '<em>$1</em>')
       .replace(/`(.+?)`/g, '<code>$1</code>');
 
     const EVENT_LINKS = [
@@ -1075,6 +1085,9 @@
     }
     if (/(tan thu|main|doi hinh|moi choi|lv|level|exp|cay)/.test(qn)) {
       return ['Kiếm bạc ở đâu?', 'Đúc đồ Lv.50 thế nào?', 'Giftcode mới nhất?'];
+    }
+    if (/(da quy|kham da|set da|ep ngoc|ngoc)/.test(qn)) {
+      return ['Set đá là gì, nên giữ mấy set?', 'Đá quý cho Jin9?', 'Build hướng Tank Dame?'];
     }
     if (/(than khi|trang bi|90|9x|nhan 90|that kiem|do vang)/.test(qn)) {
       return ['1 nhẫn 90 là gì?', 'Thất Kiếm chọn cây nào?', 'Đá quý nên ép loại nào?'];

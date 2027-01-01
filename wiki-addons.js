@@ -1620,7 +1620,7 @@
               <h3><span class="wiki-sec-num">💎</span><span>Bảng Tổng Hợp 17 Loại Đá Quý (Icon · Chỉ Số Cấp 1 → 12 · Giá Shop)</span></h3>
             </div>
             <div class="wiki-sec-body">
-              <div class="w-callout" style="margin-bottom:12px"><strong>Hợp thành Đá quý (mở Cấp 34):</strong> Mỗi món trang bị <strong>không gắn được 2 đá cùng loại</strong>. Ghép 5 viên cùng cấp lên 1 viên cấp cao hơn (VIP 1–3 tỷ lệ 80%, <strong>VIP 4+ đạt 100%</strong>; VIP 6+ mở <strong>Ghép ngọc nhanh</strong>).</div>
+              <div class="w-callout" style="margin-bottom:12px"><strong>Hợp thành &amp; Set Đá quý (mở Cấp 34):</strong> Mỗi món trang bị khảm tối đa <strong>6 viên đá khác nhau</strong> (không gắn được 2 đá cùng loại trên 1 món). 1 nhân vật có 6 món trang bị → gắn đủ 1 loại đá lên cả 6 món = <strong>1 Set đá (6 viên)</strong>. Ghép 3–5 viên cùng cấp lên 1 viên cấp cao hơn (VIP 4+ đạt 100%; VIP 6+ mở <strong>Ghép ngọc nhanh</strong>).</div>
               <div class="bg-table-wrap">
                 <table class="summary-table bg-table">
                   <thead>
@@ -1656,6 +1656,44 @@
                           <td>${esc(price)}</td>
                         </tr>`;
                     }).join('')}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </section>
+
+          <section class="wiki-sec-card" style="margin-top:14px">
+            <div class="wiki-sec-card-head">
+              <h3><span class="wiki-sec-num">📊</span><span>Bảng Số Set Đá Nên Giữ (1 Set = 6 Viên · Tối đa 6 Viên Khác Nhau / Món)</span></h3>
+            </div>
+            <div class="wiki-sec-body">
+              <div class="w-callout" style="margin-bottom:10px">Chỉ ghép (up cấp) đá khi đã giữ đủ <strong>số set tối thiểu</strong> bên dưới cho đội hình (ưu tiên rải đều 3 đồng hành theo nguyên tắc <strong>Cân Bằng</strong>).</div>
+              <div class="bg-table-wrap">
+                <table class="summary-table bg-table">
+                  <thead>
+                    <tr>
+                      <th>Loại Đá</th>
+                      <th>Số Set Nên Giữ</th>
+                      <th>Số Viên</th>
+                      <th>Chia Cho Đồng Hành Nào</th>
+                      <th>Ghi Chú</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr><td><strong>Chống đỡ</strong></td><td><strong>3 Set</strong></td><td>18 viên</td><td>All đồng hành Tank Dame đều dùng được</td><td>Trấn phái — rải đều 3 ĐH</td></tr>
+                    <tr><td><strong>Phòng TK</strong></td><td><strong>3 Set</strong></td><td>18 viên</td><td>All đồng hành Tank Dame đều dùng được</td><td>Trấn phái — rải đều 3 ĐH</td></tr>
+                    <tr><td><strong>Dẻo dai</strong></td><td><strong>3 Set</strong></td><td>18 viên</td><td>All đồng hành Tank Dame đều dùng được</td><td>Bắt buộc cho all đồng hành</td></tr>
+                    <tr><td><strong>HP (Sinh mệnh)</strong></td><td><strong>3 Set</strong></td><td>18 viên</td><td>All đồng hành Tank Dame đều dùng được</td><td>Bắt buộc cho all đồng hành</td></tr>
+                    <tr><td><strong>Chính xác</strong></td><td><strong>3 Set</strong></td><td>18 viên</td><td>All đồng hành Tank Dame đều dùng được</td><td>Bắt buộc cho all đồng hành</td></tr>
+                    <tr><td><strong>Phá kích</strong></td><td><strong>2 Set</strong></td><td>12 viên</td><td>Giữ 2 set cho 2 ĐH chính (Main không cần lắm)</td><td>Dư 12 viên mới up đá</td></tr>
+                    <tr><td><strong>Bạo kích</strong></td><td><strong>2 Set</strong></td><td>12 viên</td><td>Giữ 2 set cho ĐH DPS (Main không cần bạo)</td><td>Dư 12 viên mới up đá</td></tr>
+                    <tr><td><strong>Công HP</strong></td><td>1–2 Set</td><td>6–12 viên</td><td>Dư ĐH thì lắp · giữ 1 set late chơi Mad CS / Mad LĐ</td><td>Ứng dụng hẹp</td></tr>
+                    <tr><td><strong>Công TK</strong></td><td>1–2 Set</td><td>6–12 viên</td><td>Cho ĐH thuần dame 100% (bỏ slot tank để lên dame)</td><td>Ứng dụng hẹp</td></tr>
+                    <tr><td><strong>Phòng HP</strong></td><td>1–2 Set</td><td>6–12 viên</td><td>Chủ yếu cho Main hoặc thuần dame đốt máu (VIP9/11)</td><td>Ứng dụng hẹp</td></tr>
+                    <tr><td><strong>Né tránh</strong></td><td><strong>1 Set</strong></td><td>6 viên</td><td>Chỉ 3 ĐH dùng: Hebi Sasuke · Madara CS · Jin7</td><td>Chỉ giữ 6 viên là đủ</td></tr>
+                    <tr><td><strong>Bị động</strong></td><td><strong>1 Set</strong></td><td>6 viên</td><td>Chỉ dùng cho Hidan hoặc Main Hidan</td><td>Chỉ giữ 6 viên là đủ</td></tr>
+                    <tr><td><strong>Chakra</strong></td><td>0 Set</td><td>0 viên</td><td>Gần như bỏ (chỉ dùng nếu hard top 1 lực chiến)</td><td>Đá dưới Lv.6 bán cho gọn kho</td></tr>
+                    <tr><td><strong>Đá cùi (cũ)</strong></td><td>0 Set</td><td>0 viên</td><td>Không dùng (bán cho gọn kho)</td><td>—</td></tr>
                   </tbody>
                 </table>
               </div>
