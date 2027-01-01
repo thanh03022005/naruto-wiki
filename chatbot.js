@@ -840,13 +840,6 @@
     }
     const isPetAsk = /\b(pet|linh thu|1\s*v[yi]|3\s*v[yi]|7\s*v[yi]|8\s*v[yi]|9\s*v[yi])\b/.test(qNorm) && !/\b(da quy|ep da|lap da|tu van da|set do|luc dao)\b/.test(qNorm);
 
-    if (!isPetAsk && /\b(build|mix do|len do|trang bi cho|do cho)\b/.test(qNorm)) {
-      const partnerOnly = PARTNER_GEM_ALIASES.find(p => p.re.test(qNorm));
-      if (partnerOnly) {
-        logQuestionToSupabase(`Build ĐH/đồ: ${partnerOnly.name} (Hỏi: "${query}")`, 'partner_build_ask');
-      }
-    }
-
     const kkAns = tryCalcKekkei(qNorm);
     if (kkAns) {
       logQuestionToSupabase(query, 'answered', kkAns.text);
@@ -858,7 +851,7 @@
       return costAns;
     }
 
-    if (!isPetAsk && /\b(build|huong|end ?game|5x|6x|7x|8x|9x|10x|lo trinh|len do|ep do|lap do|vu khi|that kiem|da quy|ep da|lap da|tu van)\b/.test(qNorm)) {
+    if (!isPetAsk && /\b(build|biuld|buil|buid|biul|huong|end ?game|5x|6x|7x|8x|9x|10x|lo trinh|len do|mix do|trang bi cho|do cho|ep do|lap do|vu khi|that kiem|da quy|ep da|lap da|len da|tu van|cach choi)\b/.test(qNorm)) {
       const partnerBuildAns = tryGemPartnerAdvisor(qNorm, query);
       if (partnerBuildAns) return partnerBuildAns;
     }
