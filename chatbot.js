@@ -736,8 +736,8 @@
     { re: /\b(jin ?8|bat vi|killer bee|bee)\b/, name: 'Jinchuriki Bát Vĩ (Jin8)', group: 'tankcc' },
     { re: /\b(jin ?10|thap vi|obito thap vi)\b/, name: 'Jinchuriki Thập Vĩ (Jin10)', group: 'tankcc' },
     { re: /\b(kabuto)\b/, name: 'Kabuto Tiên Nhân', group: 'tankcc' },
-    { re: /\b(otsutsuki madara|madara luc dao)\b/, name: 'Ōtsutsuki Madara', group: 'tankcc' },
-    { re: /\b(madara)\b/, name: 'Uchiha Madara', group: 'tankcc' },
+    { re: /\b(otsutsuki madara|madara luc dao|mad ld|madara ld)\b/, name: 'Ōtsutsuki Madara', group: 'tankcc' },
+    { re: /\b(uchiha madara|madara chuyen sinh|madara cs|mad cs|madara|marada|madra)\b/, name: 'Uchiha Madara (Madara Chuyển Sinh)', group: 'dps' },
     { re: /\b(hashirama|d1|de nhat)\b/, name: 'Hashirama Hokage (D1)', group: 'tankcc' },
     { re: /\b(tobirama|tobirara|d2|de nhi)\b/, name: 'Tobirama Hokage (D2)', group: 'tankcc' },
     { re: /\b(minato|d4|de tu)\b/, name: 'Minato Hokage (D4)', group: 'tankcc' },
@@ -821,7 +821,10 @@
 
   function answerQuery(rawQuery) {
     const query = String(rawQuery || '').trim();
-    const qNorm = norm(query);
+    const qNorm = norm(query)
+      .replace(/\b(marada|madra)\b/g, 'madara')
+      .replace(/\b(obitp|obitto)\b/g, 'obito')
+      .replace(/\b(sasuki|sasukee)\b/g, 'sasuke');
     if (!qNorm) {
       return {
         text: 'Bạn thử gõ câu hỏi nhé, ví dụ: "Jin9 +15 tốn gì?", "KK 50 lên 100", "Thất Kiếm", "đá quý" hoặc mã nhiệm vụ "B6".',
@@ -860,7 +863,7 @@
       return costAns;
     }
 
-    if (!isPetAsk && /\b(build|biuld|buil|buid|biul|huong|end ?game|5x|6x|7x|8x|9x|10x|lo trinh|len do|mix do|trang bi cho|do cho|ep do|lap do|vu khi|that kiem|da quy|ep da|lap da|len da|tu van|cach choi)\b/.test(qNorm)) {
+    if (!isPetAsk && /\b(build|biuld|buil|buid|biul|huong|end ?game|5x|6x|7x|8x|9x|10x|lo trinh|len do|mix do|trang bi cho|do cho|ep do|lap do|vu khi|that kiem|da quy|ep da|lap da|len da|tu van|cach choi|loi choi|choi.*sao|dung.*sao)\b/.test(qNorm)) {
       const partnerBuildAns = tryGemPartnerAdvisor(qNorm, query);
       if (partnerBuildAns) return partnerBuildAns;
     }
@@ -1073,7 +1076,7 @@
   }
 
   function getFollowUpSuggestions(lastQuery) {
-    const qn = norm(lastQuery || '');
+    const qn = norm(lastQuery || '').replace(/\b(marada|madra)\b/g, 'madara');
     const matched = findMatchedPartners(qn);
     if (matched.length) {
       const pName = matched[0].name.replace(/\s*\([^)]*\)/g, '').trim();
